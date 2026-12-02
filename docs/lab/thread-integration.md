@@ -45,8 +45,17 @@ The two-mode matching efficiency is a separate bounded quantity:
 \qquad 0\le\eta\le1.
 \]
 
-It peaks at one at \(\kappa=1\). It is not the passive efficiency
-\(1/(1+\kappa)\), and neither expression is a scalar-channel gain.
+It peaks at one at \(\kappa=1\), and
+
+\[
+1-\eta(\kappa)=\frac{(\kappa^2-1)^2}{(1+\kappa^2)^2}.
+\]
+
+It is not the passive efficiency \(1/(1+\kappa)\), and neither expression is a
+scalar-channel gain. The theorem is C5 on
+[the scalar sector](../study/scalar-sector.md); the Lean anchor is
+`ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_le_one`. A scalar
+channel would need a third port, active gain, or a non-Maxwell field equation.
 
 ## Default evaluation
 

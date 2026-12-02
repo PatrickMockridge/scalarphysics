@@ -42,6 +42,13 @@ values are incompatible.
 
 ## What the no-gos mean
 
+The results compose into one conditional no-go: a finite \(c_2\), an
+instantaneous \(1/r\) influence, constant three-dimensional flux, a passive
+single-pole detector, and a net internal force cannot all hold. The
+conjunction certificate is in
+[`proofs/kozyrev_conjunction.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/kozyrev_conjunction.py);
+the classification is C6 on [the scalar sector](../study/scalar-sector.md).
+
 The \(1/r\) result excludes a static conservative radial field with constant
 flux in three dimensions. It does not exclude a non-conserved or non-3D model.
 The Lorentz result applies to a signal; an acausal correlation is outside the

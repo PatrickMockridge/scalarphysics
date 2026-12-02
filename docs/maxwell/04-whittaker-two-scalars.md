@@ -5,10 +5,11 @@ equation and the two divergence constraints. The question is how compactly the
 field can be encoded.
 
 Whittaker's 1903 and 1904 papers show that two scalar functions, each
-satisfying the wave equation, are enough. The result is often cited in
-scalar-wave literature as if it implied a new kind of radiation. It does not.
-It is an exact representation of the same two transverse degrees of freedom
-that Maxwell's equations already contain.
+satisfying the wave equation, are enough. The result is a rank-two
+representation theorem: the two scalars reconstruct the same two transverse
+degrees of freedom exactly. The classification of the scalar sector is on
+[the scalar sector page](../study/scalar-sector.md); this page proves the
+plane-wave form and the reconstruction.
 
 ## Hertz vectors and the F and G construction
 
@@ -57,8 +58,7 @@ For a plane wave with wavevector \(\mathbf k\) and \(k_T\) the component of
 - \(G\) generates TE: \(E_z=0\), \(B_z=k_T^2G\neq0\).
 
 The labels are relative to the chosen axis. They are a decomposition of the
-two transverse polarizations, not a claim that the field has a longitudinal
-component in the direction of propagation.
+two transverse polarizations; the mode count is two (C2).
 
 ## Plane-wave basis
 
@@ -132,8 +132,9 @@ of axis and from adding homogeneous solutions. Changing the axis mixes the two
 sectors; it does not change the physical field.
 
 The two scalars are not gauge potentials in the \(A^\mu\) sense. They are
-Hertz scalars: auxiliary functions whose curls generate the field. They carry
-the same two transverse polarizations, not a third one.
+Hertz scalars: auxiliary functions whose curls generate the field. The map has
+rank two; the coefficients are unique for a fixed axis when \(k_T\neq0\), and
+the axis change mixes the sectors (C2).
 
 ## The degenerate case
 
@@ -188,7 +189,7 @@ mode exists. The Proca curve is a model, not a measurement.
 | Question | Assessment |
 |---|---|
 | Is the two-scalar representation exact? | Yes, for source-free fields, up to axis and homogeneous-solution choices. |
-| Does it add a third propagating mode? | No. Two scalars encode two transverse polarizations. |
+| Does it add a third propagating mode? | No. The map is rank two (C2); two scalars encode two transverse polarizations. |
 | Are \(F,G\) gauge potentials? | No; they are Hertz scalars constructed from the gauge-invariant field. |
 | Does the TE/TM split depend on the axis? | Yes; the split is a decomposition, not a physical invariant. |
 

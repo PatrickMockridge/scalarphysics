@@ -89,7 +89,8 @@ The only clean route to a propagating longitudinal vacuum mode is a mass term.
 The Proca mass gives the field a third polarization and breaks gauge invariance.
 The photon-mass bound then does the rest. The calculation is on
 [the Proca page](05-longitudinal-proca-bounds.md); nothing on this page weakens
-it.
+it. The invariant-content classification of the four scalar objects is on
+[the scalar sector](../study/scalar-sector.md).
 
 ## Why the confusion persists
 
@@ -101,12 +102,14 @@ the shorthand is false. "Maxwell's equations allow scalar waves" is true only if
 mode. It is false if it means a third massless vacuum polarization.
 
 The argument is therefore not about whether the equations are permissive. It is
-about which object is being claimed. A scalar potential is a representation. A
-Whittaker scalar is a representation. A cavity mode is a boundary solution. A
-plasma oscillation is a medium mode. A Proca longitudinal mode is a new degree
-of freedom, and it is the one the bound excludes. The four meanings are
-separated in [the glossary](../study/glossary.md#four-meanings-of-scalar); the
-historical route from "auxiliary" to "suppressed" is on
+about which object is being claimed. A scalar potential is a gauge component
+with zero invariant content for a null wave (C1). A Whittaker scalar is a
+rank-two representation (C2). A cavity mode is a boundary solution. A plasma
+oscillation is a medium mode. A Proca longitudinal mode is a new degree of
+freedom (C3), and it is the one the bound excludes. The classification theorem
+is [the scalar sector](../study/scalar-sector.md); the glossary table is
+[the glossary](../study/glossary.md#four-meanings-of-scalar); the historical
+route from "auxiliary" to "suppressed" is on
 [the lineage page](07-tesla-stargate-scalar-lineage.md).
 
 ## See it in the lab

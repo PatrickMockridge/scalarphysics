@@ -44,6 +44,14 @@ Current figures:
 - `holofractal_identities.png` — the proton-radius relation and the holographic
   density identity; used in
   [the holofractal identities lab](../lab/holofractal-identities.md).
+- `scalar_sector.png` — the Proca longitudinal weight and the Whittaker rank
+  diagnostic; used in [the scalar-sector lab](../lab/scalar-sector.md).
+- `coupled_modes.png` — the passive two-mode transfer efficiency and the
+  different passive fraction; used in
+  [the scalar-sector lab](../lab/scalar-sector.md).
+- `horizon_thermodynamics.png` — the three fixed count-to-entropy
+  normalizations and the QLF sub-Planck radius ratio; used in
+  [the horizon-lab report](../lab/horizon-thermodynamics.md).
 
 Interactive versions of the gauge, TE/TM, Proca, near/far, Tesla, Schumann, SNR,
 and Kozyrev demonstrations live under [`docs/lab/`](../lab/index.md); the
@@ -53,9 +61,10 @@ PNGs remain static fallbacks. The lab is not a measurement.
 See the [simulation review](simulations.md) for every script's lab page,
 diagram, and absolute GitHub source link.
 
-Single-panel figures are 896×672; the two-panel figures (`gauge_invariance.png`,
-`te_tm_decomposition.png`, `proca_dispersion.png`, `tesla_resonator.png`,
-`sector_convergence.png`, `helmholtz_scalar.png`, and
-`holofractal_identities.png`) are 1400×560; the four-panel figures
+Single-panel figures are 896×672 (including `coupled_modes.png`); the two-panel
+figures (`gauge_invariance.png`, `te_tm_decomposition.png`,
+`proca_dispersion.png`, `tesla_resonator.png`, `sector_convergence.png`,
+`helmholtz_scalar.png`, `holofractal_identities.png`, `scalar_sector.png`, and
+`horizon_thermodynamics.png`) are 1400×560; the four-panel figures
 (`convergence_summary.png`, `stargate_evidence.png`, `thread_integration.png`)
 are 1260×980.

@@ -12,12 +12,16 @@ programme. It is one argument in four parts, not a collection of essays.
 
 ## The answer in one paragraph
 
-Whittaker's two scalars are an exact representation of the two transverse
-polarizations, not a third mode. Tesla's engineering is real but is ordinary
-near-field, ground-return, and cavity physics. Kozyrev's model is internally
-inconsistent and its primary effect is null. The Stargate documents supply the
-corpus for a formal channel case; they do not specify a measured mechanism. The
-traditions converge on a question and a test programme, not on a shared field.
+Whittaker's two scalars are an exact rank-two representation of the two
+transverse polarizations, not a third mode. The four objects that carry the name
+"scalar" are classified by invariant content and mode count: a gauge potential
+(no invariant content for a null wave), Whittaker's two scalars (rank-two
+representation), a Proca longitudinal mode (mass gap), and an independent light
+scalar (new field). Tesla's engineering is real but is ordinary near-field,
+ground-return, and cavity physics. Kozyrev's model is overdetermined and its
+primary effect is null. The Stargate documents supply the corpus for a formal
+channel case; they do not specify a measured mechanism. The traditions converge
+on a question and a test programme, not on a shared field.
 
 ## The story in six dates
 
@@ -36,7 +40,7 @@ The full chronology is in [the timeline](study/timeline.md).
 
 | Part | Question it answers | Start at |
 |---|---|---|
-| I. The premise | What do the equations actually permit? | [Foundations](maxwell/index.md) |
+| I. The premise | What do the equations actually permit? | [Foundations](maxwell/index.md), [the scalar sector](study/scalar-sector.md) |
 | II. The claims in their time | What did Tesla, Kozyrev, and Stargate actually claim? | [The Tesla thread](maxwell/06-the-tesla-thread.md) |
 | III. How the claims are tested | What would count for or against each claim? | [Nine claims](claims/index.md) |
 | IV. Synthesis and open questions | What survives, and what is still missing? | [The convergence](convergence.md), [the holofractographic universe](study/holofractographic-universe.md) |
@@ -119,7 +123,8 @@ The [glossary](study/glossary.md) has the longer definitions.
 | The `us-613809` archive correction | [The Tesla case](tesla/index.md#the-archive-correction) |
 | Stargate 13/4/111/90 document counts | [The lineage page](maxwell/07-tesla-stargate-scalar-lineage.md), [the channel case](stargate/channel.md) |
 | Kozyrev 700/2200/2.5 km/s and \(1/r\) versus \(1/r^2\) | [The Kozyrev case](kozyrev/index.md) |
-| The four meanings of “scalar” | [Glossary](study/glossary.md#four-meanings-of-scalar) |
+| The four meanings of “scalar” | [Glossary](study/glossary.md#four-meanings-of-scalar), [the scalar sector](study/scalar-sector.md) |
+| The Proca threshold and the two-mode bound | [The scalar-sector lab](lab/scalar-sector.md) |
 
 Elsewhere these results are linked, not restated. A local number appears only
 when it is doing local work.

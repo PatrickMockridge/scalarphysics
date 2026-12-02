@@ -44,9 +44,11 @@ leaves the fields unchanged:
 -\partial_t(\mathbf A+\nabla\Lambda)=\mathbf E.
 \]
 
-This is gauge freedom. It is a redundancy in the potential description, not a
-new physical field. A "scalar potential wave" is not automatically a physical
-mode; it may be a gauge choice.
+This is gauge freedom: a redundancy in the potential description, not a new
+physical field. The gauge-invariant content is in \(F_{\mu\nu}\). For a null
+wave both independent invariants vanish, so a "scalar potential wave" is a
+gauge choice unless a mass term or a separate field supplies new content (C1
+on [the scalar sector](../study/scalar-sector.md)).
 
 ## Coulomb gauge
 
@@ -129,16 +131,18 @@ longitudinal mode discussed on the next page.
 
 ## The scalar potential is not a scalar field
 
-The word "scalar" hides several objects. A scalar potential is the time
-component of \(A^\mu\), gauge dependent, and not an independent mode.
-Whittaker's \(F,G\) are Hertz scalars that generate the transverse field; they
-are a representation, not a third mode. A Proca longitudinal mode is the third
-polarization of a massive vector, allowed only if \(m_\gamma\neq0\). A light
-scalar field is a separate spin-0 field with its own coupling. The first two
-describe the same two transverse polarizations; the last two are genuine
-additional degrees of freedom that require a mass term or a new field.
+The word "scalar" hides four objects. A scalar potential is the time component
+of \(A^\mu\), gauge dependent, with zero gauge-invariant content for a null
+wave (C1). Whittaker's \(F,G\) are Hertz scalars that generate the transverse
+field; they are an exact rank-two representation (C2). A Proca longitudinal
+mode is the third polarization of a massive vector, allowed only if
+\(m_\gamma\neq0\) (C3). A light scalar field is a separate spin-zero field with
+its own coupling (C4). The first two describe the same two transverse
+polarizations; the last two are genuine additional degrees of freedom that
+require a mass term or a new field.
 
-The canonical table is in
+The classification theorem is
+[the scalar sector](../study/scalar-sector.md); the glossary table is in
 [the glossary](../study/glossary.md#four-meanings-of-scalar).
 
 ## Numerical check

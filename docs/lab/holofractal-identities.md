@@ -99,9 +99,15 @@ m_h'=\frac{m_p}{2\phi^2}=5.6662\times10^{11}\ {\rm kg},
 1-\frac{v}{c}=2\phi^4=4.3569\times10^{-78}.
 \]
 
-The holographic mass \(m_h'\) is not a proton-scale mass; it is the mass the
-holographic relation assigns to the near-horizon frame. The dilation is a
-conditional identification, not a consequence of the PSU counting alone.
+The horizon chain makes the algebra explicit. The characteristic time is four
+Compton periods, \(t_p=4t_C\), and the thermal-period identity is
+\(t_p\beta_H=64\pi^2t_P^2\) with \(\beta_H=8\pi Gm_p/c^3\). The holographic
+mass is the Schwarzschild mass at the proton charge radius,
+\(m_h'=m_h(r_p)=c^2r_p/(2G)\); it is not the proton rest mass. The exact
+dilation ratio is
+\(\gamma=1/(2\phi^2)=2/\alpha_G=r_p/r_{S,p}\); the numerical spread in the
+table is the proton-radius near-hit. The chain and the QLF comparison are in
+[the horizon-lab report](horizon-thermodynamics.md).
 
 ![Proton radius relation and the holographic density identity](../figures/holofractal_identities.png#only-light)
 ![Proton radius relation and the holographic density identity (dark)](../figures/holofractal_identities-dark.png#only-dark)
@@ -145,6 +151,7 @@ does not close those conditions.
 ## References
 
 - [The holofractographic universe](../study/holofractographic-universe.md)
+- [The horizon-lab report](horizon-thermodynamics.md)
 - [The convergence](../convergence.md)
 - [The Helmholtz convergence lab](helmholtz-limit.md)
 - [Simulation review](../figures/simulations.md)

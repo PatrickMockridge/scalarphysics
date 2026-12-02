@@ -32,7 +32,18 @@ with \(M=k\sqrt{L_1L_2}\). The normal modes are
 \]
 
 The coupled-resonator model shows complete exchange near critical coupling and
-no gain channel. It is a toy, not a measurement of a Tesla coil.
+no gain channel. The passive two-mode theorem is exact:
+
+\[
+\eta(\kappa)=\frac{4\kappa^2}{(1+\kappa^2)^2}\le1,
+\qquad
+1-\eta(\kappa)=\frac{(\kappa^2-1)^2}{(1+\kappa^2)^2},
+\]
+
+with maximum one at \(\kappa=1\). It is field-agnostic for two passively
+coupled linear modes; the circuit is one realization. It is a toy, not a
+measurement of a Tesla coil, and a scalar channel needs a third port or gain
+(C5 on [the scalar sector](../study/scalar-sector.md)).
 
 **The Earth-ionosphere cavity.** The Earth-ionosphere system supports ELF
 resonances. The ideal perfect-conductor estimate gives about 10.6 Hz for the
@@ -57,9 +68,12 @@ and 1919 article do not use it. There are four readings:
 
 The first three are real engineering or geophysics. The fourth is the strong
 claim, and it needs a distinct signature: the Proca dispersion, or a
-medium-dependent mode that disappears in vacuum. The patents describe apparatus
-and claims, not that signature. The full Proca bound is on
-[the Proca page](../maxwell/05-longitudinal-proca-bounds.md).
+medium-dependent mode that disappears in vacuum. The passive two-mode bound
+already fixes what the first three can do; a scalar channel would have to add
+a third port or gain, not merely a strong near field. The patents describe
+apparatus and claims, not that signature. The full Proca bound is on
+[the Proca page](../maxwell/05-longitudinal-proca-bounds.md); the two-mode
+bound is on [the scalar-sector lab](../lab/scalar-sector.md).
 
 ## The long-distance power claim
 

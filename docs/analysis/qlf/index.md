@@ -27,6 +27,29 @@ usually a **tension**, not support: QLF has no observer potency
 (`A06`), models thought as a closure rather than a scalar field (`C31`/`C32`),
 and explicitly denies psychokinesis.
 
+## Time, entropy, and the horizon
+
+The QLF's most load-bearing contribution to the holofractographic chapter is
+structural, not numerical. At the pinned commit
+`69f6ae274b8ec8a26d46125e83c06e1de76756b1`:
+
+| QLF theorem | Relation | What it supports | What it does not |
+|---|---|---|---|
+| `QLF.HorizonFirstLaw.bh_entropy_first_law` | support | \(S_{\rm BH}=A/4\) is the thermodynamic entropy; the first law fixes it | the PSU \(16/\pi\) or a microscopic vacuum |
+| `QLF.HorizonFirstLaw.naive_count_breaks_first_law` | support | a naive one-bit count is not the thermodynamic entropy | the conversion to \(16/\pi\) |
+| `QLF.HolographicDensity.holographic_bh_ratio` | structural analogy | the count-to-BH ratio is a fixed product \(4\log2\), not a free parameter | the numerical value \(16/\pi\) |
+| `QLF.einstein_coupling_from_thermodynamics` | support | \(8\pi G=2\pi/\eta_{\rm ent}\); the entropic coefficient | the screen entropy or the Einstein equations |
+| `QLF.CensusTemperature.inv_censusTemperature` | suggestive | \(\beta=dS/dE\) in the discrete census | a KMS theorem |
+| `QLF.markov_blanket_local_clock` | suggestive | one \(\log2\) per closure tick; a state-dependent clock | modular flow |
+| `QLF.ZFAFirstPassageClock.nested_vs_adjacent_ratio` | suggestive | a discrete dilation ratio equal to a depth ratio | a continuum lapse |
+| `QLF.sub_planck_compton_gt_schwarzschild` | constraint | the proton is not a Schwarzschild hole at its charge radius | a literal horizon boost at \(r_p\); it does not refute the algebra |
+| `QLF.mass_depth_product`, `QLF.lighter_is_deeper` | structural | mass-depth structure; lighter is deeper | a derivation of hadron masses |
+
+The QLF has no Tomita-Takesaki, modular-flow, or KMS content. It cannot supply
+Haramein's \(16/\pi\), the proton time \(t_p\), or the \(2\phi^4\) dilation. The
+support and tension are set out in
+[the holofractographic chapter](../../study/holofractographic-universe.md#what-the-qlf-establishes).
+
 ## What QLF does not supply
 
 - No Whittaker two-scalar representation and no TE/TM decomposition.

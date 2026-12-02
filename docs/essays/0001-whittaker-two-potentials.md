@@ -15,9 +15,9 @@ This is the claim-focused assessment. The derivation runs from
 
 Whittaker's 1903 and 1904 papers show that a source-free electromagnetic field
 can be expressed using two scalar functions, each satisfying the wave equation.
-The result is often cited in scalar-wave literature as if it implied a new kind
-of radiation. It does not. It is an exact representation of the same two
-transverse degrees of freedom that Maxwell's equations already contain.
+The result is a rank-two representation theorem: the two scalars reconstruct
+the same two transverse degrees of freedom exactly. The classification of the
+four scalar objects is on [the scalar sector](../study/scalar-sector.md).
 
 The distinction is simple:
 
@@ -71,7 +71,10 @@ profile and Gauss's law. In a plane wave, \(\mathbf k\cdot\mathbf E=0\).
 The \(F,G\) scalars are also gauge invariant: they are constructed from the
 gauge-invariant field, and their non-uniqueness comes from the choice of axis
 plus homogeneous solutions. They are Hertz scalars, not gauge potentials in the
-\(A^\mu\) sense.
+\(A^\mu\) sense. The plane-wave theorem is precise: the Gram determinant is
+\(k_T^4k^4\), so the map has rank two and the coefficients are unique for a
+fixed axis when \(k_T\neq0\); at \(k_T=0\) the basis degenerates, which is a
+coordinate choice (C2).
 
 ## The only route to a third mode
 
@@ -99,7 +102,7 @@ vacuum scalar radiation channel.
 | Question | Assessment |
 |---|---|
 | Is the two-scalar representation exact? | Yes, for source-free fields, up to gauge and axis choices. |
-| Does it add a third propagating mode? | No. Two scalars encode two transverse polarizations. |
+| Does it add a third propagating mode? | No. The map is rank two (C2); two scalars encode two transverse polarizations. |
 | Could a longitudinal vacuum mode exist? | Only with a mass or medium; the photon-mass bound is \(10^{-18}\) eV/\(c^2\). |
 | Does this support "scalar wave" technology claims? | No. It supports a calculational decomposition, not a new channel. |
 

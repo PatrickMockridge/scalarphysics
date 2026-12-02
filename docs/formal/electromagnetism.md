@@ -55,5 +55,8 @@ theorems do not assert that the photon is massive or massless.
 
 The full continuum Helmholtz decomposition, the existence of Whittaker
 potentials for an arbitrary source-free field, Larmor power, and the near/far
-asymptotics are not fully formalized. They have numerical or symbolic
-certificates in `sims/` and `proofs/`; the Lean layer covers the mode algebra.
+asymptotics are not fully formalized. The new symbolic certificate
+`proofs/scalar_sector.py` proves the plane-wave rank-two reconstruction and the
+null-wave invariant vanishing; the continuum existence theorem remains the open
+gap G6. The Lean layer covers the mode algebra; the numerical and symbolic
+certificates cover the rest of the plane-wave classification.

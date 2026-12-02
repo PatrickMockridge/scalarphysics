@@ -22,9 +22,12 @@ observations. Later texts describe a variable "density" or "intensity" of time,
 a claimed \(1/r\) influence, and an instantaneous, unshielded transmission that
 does not carry momentum.
 
-The model is incomplete as physics: Kozyrev supplied no field equation,
-gradient formula, Lagrangian, or coupling for time density. Any scalar-field
-version is a reconstruction by this repository, not Kozyrev's derivation.
+The model is overdetermined as physics: the five properties in C6 cannot all
+hold at once, and Kozyrev supplied no field equation, gradient formula,
+Lagrangian, or coupling for time density. Any scalar-field version is a
+reconstruction by this repository, not Kozyrev's derivation. The conjunction
+certificate is in
+[`proofs/kozyrev_conjunction.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/kozyrev_conjunction.py).
 
 ## The arithmetic is the problem
 
@@ -44,6 +47,15 @@ The claimed \(1/r\) radial influence conflicts with a static conservative field
 in three dimensions: constant flux through a sphere gives \(1/r^2\). A \(1/r\)
 force needs a different, non-conserved model, not the one used to fit the
 laboratory data.
+
+Two further rows complete the conjunction. A passive single-pole detector has
+positive group delay \(2Q/\omega_0\) at resonance, so it cannot advance a
+signal; a 2.47-day delay at 1 kHz needs \(Q\approx6.7\times10^8\). An internal
+equal-and-opposite force pair cancels net momentum, so it cannot produce a net
+force. A ratio-only observable is invariant under a simultaneous sign flip, so
+the sign of \(c_2\) is not an observable. The five rows are the conditional
+no-go C6 on [the scalar sector](../study/scalar-sector.md); the arithmetic is
+in [the consistency demo](../lab/kozyrev-consistency.md).
 
 ## What the experiments show
 

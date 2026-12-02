@@ -1,4 +1,4 @@
-# The holofractographic universe: holographic mass, entropy, and time
+# The holofractographic universe: the horizon object, entropy, and time
 
 **Status of this page:** a mathematical exploration. It adds no claim ID,
 moves no status, tier, qualifier, or component, and reports no measurement. The
@@ -9,8 +9,9 @@ stated as conditions.
 This page takes the holofractographic model on its own terms: it states the
 model's equations, proves which of them are identities, tests the one empirical
 relation, and gives the entropy, gravity, and time results their precise form.
-It is the Part IV counterpart to [the convergence](../convergence.md) and
-[time, proper time, and the scalar sectors](time-and-scalar-sectors.md).
+The results are evaluations of one horizon object, not a list of separate
+factoids. The QLF findings are used as T3 structural elucidation, never as
+empirical evidence.
 
 ## What the model asserts
 
@@ -60,6 +61,60 @@ m_p=2\frac{\eta}{R}m_l=2\phi m_l .
 This page uses the corrected branch and records the inconsistency. The
 correction is not a reinterpretation: it is the branch that reproduces the
 paper's own \(1.6714213\times10^{-24}\) g.
+
+## The horizon object
+
+The surface count, the volume count, and the Bekenstein-Hawking entropy are one
+object. For a sphere of radius \(r\),
+
+\[
+\eta=\frac{4A}{\pi l_P^2}=\frac{16r^2}{l_P^2},
+\qquad
+R=\frac{8r^3}{l_P^3},
+\]
+
+\[
+S_{\rm BH}=\frac{\pi}{16}k_B\eta
+=\frac{k_BA}{4l_P^2}.
+\]
+
+The mass, the proton relation, the critical density, the entropy, and the
+characteristic time are evaluations of this object. The chain is exact under
+the PSU definitions, the factor-2-corrected proton branch
+\(r_p=4l_Pm_l/m_p\), and the Planck relations
+\(m_l=l_Pc^2/G=\hbar/(cl_P)\):
+
+\[
+m_h=\frac{R}{\eta}m_l=\frac{c^2r}{2G},
+\qquad
+\phi=\frac{\eta}{R}=\frac{2l_P}{r},
+\qquad
+\frac{\rho_l}{\eta_H}=\rho_{\rm crit},
+\]
+
+\[
+m_h'=\frac{m_p}{2\phi^2}=\frac{m_l}{\phi}
+=m_h(r_p)=\frac{c^2r_p}{2G},
+\]
+
+\[
+\gamma=\frac{1}{2\phi^2}=\frac{2}{\alpha_G}
+=\frac{r_p}{r_{S,p}},
+\qquad
+t_p=4t_C,
+\qquad
+t_p\beta_H=64\pi^2t_P^2,
+\]
+
+with \(\beta_H=8\pi Gm_p/c^3\) the Hawking period. The symbolic certificate
+is
+[`proofs/horizon_thermodynamics.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/horizon_thermodynamics.py);
+the numerical chain is in
+[the horizon-lab report](../lab/horizon-thermodynamics.md).
+
+The empirical inputs are the proton-radius relation
+\(r_p=4\bar\lambda_p\) and the Hubble constant \(H_0\). The numerical spread
+in \(\gamma\) is the proton-radius near-hit, not a variation of the algebra.
 
 ## The holographic mass is the Schwarzschild mass
 
@@ -141,7 +196,7 @@ M_{\rm crit}=\frac{m_l}{\phi_H}
 \(\rho_l=6m_l/(\pi l_P^3)\). Dividing by
 \(\eta_H=16r_H^2/l_P^2\) gives
 \(3m_l/(8\pi l_Pr_H^2)\). With \(m_l/l_P=c^2/G\) and \(H_0=c/r_H\), this is
-\(3H_0^2/(8\pi G)\). The critical mass is
+\(3H_0^2/(8\pi G)\), the flat Friedmann critical density. The critical mass is
 \(m_l/\phi_H=m_lr_H/(2l_P)=c^2r_H/(2G)\), the Schwarzschild mass at the Hubble
 radius.
 
@@ -167,7 +222,7 @@ of why the vacuum energy is diluted by the surface count; the identity alone
 does not supply that derivation, and this page does not claim that it resolves
 the vacuum catastrophe.
 
-## Entropy
+## Entropy and the QLF normalization
 
 The Bekenstein-Hawking entropy of a horizon of area \(A\) is
 
@@ -178,14 +233,39 @@ S_{\rm BH}=k_B\frac{A}{4l_P^2}.
 The PSU surface count is \(\eta=4A/(\pi l_P^2)\), so
 
 \[
+S_{\rm BH}=\frac{\pi}{16}k_B\eta,
+\qquad
 \eta=\frac{16}{\pi}\frac{S_{\rm BH}}{k_B}.
 \]
 
 The PSU count is the Bekenstein-Hawking entropy up to \(16/\pi\approx5.09\).
 For the proton radius, the certificate gives \(\eta_p=4.336\times10^{40}\) and
 \(S_{\rm BH}/k_B=8.514\times10^{39}\). The factor \(16/\pi\) is the PSU
-discretization, not the Bekenstein \(1/4\); the two counts agree in order of
-magnitude and differ by the stated constant.
+discretization, not the Bekenstein \(1/4\).
+
+The pinned QLF supplies the structural comparison. Its
+`QLF.HorizonFirstLaw.bh_entropy_first_law` proves that \(S_{\rm BH}=A/4\)
+satisfies \(dS/dM=c^2/T_H\), and
+`QLF.HorizonFirstLaw.naive_count_breaks_first_law` proves that a naive
+one-bit-per-patch count breaks the first law by exactly its residual. That
+supports the statement that \(S_{\rm BH}\) is the thermodynamic entropy and the
+PSU count is a geometric count that must be converted. It does not supply the
+conversion \(16/\pi\).
+
+The QLF one-bit count has its own fixed ratio,
+`QLF.HolographicDensity.holographic_bh_ratio`:
+\(4\log2\approx2.772589\). The three normalizations are
+
+| Normalization | Value |
+|---|---:|
+| Bekenstein | 1.000000 |
+| QLF \(4\log2\) | 2.772589 |
+| PSU \(16/\pi\) | 5.092958 |
+| PSU over QLF | 1.836896 |
+
+They are the same kind of statement — a fixed count-to-entropy constant — with
+different discretizations. They are not the same constant, and this page does
+not conflate them.
 
 ## Gravity as an entropy gradient
 
@@ -208,14 +288,16 @@ a=\frac{GM}{r^2}.
 
 The algebra is exact under the four inputs. The derivation recovers Newton's
 law from an entropy gradient; it is not a derivation of the Einstein equations,
-and it does not assert that the screen is a physical object. The holographic
-mass identity and the entropic derivation share the same area counting: the
-first gives the mass at a radius, the second gives the force between masses.
-That shared counting is the recontextualization of gravity as an entropy/area
-relation. The certificate is in
+and it does not assert that the screen is a physical object. The horizon object
+supplies the area normalization and \(S_{\rm BH}\); the screen is a model
+identification of that object. QLF's
+`QLF.einstein_coupling_from_thermodynamics` proves
+\(8\pi G=2\pi/\eta_{\rm ent}\) with \(\eta_{\rm ent}=1/(4G)\): the entropy
+density is the Einstein coupling. That is the same thermodynamic face, not a
+derivation of the full tensor equations. The certificate is in
 [`proofs/entropic_gravity.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/entropic_gravity.py).
 
-## Time
+## Time: the proton clock, the horizon, and thermal time
 
 The 2013 paper defines a proton characteristic frequency and period:
 
@@ -236,10 +318,26 @@ With \(m_h'=m_p/(2\phi^2)\), the near-horizon dilation is
 \gamma=\frac{m_h'}{m_p}=\frac{1}{2\phi^2}=3.388\times10^{38}.
 \]
 
-The holographic mass \(m_h'=5.666\times10^{11}\) kg is not a proton-scale
-mass; it is the mass the proton's holographic relation assigns to the
-near-horizon frame. The dilation is a conditional identification of that mass
-with a boosted mass, not a consequence of the PSU counting alone.
+The horizon chain makes the algebra explicit:
+\(m_h'=m_h(r_p)=c^2r_p/(2G)\),
+\(\gamma=2/\alpha_G=r_p/r_{S,p}\), \(t_p=4t_C\), and
+\(t_p\beta_H=64\pi^2t_P^2\). The holographic mass \(m_h'=5.666\times10^{11}\)
+kg is the Schwarzschild mass at the proton charge radius; it is not the proton
+rest mass. The dilation is a ratio of scales, not a physical horizon boost.
+
+QLF's `QLF.sub_planck_compton_gt_schwarzschild` fixes the domain. For a
+sub-Planck mass \(\mu=m/m_P\),
+
+\[
+\frac{r_S}{r_C}=2\mu^2,
+\]
+
+which crosses one at \(\mu^2=1/2\). The proton has
+\(\mu=7.686\times10^{-20}\), so \(r_S/r_C=1.182\times10^{-38}\): the proton is
+not a Schwarzschild hole at its charge radius. A literal identification of the
+charge radius with a horizon is excluded. The exact ratio
+\(\gamma=r_p/r_{S,p}\) survives as a dimensionless comparison of scales. The
+theorem does not refute the algebra; it fixes its domain.
 
 The precise form of the time recontextualization is the thermal-time identity.
 For a finite-dimensional Gibbs state \(\rho=e^{-\beta H}/Z\), the modular flow
@@ -262,22 +360,53 @@ The certificate checks the matrix identity and the KMS condition for a generic
 two-level system. This is the finite-dimensional form of the thermal-time
 hypothesis: time is the modular flow of the state, and in equilibrium it
 coincides with Hamiltonian time. The theorem is an identity for Gibbs states;
-the hypothesis for an arbitrary state is a separate claim. The certificate is
-in
+the hypothesis for an arbitrary state is a separate claim. The horizon object
+supplies the inverse temperature \(\beta_H=8\pi Gm_p/c^3\); the bridge from the
+Gibbs state to the horizon state is a model identification, not a theorem. QLF
+has no modular-flow or KMS content, so it is not cited for H6. The certificate
+is in
 [`proofs/thermal_time.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/thermal_time.py).
 
-There are now three time concepts on the site, and they are distinct:
+There are now four time concepts on the site, and they are distinct:
 
 | Time concept | What it is | Where it is proved |
 |---|---|---|
 | ADM lapse | proper-time rate along a foliation, \(d\tau=N\,dt\) | [the clock-field certificate](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/clock_field.py) |
 | Thermal time | modular flow of the state, \(\tau=\beta t\) for a Gibbs state | [the thermal-time certificate](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/thermal_time.py) |
+| Proton clock | the characteristic period \(t_p=4t_C\) | [the horizon chain](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/horizon_thermodynamics.py) |
 | Resonator frequency | a scalar rate of a cavity mode | [the Helmholtz lab](../lab/helmholtz-limit.md) |
 
-The three are linked by the mathematics of a scalar rate, not by an identity of
+The four are linked by the mathematics of a scalar rate, not by an identity of
 the fields. The ADM lapse is geometric; the modular flow is state-dependent;
-the resonator frequency is a cavity eigenvalue. The convergence is that all
-three are scalar rates with a lumped or equilibrium limit.
+the proton clock is a Compton-scale period; the resonator frequency is a cavity
+eigenvalue. The convergence is that all four are scalar rates with a lumped or
+equilibrium limit.
+
+## What the QLF establishes
+
+The QLF is pinned at commit
+`69f6ae274b8ec8a26d46125e83c06e1de76756b1` and is catalogued as a T3
+structural-elucidation source. It is not empirical evidence, its physical
+bridges are open, and no QLF result moves a claim status or tier. The detailed
+crosswalk is on [the QLF page](../analysis/qlf/index.md).
+
+| QLF theorem | Relation | What it supports | What it does not |
+|---|---|---|---|
+| `QLF.HorizonFirstLaw.bh_entropy_first_law` | support | \(S_{\rm BH}=A/4\) is the thermodynamic entropy; the first law fixes it | the PSU \(16/\pi\) or a microscopic vacuum |
+| `QLF.HorizonFirstLaw.naive_count_breaks_first_law` | support | a naive one-bit count is not the thermodynamic entropy | the conversion to \(16/\pi\) |
+| `QLF.HolographicDensity.holographic_bh_ratio` | structural analogy | the count-to-BH ratio is a fixed product, not a free parameter | the numerical value \(16/\pi\) |
+| `QLF.einstein_coupling_from_thermodynamics` | support | \(8\pi G=2\pi/\eta_{\rm ent}\); the entropic coefficient | the screen entropy or the Einstein equations |
+| `QLF.CensusTemperature.inv_censusTemperature` | suggestive | \(\beta=dS/dE\) in the discrete census | a KMS theorem or H6 |
+| `QLF.markov_blanket_local_clock` | suggestive | one \(\log2\) per closure tick; a state-dependent clock | modular flow or H6 |
+| `QLF.ZFAFirstPassageClock.nested_vs_adjacent_ratio` | suggestive | a discrete dilation ratio equal to a depth ratio | a continuum lapse or H6 |
+| `QLF.sub_planck_compton_gt_schwarzschild` | constraint | the proton is not a Schwarzschild hole at its charge radius | a literal horizon boost at \(r_p\); it does not refute the algebra |
+| `QLF.mass_depth_product`, `QLF.lighter_is_deeper` | structural | mass-depth structure; lighter is deeper | a derivation of hadron masses |
+
+The QLF is silent on the PSU \(16/\pi\), the proton time \(t_p\), and the
+\(2\phi^4\) dilation. It has no Tomita-Takesaki, modular-flow, or KMS content.
+Citing it as empirical support for Haramein would be an overreach; citing it
+for the structural form of the entropy normalization, the fixed count ratio,
+and the discrete clock/dilation results is accurate.
 
 ## The scalar convergence: the Helmholtz resonator and the scalar sector
 
@@ -301,6 +430,11 @@ is the scalar potential of the convergence ansatz; the resonator is its lumped
 cavity model. This is the scalar realization theorem, and it is the convergence
 example the site needed: the Helmholtz resonator is a theorem about the scalar
 sector, not an acoustic analogy.
+
+The classification theorem on [the scalar sector](scalar-sector.md) places the
+resonator in the independent-light-scalar row, not the gauge row. The
+conducting-cavity electrostatic potential has Dirichlet walls and is a
+different boundary-value problem; it is not claimed.
 
 The massive scalar sharpens the result. For
 \(\partial_\mu\partial^\mu\phi-\mu^2\phi=0\), the condition is the same
@@ -329,17 +463,15 @@ cavity. The algebraic count is \(N_{\rm modes}=2+I_\phi+I_\chi\). A cavity
 realizes \(I_\phi=1\) when it is modelled as supporting an independent scalar
 mode with the stated boundary conditions; the two transverse electromagnetic
 modes are the Maxwell block. The count is \(3\) for \(I_\phi=1\),
-\(I_\chi=0\), matching the conditional sector map. The conducting-cavity
-electrostatic potential has Dirichlet walls and is a different boundary-value
-problem; it is not claimed here.
+\(I_\chi=0\), matching the conditional sector map.
 
 The PSU vacuum is a candidate realization of the \(\phi\) sector: a scalar
 medium with a Planck cutoff; a cavity in that medium would obey the same
 Helmholtz condition. The identification is a model choice, not a derivation of
-the PSU vacuum from the resonator. What the resonator supplies is the exact-to-lumped
-limit and the massive-scalar signature; what the PSU model supplies is the
-surface/volume counting and the holographic mass. The shared wave equation is
-the convergence.
+the PSU vacuum from the resonator. What the resonator supplies is the
+exact-to-lumped limit and the massive-scalar signature; what the PSU model
+supplies is the surface/volume counting and the holographic mass. The shared
+wave equation is the convergence.
 
 ## What is identity, what is empirical, what is open
 
@@ -352,10 +484,13 @@ the convergence.
 | H4, PSU entropy count | exact ratio | \(\eta=(16/\pi)S_{\rm BH}/k_B\) |
 | H5, entropic gravity | derivation under four inputs | \(F=ma\) and \(a=GM/r^2\) |
 | H6, thermal time | identity for Gibbs states | modular flow equals Hamiltonian flow; KMS condition |
-| H7, proton time and dilation | arithmetic plus a conditional identification | \(t_p\), \(\gamma\), \(1-v/c\) |
+| H7, proton time and dilation | exact arithmetic plus a model identification | \(t_p=4t_C\), \(\gamma=2/\alpha_G=r_p/r_{S,p}\) |
+| H-chain, horizon object | exact algebra | H1-H4 and H7 are evaluations of one \(\eta\) |
+| QLF sub-Planck theorem | exact theorem with a domain | the proton is not a Schwarzschild hole at \(r_p\) |
 | S1, scalar Helmholtz realization | exact boundary-value theorem | the condition is field-agnostic |
 | S2, massive scalar | exact boundary-value theorem | mass shift, cutoff, suppressed correction |
 | S3, mode count | algebraic count plus a model identification | \(N_{\rm modes}=2+I_\phi+I_\chi\) |
+| C1-C6, scalar-sector classification | exact plane-wave and model theorems | four scalar objects, separated by invariant content and mode count |
 
 The open conditions are precise:
 
@@ -372,6 +507,9 @@ The open conditions are precise:
 5. Extend the thermal-time identity from Gibbs states to the states of a
    generally covariant theory. The finite-dimensional theorem is the first
    step.
+6. Derive the horizon state's KMS property, or replace the model identification
+   with a theorem. The QLF has no KMS content; this is a host-side open
+   calculation.
 
 None of these conditions is a disclaimer. Each names the calculation that
 would close it.
@@ -404,3 +542,6 @@ would close it.
 - [The convergence](../convergence.md)
 - [The Helmholtz convergence lab](../lab/helmholtz-limit.md)
 - [The holofractal identities lab](../lab/holofractal-identities.md)
+- [The horizon-lab report](../lab/horizon-thermodynamics.md)
+- [The scalar sector](scalar-sector.md)
+- [The QLF crosswalk](../analysis/qlf/index.md)

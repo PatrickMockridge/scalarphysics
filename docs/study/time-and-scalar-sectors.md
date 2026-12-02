@@ -235,7 +235,7 @@ coupling. The theorem does not identify the acoustic mode with a gravitational
 mode, and it does not need to: it is a boundary-value result about the scalar
 sector when that sector is given.
 
-### Thermal time
+### Thermal time and the horizon
 
 The geometric clock and the resonator are two time concepts. A third is the
 modular flow of a thermal state. For a finite-dimensional Gibbs state
@@ -251,9 +251,37 @@ This is Hamiltonian evolution in the rescaled parameter \(\tau=\beta t\) (with
 \(\omega(A\sigma_{i\beta}(B))=\omega(BA)\). The finite-dimensional certificate
 is
 [`proofs/thermal_time.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/thermal_time.py).
-The holofractographic chapter develops the proton characteristic time and the
-near-horizon dilation in
-[the holofractographic universe](holofractographic-universe.md).
+
+The horizon object supplies the inverse temperature. For a mass \(m\), the
+Hawking period is
+
+\[
+\beta_H=\frac{8\pi Gm}{c^3},
+\]
+
+and the proton time is four Compton periods,
+\(t_p=8\pi\hbar/(m_pc^2)=4t_C\). The exact thermal-period identity is
+
+\[
+t_p\beta_H=64\pi^2t_P^2.
+\]
+
+The bridge from the Gibbs state to the horizon state is a model identification,
+not a theorem. The open calculation is a KMS theorem for the horizon state; the
+finite-dimensional Gibbs identity is the model. The horizon chain, the proton
+clock, and the QLF comparison are in
+[the holofractographic universe](holofractographic-universe.md) and
+[the horizon-lab report](../lab/horizon-thermodynamics.md).
+
+The QLF findings sharpen the domain. Its
+`QLF.HorizonFirstLaw.bh_entropy_first_law` fixes the thermodynamic entropy
+\(S_{\rm BH}=A/4\) by the first law, and
+`QLF.sub_planck_compton_gt_schwarzschild` proves that a sub-Planck mass has a
+Compton radius larger than its Schwarzschild radius. The proton is therefore
+not a Schwarzschild hole at its charge radius; the proton clock is a
+Compton-scale period, not a horizon boost. The QLF has no modular-flow or KMS
+content, so it is not cited for the thermal-time identity. The support and
+tension table is on [the holofractographic page](holofractographic-universe.md#what-the-qlf-establishes).
 
 ## Four records and three sectors
 
@@ -294,6 +322,9 @@ and Maxwell plus both scalars. The Stargate channel is not a fourth sector; it
 embeds in \(\phi\) only when the field equation, coupling, receiver, decoder,
 and noise are supplied. The algebraic certificate is
 [`proofs/sector_map.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/sector_map.py).
+The classification of the scalar objects themselves — gauge potential,
+Whittaker \(F,G\), Proca longitudinal, and the independent light scalar — is
+[the scalar sector](scalar-sector.md).
 
 The Maxwell count itself is not assumed without proof. The Lean result
 `ScalarPhysics.Convergence.LongitudinalGauge.longitudinal_part_is_gauge` shows
@@ -351,6 +382,9 @@ documents would have to supply.
 | Scalar realization of the Helmholtz condition | symbolic certificate, zero residual | a physical scalar with Neumann walls and a Dirichlet aperture |
 | Massive-scalar Helmholtz shift | symbolic and numerical certificate | a measurement of a massive scalar |
 | Holographic mass and critical-density identities | symbolic certificate, exact identities | a microscopic derivation of the PSU dilution |
+| Horizon chain | symbolic certificate, exact algebra | a microscopic derivation of the screen entropy and a horizon KMS theorem |
+| QLF sub-Planck theorem | exact theorem with a domain | a literal Schwarzschild-proton reading at \(r_p\) |
+| Scalar-sector classification C1-C6 | plane-wave and model theorems | continuum Whittaker existence (gap G6) and a physical scalar sector |
 | Entropic gravity | symbolic certificate under four inputs | a derivation of the Einstein equations |
 | Thermal time | finite-dimensional certificate | the thermal-time hypothesis for an arbitrary state |
 | Block determinant and mode count | symbolic certificate | existence of the scalar blocks |

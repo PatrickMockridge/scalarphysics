@@ -34,10 +34,21 @@ patent that happens to sit in the same bundle. The generated catalog is in
 
 **Resonant near-field coupling.** Two high-\(Q\) LC circuits exchange energy
 efficiently when their frequencies match and their coupling is strong enough.
-The efficiency falls with distance, and the model has no gain channel. The
+The passive two-mode theorem is exact:
+
+\[
+\eta(\kappa)=\frac{4\kappa^2}{(1+\kappa^2)^2}\le1,
+\]
+
+with maximum one at critical coupling \(\kappa=1\). The theorem is
+field-agnostic for two passively coupled linear modes; the electrical circuit
+is one realization. A scalar channel needs a third port, active gain, or a
+non-Maxwell field equation (C5 on
+[the scalar sector](../study/scalar-sector.md)). The
 [coupled-resonator demo](../lab/tesla-resonator.md) shows the exchange; the
 full argument, including the coupled-mode equations, is in
-[the Tesla essay](../essays/0002-tesla-wireless-power.md).
+[the Tesla essay](../essays/0002-tesla-wireless-power.md) and
+[the scalar-sector lab](../lab/scalar-sector.md).
 
 **The Earth-ionosphere cavity.** The Earth-ionosphere system supports ELF
 resonances. The ideal perfect-conductor estimate is
@@ -70,8 +81,10 @@ Tesla's own idea. There are four readings:
 
 The first three are real engineering or geophysics. The fourth is the strong
 claim, and it needs a distinct signature: the Proca dispersion, or a
-medium-dependent mode that disappears in vacuum. The patents describe apparatus
-and claims, not that signature.
+medium-dependent mode that disappears in vacuum. The passive two-mode bound
+already fixes what the first three can do; a scalar channel would have to add
+a third port or gain, not merely a strong near field. The patents describe
+apparatus and claims, not that signature.
 
 ## What would decide it
 

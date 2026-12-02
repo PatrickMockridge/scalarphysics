@@ -73,6 +73,27 @@ dimensions has \(1/r^2\) flux, not the claimed \(1/r\). And the frame-dragging
 acceleration at a laboratory rotor is about \(2\times10^8\) times smaller than
 the claimed weight change.
 
+## The conjunction
+
+The five consistency rows compose into one conditional no-go. Each row is a
+mathematical consequence, not a measurement.
+
+| Row | Result | Source |
+|---|---|---|
+| Finite \(c_2\) gives a positive delay | true | `delay_table` |
+| Constant flux forces \(1/r^2\) | true | `flux_table` |
+| \(1/r\) flux grows with \(r\) | true | `no_inverse_r_with_constant_flux` |
+| Passive group delay is positive | true | `group_delay_at_resonance` |
+| Force pair cancels | true | `force_pair_cancels` |
+| Ratio is invariant under sign flip | true | `mirror_covariance` |
+
+The conjunction is overdetermined: the stated 1958 axiomatization cannot have a
+finite \(c_2\), an instantaneous \(1/r\) influence, constant three-dimensional
+flux, a passive single-pole detector, and a net internal force at once. The
+certificate is
+[`proofs/kozyrev_conjunction.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/kozyrev_conjunction.py);
+the classification is C6 on [the scalar sector](../study/scalar-sector.md).
+
 ## What it does not show
 
 - No claim that Kozyrev's effect is real.

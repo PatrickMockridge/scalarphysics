@@ -75,10 +75,11 @@ is on GitHub:
 \left(\frac{\omega_0}{\omega}\right)^2,
 \]
 
-which vanishes in the massless limit and approaches one at the cutoff. It is a
-model diagnostic — a longitudinal projector weight — not a universal ratio of
-measured field amplitudes; the actual longitudinal/transverse mix depends on
-the source and the boundary conditions.
+which vanishes in the massless limit and approaches one at the cutoff. It is
+the mass-term fraction of the dispersion: a longitudinal projector weight, not
+a universal ratio of measured field amplitudes. The actual
+longitudinal/transverse mix depends on the source and the boundary conditions
+(C3).
 
 ## The modern bound
 
@@ -86,6 +87,15 @@ The Particle Data Group benchmark is
 
 \[
 m_\gamma<1\times10^{-18}\ \mathrm{eV}/c^2.
+\]
+
+The bound translates exactly to a cutoff
+
+\[
+f_0<2.417989\times10^{-4}\ \mathrm{Hz}
+=242\ \mu\mathrm{Hz},
+\qquad
+\omega_0<1.519\times10^{-3}\ \mathrm{rad\,s^{-1}} .
 \]
 
 A 100 MHz longitudinal vacuum mode would require
@@ -109,19 +119,20 @@ limit has no longitudinal mode.*
 
 ## Scalar potential, longitudinal mode, and scalar field
 
-The word "scalar" appears in several distinct roles:
+The word "scalar" appears in several distinct roles. The classification
+theorem separates them by invariant content and mode count (C1–C4):
 
 | Usage | What it is | Status here |
 |---|---|---|
-| Scalar potential \(\phi\) | Time component of \(A^\mu\); gauge dependent | Not an independent mode |
-| Whittaker's \(F,G\) | Hertz scalars generating the transverse field | Exact representation; no third mode |
-| Proca longitudinal mode | Third polarization of a massive vector | Requires \(m_\gamma\neq0\); bounded |
-| Light scalar field | Separate spin-0 field with its own coupling | A different model; constrained separately |
+| Scalar potential \(\phi\) | Time component of \(A^\mu\); gauge dependent | Zero invariant content for a null wave (C1) |
+| Whittaker's \(F,G\) | Hertz scalars generating the transverse field | Exact rank-two representation (C2) |
+| Proca longitudinal mode | Third polarization of a massive vector | Requires \(m_\gamma\neq0\); bounded (C3) |
+| Light scalar field | Separate spin-0 field with its own coupling | A different model; constrained separately (C4) |
 
-Conflating these is the central ambiguity in popular scalar-wave claims. The
-first two describe the same two transverse polarizations. The last two are
-genuine additional degrees of freedom, but they need a mass term or a new
-field, and they are constrained by experiment. The canonical table is in
+The first two rows describe the same two transverse polarizations. The last two
+are genuine additional degrees of freedom, but they need a mass term or a new
+field, and they are constrained by experiment. The canonical classification is
+[the scalar sector](../study/scalar-sector.md); the glossary table is in
 [the glossary](../study/glossary.md#four-meanings-of-scalar).
 
 ## Near fields are not longitudinal radiation

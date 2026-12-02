@@ -5,16 +5,18 @@ For the derivation chain behind these terms, see
 
 ## Four meanings of scalar
 
-| Usage | What it is | Independent mode? |
-|---|---|---|
-| Scalar potential \(\phi\) | Time component of \(A^\mu\); gauge dependent | No |
-| Whittaker's \(F,G\) | Hertz scalars generating the transverse field | No; a representation |
-| Proca longitudinal mode | Third polarization of a massive vector | Yes, if \(m_\gamma\neq0\) |
-| Light scalar field | Separate spin-0 field with its own coupling | Yes, as a different field |
+| Usage | What it is | Invariant content | Independent mode? |
+|---|---|---|---|
+| Scalar potential \(\phi\) | Time component of \(A^\mu\); gauge dependent | none for a null wave (C1) | No |
+| Whittaker's \(F,G\) | Hertz scalars generating the transverse field | rank-two representation (C2) | No |
+| Proca longitudinal mode | Third polarization of a massive vector | mass-term mode (C3) | Yes, if \(m_\gamma\neq0\) |
+| Light scalar field | Separate spin-zero field with its own coupling | new field (C4) | Yes, as a different field |
+| Medium longitudinal mode | Collective oscillation of a plasma or waveguide | medium mode | Yes, in the medium only |
 
-The first two describe the same two transverse polarizations. The last two are
+The first two describe the same two transverse polarizations. The next two are
 genuine additional degrees of freedom, but they require a mass term or a new
-field and are constrained by experiment.
+field and are constrained by experiment. The fifth is not a vacuum mode. The
+classification theorem is [the scalar sector](scalar-sector.md).
 
 **Evidence tier.** A label for the source, from `T0` (primary artifact) to `T6`
 (anecdote or unsourced claim). A tier says what kind of source it is, not

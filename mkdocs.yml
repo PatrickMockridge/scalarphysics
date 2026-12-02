@@ -72,6 +72,7 @@ nav:
       - "3. Potentials and gauge": maxwell/03-potentials-and-gauge.md
       - "4. Whittaker's two scalars": maxwell/04-whittaker-two-scalars.md
       - "5. Longitudinal modes and the Proca bound": maxwell/05-longitudinal-proca-bounds.md
+      - "The scalar sector: four objects": study/scalar-sector.md
       - "The Whittaker claim, assessed": essays/0001-whittaker-two-potentials.md
   - "Part II — The claims in their time":
       - Tesla:
@@ -109,8 +110,10 @@ nav:
           - Whittaker TE/TM: lab/te-tm-decomposition.md
           - Proca longitudinal mode: lab/proca-longitudinal.md
           - Near/far dipole: lab/near-far-dipole.md
+          - Scalar-sector classification: lab/scalar-sector.md
           - Helmholtz convergence: lab/helmholtz-limit.md
           - Holofractal identities: lab/holofractal-identities.md
+          - Horizon thermodynamics: lab/horizon-thermodynamics.md
           - Tesla resonator: lab/tesla-resonator.md
           - Schumann cavity: lab/schumann-cavity.md
           - Detection SNR: lab/detection-snr.md

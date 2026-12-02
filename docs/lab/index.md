@@ -12,10 +12,12 @@ reproduces it.
     simulations and the static figures remain the reproducible reference.
 
 The central distinction is the one from
-[the glossary](../study/glossary.md#four-meanings-of-scalar): a scalar potential
-or Whittaker scalar is a representation of the two transverse modes, not a third
-force. The lab keeps that distinction visible. For why the same equations support
-several regimes, see
+[the scalar sector](../study/scalar-sector.md) and
+[the glossary](../study/glossary.md#four-meanings-of-scalar): a gauge potential
+has no invariant content for a null wave, a Whittaker scalar is a rank-two
+representation, a Proca longitudinal mode has a mass gap, and a light scalar is
+a separate field. The lab keeps that classification visible. For why the same
+equations support several regimes, see
 [the framework page](../maxwell/00-maxwell-as-a-framework.md).
 
 ## The pages, by part
@@ -29,6 +31,7 @@ several regimes, see
 | [Whittaker TE/TM](te-tm-decomposition.md) | The F (TM) and G (TE) Hertz sectors of a plane wave, with live power fractions. |
 | [Proca longitudinal mode](proca-longitudinal.md) | The massive-vector weight and the photon-mass bound. |
 | [Near/far dipole](near-far-dipole.md) | The \(1/r^3\), \(1/r^2\), and \(1/r\) regimes and the radiating field. |
+| [Scalar-sector classification](scalar-sector.md) | The four scalar objects, the null-wave invariants, the Whittaker rank diagnostic, the Proca weight and PDG threshold, and the two-mode bound. |
 | [Helmholtz convergence](helmholtz-limit.md) | The exact duct-cavity condition, the lumped limit, the scalar realization, and the massive-scalar shift. |
 
 ### Part II: the claims in their time
@@ -51,6 +54,7 @@ several regimes, see
 |---|---|
 | [The convergence](convergence.md) | Certificate residuals, the four-record map, conditional mode counts, and the Helmholtz table. No canvas. |
 | [Holofractal identities](holofractal-identities.md) | PSU counts, the proton-radius near-hit, the critical-density identity, the entropy ratio, and the proton clock. No canvas. |
+| [Horizon thermodynamics](horizon-thermodynamics.md) | The horizon object, the exact H1-H4/H7 chain, the proton and Hubble numbers, and the QLF normalization comparison. No canvas. |
 | [Earth-return model](thread-integration.md) | The quasi-static, inductive, and radiated boundary-value expressions, their validity edges, and the matching efficiency. No canvas. |
 
 ## How to read a lab page

@@ -9,7 +9,9 @@ vector/scalar potentials. It does not contain a field equation, a coupling, a
 receiver, a decoder, or a noise model. The mathematical question is therefore
 not whether a scalar-thought channel is true, but what would have to be
 specified for the sentence "thoughts are scalar waves" to define a channel at
-all.
+all. This is the template the rest of the scalar material now uses: a metaphor
+becomes a theorem plus a specification list. The field classification is
+[the scalar sector](../study/scalar-sector.md).
 
 ## Definitions
 
