@@ -1,4 +1,4 @@
-.PHONY: sync test lint catalog claims claims-render proofs-render audit-math lean-setup lean-build lean-audit lean-verify qlf-init patents stargate sims figures lab-fixtures test-js checksums docs verify clean
+.PHONY: sync test lint catalog claims claims-render proofs-render audit-math audit-site-links lean-setup lean-build lean-audit lean-verify qlf-init patents stargate sims figures lab-fixtures test-js checksums docs verify clean
 
 LEAN_ENV ?= env -u LD_LIBRARY_PATH
 
@@ -32,6 +32,9 @@ proofs-render:
 
 audit-math:
 	uv run python scripts/audit_math.py --check
+
+audit-site-links:
+	uv run python scripts/audit_site_links.py --check
 
 lean-setup:
 	cd lean && $(LEAN_ENV) lake exe cache get
@@ -103,6 +106,7 @@ verify:
 	uv run python scripts/check_links.py --paths README.md NOTICE.md docs sources/analysis sources/manifests
 	uv run python scripts/verify_checksums.py --strict --allow-missing
 	uv run mkdocs build --strict
+	$(MAKE) audit-site-links
 	$(MAKE) audit-math
 	git ls-files | grep -Ei '\.(pdf|epub|zip|gz|jp2|sqlite)$$' || echo "no large binaries tracked"
 

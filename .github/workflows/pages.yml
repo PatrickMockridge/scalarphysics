@@ -34,6 +34,7 @@ jobs:
       - run: uv run pytest -q
       - run: node --test tests/js/*.test.mjs
       - run: uv run mkdocs build --strict
+      - run: uv run python scripts/audit_site_links.py --check
       - run: uv run python scripts/audit_math.py --check
       - uses: actions/upload-pages-artifact@v3
         with:
