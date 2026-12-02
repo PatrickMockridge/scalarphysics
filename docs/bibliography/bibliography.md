@@ -28,6 +28,13 @@ stored.
   Link-only; US public domain. Contains "Electromagnetic Induction and Its
   Propagation" (1885), the duplex/vector reformulation that treats potentials
   as auxiliary.
+- **Heaviside 1893, *Electromagnetic Theory*, vol. 1.** "The Electrician"
+  Publishing Co., London.
+  [Internet Archive](https://archive.org/details/electromagnetict01heavuoft).
+  Link-only; US public domain. The systematic statement of the field-first
+  program: forces and fluxes, circuital laws, energy flux, vector analysis with
+  potentials as auxiliary, and guided waves. OCR is poor; cite the preface and
+  sections rather than exact page images.
 - **Hertz 1893, *Electric Waves*.** Macmillan, London; authorized English
   translation by D. E. Jones.
   [Internet Archive](https://archive.org/details/electricwavesbe00hertgoog).
@@ -101,6 +108,13 @@ channel.
   programme later called the "World System": wireless signals and power,
   terrestrial resonance, and global reception. A programme statement, not a
   demonstration.
+- **Tesla 1919, "The True Wireless."** *Electrical Experimenter* 7(1), May
+  1919, pp. 28–30, 61–63, 87.
+  [Internet Archive volume scan](https://archive.org/details/electricalexperi07gern);
+  [Wikisource transcription](https://en.wikisource.org/wiki/Electrical_Experimenter/Volume_7/Number_1/The_True_Wireless).
+  Link-only; original article US public domain; the transcription is CC BY-SA
+  4.0. Tesla's late earth-current polemic against the Hertzian space-wave
+  explanation. The checked text does not use "scalar" or "non-Hertzian."
 - **Tesla 1978, *Colorado Springs Notes, 1899–1900*.** Nolit, Belgrade, for the
   Nikola Tesla Museum; scientific commentaries by Aleksandar Marinčić.
   [Internet Archive](https://archive.org/details/nikolateslanikolateslacoloradospringsnotes18991900).
@@ -151,7 +165,9 @@ channel.
 - **Utts 1995, "An Assessment of the Evidence for Psychic Functioning."** The
   statistical case often cited by defenders. Link-only.
 - **Bearden 1984, *STAR WARS Now!*** A third-party scalar-weapon paper included
-  in the file; a claim, not a program result.
+  in the file; a claim, not a program result. The catalog record is the CIA
+  record `cia-rdp96-00788r001900680014-4`; there is no separate Bearden catalog
+  entry.
 - **CIA-RDP82-00850R000200090047-9 / JPRS L/9161.** The official CREST record
   for the 1980 cybernetics report; not scalar material. See
   [the provenance notes](../study/provenance-notes.md).

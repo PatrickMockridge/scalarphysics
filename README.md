@@ -20,7 +20,10 @@ Proca longitudinal-mode bound. It also separates the equations from the
 application: the vacuum plane-wave problem is one regime among several, and
 [the Tesla thread](docs/maxwell/06-the-tesla-thread.md) follows the application
 Tesla pursued through the 1895 lab fire and the 1904 Wardenclyffe funding
-collapse.
+collapse, and
+[the scalar-potential lineage](docs/maxwell/07-tesla-stargate-scalar-lineage.md)
+traces how later scalar-wave and Stargate literature took up Tesla's
+earth-current vocabulary.
 
 The editorial stance is **sympathetic exploration**. Each claim is steelmanned,
 formalized, and turned into a predicted signature before the known constraints
@@ -56,7 +59,7 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 
 | Path | Contents |
 |---|---|
-| `docs/maxwell/` | Maxwell 1865 → Heaviside/Hertz → gauge → Whittaker → Proca; framework versus application; the Tesla thread |
+| `docs/maxwell/` | Maxwell 1865 → Heaviside/Hertz → gauge → Whittaker → Proca; framework versus application; the Tesla thread and the scalar-potential lineage |
 | `docs/lab/` | Nine browser-only interactive toy models; illustrations, not measurements |
 | `docs/assets/js/lib/physics.mjs` | Pure browser formulas used by the lab; parity-tested against `sims/` |
 | `docs/assets/vendor/mathjax/` | Self-hosted MathJax 3.2.2 SVG bundle (Apache-2.0) and its license |
@@ -136,8 +139,11 @@ make verify
   offline.
 - Whittaker vol. 1 (1910) is US public domain; short excerpts only.
 - Whittaker vol. 2 (1951/53) is link-only. No text or excerpt is included.
-- Maxwell (1865, 1873), Heaviside (1892), and Hertz (1893) are pre-1929 and US
-  public domain; they are link-only here, with no scans or excerpts.
+- Maxwell (1865, 1873), Heaviside (1892, 1893), and Hertz (1893) are pre-1929
+  and US public domain; they are link-only here, with short excerpts where
+  noted.
+- Tesla, "The True Wireless" (1919) is US public domain; the linked Wikisource
+  transcription is CC BY-SA 4.0, and only short passages are quoted.
 - Internet Archive Public Domain Marks are uploader assertions, not legal
   determinations.
 - The Wikipedia list of Tesla patents is used as a secondary metadata source
@@ -148,7 +154,7 @@ See `NOTICE.md` for the full provenance table.
 
 ## A note on the cited archive items
 
-Two source corrections are built into the catalog:
+Three source corrections are built into the catalog:
 
 - The Internet Archive item `us-613809` is **not** a single patent. It is a
   111-PDF Tesla patent bundle; `US334823` (a commutator patent) and `US613809`
@@ -164,6 +170,11 @@ Two source corrections are built into the catalog:
   [`docs/study/provenance-notes.md`](docs/study/provenance-notes.md). The
   repository treats the proposed scalar-thought-cybernetics chain as a
   hypothesis with partial documentary support, not as an established finding.
+- Tesla's checked texts do not supply the scalar vocabulary: the 1919 article
+  uses "scalar" zero times and "non-Hertzian" zero times. Tesla is cited heavily
+  in Bearden's third-party paper and a 1992 memo about Tesla's estate, but zero
+  times in the two program plans that list vector/scalar potentials. See
+  [`docs/maxwell/07-tesla-stargate-scalar-lineage.md`](docs/maxwell/07-tesla-stargate-scalar-lineage.md).
 
 ## Licensing
 

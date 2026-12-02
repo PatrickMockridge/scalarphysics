@@ -23,9 +23,10 @@ York laboratory and its records in 1895, and the Wardenclyffe funding collapsed
 in 1904. The interruption explains why the programme stopped. It does not turn
 near-field engineering into a new vacuum mode.
 [The framework](maxwell/00-maxwell-as-a-framework.md) ·
-[the Tesla thread](maxwell/06-the-tesla-thread.md).
+[the Tesla thread](maxwell/06-the-tesla-thread.md) ·
+[the scalar-potential lineage](maxwell/07-tesla-stargate-scalar-lineage.md).
 
-## Five places the claim changes shape
+## Six places the claim changes shape
 
 ### Whittaker: two scalars, two polarizations
 
@@ -58,6 +59,17 @@ candidate transmission mechanism. None says that thoughts are scalar waves; that
 is uploader framing.
 [The document triage](essays/0003-stargate-scalar-thought.md).
 
+### The lineage: a notation mistaken for an ontology
+
+Heaviside made the field primary and the scalar potential auxiliary. Later
+scalar-wave literature read "auxiliary" as "suppressed" and turned Tesla's
+earth-current language into a scalar ancestry. The Stargate concordance is the
+test: Tesla appears 28 times in Bearden's third-party paper and 17 times in a
+1992 memo that mostly concerns Tesla's estate, but zero times in the two program
+plans that list vector and scalar potentials as candidate mechanisms. The
+attribution is real; the channel is not.
+[The lineage page](maxwell/07-tesla-stargate-scalar-lineage.md).
+
 ### Kozyrev: a beautiful model that contradicts itself
 
 Kozyrev's linear force law uses a pseudo-scalar \(c_2\). With the free factor
@@ -81,7 +93,8 @@ calorimetry and replication.
 
 - [Foundations: Maxwell's equations and the applications we chose](maxwell/index.md)
   — the derivation chain from Maxwell's 1865 equations to the Proca bound, the
-  framework/application distinction, and the Tesla thread.
+  framework/application distinction, the Tesla thread, and the
+  Stargate/scalar-potential lineage.
 - [The lab](lab/index.md) — nine browser models, including the new Tesla,
   Schumann, SNR, and Kozyrev demos.
 - [Ten claims](claims/index.md) — the strongest version of each claim and the

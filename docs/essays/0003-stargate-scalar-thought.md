@@ -40,6 +40,11 @@ Summary:
 | Stargate program/evaluation/adjacent documents with "scalar" | 2 |
 | JPRS cybernetics report "scalar" occurrences | 0 |
 
+[Page 7 of the Foundations section](../maxwell/07-tesla-stargate-scalar-lineage.md)
+tabulates where Tesla actually appears across the corpus. The counts matter
+because the two program plans that list vector/scalar potentials do not mention
+Tesla at all.
+
 The four documents with scalar mentions:
 
 - **CIA-RDP96-00788R001900680014-4** — T. E. Bearden, *STAR WARS Now! The
@@ -128,7 +133,9 @@ being treated as authoritative.
 
 This is a third-party paper included in the file, not a program result. Its
 presence shows that scalar-weapon claims circulated in the same file, not that
-the program validated them.
+the program validated them. The Tesla references in this paper, and in the rest
+of the corpus, are broken down on
+[page 7](../maxwell/07-tesla-stargate-scalar-lineage.md).
 
 ## Steelmanning the chain
 

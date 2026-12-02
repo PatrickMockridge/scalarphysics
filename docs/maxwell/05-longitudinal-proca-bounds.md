@@ -151,7 +151,8 @@ power transfer, ground return, and the Earth–ionosphere cavity. The Schumann
 resonances are the physical descendant of the "earth resonance" intuition.
 What is not supported is a new scalar or superluminal channel, or over-unity
 efficiency. The historical thread is on
-[page 6](06-the-tesla-thread.md); the physics verdict is here. See also
+[page 6](06-the-tesla-thread.md); the attribution history is on
+[page 7](07-tesla-stargate-scalar-lineage.md); the physics verdict is here. See also
 [Tesla, wireless power, and earth resonance](../essays/0002-tesla-wireless-power.md),
 [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian), and the
 [two-coil efficiency protocol](../experiments/tesla-coil-efficiency.md).
@@ -163,7 +164,9 @@ mechanisms, and a program-adjacent memo summarizes scalar-wave claims while
 saying their existence is not proven. The 206-page JPRS cybernetics report in
 the uploader item contains zero occurrences of "scalar," and no document in the
 item states the full Kautz thought-scalar thesis. The physics constraints in
-this section apply to any such mechanism. See
+this section apply to any such mechanism.
+[Page 7](07-tesla-stargate-scalar-lineage.md) tabulates where Tesla actually
+appears in the corpus. See
 [The Stargate scalar-thought hypothesis](../essays/0003-stargate-scalar-thought.md),
 [the evidence map](../essays/0004-evidence-map.md),
 [`stargate-scalar-thought`](../claims/taxonomy.md#stargate-scalar-thought), and

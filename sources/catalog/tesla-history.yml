@@ -77,6 +77,46 @@ sources:
       evidence_tier: T0
     tags: [tesla, century-magazine, world-system, history, link-only]
 
+  - id: tesla-1919-true-wireless
+    type: document
+    title: "The True Wireless"
+    creators:
+      - {family: Tesla, given: Nikola, role: author}
+    dates:
+      published: "1919-05"
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: https://archive.org/details/electricalexperi07gern
+      ia_identifier: electricalexperi07gern
+      item_url: https://archive.org/details/electricalexperi07gern
+      metadata_url: https://archive.org/metadata/electricalexperi07gern
+    license:
+      name: Public domain in the US; published before 1929; the Wikisource transcription is CC BY-SA 4.0
+      spdx: NOASSERTION
+      basis: published_before_1929
+    copyright_status: public_domain_us
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Electrical Experimenter 7(1), May 1919, pp. 28-30, 61-63, 87. The linked
+      item is the Smithsonian Libraries scan of the full volume, not in
+      copyright. The Wikisource transcription used for quotation has no page
+      markers; the page image has not been checked. Tesla contrasts
+      earth-current transmission with Hertzian radiation. The article uses
+      "scalar" zero times and "non-Hertzian" zero times, and uses
+      "longitudinal" once for excitation along a conductor, not a vacuum wave.
+    jurisdiction_note: >-
+      The original 1919 article is US public domain. The Wikisource
+      transcription is CC BY-SA 4.0; only short quotations are used.
+    relevance:
+      summary: >-
+        Tesla's late restatement of earth-current wireless against Hertzian
+        radiation; primary evidence for his vocabulary, not for a scalar
+        mechanism.
+      claim_ids: [tesla-non-hertzian]
+      evidence_tier: T0
+    tags: [tesla, electrical-experimenter, true-wireless, earth-currents, history, link-only]
+
   - id: tesla-cs-notes-1978
     type: book
     title: "Colorado Springs Notes, 1899-1900"

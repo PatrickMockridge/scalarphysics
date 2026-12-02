@@ -105,6 +105,45 @@ sources:
       evidence_tier: T0
     tags: [heaviside, vector-analysis, history, book, link-only]
 
+  - id: heaviside-1893-electromagnetic-theory
+    type: book
+    title: "Electromagnetic Theory, Vol. 1"
+    creators:
+      - {family: Heaviside, given: Oliver, role: author}
+    dates:
+      published: "1893"
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: https://archive.org/details/electromagnetict01heavuoft
+      ia_identifier: electromagnetict01heavuoft
+      item_url: https://archive.org/details/electromagnetict01heavuoft
+      metadata_url: https://archive.org/metadata/electromagnetict01heavuoft
+    license:
+      name: Public domain in the US; published before 1929
+      spdx: NOASSERTION
+      basis: published_before_1929
+    copyright_status: public_domain_us
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Volume 1 of the 1893-1912 series (London: "The Electrician" Publishing
+      Co.). The preface and Chapter II set out the duplex, field-first program:
+      forces and fluxes, circuital laws, energy flux and Poynting's theorem,
+      vector analysis with potentials as auxiliary, and guided waves along
+      wires. OCR is poor; cite the preface and sections rather than exact page
+      images. No text is stored in this repository.
+    jurisdiction_note: >-
+      Published 1893; US public domain. Heaviside died in 1925, so EU life+70
+      protection expired in 1995. No scan or OCR text is stored here.
+    relevance:
+      summary: >-
+        Heaviside's systematic statement of the field-first/duplex
+        reformulation, including the demotion of potentials to auxiliaries and
+        the energy-flow and transmission-line program.
+      claim_ids: [whittaker-decomposition]
+      evidence_tier: T0
+    tags: [heaviside, electromagnetic-theory, vector-analysis, energy-flow, history, link-only]
+
   - id: hertz-1893-electric-waves
     type: book
     title: "Electric Waves: Being Researches on the Propagation of Electric Action with Finite Velocity through Space"

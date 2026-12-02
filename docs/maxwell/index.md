@@ -25,9 +25,11 @@ The second is interpretive and historical: are the equations applied today in a
 narrower way than they could be? The answer is yes. The vacuum plane-wave
 problem is one application among several. Quasi-static circuits, near-field
 coupling, cavity modes, and medium modes are the same equations under different
-choices. [Page 0](00-maxwell-as-a-framework.md) separates those choices, and
+choices. [Page 0](00-maxwell-as-a-framework.md) separates those choices,
 [page 6](06-the-tesla-thread.md) follows the one Tesla pursued and the two
-interruptions that stopped it.
+interruptions that stopped it, and
+[page 7](07-tesla-stargate-scalar-lineage.md) traces how later scalar-wave and
+Stargate literature took up Tesla's vocabulary.
 
 Keeping the questions apart is the point of this section. The first has a sharp
 mathematical answer. The second is a question about engineering and history, and
@@ -38,17 +40,19 @@ it does not reopen the first.
 This is the mathematical and historical foundation behind the case studies. It
 starts with what Maxwell actually published, moves through the Heaviside–Hertz
 formulation, the potentials and gauge freedom, Whittaker's two scalars, and the
-Proca mass, then widens to the application choices and the Tesla thread.
+Proca mass, then widens to the application choices, the Tesla thread, and the
+scalar-potential lineage.
 
 | Page | What it establishes |
 |---|---|
 | [The equations are a framework](00-maxwell-as-a-framework.md) | The equations constrain; the application chooses; the freedom is real but does not add a vacuum mode |
 | [1. Maxwell's 1865 equations and the 1873 Treatise](01-maxwell-1865-to-treatise.md) | What Maxwell wrote; the mechanical model was disposable; why the four-equation form is later |
-| [2. Heaviside, Hertz, and the four equations](02-heaviside-hertz-four-equations.md) | The modern equations; wave equation; transversality; what the four equations leave open |
+| [2. Heaviside, Hertz, and the four equations](02-heaviside-hertz-four-equations.md) | The modern equations; what Heaviside compressed; wave equation; transversality; the fork into other applications |
 | [3. Potentials and gauge](03-potentials-and-gauge.md) | Gauge freedom; scalar potential is not a scalar wave; two modes |
 | [4. Whittaker's two scalars](04-whittaker-two-scalars.md) | Exact \(F,G\) TE/TM representation; no third mode |
 | [5. Longitudinal modes and Proca mass](05-longitudinal-proca-bounds.md) | The only vacuum route to a longitudinal mode; bounds; claims |
 | [6. The Tesla thread](06-the-tesla-thread.md) | The alternative application, the 1895 fire, the 1904 funding collapse, and what was actually lost |
+| [7. Tesla, Stargate, and the scalar-potential lineage](07-tesla-stargate-scalar-lineage.md) | The attribution chain, the measured Stargate counts, and the Heaviside gap |
 
 Each derivation also has a browser toy model in the [interactive lab](../lab/index.md);
 the lab introduces no new claims and is not a measurement.
@@ -98,6 +102,11 @@ any status or tier.
    regimes. The 1895 fire destroyed the records of the early work; the 1904
    funding collapse stopped Wardenclyffe. The programme was interrupted, but the
    strong non-Hertzian reading is still excluded.
+8. **The lineage.** Heaviside made the potentials auxiliary; later authors read
+   that as suppression and turned Tesla's earth-current vocabulary into a
+   scalar-wave ancestry. The Stargate plans list vector/scalar potentials as a
+   candidate mechanism but do not cite Tesla; Bearden and a summary memo supply
+   the bridge. The attribution is real; the mechanism is not.
 
 ## Four meanings of "scalar"
 
@@ -118,6 +127,7 @@ is in [the glossary](../study/glossary.md#four-meanings-of-scalar); the
 | A Proca mass gives a longitudinal mode. | T1; constrained by \(m_\gamma<10^{-18}\) eV/\(c^2\). |
 | Tesla's 1893 lecture proposes an Earth-resonance experiment. | T0; a proposal, not a measurement. |
 | Tesla or Stargate documents describe scalar transmission. | T4/T6 documentary claims; the physics is not demonstrated. |
+| Later scalar-wave literature treats the auxiliary potential as a suppressed field. | A misreading of the Heaviside–Hertz representation; page 7 measures the attribution. |
 
 ## What this section does not claim
 
@@ -125,6 +135,8 @@ is in [the glossary](../study/glossary.md#four-meanings-of-scalar); the
 - No claim that Maxwell wrote the modern four equations.
 - No claim that Whittaker's scalars are a new radiation mode.
 - No claim that Tesla's or Stargate's hardware worked as claimed.
+- No claim that Tesla wrote a scalar field theory or that Stargate validated
+  one.
 - No claim that the 1895 fire or the 1904 funding collapse suppressed a working
   technology.
 - No new claim ID; the section maps existing claims to the derivation and adds
@@ -135,16 +147,17 @@ is in [the glossary](../study/glossary.md#four-meanings-of-scalar); the
 <!-- BEGIN GENERATED: maxwell.index.table -->
 | Claim | Status | Where |
 |---|---|---|
-| [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition) | `established` mathematics | Pages 1–4 |
+| [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition) | `established` mathematics | Pages 1–4, 7 |
 | [`light-scalar-field`](../claims/taxonomy.md#light-scalar-field) | No detection; tightly constrained | Page 5 |
-| [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum) | No evidence; \(m_\gamma<10^{-18}\) eV/\(c^2\) | Pages 2–5 |
-| [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) | Engineering core `supported`; scalar interpretation `unsupported` | Pages 5–6 |
-| [`stargate-scalar-thought`](../claims/taxonomy.md#stargate-scalar-thought) | `unsubstantiated` as physics; partially documented as a candidate mechanism | Page 5 |
+| [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum) | No evidence; \(m_\gamma<10^{-18}\) eV/\(c^2\) | Pages 2–5, 7 |
+| [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) | Engineering core `supported`; scalar interpretation `unsupported` | Pages 5–7 |
+| [`stargate-scalar-thought`](../claims/taxonomy.md#stargate-scalar-thought) | `unsubstantiated` as physics; partially documented as a candidate mechanism | Pages 5, 7 |
 <!-- END GENERATED: maxwell.index.table -->
 
 ## References
 
 - [Annotated bibliography](../bibliography/bibliography.md)
+- [The scalar-potential lineage](07-tesla-stargate-scalar-lineage.md)
 - [How claims are judged](../claims/how-we-grade.md) ·
   [Ten claims](../claims/index.md)
 - [Whittaker's two potentials](../essays/0001-whittaker-two-potentials.md) ·

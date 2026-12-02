@@ -13,7 +13,7 @@ a reading, a note, and a check.
 | 6 | Whittaker 1903/1904 + [essay](../essays/0001-whittaker-two-potentials.md) | Two scalars | Run `sims.whittaker_dipole --check` |
 | 7 | Tesla patents: US381968, US382280, US454622 | Polyphase and resonance | Summarize one claim |
 | 8 | Tesla patents: US645576, US649621, US787412, US1119732 + [essay](../essays/0002-tesla-wireless-power.md) | Wireless power | Run `sims.tesla_resonator --quick` |
-| 9 | [Stargate essay](../essays/0003-stargate-scalar-thought.md) + concordance | Source vs assessment | Re-derive the count table |
+| 9 | [Stargate essay](../essays/0003-stargate-scalar-thought.md) + concordance + [the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md) | Source vs assessment | Re-derive the count table |
 | 10 | [Claim taxonomy](../claims/taxonomy.md), rows 1–5 | Steelman and constrain | Write one dossier |
 | 11 | [Claim taxonomy](../claims/taxonomy.md), rows 6–9 | Tests and statuses | Design a null test |
 | 12 | Synthesis | What would change your mind? | Update one status with a reason |

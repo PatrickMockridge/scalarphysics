@@ -32,13 +32,17 @@ above it.
 polyphase, resonant, and high-frequency equipment. The conventional readings of
 "earth resonance" are near-field coupling, ground return, and ELF cavity modes.
 The strong reading is a longitudinal vacuum mode, and no patent or demonstration
-in this corpus shows its signature.
+in this corpus shows its signature. The history is on
+[page 6](../maxwell/06-the-tesla-thread.md); the later scalar-wave attribution
+is on [page 7](../maxwell/07-tesla-stargate-scalar-lineage.md).
 
 **[`stargate-scalar-thought`](taxonomy.md#stargate-scalar-thought).** The
 hypothesis is that Stargate framed thoughts as scalar phenomena. The documents
 support something narrower: four of thirteen primary texts mention scalar, and
 two program documents list vector/scalar potentials as a candidate transmission
-mechanism. The thought-scalar thesis is uploader framing.
+mechanism. The thought-scalar thesis is uploader framing. The measured Tesla
+citation trail is on
+[page 7](../maxwell/07-tesla-stargate-scalar-lineage.md).
 
 **[`stargate-rv`](taxonomy.md#stargate-rv).** The program reported statistical
 anomalies, but the evidence is contested and has not survived controls. The

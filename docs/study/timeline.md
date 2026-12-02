@@ -14,6 +14,7 @@ indicate where a document records a claim rather than an established result.
 | 1887 | Hertz's electromagnetic-wave experiments | Transverse radiation confirmed |
 | 1888 | Tesla's AC induction motor patents | Polyphase engineering |
 | 1892–1893 | Heaviside, *Electrical Papers*; Hertz, *Electric Waves* | Vector formulation and wave experiments collected |
+| 1893 | Heaviside, *Electromagnetic Theory*, vol. 1 | Field-first/duplex program; potentials auxiliary; energy flux and guided waves |
 | 1893 | Tesla's Franklin Institute and St. Louis lectures | High-frequency oscillators; earth-resonance proposal |
 | 1895 | Fire destroys Tesla's South Fifth Avenue laboratory | Notes, apparatus, and models lost; uninsured |
 | 1898 | Tesla's wireless remote-control patent (US613809) | Demonstrated radio control |
@@ -23,6 +24,7 @@ indicate where a document records a claim rather than an established result.
 | 1901 | Marconi's transatlantic transmission; Wardenclyffe begun | Radio priority; Morgan funding |
 | 1904 | Morgan declines further Wardenclyffe funding | Work stops; project collapses |
 | 1917 | Wardenclyffe tower demolished | Property lost |
+| 1919 | Tesla, "The True Wireless" | Earth-current polemic; no "scalar" or "non-Hertzian" in the text |
 | 1903 | Whittaker, "On the Partial Differential Equations of Mathematical Physics" | Two-scalar representation |
 | 1904 | Whittaker, "On an Expression of the Electromagnetic Field…" | Two scalar potentials |
 | 1936 | Proca's massive spin-1 equation | Longitudinal mode as a mass effect |

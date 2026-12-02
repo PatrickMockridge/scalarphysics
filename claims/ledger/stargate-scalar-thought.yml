@@ -149,7 +149,7 @@ render:
     constraint: JPRS report has 0 "scalar"; no document states Kautz thesis; physics bounds
     test: Page-cited corpus + blinded RV/field test
   maxwell:
-    where: Page 5
+    where: Pages 5, 7
 provenance:
   authored_by: claim-ledger migration
   last_reviewed: '2026-12-02'

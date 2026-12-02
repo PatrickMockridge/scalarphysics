@@ -23,6 +23,9 @@ what each patent demonstrates. Read the claim text before drawing conclusions.
 
 ## What the families show
 
+For a patent-by-patent map of the physical regimes — and of what each patent does
+not demonstrate — see [the Tesla thread](../maxwell/06-the-tesla-thread.md).
+
 - **AC motors and polyphase power** are the strongest, most clearly demonstrated
   engineering cluster.
 - **Wireless power / resonance** is a real cluster, but the patents range from

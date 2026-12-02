@@ -81,6 +81,9 @@ The two program plans independently list vector/scalar potentials as **candidate
 transmission mechanisms** for anomalous cognition. That is the strongest
 documentary support for the scalar-thought hypothesis found so far. It is
 interest and hypothesis generation, not a demonstrated channel or a measurement.
+The Tesla references in the corpus are tabulated separately on
+[page 7](../maxwell/07-tesla-stargate-scalar-lineage.md): the two plans that list
+the potentials do not mention Tesla.
 
 The JPRS report is not part of that documentary chain. The claim that cybernetics
 is an "extension" of the scalar principle is currently an **inferential** link
@@ -94,6 +97,9 @@ report was collected for Stargate.
 - No passage in the 13 OCR texts puts "thought" and "scalar" in the same
   immediate context.
 - No document states the Kautz claim; it appears in the uploader description.
+- No document puts Tesla, scalar, and a mechanism in one citation chain. The
+  two plans that list vector/scalar potentials have zero Tesla mentions; the
+  Tesla-heavy 1992 memo has zero scalar mentions.
 - Bearden's paper is a third-party document included in the file, not a program
   result.
 - The "SG" notation noted by the uploader has not been independently decoded.

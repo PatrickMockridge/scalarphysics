@@ -3,7 +3,9 @@ collection: cia-rdp96-local
 sources:
   - id: cia-rdp96-00788r001900680014-4
     type: document
-    title: "CIA-RDP96-00788R001900680014-4"
+    title: "STAR WARS Now! The Bohm-Aharonov Effect, Scalar Interferometry and Soviet Weaponization (CIA record CIA-RDP96-00788R001900680014-4)"
+    creators:
+      - {family: Bearden, given: Thomas E., role: author}
     cia_record_number: CIA-RDP96-00788R001900680014-4
     access: open
     download_policy: allowed
@@ -15,8 +17,14 @@ sources:
     local_copies:
       - {path: "~/Pictures/CIA-RDP96-00788R001900680014-4.pdf", duplicate: false}
       - {path: "~/Pictures/CIA-RDP96-00788R001900680014-4 (1).pdf", duplicate: true}
-    relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
-    tags: [stargate, cia, local]
+    scope_note: >-
+      Bearden's 1984 third-party paper is included in this CIA record. The
+      paper asserts copyright and argues for scalar interferometry and Soviet
+      scalar weapons. It is advocacy included in the file, not a Stargate
+      program result; quote only a short identifying phrase and do not excerpt
+      it in this repository.
+    relevance: {claim_ids: [stargate-rv, stargate-scalar-thought], evidence_tier: T0}
+    tags: [stargate, cia, local, bearden, third-party]
 
   - id: cia-rdp96-00789r002200320001-2
     type: document

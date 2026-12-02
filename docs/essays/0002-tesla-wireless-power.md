@@ -117,8 +117,10 @@ component is not evidence of a new propagating mode.
 
 ## What would make it "non-Hertzian"?
 
-Tesla used language such as "non-Hertzian" and "earth resonance." There are
-several conventional readings:
+Tesla described his system against Hertzian radiation and as earth-current
+transmission. The hyphenated label "non-Hertzian" is later shorthand; the checked
+1893 lecture and 1919 article do not use it. "Earth resonance" is Tesla's own
+idea. There are several conventional readings:
 
 - near-field inductive coupling, which Hertzian theory already describes;
 - ground-return or surface-wave propagation;
@@ -130,6 +132,13 @@ The first three are real engineering or geophysics. The fourth is the strong
 claim, and it needs a distinct signature: a longitudinal vacuum mode with the
 Proca dispersion, or a medium-dependent mode that disappears in vacuum. The
 patents do not demonstrate that signature. They describe apparatus and claims.
+
+In 1919 Tesla put the alternative as directly as he ever did: "the transmission
+thru the earth is in every respect identical to that thru a straight wire," and
+the effects "will be found to be due to earth currents." That is an
+earth-current application of Maxwell's equations, not a scalar field theory. The
+later scalar reading is traced on
+[the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md).
 
 ## The long-distance power claim
 
@@ -167,6 +176,8 @@ cannot be fit by conventional near-field, ground-return, or cavity models.
 
 - N. Tesla, US334823, US613809, US381968, US382280, US454622, US645576,
   US649621, US685957, US685958, US787412, US1119732.
+- N. Tesla, "The True Wireless," *Electrical Experimenter* 7(1) (1919),
+  28–30, 61–63, 87.
 - W. O. Schumann, "Über die strahlungslosen Eigenschwingungen einer leitenden
   Kugel…," *Zeitschrift für Naturforschung* 7a (1952), 149.
 - [`docs/tesla/patent-index.md`](../tesla/patent-index.md)

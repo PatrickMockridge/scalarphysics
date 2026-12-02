@@ -71,6 +71,7 @@ nav:
       - "4. Whittaker's two scalars": maxwell/04-whittaker-two-scalars.md
       - "5. Longitudinal modes and Proca mass": maxwell/05-longitudinal-proca-bounds.md
       - "6. The Tesla thread": maxwell/06-the-tesla-thread.md
+      - "7. Tesla, Stargate, and the scalar-potential lineage": maxwell/07-tesla-stargate-scalar-lineage.md
       - Whittaker's two potentials: essays/0001-whittaker-two-potentials.md
   - The lab:
       - Overview: lab/index.md

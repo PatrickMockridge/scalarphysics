@@ -24,6 +24,12 @@ modern field concept does not require a material aether.
 unchanged: \(A_\mu \to A_\mu+\partial_\mu\Lambda\). Gauge choices are not new
 physics. See [Potentials and gauge](../maxwell/03-potentials-and-gauge.md).
 
+**Heaviside gap.** Editorial shorthand for the interpretive space between "the
+potentials are auxiliary" and "the potentials are unreal or suppressed." The
+Heaviside–Hertz reformulation demoted a gauge-dependent potential; it did not
+delete a physical mode. See
+[the scalar-potential lineage](../maxwell/07-tesla-stargate-scalar-lineage.md).
+
 **Helicity.** The projection of a particle's spin onto its momentum. A massless
 spin-1 field has two helicity states; a massive spin-1 field has three.
 
@@ -51,8 +57,9 @@ popular-culture sense.
 
 **Scalar potential.** A mathematical function whose derivatives (or second
 derivatives) give a field. Whittaker's \(F,G\) are scalar potentials in this
-sense. See [Potentials and gauge](../maxwell/03-potentials-and-gauge.md) and
-[Whittaker's two scalars](../maxwell/04-whittaker-two-scalars.md).
+sense. See [Potentials and gauge](../maxwell/03-potentials-and-gauge.md),
+[Whittaker's two scalars](../maxwell/04-whittaker-two-scalars.md), and
+[the Heaviside gap](../maxwell/07-tesla-stargate-scalar-lineage.md#the-heaviside-gap).
 
 **TE/TM.** Transverse-electric and transverse-magnetic modes: decompositions of
 a field relative to a chosen axis. The \(F\) and \(G\) Hertz potentials generate

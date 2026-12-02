@@ -21,11 +21,74 @@ in *Electrical Papers* (1892), develops a "duplex" method that keeps the
 electric and magnetic sides symmetric and treats potentials as auxiliary
 quantities. Hertz's 1884 memoir, translated in *Electric Waves* (1893) as
 Chapter XIII, "On the Fundamental Equations of Electromagnetics for Bodies at
-Rest," presents the field equations in vector form.
+Rest," presents the field equations in vector form. Heaviside's *Electromagnetic
+Theory*, vol. 1 (1893), then systematizes the program: forces and fluxes as the
+working objects, the circuital laws, energy flux and Poynting's theorem, vector
+analysis with the potentials kept subordinate, and guided waves along wires.
 
 Neither author introduced a new force. They recast the same physics in a form
 that makes the field content, and the absence of a longitudinal vacuum mode,
-much easier to see.
+much easier to see. The reformulation was a compression of notation and
+working method, not a change in field content.
+
+## The compression
+
+The change is easiest to see as a translation:
+
+| Maxwell 1865/1873 | Heaviside–Hertz, 1884–1893 | What happened |
+|---|---|---|
+| Twenty equations in twenty variables, largely in components | Four vector equations | Compressed; equivalent content in the modern limit |
+| Quaternions in the *Treatise* | Gibbs–Wilson vector notation | Notation replaced; content survives |
+| Aether as a material medium | Field quantities as the working objects | Field-first operationally; the aether is not eliminated by the reformulation itself |
+| Potentials as central variables | Potentials auxiliary; fields primary | Demoted, not deleted; \(A^\mu\) is recoverable and gauge redundancy is explicit |
+| Charges, currents, and medium response | Sources plus constitutive relations still needed | The four equations are not a complete problem |
+
+The reformulation did five things at once. It replaced quaternion and component
+notation with vectors; it made the field intensities the working objects; it
+used the circuital laws instead of Maxwell's potential-based equation of
+electromotive force; it demoted the potentials to computational auxiliaries;
+and it prepared the transverse wave to become the natural demonstration.
+
+Heaviside stated the intention directly. In the 1893 preface (OCR; page-image
+check pending) he describes the duplex form:
+
+> It is also done in the duplex form I introduced in 1885, whereby the electric
+> and magnetic sides of electromagnetism are symmetrically exhibited and
+> collected, whilst the 'forces' and 'fluxes' are the objects of immediate
+> attention, instead of the potentials which are such powerful aids to obscuring
+> and complicating the subject, and hiding from view useful and sometimes
+> important relations.
+
+He then characterizes the relation to Maxwell:
+
+> It is essentially Maxwell's theory, but there are some differences. Some are
+> changes of form only; for instance, the rationalisation effected by changing
+> the units, and the substitution of circuital law for Maxwell's equation of
+> electromotive force involving the potentials, etc.
+
+That is the whole point in Heaviside's own words. The short excerpt is in
+[`sources/excerpts/heaviside/`](https://github.com/PatrickMockridge/scalarphysics/tree/main/sources/excerpts/heaviside/);
+the OCR remains uncertain until the page image is checked.
+
+**Heaviside compressed the presentation, not the physics.**
+
+## Why it mattered
+
+The compression had two consequences, and both shaped the textbook.
+
+- **It made the theory radiation-ready.** The wave equation, transversality,
+  and the two polarizations become the natural demonstration. Hertz's 1887–88
+  experiments then made radiation the canonical application: transverse waves,
+  free space, far field.
+- **It made the theory engineering-ready.** Heaviside's energy-flow and
+  transmission-line program — Poynting flux, guided waves along wires, cables —
+  made the same equations useful to engineers. The 1893 volume develops the
+  circuital laws, energy flux and stress, vector analysis, and guided waves as
+  one connected scheme.
+
+Heaviside's reformulation was not only a notation for radiation; it was a
+program for energy flow and guided transmission. That is why it became the
+textbook form.
 
 ## 1. The four equations
 
@@ -59,6 +122,12 @@ The constitutive relations \(\mathbf D=\epsilon\mathbf E\) and
 \(\mathbf B=\mu\mathbf H\) are not optional decoration; they are what connect
 the fields to a medium. The vacuum equations are the special case
 \(\epsilon=\epsilon_0\), \(\mu=\mu_0\).
+
+The potentials do not appear in this list because they are not independent
+variables. They are auxiliary functions whose derivatives give the fields:
+\(\mathbf B=\nabla\times\mathbf A\) and
+\(\mathbf E=-\nabla\phi-\partial_t\mathbf A\). The next page makes the gauge
+structure explicit.
 
 ## 2. The wave equation
 
@@ -123,7 +192,10 @@ The counting can be done in two equivalent ways:
   redundancy and one constraint, leaving two physical polarizations. The next
   page makes the gauge count explicit.
 
-Either way, the answer is two, not three.
+Either way, the answer is two, not three. The potential count is the same four
+components Heaviside kept in the theory; gauge and constraint remove two, not
+the scalar potential's existence. Heaviside demoted \(\phi\) and \(\mathbf A\);
+he did not delete them.
 
 ## 5. What the four equations do not say
 
@@ -131,6 +203,10 @@ Either way, the answer is two, not three.
 - They do not remove the need for constitutive relations in a medium.
 - They do not make the potentials observable; \(\phi\) and \(\mathbf A\) are
   gauge-dependent, as the next page shows.
+- They do not say the potentials are unreal; they say the potentials are not
+  unique.
+- They do not say the transverse vacuum wave is the only application; it is the
+  canonical one.
 - They do not settle whether a new spin-0 field exists. That would be an
   additional field with its own coupling, not a relabeling of \(\mathbf E\) and
   \(\mathbf B\).
@@ -142,6 +218,44 @@ sources, boundaries, and scale. All of them are applications of the same
 equations, and none of them adds a third vacuum polarization.
 [The framework page](00-maxwell-as-a-framework.md) lays out the choices.
 
+## What was not lost
+
+The reformulation changed the working variables. It did not remove any physical
+content.
+
+| Object | Status after the reformulation |
+|---|---|
+| Scalar potential \(\phi\) | Time component of \(A^\mu\); gauge-dependent; recoverable |
+| Vector potential \(\mathbf A\) | Auxiliary; its curl gives \(\mathbf B\) |
+| Gauge redundancy | Explicit; not a physical mode |
+| Whittaker's two scalars | Later exact representation of the two transverse polarizations |
+| Constitutive relations | Still needed for any medium |
+| Quasi-static, near-field, cavity regimes | Still exact applications |
+
+The reformulation did not delete the scalar potential. It made it optional.
+That distinction is the whole later story. The four equations are silent on
+which application you are solving, and they are silent on whether a new scalar
+field exists. Silence is not suppression.
+
+## The fork
+
+The reformulation plus Hertz's experiments made radiation the canonical
+application: transverse waves, free space, far field. It did not make radiation
+the compulsory application. The same four equations still describe the
+quasi-static circuit, the reactive near field, the cavity mode, and the medium
+mode; those are choices of constitutive relations, sources, boundaries, and
+scale, not rival theories.
+
+Tesla inherited the field-first framework but worked the peripheral
+applications: high-frequency quasi-static drive, resonant near-field coupling,
+ground return, and the Earth–ionosphere cavity. [Page 0](00-maxwell-as-a-framework.md)
+lays out the regime choices; [page 6](06-the-tesla-thread.md) follows the Tesla
+application and its two interruptions; [page 7](07-tesla-stargate-scalar-lineage.md)
+traces how later authors turned the auxiliary potential into a suppressed
+scalar field.
+
+The fork is in the application, not in the equations.
+
 > **Interactive:** [Transverse EM wave lab](../lab/transverse-em-wave.md) — a
 > time-compressed browser schematic of the same transverse field.
 
@@ -150,9 +264,11 @@ equations, and none of them adds a third vacuum polarization.
 | The source says | The editor assesses |
 |---|---|
 | Heaviside and Hertz present the field equations in vector form. | T0: a reformulation of Maxwell's content. |
+| Heaviside's 1893 volume treats forces and fluxes as primary and potentials as auxiliary. | T0: a methodological choice, not an ontological deletion. |
 | Hertz generates and detects electromagnetic waves. | T1: experimental confirmation of transverse radiation. |
 | The four equations are "Maxwell's equations." | A later name for a later presentation; historically inaccurate if taken literally. |
 | Potentials are auxiliary in the duplex method. | Historically important; modern gauge theory still treats the classical potentials as non-unique, though quantum phases can be physical. |
+| The reformulation suppressed the scalar. | No: it demoted a gauge-dependent potential; the potential remains recoverable; a separate scalar field is a different model. |
 
 ## 7. Assessment
 
@@ -160,7 +276,9 @@ equations, and none of them adds a third vacuum polarization.
 |---|---|
 | Are the four equations a new theory? | No; they are a reformulation. |
 | Do they admit a longitudinal vacuum mode? | No; the massless theory has two transverse polarizations. |
-| Do they replace Maxwell's 1865 paper? | They replace its notation and ontology, not its field content. |
+| Do they replace Maxwell's 1865 paper? | They replace its notation and working presentation, not its field content. |
+| Did the reformulation delete the scalar potential? | No; it demoted it; gauge redundancy is not suppression. |
+| Did it make the transverse wave canonical? | Yes, historically; not exclusively. |
 | Do they rule out every scalar-sector model? | No; a new spin-0 field or a Proca mass is a different model, constrained separately. |
 
 **Upgrade condition:** this page makes no new claim. A detected longitudinal
@@ -172,6 +290,10 @@ vacuum mode would upgrade
 - O. Heaviside, *Electrical Papers*, vol. 1 (Macmillan, London, 1892).
   [Internet Archive](https://archive.org/details/electricalpapers01heavuoft).
   Link-only; US public domain.
+- O. Heaviside, *Electromagnetic Theory*, vol. 1 (The Electrician Publishing
+  Co., London, 1893).
+  [Internet Archive](https://archive.org/details/electromagnetict01heavuoft).
+  Link-only; US public domain.
 - H. Hertz, *Electric Waves*, trans. D. E. Jones (Macmillan, London, 1893).
   [Internet Archive](https://archive.org/details/electricwavesbe00hertgoog).
   Link-only; US public domain.
@@ -180,3 +302,5 @@ vacuum mode would upgrade
   459–512. [doi:10.1098/rstl.1865.0008](https://doi.org/10.1098/rstl.1865.0008).
 - [Maxwell's 1865 equations and the 1873 Treatise](01-maxwell-1865-to-treatise.md)
   · [Potentials and gauge](03-potentials-and-gauge.md)
+  · [The Tesla thread](06-the-tesla-thread.md)
+  · [The scalar-potential lineage](07-tesla-stargate-scalar-lineage.md)

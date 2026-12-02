@@ -121,7 +121,9 @@ about which object is being claimed. A scalar potential is a representation. A
 Whittaker scalar is a representation. A cavity mode is a boundary solution. A
 plasma oscillation is a medium mode. A Proca longitudinal mode is a new degree
 of freedom, and it is the one the bound excludes. The four meanings are separated
-in [the glossary](../study/glossary.md#four-meanings-of-scalar).
+in [the glossary](../study/glossary.md#four-meanings-of-scalar). The historical
+route from "auxiliary" to "suppressed" is on
+[page 7](07-tesla-stargate-scalar-lineage.md).
 
 ## Maxwell's own method
 
@@ -168,6 +170,7 @@ The lab makes the choices visible without changing the equations:
 - No new force, mode, or polarization.
 - No claim that the textbook treatment is wrong.
 - No claim that every application is equally efficient or equally useful.
+- No claim that the Heaviside–Hertz reformulation suppressed a scalar field.
 - No claim that Tesla's hardware worked as advertised. The historical thread is
   on [page 6](06-the-tesla-thread.md); the physics verdict is on
   [page 5](05-longitudinal-proca-bounds.md).
@@ -180,4 +183,5 @@ The lab makes the choices visible without changing the equations:
 - [Whittaker's two scalars](04-whittaker-two-scalars.md)
 - [Longitudinal modes and Proca mass](05-longitudinal-proca-bounds.md)
 - [The Tesla thread](06-the-tesla-thread.md)
+- [The scalar-potential lineage](07-tesla-stargate-scalar-lineage.md)
 - [Annotated bibliography](../bibliography/bibliography.md)

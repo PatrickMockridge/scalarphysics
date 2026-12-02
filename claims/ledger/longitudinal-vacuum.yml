@@ -126,7 +126,7 @@ render:
     constraint: \(m_\gamma<10^{-18}\) eV/\(c^2\); 100 MHz mode needs \(\sim4.1\times10^{-7}\) eV/\(c^2\)
     test: Cavity/antenna null test
   maxwell:
-    where: Pages 2–5
+    where: Pages 2–5, 7
 provenance:
   authored_by: claim-ledger migration
   last_reviewed: '2026-12-02'

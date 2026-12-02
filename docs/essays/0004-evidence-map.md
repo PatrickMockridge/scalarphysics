@@ -50,6 +50,12 @@ vector/scalar potentials as candidate mechanisms for anomalous cognition; no
 document in this item states the full thought-scalar-cybernetics theory, and the
 physics is unsubstantiated.*
 
+On the Tesla attribution specifically: the two plans that list the potentials
+have zero Tesla mentions; the Tesla-heavy 2 March 1992 memo has zero scalar
+mentions and concerns Tesla's estate and papers; Bearden's third-party paper and
+the "Scalar Waves" memo supply the bridge. The measured breakdown is on
+[page 7](../maxwell/07-tesla-stargate-scalar-lineage.md).
+
 ## What would count
 
 - A primary document that states the mechanism and describes the coupling.

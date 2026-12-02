@@ -119,7 +119,7 @@ render:
     constraint: It is a representation; two scalars = two transverse polarizations
     test: Numerical/ symbolic reconstruction (done)
   maxwell:
-    where: Pages 1–4
+    where: Pages 1–4, 7
 provenance:
   authored_by: claim-ledger migration
   last_reviewed: '2026-12-02'

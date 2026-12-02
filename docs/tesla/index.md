@@ -9,7 +9,9 @@ do not demonstrate it.
 For the historical chronology — the 1895 laboratory fire, the Colorado Springs
 notebook, and the 1904 collapse of Wardenclyffe funding — see
 [the Tesla thread](../maxwell/06-the-tesla-thread.md). This page is the
-technical case; that page is the history.
+technical case; that page is the history. The later scalar-wave attribution, and
+the measured Stargate citation trail, are on
+[the scalar-potential lineage](../maxwell/07-tesla-stargate-scalar-lineage.md).
 
 ## The archive correction
 
@@ -53,8 +55,10 @@ near field is not a new propagating mode. The
 
 ## What would make it non-Hertzian?
 
-Tesla used language such as "non-Hertzian" and "earth resonance." There are four
-readings:
+Tesla described his system against Hertzian radiation and as earth-current
+transmission. The hyphenated label "non-Hertzian" is later shorthand; the checked
+1893 lecture and 1919 article do not use it. "Earth resonance" is Tesla's own
+idea. There are four readings:
 
 - near-field inductive coupling, which Hertzian theory already describes;
 - ground-return or surface-wave propagation;

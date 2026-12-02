@@ -24,7 +24,7 @@ The tiers and status vocabulary are defined in
 - **Status:** `established` mathematics.
 - **Upgrade condition:** not applicable to the representation theorem; a detected
   longitudinal vacuum mode would upgrade `longitudinal-vacuum`, not this claim.
-- **Sources:** `maxwell-1865-dynamical`, `maxwell-1873-treatise`, `heaviside-1892-electrical-papers`, `hertz-1893-electric-waves`, `whittaker-1903-pde`, `whittaker-1904-two-scalars`.
+- **Sources:** `maxwell-1865-dynamical`, `maxwell-1873-treatise`, `heaviside-1892-electrical-papers`, `heaviside-1893-electromagnetic-theory`, `hertz-1893-electric-waves`, `whittaker-1903-pde`, `whittaker-1904-two-scalars`.
 
 ## light-scalar-field
 
@@ -90,8 +90,9 @@ The tiers and status vocabulary are defined in
   shielding dependence cannot be fit by near-field, ground-return, or cavity
   models.
 - **Sources:** Tesla patents; `schumann-1952`; `tesla-franklin-1893`;
-  `tesla-century-1900`; `tesla-cs-notes-1978`; `nyt-tesla-fire-1895`;
-  `carlson-tesla-2013`; `carlson-harnessing-earth-2007`.
+  `tesla-century-1900`; `tesla-1919-true-wireless`; `tesla-cs-notes-1978`;
+  `nyt-tesla-fire-1895`; `carlson-tesla-2013`;
+  `carlson-harnessing-earth-2007`.
 
 ## stargate-scalar-thought
 

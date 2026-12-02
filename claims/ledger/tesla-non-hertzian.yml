@@ -144,7 +144,7 @@ render:
     constraint: Near-field coupling, finite cavity \(Q\), no over-unity
     test: Two-coil efficiency vs distance
   maxwell:
-    where: Pages 5–6
+    where: Pages 5–7
 provenance:
   authored_by: claim-ledger migration
   last_reviewed: '2026-12-02'
