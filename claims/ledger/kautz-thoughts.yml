@@ -1,0 +1,103 @@
+schema_version: 1
+claim_id: kautz-thoughts
+title: Thoughts themselves are scalar waves.
+dossier: docs/claims/taxonomy.md#kautz-thoughts
+senses:
+- kind: scalar_wave_claim
+  role: subject
+  note: Thoughts are identified with scalar waves.
+- kind: light_scalar_field
+  role: invokes
+  note: A scalar field coupled to neural activity is implied.
+- kind: scalar_potential
+  role: confuses
+  note: Potential language is not a thought-field mechanism.
+formalization:
+  kind: argument
+  statement: Thoughts are scalar waves. No field equation, coupling, or encoding/decoding mechanism is
+    specified.
+  assumptions:
+  - a scalar field exists
+  - it encodes thought content
+  - the content is recoverable
+  toy_model: true
+signature:
+  description: A reproducible, blinded correlation between a defined scalar field and thought content.
+  observable: Blinded field-thought correlation.
+  falsifiable: true
+constraints:
+- kind: documentary
+  description: No primary evidence in the item; the claim appears in the uploader description, not a CIA
+    document; no mechanism for encoding thoughts in a scalar field.
+  strength: qualitative
+  source_ids:
+  - ia-project-stargate-scalar-waves
+evidence:
+  tier:
+    primary: T6
+    additional: []
+  status:
+    primary: unsubstantiated
+    qualifier: T6
+    components:
+    - axis: scalar_thought_field
+      status: unsubstantiated
+  axes:
+    formal: NOT_ESTABLISHED
+    numerical: NOT_APPLICABLE
+    documentary: UNSUBSTANTIATED
+    empirical: UNSUBSTANTIATED
+    bridge: OPEN
+inputs:
+- name: uploader description
+  value: Kautz-attributed claim in the Internet Archive item
+  provenance: documentary
+  source: ia-project-stargate-scalar-waves
+defeaters:
+  formal: A field equation, neural coupling, and encoding/decoding model.
+  interpretation: Ordinary neural electromagnetic correlates.
+  numerical: No quantitative prediction to test.
+  empirical: A replicated blinded field-thought correlation.
+  conceptual: A metaphor is not a mechanism.
+dependencies:
+- relation: presupposes
+  target: stargate-scalar-thought
+  note: The Kautz claim is a stronger version of the scalar-thought chain.
+sources:
+- source_id: ia-project-stargate-scalar-waves
+  statement_type: primary_document
+upgrade_conditions:
+- id: kt-upgrade-1
+  description: A primary document that states the mechanism, or a replicated blinded correlation between
+    a defined field and thought content.
+  evidence_required: primary_document
+  independent_replication: true
+downgrade_conditions: []
+tests:
+- protocol_status: design_sketch
+  kill_condition: No blinded field-thought correlation.
+  decision_rule: Pre-registered blinded correlation with a defined field model.
+  protocol_path: docs/experiments/blinded-rv-protocol.md
+qlf_crosswalk: claims/qlf-crosswalk.yml#kautz-thoughts
+constants: []
+render:
+  surfaces:
+    taxonomy.dossier:
+    - unsubstantiated
+    - T6
+    essay.0004.matrix:
+    - unsubstantiated
+    - T6
+  matrix:
+    claim: Thoughts themselves are scalar waves.
+    steelman: Neural activity has electromagnetic correlates.
+    tier: T6
+    status: '`unsubstantiated`'
+  essay:
+    document: Uploader description
+    constraint: No primary document; no mechanism
+    test: Blinded field-thought correlation
+  maxwell: null
+provenance:
+  authored_by: claim-ledger migration
+  last_reviewed: '2026-12-02'

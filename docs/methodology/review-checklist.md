@@ -35,6 +35,23 @@ Use this before adding or editing a claim, source note, or simulation result.
 - [ ] The figure caption says what is plotted and what is not.
 - [ ] No parameter is tuned to produce a preferred conclusion without disclosure.
 
+## QLF crosswalk
+
+- [ ] The QLF source is treated as T3 structural elucidation only, never as
+      empirical evidence.
+- [ ] The QLF source ID does not appear in a claim's empirical `**Sources:**`
+      line.
+- [ ] Every crosswalk entry has `empirical_status_effect: none`.
+- [ ] A QLF result graded `F` is in both `QLF_AxiomAudit.lean` and
+      `axiom_footprints.expected.json`; otherwise it is `F-CANDIDATE`.
+- [ ] A `:= rfl` result is graded `READING`, not a derivation.
+- [ ] A `CLOSED` physical bridge has a QLF claim record and a `TESTED` strange
+      loop.
+- [ ] The Ω_Λ = log 2 retraction, the missing Maxwell claim record, and the
+      definitional mass/polarization results are recorded as caveats where
+      relevant.
+- [ ] The frozen `claims/status-baseline.yml` is unchanged by the crosswalk.
+
 ## Tone
 
 - [ ] No motive attribution.

@@ -1,0 +1,125 @@
+schema_version: 1
+claim_id: whittaker-decomposition
+title: A source-free EM field can be expressed by two scalar potentials.
+dossier: docs/claims/taxonomy.md#whittaker-decomposition
+senses:
+- kind: hertz_scalar
+  role: subject
+  note: The two scalars F,G are an exact representation of the transverse field.
+- kind: scalar_potential
+  role: invokes
+  note: Each scalar is a potential whose derivatives give field components.
+- kind: longitudinal_mode
+  role: not_claimed
+  note: The representation does not add a third propagating mode.
+- kind: scalar_wave_claim
+  role: not_claimed
+  note: No new scalar radiation is claimed.
+formalization:
+  kind: representation
+  statement: Two scalars F,G with Box F = Box G = 0; E and B are constructed from zhat F and zhat G.
+  assumptions:
+  - source-free region
+  - vacuum
+  - exact classical identity
+  toy_model: false
+signature:
+  description: No signature beyond standard EM; the representation must reproduce Maxwell exactly.
+  observable: Reconstruction of E and B, and div E = 0.
+  falsifiable: true
+constraints:
+- kind: theoretical
+  description: It is an identity. Two scalars encode two transverse polarizations; there is no third propagating
+    mode in vacuum.
+  strength: qualitative
+  source_ids:
+  - whittaker-1903-pde
+  - whittaker-1904-two-scalars
+evidence:
+  tier:
+    primary: T1
+    additional: []
+  status:
+    primary: established
+    qualifier: mathematics
+    components:
+    - axis: representation
+      status: established
+  axes:
+    formal: CANDIDATE
+    numerical: REPRODUCED
+    documentary: NOT_APPLICABLE
+    empirical: NOT_APPLICABLE
+    bridge: NOT_APPLICABLE
+inputs:
+- name: source-free field
+  value: classical E and B with no sources
+  provenance: declared
+  source: Maxwell theory
+defeaters:
+  formal: A counterexample to the two-scalar representation.
+  interpretation: Treating the representation as a third propagating mode.
+  numerical: A reconstruction or divergence-check failure.
+  empirical: 'Not applicable: the claim is a representation theorem, not an empirical effect.'
+  conceptual: Borrowing the evidential status of a physical scalar mode for a mathematical representation.
+dependencies:
+- relation: independent_of
+  target: longitudinal-vacuum
+  note: The representation can be true while a physical longitudinal mode is absent.
+sources:
+- source_id: maxwell-1865-dynamical
+  statement_type: primary_document
+- source_id: maxwell-1873-treatise
+  statement_type: primary_document
+- source_id: heaviside-1892-electrical-papers
+  statement_type: primary_document
+- source_id: hertz-1893-electric-waves
+  statement_type: primary_document
+- source_id: whittaker-1903-pde
+  statement_type: primary_document
+- source_id: whittaker-1904-two-scalars
+  statement_type: primary_document
+upgrade_conditions:
+- id: wd-upgrade-1
+  description: Not applicable to the representation theorem; a detected longitudinal mode upgrades longitudinal-vacuum,
+    not this claim.
+  evidence_required: theory
+  independent_replication: false
+downgrade_conditions: []
+tests:
+- protocol_status: completed
+  kill_condition: Reconstruction or div E check fails.
+  decision_rule: Run the numerical reconstruction and divergence tests.
+  sim_path: sims/whittaker_dipole.py
+qlf_crosswalk: claims/qlf-crosswalk.yml#whittaker-decomposition
+constants: []
+render:
+  surfaces:
+    taxonomy.dossier:
+    - established
+    - mathematics
+    essay.0001.status:
+    - established
+    - representation theorem
+    - unsubstantiated
+    - scalar radiation
+    essay.0004.matrix:
+    - established
+    - mathematics
+    maxwell.index.table:
+    - established
+    - mathematics
+  matrix:
+    claim: A source-free EM field can be expressed by two scalar potentials.
+    steelman: Exact TE/TM representation; a powerful calculational decomposition.
+    tier: T1
+    status: '`established` mathematics'
+  essay:
+    document: Whittaker 1903/1904
+    constraint: It is a representation; two scalars = two transverse polarizations
+    test: Numerical/ symbolic reconstruction (done)
+  maxwell:
+    where: Pages 1–4
+provenance:
+  authored_by: claim-ledger migration
+  last_reviewed: '2026-12-02'

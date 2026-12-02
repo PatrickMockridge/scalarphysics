@@ -1,0 +1,67 @@
+schema_version: 1
+frozen_at: "2026-12-02"
+note: >-
+  Frozen pre-QLF status and tier baseline. The QLF crosswalk may clarify,
+  constrain, or raise the burden on a claim, but it must never change these
+  values. A genuine new empirical result requires a deliberate edit here,
+  with a source and reviewer.
+claims:
+  whittaker-decomposition:
+    primary: established
+    qualifier: mathematics
+    components:
+      - {axis: representation, status: established}
+    tier: [T1]
+  light-scalar-field:
+    primary: unsupported
+    qualifier: no_detection_tightly_constrained
+    components:
+      - {axis: light_scalar_coupling, status: unsupported}
+    tier: [T1]
+  longitudinal-vacuum:
+    primary: unsupported
+    qualifier: strongly_constrained
+    components:
+      - {axis: longitudinal_vacuum_mode, status: unsupported}
+    tier: [T1]
+  tesla-non-hertzian:
+    primary: supported
+    qualifier: engineering_core
+    components:
+      - {axis: engineering_core, status: supported}
+      - {axis: scalar_interpretation, status: unsupported}
+    tier: [T2, T4]
+  stargate-scalar-thought:
+    primary: unsubstantiated
+    qualifier: partially_documented_candidate_mechanism
+    components:
+      - {axis: physical_theory, status: unsubstantiated}
+      - {axis: documentary_candidate_mechanism, status: supported}
+      - {axis: cybernetics_extension, status: unsubstantiated}
+    tier: [T4, T6]
+  stargate-rv:
+    primary: contested
+    qualifier: no_reliable_evidence_under_controls
+    components:
+      - {axis: anomalous_cognition, status: contested}
+    tier: [T4]
+  kautz-thoughts:
+    primary: unsubstantiated
+    qualifier: T6
+    components:
+      - {axis: scalar_thought_field, status: unsubstantiated}
+    tier: [T6]
+  zero-point-extraction:
+    primary: unsupported
+    qualifier: vacuum_energy_established_extraction_unsupported
+    components:
+      - {axis: vacuum_energy, status: established}
+      - {axis: extraction, status: unsupported}
+    tier: [T1, T5]
+  electrogravitics:
+    primary: unsupported
+    qualifier: ion_wind_no_antigravity
+    components:
+      - {axis: ion_wind_thrust, status: supported}
+      - {axis: antigravity, status: unsupported}
+    tier: [T1, T5]

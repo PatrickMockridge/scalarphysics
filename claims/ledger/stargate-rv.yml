@@ -1,0 +1,106 @@
+schema_version: 1
+claim_id: stargate-rv
+title: Stargate demonstrated anomalous cognition.
+dossier: docs/claims/taxonomy.md#stargate-rv
+senses:
+- kind: scalar_wave_claim
+  role: background
+  note: The RV claim can be assessed without the scalar-thought mechanism.
+- kind: scalar_potential
+  role: not_claimed
+  note: No scalar potential is part of the RV protocol.
+formalization:
+  kind: argument
+  statement: Forced-choice or free-response protocols with hit rate p, effect size, blinding, and pre-registration.
+  assumptions:
+  - defined target pool
+  - blinded judging
+  - adequate power
+  toy_model: false
+signature:
+  description: An above-chance hit rate under blinded conditions, replicable across laboratories.
+  observable: Hit rate and effect size under a pre-registered protocol.
+  falsifiable: true
+constraints:
+- kind: documentary
+  description: Protocol flaws, sensory leakage, publication/selection bias, and failure of independent
+    replication under tight controls; the 1995 AIR evaluation found operational utility and reliable replicability
+    not demonstrated.
+  strength: qualitative
+  source_ids:
+  - mumford-rose-goslin-1995
+  - utts-1995
+evidence:
+  tier:
+    primary: T4
+    additional: []
+  status:
+    primary: contested
+    qualifier: no_reliable_evidence_under_controls
+    components:
+    - axis: anomalous_cognition
+      status: contested
+  axes:
+    formal: NOT_ESTABLISHED
+    numerical: NOT_APPLICABLE
+    documentary: PARTIAL
+    empirical: CONTESTED
+    bridge: NOT_APPLICABLE
+inputs:
+- name: program reports
+  value: Stargate reports and the AIR evaluation
+  provenance: documentary
+  source: sources/catalog/archive-items.yml
+defeaters:
+  formal: A protocol that is adequately powered and free of leakage.
+  interpretation: Selection bias, sensory leakage, or analysis flexibility.
+  numerical: An underpowered or post hoc statistical analysis.
+  empirical: A pre-registered, blinded replication with a stable effect.
+  conceptual: A statistical anomaly is not a demonstrated information channel.
+dependencies:
+- relation: independent_of
+  target: stargate-scalar-thought
+  note: RV evidence can be assessed without assuming the scalar mechanism.
+sources:
+- source_id: mumford-rose-goslin-1995
+  statement_type: primary_document
+- source_id: utts-1995
+  statement_type: secondary_source
+upgrade_conditions:
+- id: srv-upgrade-1
+  description: A pre-registered, blinded replication with a stable effect size across laboratories and
+    no evidence of sensory leakage.
+  evidence_required: replication
+  independent_replication: true
+downgrade_conditions: []
+tests:
+- protocol_status: design_sketch
+  kill_condition: No above-chance blinded effect, or an effect explained by leakage or analysis bias.
+  decision_rule: Pre-registered blinded replication with adequate power.
+  protocol_path: docs/experiments/blinded-rv-protocol.md
+qlf_crosswalk: claims/qlf-crosswalk.yml#stargate-rv
+constants: []
+render:
+  surfaces:
+    taxonomy.dossier:
+    - contested
+    - no reliable evidence
+    essay.0004.matrix:
+    - contested
+    - no reliable evidence
+    experiment.blinded-rv-protocol.status_stargate-rv:
+    - stargate-rv
+    - contested
+  matrix:
+    claim: Stargate demonstrated anomalous cognition.
+    steelman: A funded program reported statistical anomalies.
+    tier: T4
+    status: '`contested` / no reliable evidence under controls'
+  essay:
+    document: Program reports and Utts
+    constraint: AIR 1995; leakage/selection effects
+    test: Pre-registered blinded replication
+  maxwell: null
+provenance:
+  authored_by: claim-ledger migration
+  last_reviewed: '2026-12-02'

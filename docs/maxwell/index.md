@@ -30,6 +30,10 @@ ends at the Tesla and Stargate claims.
 Each derivation also has a browser toy model in the [interactive lab](../lab/index.md);
 the lab introduces no new claims and is not a measurement.
 
+The [QLF physics crosswalk](../analysis/qlf/index.md) records what the pinned
+Quantum Logical Framework's formal results do and do not supply for these
+claims. It is structural context only; it does not change any status or tier.
+
 ## Notation and conventions
 
 - SI units throughout; page 4 notes the \(c=1\) simplification where
@@ -95,13 +99,15 @@ keeps them separate. See the
 
 ## Claims covered
 
+<!-- BEGIN GENERATED: maxwell.index.table -->
 | Claim | Status | Where |
 |---|---|---|
 | [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition) | `established` mathematics | Pages 1–4 |
-| [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum) | No evidence; strongly constrained | Pages 2–5 |
-| [`light-scalar-field`](../claims/taxonomy.md#light-scalar-field) | No detection; constrained | Page 5 |
-| [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) | Engineering core `supported`; scalar reading `unsupported` | Page 5 |
-| [`stargate-scalar-thought`](../claims/taxonomy.md#stargate-scalar-thought) | `unsubstantiated` as physics; partially documented | Page 5 |
+| [`light-scalar-field`](../claims/taxonomy.md#light-scalar-field) | No detection; tightly constrained | Page 5 |
+| [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum) | No evidence; \(m_\gamma<10^{-18}\) eV/\(c^2\) | Pages 2–5 |
+| [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) | Engineering core `supported`; scalar interpretation `unsupported` | Page 5 |
+| [`stargate-scalar-thought`](../claims/taxonomy.md#stargate-scalar-thought) | `unsubstantiated` as physics; partially documented as a candidate mechanism | Page 5 |
+<!-- END GENERATED: maxwell.index.table -->
 
 ## References
 

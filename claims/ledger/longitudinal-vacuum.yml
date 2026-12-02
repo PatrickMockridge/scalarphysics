@@ -1,0 +1,132 @@
+schema_version: 1
+claim_id: longitudinal-vacuum
+title: Vacuum supports longitudinal/scalar electromagnetic waves.
+dossier: docs/claims/taxonomy.md#longitudinal-vacuum
+senses:
+- kind: longitudinal_mode
+  role: subject
+  note: A third propagating polarization; requires a Proca mass or a medium.
+- kind: scalar_potential
+  role: not_claimed
+  note: The scalar potential is gauge-dependent and is not a propagating mode.
+- kind: hertz_scalar
+  role: not_claimed
+  note: Whittaker F,G encode the two transverse polarizations only.
+- kind: light_scalar_field
+  role: background
+  note: A separate spin-0 field is a different claim, not this mode.
+formalization:
+  kind: equation
+  statement: partial_mu F^{mu nu} + (m_gamma c/hbar)^2 A^nu = 0; omega^2 = c^2 k^2 + (m_gamma c^2/hbar)^2.
+  assumptions:
+  - vacuum
+  - Proca mass or Lorentz violation
+  - no medium
+  toy_model: false
+signature:
+  description: A longitudinal mode with E parallel to k and cutoff omega_0 = m_gamma c^2/hbar.
+  observable: Cavity/antenna resonance, anomalous Coulomb law, or frequency-dependent propagation.
+  falsifiable: true
+constraints:
+- kind: experimental
+  description: PDG photon-mass benchmark.
+  strength: exclusion
+  source_ids:
+  - pdg-2025-photon
+- kind: theoretical
+  description: A 100 MHz longitudinal mode requires m_gamma about 4.1e-7 eV/c^2, about 4.1e11 times the
+    bound.
+  strength: bound
+  source_ids:
+  - pdg-2025-photon
+  - goldhaber-nieto-2010
+evidence:
+  tier:
+    primary: T1
+    additional: []
+  status:
+    primary: unsupported
+    qualifier: strongly_constrained
+    components:
+    - axis: longitudinal_vacuum_mode
+      status: unsupported
+  axes:
+    formal: NOT_ESTABLISHED
+    numerical: REPRODUCED
+    documentary: NOT_APPLICABLE
+    empirical: UNSUPPORTED
+    bridge: OPEN
+inputs:
+- name: photon_mass_bound
+  value: 1e-18 eV/c^2
+  provenance: external
+  source: pdg-2025-photon
+- name: benchmark_frequency
+  value: 100 MHz
+  provenance: declared
+  source: protocol design choice
+defeaters:
+  formal: A Proca Lagrangian with m_gamma > 0 and a consistent gauge sector.
+  interpretation: A medium or Lorentz-violating sector could mimic a longitudinal mode.
+  numerical: Cavity-mode confusion or calibration error.
+  empirical: A replicated cavity/beam detection above the bound.
+  conceptual: A longitudinal mode is not a generic Maxwell mode.
+dependencies:
+- relation: independent_of
+  target: whittaker-decomposition
+  note: The two-scalar representation does not imply a third propagating mode.
+sources:
+- source_id: pdg-2025-photon
+  statement_type: primary_document
+- source_id: proca-1936
+  statement_type: primary_document
+- source_id: goldhaber-nieto-2010
+  statement_type: secondary_source
+upgrade_conditions:
+- id: lv-upgrade-1
+  description: A cavity/beam detection of a longitudinal vacuum mode above the current mass bound, independently
+    replicated with systematics excluded.
+  evidence_required: detection
+  independent_replication: true
+downgrade_conditions: []
+tests:
+- protocol_status: design_sketch
+  kill_condition: A reproducible resonance whose frequency/coupling implies a longitudinal vacuum mode
+    above the current bound.
+  decision_rule: Support only if blind injection is recovered and systematics are excluded; otherwise
+    report a null/exclusion.
+  protocol_path: docs/experiments/longitudinal-mode-null-test.md
+qlf_crosswalk: claims/qlf-crosswalk.yml#longitudinal-vacuum
+constants:
+- photon_mass_bound_ev
+- benchmark_frequency_hz
+- required_mass_100mhz_ev
+- bound_ratio_100mhz
+render:
+  surfaces:
+    taxonomy.dossier:
+    - no evidence
+    - strongly constrained
+    essay.0004.matrix:
+    - No evidence
+    - strongly constrained
+    maxwell.index.table:
+    - No evidence
+    - strongly constrained
+    experiment.longitudinal-mode-null-test.status:
+    - no evidence
+    - strongly constrained
+  matrix:
+    claim: Vacuum supports longitudinal/scalar EM waves.
+    steelman: A Proca mass or Lorentz violation gives a longitudinal mode.
+    tier: T1 constraints
+    status: No evidence; \(m_\gamma<10^{-18}\) eV/\(c^2\)
+  essay:
+    document: Proca 1936
+    constraint: \(m_\gamma<10^{-18}\) eV/\(c^2\); 100 MHz mode needs \(\sim4.1\times10^{-7}\) eV/\(c^2\)
+    test: Cavity/antenna null test
+  maxwell:
+    where: Pages 2–5
+provenance:
+  authored_by: claim-ledger migration
+  last_reviewed: '2026-12-02'

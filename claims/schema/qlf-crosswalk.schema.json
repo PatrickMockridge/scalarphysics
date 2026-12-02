@@ -1,0 +1,125 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$title": "Scalar-physics QLF crosswalk",
+  "type": "object",
+  "required": ["schema_version", "qlf", "claims"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "qlf": {
+      "type": "object",
+      "required": ["repository", "commit", "license", "submodule_path"],
+      "properties": {
+        "repository": {"type": "string", "minLength": 1},
+        "commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "license": {"const": "MIT"},
+        "submodule_path": {"type": "string", "minLength": 1}
+      }
+    },
+    "claims": {
+      "type": "array",
+      "minItems": 9,
+      "maxItems": 9,
+      "items": {
+        "type": "object",
+        "required": ["claim_id", "summary", "what_qlf_does_not_supply", "entries"],
+        "properties": {
+          "claim_id": {
+            "enum": [
+              "whittaker-decomposition",
+              "light-scalar-field",
+              "longitudinal-vacuum",
+              "tesla-non-hertzian",
+              "stargate-scalar-thought",
+              "stargate-rv",
+              "kautz-thoughts",
+              "zero-point-extraction",
+              "electrogravitics"
+            ]
+          },
+          "summary": {"type": "string", "minLength": 1},
+          "what_qlf_does_not_supply": {
+            "type": "array",
+            "minItems": 1,
+            "items": {"type": "string", "minLength": 1}
+          },
+          "entries": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "relation",
+                "theorem_grade",
+                "audit_status",
+                "anchor_kind",
+                "qlf_record_grade",
+                "physical_bridge",
+                "qlf_grade",
+                "qlf_module",
+                "anchors",
+                "proven_statement",
+                "gap_filled",
+                "remains",
+                "status_effect",
+                "empirical_status_effect",
+                "caveats"
+              ],
+              "properties": {
+                "id": {"type": "string", "minLength": 1},
+                "relation": {
+                  "enum": ["formalizes", "constrains", "analogizes", "tension", "no_result"]
+                },
+                "theorem_grade": {"enum": ["F", "F-CANDIDATE", "N", "F+N", "NONE"]},
+                "audit_status": {
+                  "enum": ["audited", "declared_not_audited", "numerical_unregistered", "reading", "absent"]
+                },
+                "anchor_kind": {
+                  "enum": ["theorem", "lemma", "definitional_rfl", "numerical", "reading", "absent"]
+                },
+                "qlf_record_id": {"type": ["string", "null"]},
+                "qlf_record_grade": {
+                  "enum": ["F", "F-CANDIDATE", "N", "B-OPEN", "E-candidate", "NONE"]
+                },
+                "physical_bridge": {"enum": ["OPEN", "CLOSED", "NOT_APPLICABLE"]},
+                "qlf_grade": {
+                  "enum": ["F", "F-CANDIDATE", "N", "F+N", "B-OPEN", "READING", "NONE"]
+                },
+                "qlf_module": {"type": ["string", "null"]},
+                "anchors": {"type": "array", "items": {"type": "string"}},
+                "qlf_docs": {"type": "array", "items": {"type": "string"}},
+                "proven_statement": {"type": "string", "minLength": 1},
+                "gap_filled": {"type": "string", "minLength": 1},
+                "remains": {"type": "string", "minLength": 1},
+                "status_effect": {
+                  "enum": ["none", "clarifies_formalization", "adds_constraint", "raises_burden"]
+                },
+                "empirical_status_effect": {"const": "none"},
+                "caveats": {
+                  "type": "array",
+                  "items": {
+                    "enum": [
+                      "definitional_rfl",
+                      "declared_not_audited",
+                      "no_claim_record",
+                      "continuum_bridge_open",
+                      "scope_limit",
+                      "internal_contradiction",
+                      "no_empirical_comparator",
+                      "prior_failed",
+                      "absence_of_formalization",
+                      "numerical_unregistered"
+                    ]
+                  }
+                }
+              },
+              "additionalProperties": true
+            }
+          }
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

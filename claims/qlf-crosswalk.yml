@@ -1,0 +1,943 @@
+schema_version: 1
+qlf:
+  repository: https://github.com/jimscarver/quantum-logical-framework
+  commit: 69f6ae274b8ec8a26d46125e83c06e1de76756b1
+  license: MIT
+  submodule_path: vendor/quantum-logical-framework
+
+claims:
+  - claim_id: whittaker-decomposition
+    summary: >-
+      QLF supplies a discrete lattice U(1)/Maxwell formulation and a
+      transversality algebra, but it has no Whittaker two-scalar or TE/TM
+      decomposition. Its continuum Maxwell bridge is explicitly open.
+    what_qlf_does_not_supply:
+      - No Whittaker two-scalar representation.
+      - No TE/TM decomposition.
+      - No derivation of the continuum Maxwell equations; the continuum is a named scaling-limit bridge.
+      - No third propagating mode.
+    entries:
+      - id: qlf-discrete-gauss
+        relation: formalizes
+        theorem_grade: F-CANDIDATE
+        audit_status: declared_not_audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F-CANDIDATE
+        qlf_module: lean/QLF_GaussLaw.lean
+        anchors:
+          - QLF.GaussLaw.stationary_iff_gauss
+        qlf_docs:
+          - Maxwell.md
+        proven_statement: >-
+          Gauss's law is the stationarity condition of a finite time-link
+          action; gauge invariance follows from a conserved current.
+        gap_filled: >-
+          Supplies a discrete action principle behind Gauss's law and gauge
+          invariance, which the scalar dossier currently states without a
+          substrate derivation.
+        remains: >-
+          This is not the Whittaker representation. It does not derive the
+          continuum TE/TM decomposition, and the anchor is not in QLF's
+          reviewed axiom baseline.
+        status_effect: clarifies_formalization
+        empirical_status_effect: none
+        caveats:
+          - declared_not_audited
+          - no_claim_record
+          - continuum_bridge_open
+      - id: qlf-discrete-maxwell-update
+        relation: formalizes
+        theorem_grade: F-CANDIDATE
+        audit_status: declared_not_audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F-CANDIDATE
+        qlf_module: lean/QLF_MaxwellTime.lean
+        anchors:
+          - QLF.MaxwellTime.stationary_iff_update
+        qlf_docs:
+          - Maxwell.md
+        proven_statement: >-
+          The discrete Ampere-Maxwell update is the stationarity condition of
+          a time-indexed history action.
+        gap_filled: >-
+          Shows how a discrete gauge/Maxwell update can arise from an action,
+          as a candidate substrate for the continuum equations.
+        remains: >-
+          No continuum derivation; no Whittaker decomposition. QLF's own
+          Maxwell.md calls the continuum step a named bridge.
+        status_effect: clarifies_formalization
+        empirical_status_effect: none
+        caveats:
+          - declared_not_audited
+          - no_claim_record
+          - continuum_bridge_open
+      - id: qlf-lattice-gauge
+        relation: analogizes
+        theorem_grade: F-CANDIDATE
+        audit_status: declared_not_audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F-CANDIDATE
+        qlf_module: lean/QLF_LatticeGauge.lean
+        anchors:
+          - QLF.LatticeGauge.plaquette_invariant
+        qlf_docs:
+          - Maxwell.md
+        proven_statement: >-
+          The lattice U(1) plaquette is gauge invariant under the QLF link
+          action.
+        gap_filled: >-
+          A lattice gauge template that could host a discrete analogue of the
+          two-transverse-mode structure.
+        remains: >-
+          No TE/TM decomposition and no derivation of the photon polarization
+          count.
+        status_effect: clarifies_formalization
+        empirical_status_effect: none
+        caveats:
+          - declared_not_audited
+          - no_claim_record
+          - continuum_bridge_open
+      - id: qlf-mead-transverse
+        relation: analogizes
+        theorem_grade: F-CANDIDATE
+        audit_status: declared_not_audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F-CANDIDATE
+        qlf_module: lean/QLF_MeadTransaction.lean
+        anchors:
+          - QLF.MeadTransaction.pair_polarization_transverse
+          - QLF.MeadTransaction.pair_closure_equal_split
+          - QLF.MeadTransaction.equal_split_iff_null
+        qlf_docs:
+          - Collective_Electrodynamics.md
+        proven_statement: >-
+          A pair polarization built from forward/backward halves is transverse
+          with no time component; a massless closure splits action equally,
+          with |E| = c|B|.
+        gap_filled: >-
+          Gives a discrete one-step formalization of the transverse, null,
+          massless mode that a longitudinal claim would have to supplement
+          with a third mode.
+        remains: >-
+          It is an identity about one step, not a field-theoretic
+          decomposition; no Whittaker TE/TM result and no polarization count.
+        status_effect: clarifies_formalization
+        empirical_status_effect: none
+        caveats:
+          - declared_not_audited
+          - scope_limit
+          - continuum_bridge_open
+      - id: qlf-no-whittaker
+        relation: no_result
+        theorem_grade: NONE
+        audit_status: absent
+        anchor_kind: absent
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: NOT_APPLICABLE
+        qlf_grade: NONE
+        qlf_module: null
+        anchors: []
+        qlf_docs:
+          - Maxwell.md
+        proven_statement: >-
+          QLF contains no Whittaker two-scalar representation and no TE/TM
+          decomposition at the pinned commit.
+        gap_filled: >-
+          Nothing; the Whittaker identity remains a separate mathematical
+          result.
+        remains: >-
+          The scalar dossier's representation theorem is untouched by QLF.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - absence_of_formalization
+
+  - claim_id: light-scalar-field
+    summary: >-
+      QLF has no light scalar coupled to EM or matter. Its scalar objects are
+      an emergent Higgs radial mode and a cosmological event-density field;
+      a dilaton-style drifting scalar is forbidden.
+    what_qlf_does_not_supply:
+      - No light scalar coupled to F Ftilde or to matter.
+      - No new fundamental scalar field; the Higgs is emergent.
+      - No mass-coupling bound beyond the standard external constraints.
+    entries:
+      - id: qlf-no-light-scalar
+        relation: no_result
+        theorem_grade: NONE
+        audit_status: absent
+        anchor_kind: absent
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: NOT_APPLICABLE
+        qlf_grade: NONE
+        qlf_module: null
+        anchors: []
+        qlf_docs:
+          - Higgs.md
+          - SpacetimeDynamics.lean
+          - Alpha.md
+          - Beyond_Standard_Model.md
+        proven_statement: >-
+          QLF's scalar objects are an emergent Higgs radial mode and a
+          cosmological event-density field; a slowly drifting dilaton-style
+          scalar is forbidden.
+        gap_filled: >-
+          Clarifies that QLF's "scalar" is not a new light scalar field. It
+          does not supply a coupling or a detection channel.
+        remains: >-
+          Any light-scalar coupling and its experimental bounds remain
+          external to QLF.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - scope_limit
+          - absence_of_formalization
+      - id: qlf-higgs-emergent
+        relation: analogizes
+        theorem_grade: F-CANDIDATE
+        audit_status: declared_not_audited
+        anchor_kind: definitional_rfl
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: READING
+        qlf_module: lean/QLF_HiggsMechanism.lean
+        anchors:
+          - QLF.HiggsMechanism.mass_is_gauge_fold_delay
+        qlf_docs:
+          - Higgs.md
+        proven_statement: >-
+          mass_from_depth R = 1/R by definition; QLF reads mass as a gauge-fold
+          delay and the photon as the abelian, fold-free trace.
+        gap_filled: >-
+          Offers a structural alternative to a fundamental scalar: the Higgs is
+          an effective radial mode, not a new light field.
+        remains: >-
+          The result is definitional, not a derivation of a light scalar or of
+          its coupling. The physical bridge is B-OPEN.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - definitional_rfl
+          - declared_not_audited
+          - scope_limit
+
+  - claim_id: longitudinal-vacuum
+    summary: >-
+      QLF formalizes the transverse, abelian, massless sector but contains no
+      Proca term, no photon-mass derivation, and no longitudinal vacuum mode.
+      It explicitly imports the photon's two-polarization count.
+    what_qlf_does_not_supply:
+      - No Proca module or photon-mass parameter.
+      - No derivation of the PDG bound or any empirical mass limit.
+      - No longitudinal polarization count; the massless count is asserted, not derived.
+    entries:
+      - id: qlf-em-abelian
+        relation: formalizes
+        theorem_grade: F-CANDIDATE
+        audit_status: declared_not_audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F-CANDIDATE
+        qlf_module: lean/QLF_GaugeUnification.lean
+        anchors:
+          - QLF.GaugeUnification.em_gauge_abelian
+        qlf_docs:
+          - Maxwell.md
+          - Claim_Status.md
+        proven_statement: >-
+          The EM gauge-fold group is abelian: PauliScalar multiplication
+          commutes.
+        gap_filled: >-
+          Explains why the standard EM sector is the unbroken abelian U(1)
+          and why no Higgs-type mass is generated inside that sector.
+        remains: >-
+          Abelianness is not a derivation that the photon mass is zero, and it
+          does not forbid an explicit Proca term. The massless reading is
+          B-OPEN.
+        status_effect: clarifies_formalization
+        empirical_status_effect: none
+        caveats:
+          - declared_not_audited
+          - no_claim_record
+          - continuum_bridge_open
+      - id: qlf-flat-holonomy
+        relation: formalizes
+        theorem_grade: F-CANDIDATE
+        audit_status: declared_not_audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F-CANDIDATE
+        qlf_module: lean/QLF_GaugeHolonomy.lean
+        anchors:
+          - QLF.GaugeHolonomy.em_plaquette_trivial
+        qlf_docs:
+          - Maxwell.md
+        proven_statement: >-
+          The abelian plaquette is trivial: a * b * a^-1 * b^-1 = 1; the U(1)
+          connection has no self-interaction.
+        gap_filled: >-
+          Gives the flat-holonomy picture behind the massless, long-range EM
+          sector.
+        remains: >-
+          It does not derive a Proca mass or a longitudinal state; the
+          continuum and physical identifications remain open.
+        status_effect: clarifies_formalization
+        empirical_status_effect: none
+        caveats:
+          - declared_not_audited
+          - no_claim_record
+          - continuum_bridge_open
+      - id: qlf-mass-fold
+        relation: analogizes
+        theorem_grade: F-CANDIDATE
+        audit_status: declared_not_audited
+        anchor_kind: definitional_rfl
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: READING
+        qlf_module: lean/QLF_HiggsMechanism.lean
+        anchors:
+          - QLF.HiggsMechanism.mass_is_gauge_fold_delay
+        qlf_docs:
+          - Higgs.md
+        proven_statement: >-
+          mass_from_depth R = 1/R by definition; folded (non-abelian) states
+          are massive, the fold-free abelian photon is massless.
+        gap_filled: >-
+          Supplies a structural contrast: a Proca mass would require a
+          gauge-fold delay that QLF's EM sector does not have.
+        remains: >-
+          This is definitional, not a Proca derivation. It does not give a
+          photon mass or a longitudinal mode.
+        status_effect: clarifies_formalization
+        empirical_status_effect: none
+        caveats:
+          - definitional_rfl
+          - declared_not_audited
+          - scope_limit
+      - id: qlf-two-polarization-imported
+        relation: analogizes
+        theorem_grade: F-CANDIDATE
+        audit_status: declared_not_audited
+        anchor_kind: definitional_rfl
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: READING
+        qlf_module: lean/QLF_GravitationalWaves.lean
+        anchors:
+          - QLF.massless_two_polarizations
+        qlf_docs:
+          - QLF_GravitationalWaves.lean
+          - Carbon_Superconductivity.md
+        proven_statement: >-
+          graviton_polarizations = photon_polarizations by rfl, on defined
+          counts. Carbon_Superconductivity.md states that the photon count is
+          imported, not derived.
+        gap_filled: >-
+          Records the two-polarization assertion and QLF's own admission that
+          the count is imported.
+        remains: >-
+          Do not cite this as a derivation of the photon's two polarizations.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - definitional_rfl
+          - declared_not_audited
+          - no_claim_record
+      - id: qlf-no-proca
+        relation: no_result
+        theorem_grade: NONE
+        audit_status: absent
+        anchor_kind: absent
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: NOT_APPLICABLE
+        qlf_grade: NONE
+        qlf_module: null
+        anchors: []
+        qlf_docs:
+          - Maxwell.md
+        proven_statement: >-
+          No Proca module, photon-mass parameter, or longitudinal-mode
+          derivation exists in QLF at the pinned commit.
+        gap_filled: >-
+          Nothing; this is the central gap for the scalar claim.
+        remains: >-
+          The Proca route of the scalar claim is untouched by QLF.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - no_empirical_comparator
+          - absence_of_formalization
+
+  - claim_id: tesla-non-hertzian
+    summary: >-
+      QLF has no Tesla, wireless-power, or near-field power-transfer content.
+      Its nearest structures are decay-pole resonance, transactional EM, and a
+      closed-cycle zero-EMF identity; none is a Tesla mechanism.
+    what_qlf_does_not_supply:
+      - No Tesla or Wardenclyffe content.
+      - No near-field wireless-power model.
+      - No non-Hertzian channel.
+    entries:
+      - id: qlf-no-tesla
+        relation: no_result
+        theorem_grade: NONE
+        audit_status: absent
+        anchor_kind: absent
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: NOT_APPLICABLE
+        qlf_grade: NONE
+        qlf_module: null
+        anchors: []
+        qlf_docs:
+          - Claim_Status.md
+          - Principles.md
+        proven_statement: >-
+          No Tesla, wireless-power, near-field power-transfer, or
+          non-Hertzian content appears in QLF at the pinned commit.
+        gap_filled: >-
+          Nothing; QLF does not formalize the Tesla claim.
+        remains: >-
+          The engineering and documentary questions are untouched.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - absence_of_formalization
+      - id: qlf-resonance-analogy
+        relation: analogizes
+        theorem_grade: F-CANDIDATE
+        audit_status: declared_not_audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F-CANDIDATE
+        qlf_module: lean/QLF_Resonance.lean
+        anchors:
+          - QLF.Resonance.resonance_balance
+        qlf_docs:
+          - Collective_Electrodynamics.md
+        proven_statement: >-
+          Resonance is modeled as decay poles and leakage; a stable state has
+          no leak.
+        gap_filled: >-
+          A formal resonance/leakage vocabulary, not a power-transfer model.
+        remains: >-
+          It does not address Tesla's distance, shielding, or efficiency
+          claims.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - declared_not_audited
+          - scope_limit
+      - id: qlf-faraday-closed-cycle
+        relation: analogizes
+        theorem_grade: F-CANDIDATE
+        audit_status: declared_not_audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F-CANDIDATE
+        qlf_module: lean/QLF_MaxwellCurl.lean
+        anchors:
+          - QLF.MaxwellCurl.faraday_closed_cycle
+        qlf_docs:
+          - Maxwell.md
+        proven_statement: >-
+          A closed magnetic cycle (flux returns to its start) induces zero net
+          EMF.
+        gap_filled: >-
+          A formal closed-cycle conservation identity, not a near-field
+          power-transfer result.
+        remains: >-
+          It does not constrain Tesla's proposed channel or efficiency.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - declared_not_audited
+          - scope_limit
+
+  - claim_id: stargate-scalar-thought
+    summary: >-
+      QLF contains no scalar-thought, psi, RV, Stargate, or Kautz content. Its
+      formal treatment of thought as closure/listener and its no-observer-
+      potency principle are a tension with, not support for, the scalar-thought
+      reading.
+    what_qlf_does_not_supply:
+      - No scalar field coupled to neural activity.
+      - No remote-viewing or information-channel formalization.
+      - No Stargate, Kautz, psychotronics, or psi content.
+      - No empirical comparator for anomalous cognition.
+    entries:
+      - id: qlf-no-psi-content
+        relation: no_result
+        theorem_grade: NONE
+        audit_status: absent
+        anchor_kind: absent
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: NOT_APPLICABLE
+        qlf_grade: NONE
+        qlf_module: null
+        anchors: []
+        qlf_docs:
+          - Claim_Status.md
+          - Principles.md
+        proven_statement: >-
+          Exhaustive search finds no RV/Stargate/psi/scalar-thought content and
+          no scalar field coupled to neural activity.
+        gap_filled: >-
+          Nothing; QLF does not formalize the claim.
+        remains: >-
+          The programmatic and empirical gaps are untouched.
+        status_effect: raises_burden
+        empirical_status_effect: none
+        caveats:
+          - absence_of_formalization
+      - id: qlf-a06-no-observer-potency
+        relation: tension
+        theorem_grade: F
+        audit_status: audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F
+        qlf_module: lean/QLF_MultiObserver.lean
+        anchors:
+          - QLF.MultiObserver.observers_agree
+        qlf_docs:
+          - Principles.md
+          - Framing.md
+        proven_statement: >-
+          No observer appears in ZFA; observers agree on closure and fold under
+          frame relabelings.
+        gap_filled: >-
+          Clarifies that QLF's ontology contains no observer potency of the
+          kind a thought-selects-outcome reading would need.
+        remains: >-
+          This is a structural tension, not an empirical disproof of psi; it
+          raises the burden on any claim that QLF supplies the mechanism.
+        status_effect: raises_burden
+        empirical_status_effect: none
+        caveats:
+          - scope_limit
+      - id: qlf-c31-thought-closure
+        relation: tension
+        theorem_grade: F
+        audit_status: audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F
+        qlf_module: lean/QLF_ConsciousFacets.lean
+        anchors:
+          - QLF.ConsciousFacets.thought_closure_not_content_closure
+          - QLF.ConsciousFacets.closed_thought_invisible
+          - QLF.ConsciousFacets.thought_changes_continuations_iff_open
+        qlf_docs:
+          - Principles.md
+          - Conscious_Dynamics_QLF.md
+        proven_statement: >-
+          A thought is a closure with consequences, not a command; no
+          psychokinesis; a closed thought leaves continuations unchanged.
+        gap_filled: >-
+          Supplies a competing formal model: thought as a listener-relative
+          closure, not a scalar field.
+        remains: >-
+          No bridge to neural fields or to RV; the model is a formal
+          candidate, not a physical mechanism.
+        status_effect: raises_burden
+        empirical_status_effect: none
+        caveats:
+          - scope_limit
+      - id: qlf-conscious-update
+        relation: analogizes
+        theorem_grade: F
+        audit_status: audited
+        anchor_kind: theorem
+        qlf_record_id: QLF-CONSCIOUS-UPDATE-001
+        qlf_record_grade: F-CANDIDATE
+        physical_bridge: OPEN
+        qlf_grade: F-CANDIDATE
+        qlf_module: lean/QLF_ConsciousUpdateRule.lean
+        anchors:
+          - QLF.ConsciousUpdateRule.independent_mode
+          - QLF.ConsciousUpdateRule.reset_threshold
+        qlf_docs:
+          - claim_records/conscious_update_rule.json
+          - Conscious_Update_Rule.md
+        proven_statement: >-
+          Two candidate update rules give the same modal expression in a
+          four-candidate race; quieting switches the winner at a threshold.
+        gap_filled: >-
+          Offers a receiver-regime toy model that could be adapted to a psi
+          claim, but only as a declared candidate.
+        remains: >-
+          The update rule is not derived, the bridge is OPEN, and no neural or
+          field implementation exists.
+        status_effect: clarifies_formalization
+        empirical_status_effect: none
+        caveats:
+          - scope_limit
+          - no_empirical_comparator
+
+  - claim_id: stargate-rv
+    summary: >-
+      QLF has no RV/psi content and no empirical comparator for anomalous
+      cognition. A06 is a formal observer-agreement result, not an RV test.
+    what_qlf_does_not_supply:
+      - No remote-viewing data or mechanism.
+      - No psi channel.
+      - No empirical comparator.
+    entries:
+      - id: qlf-no-rv
+        relation: no_result
+        theorem_grade: NONE
+        audit_status: absent
+        anchor_kind: absent
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: NOT_APPLICABLE
+        qlf_grade: NONE
+        qlf_module: null
+        anchors: []
+        qlf_docs:
+          - Claim_Status.md
+          - Principles.md
+        proven_statement: >-
+          No remote-viewing, psi, or anomalous-cognition content appears in
+          QLF at the pinned commit.
+        gap_filled: >-
+          Nothing substantive; QLF offers no RV mechanism or data.
+        remains: >-
+          The empirical and protocol questions are untouched.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - absence_of_formalization
+      - id: qlf-a06-rv-scope
+        relation: no_result
+        theorem_grade: F
+        audit_status: audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F
+        qlf_module: lean/QLF_MultiObserver.lean
+        anchors:
+          - QLF.MultiObserver.observers_agree
+        qlf_docs:
+          - Principles.md
+        proven_statement: >-
+          Observers agree on closure and fold under frame relabelings.
+        gap_filled: >-
+          Clarifies that QLF's observer framework is not an RV mechanism.
+        remains: >-
+          It supplies no RV prediction, dataset, or comparator.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - scope_limit
+
+  - claim_id: kautz-thoughts
+    summary: >-
+      QLF has no scalar-thought field. Its thought-as-closure model is a
+      competing formalization that does not require a scalar field, and it
+      explicitly rules out psychokinesis.
+    what_qlf_does_not_supply:
+      - No scalar field carrying thought.
+      - No encoding/decoding mechanism.
+      - No psychokinetic channel.
+    entries:
+      - id: qlf-no-scalar-thought
+        relation: no_result
+        theorem_grade: NONE
+        audit_status: absent
+        anchor_kind: absent
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: NOT_APPLICABLE
+        qlf_grade: NONE
+        qlf_module: null
+        anchors: []
+        qlf_docs:
+          - Higgs.md
+          - SpacetimeDynamics.lean
+          - Claim_Status.md
+        proven_statement: >-
+          No scalar field coupled to neural activity or thought content
+          appears in QLF at the pinned commit.
+        gap_filled: >-
+          Nothing; QLF does not formalize the Kautz claim.
+        remains: >-
+          The field, coupling, and encoding questions are untouched.
+        status_effect: raises_burden
+        empirical_status_effect: none
+        caveats:
+          - absence_of_formalization
+      - id: qlf-c31-thought-closure
+        relation: tension
+        theorem_grade: F
+        audit_status: audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F
+        qlf_module: lean/QLF_ConsciousFacets.lean
+        anchors:
+          - QLF.ConsciousFacets.thought_closure_not_content_closure
+        qlf_docs:
+          - Principles.md
+          - Conscious_Dynamics_QLF.md
+        proven_statement: >-
+          A thought is a closure with consequences, not a command; no
+          psychokinesis.
+        gap_filled: >-
+          A competing formalization of thought that does not require a scalar
+          field.
+        remains: >-
+          No bridge to a scalar field or to a physical information channel.
+        status_effect: raises_burden
+        empirical_status_effect: none
+        caveats:
+          - scope_limit
+
+  - claim_id: zero-point-extraction
+    summary: >-
+      QLF supplies Casimir scaling, free-field energy conservation, and a
+      closed-cycle zero-EMF identity. It has no extraction theorem and no
+      over-unity claim. Its VacuumEnergy.md log-2 dark-energy headline is
+      retracted elsewhere in QLF and must not be cited.
+    what_qlf_does_not_supply:
+      - No net-work extraction mechanism.
+      - No universal no-go theorem for every zero-point scheme.
+      - No support for the retracted Omega_Lambda = log 2 headline.
+    entries:
+      - id: qlf-casimir-scaling
+        relation: constrains
+        theorem_grade: F-CANDIDATE
+        audit_status: declared_not_audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F-CANDIDATE
+        qlf_module: lean/QLF_Casimir.lean
+        anchors:
+          - QLF.Casimir.casimir_scaling
+          - QLF.Casimir.casimir_vacuum_quantum
+        qlf_docs:
+          - VacuumEnergy.md
+        proven_statement: >-
+          The Casimir force scales as 1/a^4 by dimensional analysis; the
+          per-mode vacuum quantum is finite and equals log 2 in the model.
+        gap_filled: >-
+          Confirms that vacuum correlations are real and structurally
+          constrained, while distinguishing them from extractable work.
+        remains: >-
+          The exact -pi^2/240 coefficient is not derived; no extraction theorem
+          follows.
+        status_effect: adds_constraint
+        empirical_status_effect: none
+        caveats:
+          - declared_not_audited
+          - no_claim_record
+          - scope_limit
+      - id: qlf-field-energy
+        relation: constrains
+        theorem_grade: F
+        audit_status: audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F
+        qlf_module: lean/QLF_FieldEnergy.lean
+        anchors:
+          - QLF.FieldEnergy.energy_conserved
+        qlf_docs:
+          - Conservation.md
+        proven_statement: >-
+          The free lattice field has an exact discrete energy balance; energy
+          is conserved for the free field.
+        gap_filled: >-
+          A formal no-net-work result for the free field, reinforcing the
+          distinction between vacuum energy and extractable work.
+        remains: >-
+          It is scoped to the free lattice field, not a universal no-go for
+          every extraction scheme.
+        status_effect: adds_constraint
+        empirical_status_effect: none
+        caveats:
+          - scope_limit
+      - id: qlf-faraday-closed-cycle
+        relation: constrains
+        theorem_grade: F-CANDIDATE
+        audit_status: declared_not_audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F-CANDIDATE
+        qlf_module: lean/QLF_MaxwellCurl.lean
+        anchors:
+          - QLF.MaxwellCurl.faraday_closed_cycle
+        qlf_docs:
+          - Maxwell.md
+        proven_statement: >-
+          A closed magnetic cycle (flux returns to its start) induces zero net
+          EMF.
+        gap_filled: >-
+          A scoped no-net-work identity for closed-cycle EM processes.
+        remains: >-
+          It does not prove a universal no-go for all zero-point extraction
+          schemes.
+        status_effect: adds_constraint
+        empirical_status_effect: none
+        caveats:
+          - declared_not_audited
+          - scope_limit
+      - id: qlf-omega-lambda-retracted
+        relation: no_result
+        theorem_grade: NONE
+        audit_status: absent
+        anchor_kind: absent
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: NOT_APPLICABLE
+        qlf_grade: NONE
+        qlf_module: null
+        anchors: []
+        qlf_docs:
+          - VacuumEnergy.md
+          - Cosmological_Constant.md
+        proven_statement: >-
+          VacuumEnergy.md advertises Omega_Lambda = log 2; Cosmological_
+          Constant.md retracts it and says the data exclude it.
+        gap_filled: >-
+          None; this is a source-hygiene warning.
+        remains: >-
+          Do not cite QLF's log-2 dark-energy value as support for anything.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - internal_contradiction
+
+  - claim_id: electrogravitics
+    summary: >-
+      QLF has no electrogravitics or reactionless-thrust content. Its gravity
+      derivations are separate from its EM sector, and its EM-gravity coupling
+      ratio is a dimensionless number, not a force mechanism.
+    what_qlf_does_not_supply:
+      - No asymmetric-capacitor thrust model.
+      - No EM-gravity force mechanism.
+      - No reactionless propulsion.
+    entries:
+      - id: qlf-no-electrogravitics
+        relation: no_result
+        theorem_grade: NONE
+        audit_status: absent
+        anchor_kind: absent
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: NOT_APPLICABLE
+        qlf_grade: NONE
+        qlf_module: null
+        anchors: []
+        qlf_docs:
+          - Claim_Status.md
+          - Principles.md
+        proven_statement: >-
+          No electrogravitics, asymmetric-capacitor thrust, or reactionless
+          content appears in QLF at the pinned commit.
+        gap_filled: >-
+          Nothing; QLF does not formalize the claim.
+        remains: >-
+          The thrust and vacuum-balance questions are untouched.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - absence_of_formalization
+      - id: qlf-em-gravity-ratio
+        relation: no_result
+        theorem_grade: F-CANDIDATE
+        audit_status: declared_not_audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F-CANDIDATE
+        qlf_module: lean/QLF_GravitationalCoupling.lean
+        anchors:
+          - QLF.GravitationalCoupling.em_gravity_coupling_ratio
+        qlf_docs:
+          - Gravity.md
+        proven_statement: >-
+          The dimensionless EM-to-gravity coupling ratio is a number; it is not
+          a force-generation mechanism.
+        gap_filled: >-
+          Separates the EM and gravity sectors and blocks a common
+          overreading of the ratio as thrust.
+        remains: >-
+          No EM-gravity force mechanism and no reactionless thrust.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - declared_not_audited
+          - scope_limit
+      - id: qlf-inertia-prior
+        relation: tension
+        theorem_grade: F-CANDIDATE
+        audit_status: declared_not_audited
+        anchor_kind: theorem
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: OPEN
+        qlf_grade: F-CANDIDATE
+        qlf_module: lean/QLF_Inertia.lean
+        anchors:
+          - QLF.Inertia.inertial_reaction_mass
+        qlf_docs:
+          - Inertia.md
+        proven_statement: >-
+          Inertial reaction follows from an internal null-circulation shift;
+          Haisch-Rueda-Puthoff is cited as a prior that did not converge.
+        gap_filled: >-
+          Clarifies that QLF's inertia mechanism is not a vacuum-field drag or
+          reactionless thrust.
+        remains: >-
+          No EM-gravity force and no propulsion.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - declared_not_audited
+          - prior_failed
+          - scope_limit

@@ -1,0 +1,27 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$title": "Scalar-physics single-source constants",
+  "type": "object",
+  "required": ["schema_version", "constants"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "constants": {
+      "type": "object",
+      "additionalProperties": {
+        "type": "object",
+        "required": ["value", "unit", "provenance", "source_ids", "display", "consumers"],
+        "properties": {
+          "value": {"type": "number"},
+          "unit": {"type": "string", "minLength": 1},
+          "provenance": {"enum": ["derived", "declared", "fitted", "external", "documentary"]},
+          "formula": {"type": "string"},
+          "source_ids": {"type": "array", "items": {"type": "string"}},
+          "display": {"type": "string", "minLength": 1},
+          "consumers": {"type": "array", "items": {"type": "string"}}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

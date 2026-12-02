@@ -17,6 +17,9 @@ documents say, what the mathematics implies, and what a test would look like.
 - [Interactive lab](lab/index.md) — five browser toy models for the transverse
   wave, gauge invariance, TE/TM decomposition, the Proca bound, and near/far
   dipole fields. Illustrations, not measurements.
+- [QLF physics crosswalk](analysis/qlf/index.md) — what the pinned Quantum
+  Logical Framework's formal results do and do not supply for each claim.
+  Structural elucidation only, never empirical evidence.
 
 ## Four reading paths
 

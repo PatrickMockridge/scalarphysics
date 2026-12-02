@@ -1,0 +1,3 @@
+[submodule "vendor/quantum-logical-framework"]
+	path = vendor/quantum-logical-framework
+	url = https://github.com/jimscarver/quantum-logical-framework

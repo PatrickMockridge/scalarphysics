@@ -18,6 +18,12 @@ below records the rights basis for each class of material.
 | Maxwell 1865; Maxwell, *A Treatise on Electricity and Magnetism* (1873); Heaviside, *Electrical Papers* (1892); Hertz, *Electric Waves* (1893) | J. C. Maxwell, O. Heaviside, H. Hertz, 1865–1893 | Published before 1929; US public domain; EU life+70 expired for these authors | Metadata and links; no scans or excerpts | Use the dated edition; later editorial matter may carry separate rights |
 | Harald Kautz claim in the Stargate item description | Uploader / third party | A claim, not a document | Quoted briefly and labelled as a claim | No third-party text is redistributed |
 | Wikipedia, *List of Nikola Tesla patents* | Wikipedia contributors, retrieved 2026 | CC BY-SA 4.0 | Secondary metadata for titles/grant dates; attributed | Attribution and share-alike apply to the list text |
+| Quantum Logical Framework (QLF) repository | Jim White Scarver, 2026 | MIT License | Pinned git submodule at `69f6ae274b8ec8a26d46125e83c06e1de76756b1`; short quotations in the QLF crosswalk; no bulk text redistribution | MIT requires the copyright and permission notice; inclusion does not imply endorsement |
+
+QLF is used as a **structural-elucidation source**, not empirical evidence.
+Its physical bridges are graded `B-OPEN` in `claims/qlf-crosswalk.yml`, and
+its results never change a scalar claim's empirical status. The submodule
+retains QLF's own `LICENSE`; the MIT notice is not removed or replaced.
 
 ## Internet Archive Public Domain Mark
 

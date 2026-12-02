@@ -1,0 +1,47 @@
+schema_version: 1
+constants:
+  photon_mass_bound_ev:
+    value: 0.000000000000000001
+    unit: eV/c^2
+    provenance: external
+    source_ids: [pdg-2025-photon]
+    display: "m_gamma < 10^-18 eV/c^2"
+    consumers:
+      - sims/proca_dispersion.py
+      - docs/claims/taxonomy.md
+      - docs/maxwell/05-longitudinal-proca-bounds.md
+      - docs/experiments/longitudinal-mode-null-test.md
+
+  benchmark_frequency_hz:
+    value: 100000000.0
+    unit: Hz
+    provenance: declared
+    source_ids: []
+    display: "100 MHz"
+    consumers:
+      - sims/proca_dispersion.py
+      - docs/claims/taxonomy.md
+      - docs/maxwell/05-longitudinal-proca-bounds.md
+
+  required_mass_100mhz_ev:
+    value: 0.00000041356676943898557
+    unit: eV/c^2
+    provenance: derived
+    formula: "2*pi*f*hbar/e"
+    source_ids: []
+    display: "4.1e-7 eV/c^2"
+    consumers:
+      - sims/proca_dispersion.py
+      - docs/claims/taxonomy.md
+      - docs/maxwell/05-longitudinal-proca-bounds.md
+
+  bound_ratio_100mhz:
+    value: 413566769438.98553
+    unit: dimensionless
+    provenance: derived
+    formula: "required_mass_100mhz_ev / photon_mass_bound_ev"
+    source_ids: []
+    display: "4.1e11"
+    consumers:
+      - docs/claims/taxonomy.md
+      - docs/maxwell/05-longitudinal-proca-bounds.md

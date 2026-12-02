@@ -1,4 +1,4 @@
-.PHONY: sync test lint catalog claims patents stargate sims figures lab-fixtures test-js checksums docs verify clean
+.PHONY: sync test lint catalog claims claims-render qlf-init patents stargate sims figures lab-fixtures test-js checksums docs verify clean
 
 TESLA_DIR ?= $(HOME)/Downloads/Tesla Patents
 
@@ -14,8 +14,15 @@ lint:
 catalog:
 	uv run python scripts/validate_catalog.py
 
+qlf-init:
+	git submodule update --init --recursive
+
 claims:
 	uv run python scripts/validate_claims.py
+	uv run python scripts/validate_claim_ledger.py --check
+
+claims-render:
+	uv run python scripts/render_claim_matrix.py --write
 
 patents:
 	uv run python scripts/build_patent_index.py \
@@ -63,6 +70,9 @@ docs:
 verify:
 	uv run python scripts/validate_catalog.py
 	uv run python scripts/validate_claims.py
+	uv run python scripts/qlf_adapter.py
+	uv run python scripts/validate_claim_ledger.py --check
+	uv run python scripts/render_claim_matrix.py --check
 	uv run pytest -q
 	$(MAKE) test-js
 	uv run python scripts/check_links.py --paths README.md NOTICE.md docs sources/analysis sources/manifests

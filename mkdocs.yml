@@ -40,6 +40,9 @@ nav:
       - Editorial stance: methodology/editorial-stance.md
       - Evidence tiers: methodology/evidence-tiers.md
       - Review checklist: methodology/review-checklist.md
+  - Analysis:
+      - QLF crosswalk: analysis/qlf/index.md
+      - QLF claim-by-claim: analysis/qlf/crosswalk.md
   - Maxwell to scalar physics:
       - Overview: maxwell/index.md
       - "1. Maxwell's 1865 equations": maxwell/01-maxwell-1865-to-treatise.md

@@ -1,0 +1,109 @@
+schema_version: 1
+claim_id: light-scalar-field
+title: A new light scalar couples to EM or matter.
+dossier: docs/claims/taxonomy.md#light-scalar-field
+senses:
+- kind: light_scalar_field
+  role: subject
+  note: A new spin-0 field with a mass and a coupling to F Ftilde or to matter.
+- kind: scalar_wave_claim
+  role: invokes
+  note: A detection would be a new scalar-mediated interaction, not a longitudinal EM mode.
+- kind: longitudinal_mode
+  role: not_claimed
+  note: This is a separate scalar field, not a Proca polarization.
+formalization:
+  kind: equation
+  statement: L contains 1/2 (d phi)^2 - 1/2 m_phi^2 phi^2 + (g/4) phi F Ftilde, or a dilaton coupling.
+  assumptions:
+  - light scalar
+  - weak coupling
+  - standard model background
+  toy_model: false
+signature:
+  description: Polarization rotation, fifth forces, Casimir-force deviations, or cavity frequency shifts.
+  observable: A coupling-dependent rotation, force, or frequency shift.
+  falsifiable: true
+constraints:
+- kind: experimental
+  description: CAST, ADMX, torsion-balance, and Casimir experiments constrain the mass-coupling plane;
+    no detection to date.
+  strength: exclusion
+  source_ids:
+  - goldhaber-nieto-2010
+  - pdg-2025-photon
+evidence:
+  tier:
+    primary: T1
+    additional: []
+  status:
+    primary: unsupported
+    qualifier: no_detection_tightly_constrained
+    components:
+    - axis: light_scalar_coupling
+      status: unsupported
+  axes:
+    formal: NOT_ESTABLISHED
+    numerical: NOT_APPLICABLE
+    documentary: NOT_APPLICABLE
+    empirical: UNSUPPORTED
+    bridge: OPEN
+inputs:
+- name: mass-coupling range
+  value: light mass and weak coupling, as specified by each experiment
+  provenance: declared
+  source: dark-sector literature
+defeaters:
+  formal: A consistent light scalar with the stated coupling.
+  interpretation: A different dark-sector field or a background effect.
+  numerical: A misestimated background or calibration.
+  empirical: A replicated detection with a specified mass and coupling.
+  conceptual: A bound on one coupling is not a no-go for every light scalar.
+dependencies:
+- relation: independent_of
+  target: longitudinal-vacuum
+  note: A new scalar field is not the longitudinal polarization of a massive photon.
+sources:
+- source_id: goldhaber-nieto-2010
+  statement_type: secondary_source
+- source_id: pdg-2025-photon
+  statement_type: primary_document
+upgrade_conditions:
+- id: lsf-upgrade-1
+  description: A replicated detection of a light scalar coupling with a specified mass and coupling strength,
+    inconsistent with background.
+  evidence_required: detection
+  independent_replication: true
+downgrade_conditions: []
+tests:
+- protocol_status: design_sketch
+  kill_condition: A reported coupling is not reproduced or is explained by background.
+  decision_rule: Pre-register a cavity/optics or short-range-force experiment over a stated coupling range.
+  protocol_path: docs/experiments/pre-registration-template.md
+qlf_crosswalk: claims/qlf-crosswalk.yml#light-scalar-field
+constants: []
+render:
+  surfaces:
+    taxonomy.dossier:
+    - no detection
+    - constrained
+    essay.0004.matrix:
+    - No detection
+    - constrained
+    maxwell.index.table:
+    - No detection
+    - constrained
+  matrix:
+    claim: A new light scalar couples to EM or matter.
+    steelman: Well-motivated dark-sector physics (axion-like couplings).
+    tier: T1 constraints
+    status: No detection; tightly constrained
+  essay:
+    document: Dark-sector theory literature
+    constraint: CAST/ADMX/torsion-balance/Casimir bounds
+    test: Pre-registered cavity/force experiment
+  maxwell:
+    where: Page 5
+provenance:
+  authored_by: claim-ledger migration
+  last_reviewed: '2026-12-02'

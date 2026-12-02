@@ -1,0 +1,46 @@
+schema_version: 1
+collection: qlf
+sources:
+  - id: qlf-quantum-logical-framework
+    type: document
+    title: "Quantum Logical Framework (QLF) research repository"
+    creators:
+      - {family: Scarver, given: Jim White, role: author}
+    dates:
+      published: "2026"
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: https://github.com/jimscarver/quantum-logical-framework
+    license:
+      name: MIT License
+      spdx: MIT
+      basis: repository_license
+    copyright_status: in_copyright
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: >-
+        An unrefereed formal and numerical research repository. It is used
+        here only for structural elucidation of existing scalar-physics
+        claims. Its physical bridges are B-OPEN; it is not empirical evidence.
+      claim_ids:
+        - whittaker-decomposition
+        - longitudinal-vacuum
+        - stargate-scalar-thought
+        - kautz-thoughts
+        - zero-point-extraction
+        - electrogravitics
+      evidence_tier: T3
+      evidence_role: structural_elucidation_only
+    scope_note: >-
+      T3 is the closest existing tier: QLF is an unrefereed formal/numerical
+      repository, not a peer-reviewed paper. This source establishes what QLF
+      claims and at what grade, not that its physical bridges are correct.
+      Every QLF result is graded in claims/qlf-crosswalk.yml. Its physical
+      bridges are B-OPEN. Do not cite this source in a claim's empirical
+      Sources line.
+    rights_note: >-
+      MIT License, copyright (c) 2026 Jim White Scarver. The repository is
+      linked and pinned as a git submodule; no text is redistributed beyond
+      short quotations with attribution.
+    tags: [qlf, formal-methods, evidence-ledger, structural-elucidation, link-only]

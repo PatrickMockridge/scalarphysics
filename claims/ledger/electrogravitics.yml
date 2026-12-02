@@ -1,0 +1,105 @@
+schema_version: 1
+claim_id: electrogravitics
+title: Asymmetric capacitors produce gravity-like thrust.
+dossier: docs/claims/taxonomy.md#electrogravitics
+senses:
+- kind: scalar_weapon_claim
+  role: background
+  note: The claim is about EM-gravity thrust, not a scalar mode; it is included because advocates use
+    scalar/antigravity language.
+- kind: scalar_wave_claim
+  role: not_claimed
+  note: No scalar wave is required by the ion-wind explanation.
+formalization:
+  kind: argument
+  statement: Electrohydrodynamic ion wind and momentum flux. Thrust scales with ion current and voltage,
+    and disappears in vacuum if ion wind is the cause.
+  assumptions:
+  - classical EM
+  - ionized air
+  - momentum conservation
+  toy_model: false
+signature:
+  description: Thrust scales with ion current and voltage; it disappears in vacuum if ion wind is the
+    cause.
+  observable: Vacuum thrust balance with current/voltage diagnostics.
+  falsifiable: true
+constraints:
+- kind: experimental
+  description: Vacuum thrust-balance tests show no reproducible gravity-like effect; conventional ion
+    wind explains the reported thrust.
+  strength: qualitative
+  source_ids:
+  - bahder-fazi-2003
+evidence:
+  tier:
+    primary: T1
+    additional:
+    - T5
+  status:
+    primary: unsupported
+    qualifier: ion_wind_no_antigravity
+    components:
+    - axis: ion_wind_thrust
+      status: supported
+    - axis: antigravity
+      status: unsupported
+  axes:
+    formal: NOT_ESTABLISHED
+    numerical: NOT_APPLICABLE
+    documentary: NOT_APPLICABLE
+    empirical: UNSUPPORTED
+    bridge: OPEN
+inputs:
+- name: thrust measurements
+  value: asymmetric-capacitor thrust balance data
+  provenance: external
+  source: bahder-fazi-2003
+defeaters:
+  formal: A force model not reducible to ion wind or chamber interaction.
+  interpretation: Attributing ion-wind thrust to gravity.
+  numerical: Thrust measurement error or unaccounted outgassing.
+  empirical: A reproducible vacuum thrust with conventional sources excluded.
+  conceptual: A force on a capacitor is not a gravitational effect.
+dependencies:
+- relation: independent_of
+  target: zero-point-extraction
+  note: Electrogravitics is a thrust claim, not a vacuum-energy extraction claim.
+sources:
+- source_id: bahder-fazi-2003
+  statement_type: secondary_source
+upgrade_conditions:
+- id: eg-upgrade-1
+  description: A reproducible vacuum thrust that cannot be explained by ion wind, outgassing, or electromagnetic
+    interaction with the chamber.
+  evidence_required: vacuum_thrust
+  independent_replication: true
+downgrade_conditions: []
+tests:
+- protocol_status: design_sketch
+  kill_condition: No vacuum thrust after ion wind and outgassing are excluded.
+  decision_rule: Vacuum chamber thrust balance with current/voltage diagnostics.
+  protocol_path: docs/experiments/pre-registration-template.md
+qlf_crosswalk: claims/qlf-crosswalk.yml#electrogravitics
+constants: []
+render:
+  surfaces:
+    taxonomy.dossier:
+    - ion wind
+    - no antigravity
+    essay.0004.matrix:
+    - Ion wind
+    - no antigravity
+  matrix:
+    claim: Asymmetric capacitors produce gravity-like thrust.
+    steelman: Ion wind produces real thrust.
+    tier: T1/T5
+    status: Conventional ion wind; no antigravity
+  essay:
+    document: Bahder & Fazi 2003
+    constraint: Vacuum thrust-balance tests
+    test: Vacuum thrust balance
+  maxwell: null
+provenance:
+  authored_by: claim-ledger migration
+  last_reviewed: '2026-12-02'

@@ -1,0 +1,122 @@
+schema_version: 1
+claim_id: zero-point-extraction
+title: Vacuum energy can be extracted as net work.
+dossier: docs/claims/taxonomy.md#zero-point-extraction
+senses:
+- kind: scalar_wave_claim
+  role: background
+  note: The claim is about vacuum energy, not a scalar mode; it is included because advocates link it
+    to scalar/ZPE language.
+- kind: scalar_potential
+  role: not_claimed
+  note: No scalar potential is the extraction mechanism.
+formalization:
+  kind: argument
+  statement: QED vacuum energy, Casimir force, and energy conditions. A net-work extraction requires a
+    cyclic process with positive work output.
+  assumptions:
+  - quantum vacuum
+  - thermodynamic cycle
+  - conventional energy accounting
+  toy_model: false
+signature:
+  description: The Casimir force is real; no net extractable work from an equilibrium vacuum is demonstrated.
+  observable: Calorimetric net energy gain excluding conventional sources.
+  falsifiable: true
+constraints:
+- kind: thermodynamic
+  description: Thermodynamics and quantum inequalities constrain net extraction; no validated over-unity
+    device exists.
+  strength: exclusion
+  source_ids:
+  - ford-roman-1995
+- kind: experimental
+  description: Casimir and Lamb effects are measured, but they are not net work extraction.
+  strength: qualitative
+  source_ids:
+  - casimir-1948
+  - lamb-retherford-1947
+evidence:
+  tier:
+    primary: T1
+    additional:
+    - T5
+  status:
+    primary: unsupported
+    qualifier: vacuum_energy_established_extraction_unsupported
+    components:
+    - axis: vacuum_energy
+      status: established
+    - axis: extraction
+      status: unsupported
+  axes:
+    formal: NOT_ESTABLISHED
+    numerical: REPRODUCED
+    documentary: NOT_APPLICABLE
+    empirical: UNSUPPORTED
+    bridge: OPEN
+inputs:
+- name: vacuum energy
+  value: QED zero-point energy and Casimir measurements
+  provenance: external
+  source: casimir-1948
+- name: quantum inequalities
+  value: constraints on negative energy and net extraction
+  provenance: external
+  source: ford-roman-1995
+defeaters:
+  formal: A consistent cyclic process with positive net work and no excluded source.
+  interpretation: Counting static vacuum energy as extractable work.
+  numerical: Calorimetric error or an unaccounted conventional source.
+  empirical: A replicated net-energy gain with conventional sources excluded.
+  conceptual: A real vacuum fluctuation is not a free-energy reservoir.
+dependencies:
+- relation: independent_of
+  target: longitudinal-vacuum
+  note: Vacuum-energy extraction is not the same as a longitudinal EM mode.
+sources:
+- source_id: casimir-1948
+  statement_type: primary_document
+- source_id: lamb-retherford-1947
+  statement_type: primary_document
+- source_id: ford-roman-1995
+  statement_type: secondary_source
+upgrade_conditions:
+- id: zpe-upgrade-1
+  description: A replicated calorimetric net-energy gain that excludes conventional sources and respects
+    the relevant quantum inequalities.
+  evidence_required: calorimetric
+  independent_replication: true
+downgrade_conditions: []
+tests:
+- protocol_status: design_sketch
+  kill_condition: No net energy gain after conventional sources are excluded.
+  decision_rule: Pre-registered calorimetric null test with full energy accounting.
+  protocol_path: docs/experiments/pre-registration-template.md
+qlf_crosswalk: claims/qlf-crosswalk.yml#zero-point-extraction
+constants: []
+render:
+  surfaces:
+    taxonomy.dossier:
+    - vacuum energy
+    - established
+    - extraction
+    - unsupported
+    essay.0004.matrix:
+    - Vacuum energy
+    - established
+    - extraction
+    - unsupported
+  matrix:
+    claim: Vacuum energy can be extracted as net work.
+    steelman: Casimir and Lamb effects are real.
+    tier: T1/T5
+    status: Vacuum energy `established`; extraction `unsupported`
+  essay:
+    document: Casimir 1948; Lamb 1947
+    constraint: Thermodynamics; quantum inequalities
+    test: Calorimetric null test
+  maxwell: null
+provenance:
+  authored_by: claim-ledger migration
+  last_reviewed: '2026-12-02'

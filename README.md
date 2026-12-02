@@ -57,6 +57,8 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | `docs/essays/0002-tesla-wireless-power.md` | Tesla's patents, near-field power, earth resonance, and the archive-item correction |
 | `docs/essays/0003-stargate-scalar-thought.md` | The Stargate scalar-thought hypothesis, corpus triage, and provenance |
 | `docs/claims/taxonomy.md` | Claim matrix and dossiers with evidence tiers and tests |
+| `claims/` | Typed claim ledger, frozen status baseline, constants, and the pinned QLF crosswalk |
+| `docs/analysis/qlf/` | Per-claim QLF physics crosswalk: what QLF does and does not supply |
 | `docs/methodology/` | Editorial stance, evidence tiers, review checklist |
 | `docs/study/` | Whittaker reading plan, timeline, 12-week study guide |
 | `docs/tesla/patent-index.md` | Generated index of the 111 local Tesla patents |
@@ -69,6 +71,7 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 
 ```bash
 uv sync
+git submodule update --init --recursive   # pinned QLF checkout for the crosswalk
 uv run pytest -q
 uv run python scripts/validate_catalog.py
 uv run python scripts/fetch_sources.py --list
@@ -84,6 +87,8 @@ Useful commands:
 make test
 make catalog
 make claims
+make claims-render
+make qlf-init
 make patents
 make stargate
 make sims
@@ -100,6 +105,9 @@ make verify
 - No PDFs or large OCR dumps in git.
 - Tesla patents and US government documents are public domain in the US; the
   catalog records provenance and jurisdiction caveats.
+- The Quantum Logical Framework is an MIT-licensed git submodule pinned at
+  `69f6ae2`. It is catalogued as a T3 structural-elucidation source, not
+  empirical evidence; its physical bridges are `B-OPEN`.
 - Whittaker vol. 1 (1910) is US public domain; short excerpts only.
 - Whittaker vol. 2 (1951/53) is link-only. No text or excerpt is included.
 - Maxwell (1865, 1873), Heaviside (1892), and Hertz (1893) are pre-1929 and US
@@ -152,6 +160,8 @@ Milestone 2 (evidence hardening):
   decomposition checks;
 - an embedded interactive lab with five Canvas 2D toy models, Python-generated
   parity fixtures, and a GitHub Pages workflow;
+- a typed claim ledger, a frozen status baseline, and a per-claim QLF physics
+  crosswalk that grades formal results without changing empirical status;
 - figure, checksum, and CI automation.
 
 MkDocs Material remains the final presentation step; the Markdown structure is

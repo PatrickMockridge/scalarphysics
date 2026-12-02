@@ -1,0 +1,72 @@
+schema_version: 1
+submodule_path: vendor/quantum-logical-framework
+repository: https://github.com/jimscarver/quantum-logical-framework
+commit: 69f6ae274b8ec8a26d46125e83c06e1de76756b1
+license: MIT
+license_file: LICENSE
+validator_path: scripts/validate_claim_records.py
+audit_file: lean/QLF_AxiomAudit.lean
+baseline_file: lean/axiom_footprints.expected.json
+build_policy: no_lean_build
+
+# Shared vocabularies imported from QLF's validator. Fingerprints are
+# SHA-256 of the canonical text used by scripts/qlf_adapter.py. A mismatch
+# means the pinned donor changed a vocabulary and the crosswalk must be
+# reviewed before the pin is accepted.
+required_constants:
+  - GATE_STATUSES
+  - INPUT_PROVENANCE
+  - COMPARISON_TYPES
+  - EXECUTION_STATUSES
+  - STRANGE_LOOP_STATUSES
+  - FIRST_ORDER_EVIDENCE
+  - PROOF_OBLIGATION_STATUSES
+  - TIERS
+  - RECEIPT_SCOPES
+  - PROMOTION_GATES
+
+enum_fingerprints:
+  GATE_STATUSES: a0a9fd8cedcbe566ac407f77c0936d1f695125bf0fb03c716504ea5b9593c83a
+  INPUT_PROVENANCE: 2a1322bca3075ee03e2dac35b47a503c169df4af86bc748ebbf007d4a2d42b67
+  COMPARISON_TYPES: 3bec143a455602149c975ee69d53efff4ce17a05bbf3497c30e6e7028010d7fa
+  EXECUTION_STATUSES: 7894b7c9596ddc4db3ce8e3b1d091c5b1a0b8b3f76f61cd3cf11943a93050ff0
+  STRANGE_LOOP_STATUSES: be14d18c0eb8f60ffb7a64b391e9b15543ccc3a4ef35feadbc202c06d362ddc3
+  FIRST_ORDER_EVIDENCE: baaae2cc289e2a51d1f2f101aa8c60609f6fbceece55bfe1b3a5c6f9fffbe66c
+  PROOF_OBLIGATION_STATUSES: 7104342bc955e0501d49cbb9582fd4ce7c655008252b9088fa148331c0b456b3
+  TIERS: 66432d22d22deba3c54bd6e166881834bdc713754a759568d875b747672dedeb
+  RECEIPT_SCOPES: 3f273fd45776d62492a65d853965b9c48f327a60b5117481bb124cea07d9be27
+  PROMOTION_GATES: d3658d9e5efb46469e263806706ac5569d801ac0dcc6652d85c936c54281c38e
+
+# QLF's own prose contains claims at different stages of retraction or
+# scoping. Every crosswalk that cites the affected area must carry the
+# matching caveat code.
+internal_caveats:
+  - id: omega-lambda-log2-retracted
+    paths:
+      - VacuumEnergy.md
+      - Cosmological_Constant.md
+    required_in_crosswalk: zero-point-extraction
+    caveat: internal_contradiction
+    summary: >-
+      VacuumEnergy.md still advertises Omega_Lambda = log 2;
+      Cosmological_Constant.md retracts it and says the data exclude it.
+      Never cite the log-2 value as support.
+  - id: maxwell-no-claim-record
+    paths:
+      - Maxwell.md
+      - Claim_Status.md
+    required_in_crosswalk: whittaker-decomposition
+    caveat: no_claim_record
+    summary: >-
+      Maxwell.md says Maxwell emerges from the 8-twist ZFA substrate, but QLF
+      has no claim_records entry and no Claim_Status row for it. The continuum
+      bridge is open.
+  - id: definitional-mass-and-polarization
+    paths:
+      - lean/QLF_HiggsMechanism.lean
+      - lean/QLF_GravitationalWaves.lean
+    required_in_crosswalk: longitudinal-vacuum
+    caveat: definitional_rfl
+    summary: >-
+      mass_is_gauge_fold_delay and massless_two_polarizations are := rfl.
+      Grade them READING, not derivations.

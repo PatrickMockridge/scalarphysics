@@ -1,0 +1,150 @@
+schema_version: 1
+claim_id: tesla-non-hertzian
+title: Tesla used non-Hertzian earth/resonant transmission.
+dossier: docs/claims/taxonomy.md#tesla-non-hertzian
+senses:
+- kind: scalar_wave_claim
+  role: subject
+  note: The claim is that Tesla used a non-Hertzian channel; near-field and cavity physics are the steelman.
+- kind: scalar_potential
+  role: invokes
+  note: Potential-based language in the patents is not a demonstrated new channel.
+- kind: longitudinal_mode
+  role: not_claimed
+  note: No longitudinal vacuum mode is required by the engineering core.
+formalization:
+  kind: equation
+  statement: Coupled LC resonators with mutual inductance k, Earth-ionosphere cavity modes, and 1/r^3
+    quasi-static coupling.
+  assumptions:
+  - classical EM
+  - finite cavity Q
+  - near-field coupling
+  toy_model: false
+signature:
+  description: Cavity eigenfrequencies near 7.8 Hz, high Q, strong near-field enhancement, and efficiency
+    falling with distance.
+  observable: Two-coil efficiency versus distance; Schumann resonance spectrum.
+  falsifiable: true
+constraints:
+- kind: experimental
+  description: Finite cavity Q and near-field coupling are not over-unity; no demonstrated superluminal
+    or free-energy transmission.
+  strength: qualitative
+  source_ids:
+  - tesla-us613809
+  - schumann-1952
+- kind: documentary
+  description: The patents describe conventional electromagnetic apparatus.
+  strength: qualitative
+  source_ids:
+  - tesla-us613809
+  - tesla-us787412
+evidence:
+  tier:
+    primary: T2
+    additional:
+    - T4
+  status:
+    primary: supported
+    qualifier: engineering_core
+    components:
+    - axis: engineering_core
+      status: supported
+    - axis: scalar_interpretation
+      status: unsupported
+  axes:
+    formal: NOT_ESTABLISHED
+    numerical: REPRODUCED
+    documentary: ESTABLISHED
+    empirical: SUPPORTED
+    bridge: OPEN
+inputs:
+- name: patent record
+  value: Tesla wireless-power patents
+  provenance: documentary
+  source: sources/catalog/tesla-patents.yml
+- name: cavity model
+  value: Earth-ionosphere Schumann modes
+  provenance: external
+  source: schumann-1952
+defeaters:
+  formal: A demonstrated channel not reducible to near-field, ground-return, or cavity models.
+  interpretation: Reading potential language as a new mode.
+  numerical: A distance or shielding dependence that fits conventional models.
+  empirical: A replicated long-distance transfer that excludes conventional coupling.
+  conceptual: Engineering success is not evidence of a non-Hertzian channel.
+dependencies:
+- relation: independent_of
+  target: longitudinal-vacuum
+  note: Near-field coupling is not a longitudinal vacuum mode.
+sources:
+- source_id: tesla-us613809
+  statement_type: primary_document
+- source_id: tesla-us787412
+  statement_type: primary_document
+- source_id: schumann-1952
+  statement_type: primary_document
+upgrade_conditions:
+- id: tnh-upgrade-1
+  description: A replicated long-distance transfer whose distance or shielding dependence cannot be fit
+    by near-field, ground-return, or cavity models.
+  evidence_required: replication
+  independent_replication: true
+downgrade_conditions: []
+tests:
+- protocol_status: design_sketch
+  kill_condition: Efficiency versus distance is fit by conventional near-field coupling.
+  decision_rule: Calibrated two-coil efficiency versus distance.
+  protocol_path: docs/experiments/tesla-coil-efficiency.md
+- protocol_status: design_sketch
+  kill_condition: No cavity eigenfrequency is observed at the predicted mode.
+  decision_rule: Observe the Schumann spectrum and compare with cavity modes.
+  protocol_path: docs/experiments/schumann-observation.md
+qlf_crosswalk: claims/qlf-crosswalk.yml#tesla-non-hertzian
+constants: []
+render:
+  surfaces:
+    taxonomy.dossier:
+    - engineering core
+    - supported
+    - scalar
+    - unsupported
+    essay.0002.status:
+    - engineering core
+    - supported
+    - scalar wave
+    - unsupported
+    essay.0004.matrix:
+    - Engineering core
+    - supported
+    - scalar reading
+    - unsupported
+    maxwell.index.table:
+    - Engineering core
+    - supported
+    - scalar reading
+    - unsupported
+    experiment.tesla-coil-efficiency.status:
+    - engineering core
+    - supported
+    - scalar
+    - unsupported
+    experiment.schumann-observation.status:
+    - earth-ionosphere
+    - established
+    - Tesla
+  matrix:
+    claim: Tesla used non-Hertzian earth/resonant transmission.
+    steelman: Near-field resonant coupling and the Earth-ionosphere cavity are real.
+    tier: T2/T4
+    status: Engineering core `supported`; scalar interpretation `unsupported`
+  essay:
+    document: US613809; US787412; Schumann 1952
+    constraint: Near-field coupling, finite cavity \(Q\), no over-unity
+    test: Two-coil efficiency vs distance
+  maxwell:
+    where: Page 5
+provenance:
+  authored_by: claim-ledger migration
+  last_reviewed: '2026-12-02'

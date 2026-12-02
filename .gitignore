@@ -20,6 +20,9 @@ artifacts/
 # MkDocs build output
 site/
 
+# Generated validation artifacts
+claims/generated/
+
 # OS/editor noise
 .DS_Store
 *.swp
