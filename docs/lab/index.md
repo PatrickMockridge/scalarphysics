@@ -15,7 +15,9 @@ transverse modes, not a third force. The lab keeps that distinction visible.
 For why the same equations support several regimes, see
 [the framework page](../maxwell/00-maxwell-as-a-framework.md).
 
-## The twelve demonstrations
+## The demos, by part
+
+### Part I: the premise
 
 | Demo | What it shows |
 |---|---|
@@ -24,12 +26,27 @@ For why the same equations support several regimes, see
 | [Whittaker TE/TM](te-tm-decomposition.md) | The F (TM) and G (TE) Hertz sectors of a plane wave, with live power fractions. |
 | [Proca longitudinal mode](proca-longitudinal.md) | The massive-vector weight and the photon-mass bound. |
 | [Near/far dipole](near-far-dipole.md) | The \(1/r^3\), \(1/r^2\), and \(1/r\) regimes and the radiating field. |
+
+### Part II: the claims in their time
+
+| Demo | What it shows |
+|---|---|
 | [Tesla resonator](tesla-resonator.md) | Coupled LC tanks exchanging energy; efficiency versus coupling and Q. No gain. |
 | [Schumann cavity](schumann-cavity.md) | Earth-ionosphere standing modes; the ideal 10.6 Hz and observed 7.8 Hz fundamental. |
-| [Detection SNR](detection-snr.md) | Matched-filter sensitivity, threshold, and the \(1/\sqrt{T}\) improvement. |
 | [Kozyrev consistency](kozyrev-consistency.md) | The \(c_2\) arithmetic, the 1 AU delay, the \(1/r\) versus \(1/r^2\) conflict, and frame dragging. |
+| [Stargate evidence](stargate-evidence.md) | The resolution ladder, the documentary/physical Bayes factors, and the zero-coupling channel. |
+
+### Part III: how the claims are tested
+
+| Demo | What it shows |
+|---|---|
+| [Detection SNR](detection-snr.md) | Matched-filter sensitivity, threshold, and the \(1/\sqrt{T}\) improvement. |
+
+### Part IV: synthesis and open questions
+
+| Demo | What it shows |
+|---|---|
 | [The convergence](convergence.md) | Four warrants feeding one claimed channel; toggling them changes the warrant count, never the mode count. |
-| [Stargate evidence](stargate-evidence.md) | The resolution ladder, the documentary/physical Bayes factors, and the zero-coupling channel; Stargate wins as an organizing hypothesis, not as a mechanism. |
 | [Thread integration](thread-integration.md) | Three conventional near-tower paths; ground return reaches a lighting threshold with the scalar sectors at zero, and the matching efficiency is bounded by one. |
 
 ## How to read a demo
@@ -43,6 +60,9 @@ For why the same equations support several regimes, see
 - **Static fallback:** each page links the matching PNG or derivation, so the
   argument does not depend on JavaScript.
 
-Continue with [the derivation chain](../maxwell/index.md), or start with the
-[transverse wave](transverse-em-wave.md) and the
-[Kozyrev consistency](kozyrev-consistency.md) demo.
+## What this unlocks
+
+The demos make the models visible, not measured. The synthesis that places them
+together is [the convergence](../convergence.md); the problems none of them
+closes are in [the open questions](../open-questions.md). For the derivation
+chain itself, start at [the premise](../maxwell/index.md).

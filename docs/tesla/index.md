@@ -6,14 +6,13 @@ resonant transfer are engineering. The idea that the same apparatus launched a
 non-Hertzian scalar wave through the Earth is a separate claim, and the patents
 do not demonstrate it.
 
-For the historical chronology — the 1895 laboratory fire, the Colorado Springs
-notebook, and the 1904 collapse of Wardenclyffe funding — see
+The chronology — the 1895 laboratory fire, the Colorado Springs notebook, and
+the 1904 collapse of Wardenclyffe funding — is on
 [the Tesla thread](../maxwell/06-the-tesla-thread.md). This page is the
-technical case; that page is the history. The later scalar-wave attribution, and
-the measured Stargate citation trail, are on
+technical case. The claim assessment is
+[the wireless-power essay](../essays/0002-tesla-wireless-power.md). The later
+scalar-wave attribution is on
 [the scalar-potential lineage](../maxwell/07-tesla-stargate-scalar-lineage.md).
-For how the Tesla thread is assembled with Whittaker, Kozyrev, and Stargate,
-see [the convergence](../convergence.md).
 
 ## The archive correction
 
@@ -28,16 +27,17 @@ the latest grant in the set. Two records get conflated:
 
 US613809 is the wireless remote-control patent. US334823 is an early dynamo
 patent that happens to sit in the same bundle. The generated catalog is in
-[the patent index](../tesla/patent-index.md); the grouping is in
-[patent families](../tesla/patent-families.md).
+[the patent index](patent-index.md); the grouping is in
+[patent families](patent-families.md).
 
 ## The three real engineering cores
 
-**Resonant near-field coupling.** Two high-Q LC circuits exchange energy
+**Resonant near-field coupling.** Two high-\(Q\) LC circuits exchange energy
 efficiently when their frequencies match and their coupling is strong enough.
 The efficiency falls with distance, and the model has no gain channel. The
 [coupled-resonator demo](../lab/tesla-resonator.md) shows the exchange; the
-full argument is in [the Tesla essay](../essays/0002-tesla-wireless-power.md).
+full argument, including the coupled-mode equations, is in
+[the Tesla essay](../essays/0002-tesla-wireless-power.md).
 
 **The Earth-ionosphere cavity.** The Earth-ionosphere system supports ELF
 resonances. The ideal perfect-conductor estimate is
@@ -58,9 +58,9 @@ near field is not a new propagating mode. The
 ## What would make it non-Hertzian?
 
 Tesla described his system against Hertzian radiation and as earth-current
-transmission. The hyphenated label "non-Hertzian" is later shorthand; the checked
-1893 lecture and 1919 article do not use it. "Earth resonance" is Tesla's own
-idea. There are four readings:
+transmission. The hyphenated label "non-Hertzian" is later shorthand; the
+checked 1893 lecture and 1919 article do not use it. "Earth resonance" is
+Tesla's own idea. There are four readings:
 
 - near-field inductive coupling, which Hertzian theory already describes;
 - ground-return or surface-wave propagation;
@@ -85,3 +85,17 @@ the measurements.
 
 The corpus supports real resonant engineering. It does not support over-unity,
 free energy, or a demonstrated scalar channel.
+
+## What this unlocks
+
+Tesla supplies an application and an engineering vocabulary, not a new field.
+The next page assesses the wireless-power claim directly. After that, Part II
+turns to Kozyrev's different non-electromagnetic model; the Tesla-to-Stargate
+lineage follows the Kozyrev case.
+
+## References
+
+- [The Tesla thread: history](../maxwell/06-the-tesla-thread.md)
+- [Tesla wireless power: the claim](../essays/0002-tesla-wireless-power.md)
+- [The scalar-potential lineage](../maxwell/07-tesla-stargate-scalar-lineage.md)
+- [Patent index](patent-index.md) · [Patent families](patent-families.md)

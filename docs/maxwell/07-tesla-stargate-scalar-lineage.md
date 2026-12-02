@@ -1,20 +1,5 @@
 # Tesla, Stargate, and the scalar-potential lineage
 
-**Claims touched:** [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian),
-[`stargate-scalar-thought`](../claims/taxonomy.md#stargate-scalar-thought),
-[`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum),
-[`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition)
-
-**Evidence tier:** T0/T5 for Tesla and the Heaviside–Hertz reformulation; T4/T6
-for the Stargate-adjacent documents and scalar-wave advocacy; T1 for the physics
-constraints.
-
-**Status:** reception history. This page adds no claim and changes no status.
-The lineage is documented as a history of reading, not as a demonstrated
-physical channel.
-
-## The question
-
 How did an engineer of resonant circuits become the ancestor of scalar-wave and
 Stargate claims?
 
@@ -27,10 +12,8 @@ first is documented. The second is a history of interpretation. The third is
 thinner than the reputation suggests.
 
 The chain from Tesla to Stargate is real as a history of reading, weaker as a
-history of citation, and absent as a history of measurement. This page follows
-the Tesla–Stargate branch. The four-tradition synthesis, including Kozyrev, is
-on [the convergence](../convergence.md); it records that Kozyrev has no
-documentary or formal link to Stargate in the primary texts.
+history of citation, and absent as a history of measurement. The four-tradition
+synthesis, including Kozyrev, is on [the convergence](../convergence.md).
 
 ## The chain in one table
 
@@ -39,7 +22,7 @@ documentary or formal link to Stargate in the primary texts.
 | Tesla's earth-current and stationary-wave language | "Tesla used scalar waves through the earth" | 1893 lecture, 1900 *Century*, 1919 article, patents, notebook | An engineering application; no scalar field theory |
 | Bearden 1984, *STAR WARS Now!* | "Tesla's secret is scalar weaponry" | Third-party paper included in the CIA file | T6 advocacy, not a program result |
 | "Scalar Waves" summary memo | An explicit "Tesla Connection" | 4 Tesla and 15 scalar mentions; the memo says existence is not proven | A claim summary, not a measurement |
-| Kautz/uploader framing | "Thoughts themselves are scalar waves" | T6 claim; no primary document in the item states it | Uploader framing, not a finding; the cleaned channel is our reconstruction. See [the Stargate hypothesis](../stargate/hypothesis.md) |
+| Kautz/uploader framing | "Thoughts themselves are scalar waves" | T6 claim; no primary document in the item states it | Uploader framing; the cleaned channel is our reconstruction |
 | 1994 and comprehensive research plans | Vector/scalar potentials as candidate transmission | 4 and 2 scalar mentions; **zero Tesla mentions** | Documented interest, not a result |
 | Whittaker 1903/1904 | "Scalar potential theory" | Two Hertz scalars generating the transverse field | An exact representation, not a third mode |
 | Proca mass / light scalar | A real third degree of freedom | T1 bounds and searches | Excluded or tightly constrained |
@@ -70,12 +53,9 @@ Heavy referencing is true of Bearden and the summary memo. It is false of the
 two program plans that actually propose the mechanism. The raw count is not the
 finding; the context is.
 
-The context makes the count honest:
-
 - The 2 March 1992 memo's 17 Tesla mentions mostly concern Tesla's writings and
   the 1945–47 transfer of his estate and papers to the Air Technical Service
-  Command. The memo has zero scalar mentions. It is a provenance file, not a
-  scalar document.
+  Command. The memo has zero scalar mentions.
 - The JPRS report's single Tesla mention is a table entry ("Tesla, CCCR"), not
   scalar material.
 - The two program plans that list vector/scalar potentials have zero Tesla
@@ -83,7 +63,6 @@ The context makes the count honest:
   third-party paper and the "Scalar Waves" summary memo.
 - The "Scalar Waves" memo says some of Tesla's work used scalar waves and calls
   it the "Tesla Connection"; it also says scalar-wave existence is not proven.
-  It is a claim summary, not a measurement.
 - Bearden's 1984 paper is a third-party paper included in the CIA record
   `cia-rdp96-00788r001900680014-4`. It is not a Stargate program result.
 
@@ -129,26 +108,26 @@ citation pattern took the shape it did.
 
 ## What "scalar potential theory" means in the popular literature
 
-The phrase is not one theory. It names a family of claims that treat
-\(\phi\) or Whittaker's \(F,G\) as propagating fields, or that posit a new scalar
-field. The four objects are routinely conflated:
+The phrase is not one theory. It names a family of claims that treat \(\phi\) or
+Whittaker's \(F,G\) as propagating fields, or that posit a new scalar field. The
+four objects are routinely conflated:
 
 | Object | What it is | Independent mode? | Role in the lineage |
 |---|---|---|---|
 | Scalar potential \(\phi\) | time component of \(A^\mu\); gauge dependent | no | treated as a suppressed field |
 | Whittaker's \(F,G\) | Hertz scalars generating the transverse field | no; a representation | treated as two scalar waves |
 | Proca longitudinal mode | third polarization of a massive vector | yes, if \(m_\gamma\neq0\) | the only clean EM route; bounded |
-| Light scalar field | separate spin-0 field with its own coupling | yes, a different model | legitimate dark-sector hypothesis; constrained |
+| Light scalar field | separate spin-0 field with its own coupling | yes, a different model | a dark-sector hypothesis; constrained |
 
 The first two are representations. The last two are new degrees of freedom,
 constrained by experiment. Whittaker's 1903/1904 theorem
 ([page 4](04-whittaker-two-scalars.md)) is the most-cited formal warrant for the
 phrase "scalar potential theory"; it is exact, and it is a representation
-theorem, not a channel. The Stargate plans' "vector and scalar
-potentials" are the standard potentials, not a new field; the documents
-themselves say existence is unproven. The lineage systematically conflates the
-first two, which are representations, with the last two, which are new degrees
-of freedom. That conflation is the scalar-wave argument's central error.
+theorem, not a channel. The Stargate plans' "vector and scalar potentials" are
+the standard potentials, not a new field; the documents themselves say existence
+is unproven. The lineage systematically conflates the first two, which are
+representations, with the last two, which are new degrees of freedom. That
+conflation is the scalar-wave argument's central error.
 
 The site uses "scalar potential theory" in quotation marks when describing the
 popular literature. It is not a category in the claim taxonomy, because it does
@@ -176,64 +155,36 @@ A near-tower earth-return model and its validity limits are on
 [the convergence page](../convergence.md#the-wardenclyffe-premise-and-the-scaled-tesla-anchor).
 It is a conditional consistency check, not one of the items above.
 
-## Source versus assessment
-
-| The source says | The editor assesses |
-|---|---|
-| Tesla describes earth-current transmission and resonance. | T0: engineering claims and proposals; no scalar field. |
-| Heaviside treats potentials as auxiliary. | T0: a representation choice; potentials recoverable; not a suppression. |
-| Later scalar-wave literature reads "auxiliary" as "suppressed." | An editorial reconstruction; the documentary record shows co-circulation, not a citation chain. |
-| Bearden describes scalar interferometry and a Tesla connection. | T5 advocacy; a third-party paper in the file, not a program result. |
-| The "Scalar Waves" memo summarizes scalar-wave claims. | T4 claim summary; it says existence is not proven. |
-| The 1994 and comprehensive plans list vector/scalar potentials. | T4 interest; not a measurement; zero Tesla mentions. |
-| The uploader says thoughts are scalar waves. | T6; no primary document states it. |
-
-## Sources and tiers
-
 | Source | Tier | What it supports |
 |---|---|---|
-| Heaviside 1885/1892/1893 | T0 | field-first reformulation; potentials auxiliary; energy flow and transmission lines |
+| Heaviside 1885/1892/1893 | T0 | field-first reformulation; potentials auxiliary |
 | Hertz 1884/1893 | T0 | vector form; wave experiments |
-| Tesla 1893 | T0 | earth-resonance proposal |
-| Tesla 1900 | T0 | ambient-medium programme |
-| Tesla 1919 | T0 artifact; Wikisource transcription | earth-current vocabulary; Hertz-wave critique; no "scalar" |
-| Tesla patents | T0 | apparatus claims and regimes |
+| Tesla 1893, 1900, 1919; patents | T0 | earth-resonance proposal; earth-current vocabulary; apparatus claims |
 | Whittaker 1903/1904 | T1 | two-scalar representation |
 | Bearden 1984 (CIA record) | T0 artifact; T5 advocacy | the strongest textual bridge; not a program result |
 | "Scalar Waves" memo | T4 | claim summary; existence not proven |
-| 1994 and comprehensive plans | T4 | vector/scalar potentials as candidate mechanisms; zero Tesla |
+| 1994 and comprehensive plans | T4 | vector/scalar potentials as candidates; zero Tesla |
 | 2 March 1992 memo; Final Report Obj D; JPRS | T4 | Tesla mentions; no scalar chain |
 | Concordance | T0 analysis | counts |
-| Carlson 2013/2007 | T5 | chronology and context |
 
-## What this page does not claim
+## What this unlocks
 
-- No new claim ID or status change.
-- No claim that Tesla had a working scalar theory or used the word "scalar" in
-  the 1919 article.
-- No claim that "non-Hertzian" is Tesla's own label in the 1893 or 1919 texts.
-- No claim of arson, suppression, or Morgan's motive.
-- No claim that Stargate validated scalar waves or that the documents form a
-  citation chain from Tesla to the program plans.
-- No claim that the physics is open beyond the existing bounds.
-- No claim that Bearden's paper is a program result.
+The lineage is a history of a notation being mistaken for an ontology. The next
+step is to test the Stargate documents directly: what they contain, what they
+do not, and why Stargate is the best-supported organizing hypothesis without
+being a measured mechanism. Read
+[the document triage](../essays/0003-stargate-scalar-thought.md).
 
 ## References
 
 - [The equations are a framework](00-maxwell-as-a-framework.md)
-- [Maxwell's 1865 equations and the 1873 Treatise](01-maxwell-1865-to-treatise.md)
-- [Heaviside, Hertz, and the four equations](02-heaviside-hertz-four-equations.md)
-- [Potentials and gauge](03-potentials-and-gauge.md)
 - [Whittaker's two scalars](04-whittaker-two-scalars.md)
 - [Longitudinal modes and Proca mass](05-longitudinal-proca-bounds.md)
 - [The Tesla thread](06-the-tesla-thread.md)
 - [Tesla wireless power](../essays/0002-tesla-wireless-power.md)
 - [The Stargate scalar-thought hypothesis](../essays/0003-stargate-scalar-thought.md)
-- [The evidence map](../essays/0004-evidence-map.md)
-- [The convergence: four traditions, one claimed field](../convergence.md)
 - [Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md)
 - [Stargate provenance notes](../study/provenance-notes.md)
 - [The Stargate corpus concordance](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_concordance.md)
 - [Tesla history catalog](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/tesla-history.yml)
-- [Foundations catalog](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/foundations.yml)
 - [Annotated bibliography](../bibliography/bibliography.md)

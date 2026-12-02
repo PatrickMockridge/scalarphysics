@@ -8,14 +8,9 @@
 **Claims touched:** [`longitudinal-vacuum`](claims/taxonomy.md#longitudinal-vacuum),
 [`stargate-rv`](claims/taxonomy.md#stargate-rv)
 
-**Evidence tier:** T1 for the Whittaker representation; T2/T4 for Tesla's
-engineering and reception; T4/T6 for the Stargate documents and scalar-wave
-advocacy; T0/T1/T4/T5 for Kozyrev's model, primary documentation, and the null
-replications.
-
 **Status:** reception history, evidence synthesis, and a conditional
 mathematical integration. This page adds no claim ID, changes no status or tier,
-and does not move the frozen baseline.
+and does not move the frozen baseline. Source tiers are tabulated at the end.
 
 ## The short answer
 
@@ -43,11 +38,10 @@ that names a sender, a candidate channel, a receiver, a decoder, and a protocol
 that can fail. That is an organizing verdict, not a measurement. See
 [Stargate as the best-supported organizing hypothesis](stargate/hypothesis.md).
 
-The negative verdict has a positive complement. The four traditions do not share
-an equation, but they can be placed in one ansatz space with three field
-sectors: Maxwell, a parity-even scalar, and a parity-odd scalar. That is a map of
-the question, not a shared mechanism. The sections below state it conditionally
-and mark what remains unmeasured.
+The negative verdict has a positive complement: the traditions can be placed in
+one ansatz space with three field sectors — Maxwell, a parity-even scalar, and a
+parity-odd scalar. That is a map of the question, not a shared mechanism. It is
+stated conditionally below, with every missing measurement marked.
 
 ## Four traditions, four objects
 
@@ -64,42 +58,40 @@ Whittaker's row is a theorem about standard electromagnetism.
 ### Whittaker supplies a representation
 
 Whittaker's 1903 and 1904 papers show that any source-free electromagnetic field
-can be written with two scalar potentials. The construction is exact: the two
-Hertz scalars encode the two transverse polarizations. It is a representation,
-not a third propagating mode. The [derivation chain](maxwell/index.md) and
-[the Whittaker essay](essays/0001-whittaker-two-potentials.md) give the details;
-the [convergence summary figure](figures/convergence_summary.png) records the
-reconstruction residual and the mode count.
+can be written with two scalar potentials. The construction is exact: two Hertz
+scalars encode the two transverse polarizations, not a third propagating mode.
+See [the derivation chain](maxwell/index.md) and
+[the Whittaker essay](essays/0001-whittaker-two-potentials.md); the
+[summary figure](figures/convergence_summary.png) records the residual and the
+mode count.
 
 ### Tesla supplies an engineering regime
 
-Tesla built real high-frequency, resonant, and polyphase equipment. His claims
-about earth-current transmission describe near-field coupling, ground return,
-and the Earth-ionosphere cavity: ordinary Maxwell applications, not a new
-vacuum channel. The checked 1893 and 1919 texts do not use the word "scalar,"
-and the 1919 article's only "longitudinal" concerns excitation along a
-conductor. See [the Tesla thread](maxwell/06-the-tesla-thread.md) and
+Tesla built real high-frequency, resonant, and polyphase equipment. His
+earth-current claims describe near-field coupling, ground return, and the
+Earth-ionosphere cavity: ordinary Maxwell applications, not a new vacuum
+channel. The checked 1893 and 1919 texts do not use "scalar," and the 1919
+article's only "longitudinal" concerns a conductor. See
+[the Tesla thread](maxwell/06-the-tesla-thread.md) and
 [the Tesla case](tesla/index.md).
 
 ### Stargate supplies documentary interest
 
-The Stargate corpus contains 13 text-bearing documents. Four mention "scalar"
-at all, for 111 occurrences; 90 of those are in a third-party Bearden paper.
-Two program plans list vector and scalar potentials as a candidate transmission
-mechanism. Those two plans contain zero Tesla mentions. The documents show that
-the program considered the mechanism; they do not show that it worked. The
-measured breakdown is on [the lineage page](maxwell/07-tesla-stargate-scalar-lineage.md)
-and in [the Stargate essay](essays/0003-stargate-scalar-thought.md).
+The corpus has 13 text-bearing documents. Four mention "scalar," for 111
+occurrences; 90 are in a third-party Bearden paper. Two program plans list
+vector and scalar potentials as a candidate mechanism, and those plans contain
+zero Tesla mentions. The documents show interest, not a working channel. See
+[the lineage page](maxwell/07-tesla-stargate-scalar-lineage.md) and
+[the Stargate essay](essays/0003-stargate-scalar-thought.md).
 
 ### Kozyrev supplies a speculative model
 
 Kozyrev's linear model introduces a pseudo-scalar "course of time" \(c_2\), a
-force pair, and a rotation-dependent additional force. It is not a gauge field,
-a Hertz scalar, or an electromagnetic longitudinal mode. Kozyrev supplied no
-field equation for "time density." The claimed gyroscope effect is not
-replicated, precision nulls sit at or below \(10^{-6}\), and the claimed \(1/r\)
-influence conflicts with \(1/r^2\) flux in three dimensions. See
-[the Kozyrev case](kozyrev/index.md) and
+force pair, and a rotation-dependent force. It is not a gauge field, a Hertz
+scalar, or a longitudinal electromagnetic mode. He supplied no field equation
+for "time density"; the gyroscope effect is not replicated, precision nulls sit
+at or below \(10^{-6}\), and the claimed \(1/r\) influence conflicts with
+\(1/r^2\) flux. See [the Kozyrev case](kozyrev/index.md) and
 [the reconstructed model](formal/kozyrev.md).
 
 ![Four decisive results from the convergence record](figures/convergence_summary.png#only-light)
@@ -120,32 +112,27 @@ A convergence claim can be tested three ways. All three fail here.
 
 ### No citation chain
 
-The strongest documentary statement is negative. The claim ledger records
-Kozyrev as `independent_of` `stargate-scalar-thought`: "No documentary or formal
-link to Stargate in the primary texts."
-The [Stargate concordance](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_concordance.md)
-contains no Kozyrev occurrence. On the Tesla side, Bearden's third-party paper
-(28 Tesla, 90 scalar) and the "Scalar Waves" memo (4 Tesla, 15 scalar) are the
-only two documents that contain both terms; the two program plans that list
-vector/scalar potentials have zero Tesla mentions.
+The ledger records Kozyrev as `independent_of` `stargate-scalar-thought`, and
+the [concordance](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_concordance.md)
+has no Kozyrev occurrence. On the Tesla side, only Bearden's paper (28 Tesla,
+90 scalar) and the "Scalar Waves" memo (4 Tesla, 15 scalar) contain both terms;
+the two plans that list vector/scalar potentials have zero Tesla mentions.
 
 ### No shared equation
 
-Whittaker's \(F,G\) are auxiliary scalars whose derivatives generate the
-transverse field. The gauge potentials are the standard \(A^\mu\). Kozyrev's
-\(c_2\) is a pseudo-scalar fitted to a force law, with no Lagrangian and no
-field equation. Tesla's contribution is an application, not a set of equations.
-A representation, a gauge field, a fitted pseudo-scalar, and an engineering
-regime do not share a mathematical object.
+Whittaker's \(F,G\) are auxiliary scalars generating the transverse field; the
+gauge potentials are \(A^\mu\); Kozyrev's \(c_2\) is a fitted pseudo-scalar with
+no field equation; Tesla's contribution is an application. A representation, a
+gauge field, a fitted pseudo-scalar, and an engineering regime share no
+mathematical object.
 
 ### No shared measurement
 
-The decisive measurements point in different directions. Whittaker's
-reconstruction is exact but fixes the mode count at two. Tesla's cavity and
-near-field data fit ordinary electromagnetism. Kozyrev's claimed weight change
-is absent at the quoted precision. The Stargate documents report no field
-correlate that could be measured. No experiment measures the same object in all
-four traditions because no such object is specified.
+Whittaker's reconstruction is exact but fixes the mode count at two. Tesla's
+cavity and near-field data fit ordinary electromagnetism. Kozyrev's claimed
+weight change is absent at the quoted precision. The Stargate documents report
+no field correlate. No experiment measures the same object across the four,
+because no such object is specified.
 
 ## Why it still looks like one tradition
 
@@ -163,31 +150,28 @@ The convergence is real as a history of reading. It is not a citation chain.
 ### The bridge is Bearden and the summary memo
 
 Bearden's paper is the strongest textual bridge between Tesla and scalar
-weapons, and it is a third-party paper included in a CIA record, not a Stargate
-result. The "Scalar Waves" memo supplies the explicit "Tesla Connection" and
-also states that scalar-wave existence is not proven. Neither document is a
-measurement. The two program plans that actually propose the mechanism do not
-cite Tesla at all.
+weapons, and it is a third-party paper in a CIA record, not a Stargate result.
+The "Scalar Waves" memo supplies the explicit "Tesla Connection" and also says
+scalar-wave existence is not proven. Neither is a measurement, and the two
+plans that propose the mechanism do not cite Tesla.
 
 ### Whittaker is cited as warrant, not as a mechanism
 
 Whittaker's theorem is exact, and that exactness is why it is recruited. But a
-representation theorem establishes that a field can be written with two scalars;
-it does not establish that a third mode exists. The scalar-wave argument
-borrows the authority of the theorem for a claim the theorem does not make. The
+representation theorem shows that a field can be written with two scalars; it
+does not show that a third mode exists. The scalar-wave argument borrows the
+authority of the theorem for a claim the theorem does not make. The
 [Heaviside gap](maxwell/07-tesla-stargate-scalar-lineage.md#the-heaviside-gap)
 is the space between "the potentials are auxiliary" and "the potentials are a
 suppressed field."
 
 ### Kozyrev is a later annex
 
-Kozyrev's model is not cited by the Stargate documents and does not cite them.
-The later popular literature often relabels his time model as a torsion-field
-theory, but the primary texts supply a pseudo-scalar, not a torsion field, and
-this repository catalogs no torsion-field source. The relabeling is reception,
-not physics. Kozyrev is annexed to the convergence after the fact, because his
-model supplies the ingredient the others lack: a claimed non-electromagnetic
-coupling with a laboratory signature.
+Kozyrev's model neither cites nor is cited by the Stargate documents. The later
+literature often relabels it a torsion-field theory, but the primary texts
+supply a pseudo-scalar, and this repository catalogs no torsion-field source.
+Kozyrev is annexed after the fact because his model supplies what the others
+lack: a claimed non-electromagnetic coupling with a laboratory signature.
 
 A theorem, a patent, a model fit, and a document file do not add up to a
 measurement. Stacking unlike warrants produces a pedigree, not a measurement.
@@ -471,8 +455,18 @@ models cannot fit.
 | Kozyrev 1958/1967/1971; 1960 commission; null replications | T0/T4/T1/T5 | the model, its reception, and its constraints |
 | Host claim ledger and proof registry | — | the frozen statuses and the mode-level theorem |
 
+## What this unlocks
+
+The convergence is the verdict: the traditions share a question, not a field,
+and the strongest defensible construction is the conditional three-sector
+ansatz. The capstone is
+[where the question stands](open-questions.md): what is settled, the ten gaps no
+tradition closes, and the measurement or bridge that would close each.
+
 ## References
 
+- [Start here](start-here.md)
+- [Where the question stands: open questions](open-questions.md)
 - [The equations are a framework](maxwell/00-maxwell-as-a-framework.md)
 - [Whittaker's two scalars](maxwell/04-whittaker-two-scalars.md)
 - [Longitudinal modes and Proca mass](maxwell/05-longitudinal-proca-bounds.md)

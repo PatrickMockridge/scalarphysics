@@ -1,16 +1,10 @@
 # Longitudinal modes: Proca mass, modern bounds, and the scalar claims
 
-**Claims covered:** [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum),
-[`light-scalar-field`](../claims/taxonomy.md#light-scalar-field),
-[`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian),
-[`stargate-scalar-thought`](../claims/taxonomy.md#stargate-scalar-thought)
+The two-scalar representation is exact, and it still leaves two polarizations.
+The only clean route to a third vacuum polarization is a mass term. This page
+shows why, and what the modern bound does to the scalar claims.
 
-**Evidence tier:** T1 for the Proca dispersion and the photon-mass bound;
-T2/T4/T6 for the engineering and documentary claims.
-
-**Status:** no detection; the strong scalar claims remain unsubstantiated.
-
-## 1. Why a massless vector has no longitudinal mode
+## Why a massless vector has no longitudinal mode
 
 A massless spin-1 field has two helicity states, \(\pm1\). A longitudinal
 polarization would have helicity 0 and would require the electric field to be
@@ -26,7 +20,7 @@ polarization is absent. A medium can support longitudinal modes — plasma
 oscillations, for example — but that is a medium effect, not a new vacuum
 channel.
 
-## 2. The Proca mass
+## The Proca mass
 
 A massive spin-1 field adds a mass term:
 
@@ -53,7 +47,7 @@ For \(m_\gamma\neq0\), the Lorenz condition \(\partial_\mu A^\mu=0\) is
 mandatory. Gauge invariance is broken, and the field has three polarizations:
 two transverse and one longitudinal.
 
-## 3. Dispersion and the longitudinal weight
+## Dispersion and the longitudinal weight
 
 The plane-wave dispersion is
 
@@ -86,7 +80,7 @@ model diagnostic — a longitudinal projector weight — not a universal ratio o
 measured field amplitudes; the actual longitudinal/transverse mix depends on
 the source and the boundary conditions.
 
-## 4. The modern bound
+## The modern bound
 
 The Particle Data Group benchmark is
 
@@ -113,7 +107,7 @@ search. The protocol is
 frequency. The curve is a model constraint, not a detection; the massless
 limit has no longitudinal mode.*
 
-## 5. Scalar potential, longitudinal mode, and scalar field
+## Scalar potential, longitudinal mode, and scalar field
 
 The word "scalar" appears in several distinct roles:
 
@@ -127,11 +121,10 @@ The word "scalar" appears in several distinct roles:
 Conflating these is the central ambiguity in popular scalar-wave claims. The
 first two describe the same two transverse polarizations. The last two are
 genuine additional degrees of freedom, but they need a mass term or a new
-field, and they are constrained by experiment.
+field, and they are constrained by experiment. The canonical table is in
+[the glossary](../study/glossary.md#four-meanings-of-scalar).
 
-## 6. Near fields, Tesla, and Stargate
-
-### Near fields are not longitudinal radiation
+## Near fields are not longitudinal radiation
 
 A Hertzian dipole has a radial electric field \(E_r\sim1/r^3\) and \(1/r^2\)
 in the near zone. That component is reactive: it stores and exchanges energy
@@ -144,45 +137,27 @@ longitudinal vacuum mode. See the
 [near-field figure](../figures/near_far_field.png), and the Python
 [source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/near_far_field.py).
 
-### Tesla
+## Tesla, Stargate, and what the bound does not decide
 
 Tesla's engineering core is real: high-\(Q\) resonant coupling, near-field
-power transfer, ground return, and the Earth–ionosphere cavity. The Schumann
-resonances are the physical descendant of the "earth resonance" intuition.
-What is not supported is a new scalar or superluminal channel, or over-unity
-efficiency. The historical thread is on
-[page 6](06-the-tesla-thread.md); the attribution history is on
-[page 7](07-tesla-stargate-scalar-lineage.md); the physics verdict is here. See also
-[Tesla, wireless power, and earth resonance](../essays/0002-tesla-wireless-power.md),
-[`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian), and the
-[two-coil efficiency protocol](../experiments/tesla-coil-efficiency.md).
+power transfer, ground return, and the Earth–ionosphere cavity. What is not
+supported is a new scalar or superluminal channel, or over-unity efficiency.
+The historical thread is on [the Tesla thread](06-the-tesla-thread.md); the
+attribution history is on
+[the lineage page](07-tesla-stargate-scalar-lineage.md); the engineering case is
+on [the Tesla case](../tesla/index.md).
 
-### Stargate
+Two Stargate program plans list vector/scalar potentials as candidate
+transmission mechanisms, and a program-adjacent memo summarizes scalar-wave
+claims while saying their existence is not proven. No document in the item
+states the full Kautz thought-scalar thesis. The physics constraints above apply
+to any such mechanism; the documentary counts are on the
+[lineage page](07-tesla-stargate-scalar-lineage.md) and
+[the document triage](../essays/0003-stargate-scalar-thought.md). The cleaned
+channel is our reconstruction and remains `unsubstantiated`; Stargate is the
+best-supported organizing hypothesis, not a validated mechanism.
 
-Two program plans list vector/scalar potentials as candidate transmission
-mechanisms, and a program-adjacent memo summarizes scalar-wave claims while
-saying their existence is not proven. The 206-page JPRS cybernetics report in
-the uploader item contains zero occurrences of "scalar," and no document in the
-item states the full Kautz thought-scalar thesis. The physics constraints in
-this section apply to any such mechanism. The cleaned channel is our
-reconstruction and remains `unsubstantiated`; Stargate is the best-supported
-organizing hypothesis, not a validated mechanism.
-[Page 7](07-tesla-stargate-scalar-lineage.md) tabulates where Tesla actually
-appears in the corpus. See
-[The Stargate scalar-thought hypothesis](../essays/0003-stargate-scalar-thought.md),
-[Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md),
-[the evidence map](../essays/0004-evidence-map.md),
-[`stargate-scalar-thought`](../claims/taxonomy.md#stargate-scalar-thought), and
-the [blinded remote-viewing protocol](../experiments/blinded-rv-protocol.md).
-
-| The document or claim says | The editor assesses |
-|---|---|
-| Vector/scalar potentials are candidate transmission mechanisms. | A candidate hypothesis in program plans; not a measured effect. |
-| A scalar wave has \(B=0\) and no EM power flow in the memo's treatment. | A claim summary; the memo itself says existence is not proven. |
-| Thoughts themselves are scalar waves. | An uploader/Kautz claim (T6); no primary document in the item states it. The cleaned channel is our reconstruction, still `unsubstantiated`. |
-| Tesla used non-Hertzian earth/resonant transmission. | Near-field, ground-return, and cavity physics are real; the scalar interpretation is unsupported. |
-
-## 7. What would change the assessment
+## What would change the assessment
 
 - A replicated cavity or beam detection of a longitudinal vacuum mode at a
   frequency implying a photon mass above the current bound, with systematics
@@ -193,7 +168,7 @@ the [blinded remote-viewing protocol](../experiments/blinded-rv-protocol.md).
 
 None of these has been demonstrated.
 
-## 8. Numerical checks
+## Numerical checks
 
 ```bash
 uv run python -m sims.proca_dispersion --quick --no-plot
@@ -212,7 +187,7 @@ power separation. See
 > and [near/far dipole lab](../lab/near-far-dipole.md) — model diagnostics, not
 > measurements.
 
-## 9. Assessment
+## Assessment
 
 | Question | Assessment |
 |---|---|
@@ -222,12 +197,18 @@ power separation. See
 | Is the near-field \(E_r\) a longitudinal radiation mode? | No; it is reactive and does not radiate. |
 | Do Tesla or Stargate documents demonstrate a scalar channel? | No; the engineering and documentary claims are separate from the physics. |
 
-**Upgrade condition:** a replicated longitudinal vacuum mode above the current
-mass bound, or a replicated light-scalar coupling, would upgrade
+A replicated longitudinal vacuum mode above the current mass bound, or a
+replicated light-scalar coupling, would upgrade
 [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum) or
 [`light-scalar-field`](../claims/taxonomy.md#light-scalar-field). A primary
 document plus a replicated field correlate would upgrade
 [`stargate-scalar-thought`](../claims/taxonomy.md#stargate-scalar-thought).
+
+## What this unlocks
+
+Part I has established the boundary: the equations permit many applications,
+but a third vacuum polarization needs a mass that the bound excludes. Part II
+turns to the claims that crossed that boundary, beginning with Tesla.
 
 ## References
 

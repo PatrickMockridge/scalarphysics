@@ -62,8 +62,10 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 
 | Path | Contents |
 |---|---|
+| `docs/start-here.md` | The vocabulary, the six-date chronology, and the route map through Parts I–IV |
 | `docs/maxwell/` | Maxwell 1865 → Heaviside/Hertz → gauge → Whittaker → Proca; framework versus application; the Tesla thread and the scalar-potential lineage |
 | `docs/convergence.md` | The four-tradition synthesis: Kozyrev, Whittaker, Tesla, and Stargate; the conditional three-sector integration and the near-tower earth-return anchor |
+| `docs/open-questions.md` | The public capstone: what is settled, the ten open gaps, the eight necessary conditions, and what would close each |
 | `docs/stargate/hypothesis.md` | The cleaned Kautz channel, the resolution ladder, and why Stargate is the best-supported organizing hypothesis without validating the mechanism |
 | `docs/lab/` | Twelve browser-only interactive toy models; illustrations, not measurements |
 | `docs/assets/js/lib/physics.mjs` | Pure browser formulas used by the lab; parity-tested against `sims/` |

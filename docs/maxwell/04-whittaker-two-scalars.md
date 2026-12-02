@@ -1,14 +1,5 @@
 # Whittaker's two scalars: TE/TM without a third mode
 
-**Claims covered:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition),
-[`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum)
-
-**Evidence tier:** T1.
-
-**Status:** established representation theorem; no third propagating mode.
-
-## 1. The representation problem
-
 In a source-free region, \(\mathbf E\) and \(\mathbf B\) satisfy the wave
 equation and the two divergence constraints. The question is how compactly the
 field can be encoded.
@@ -19,7 +10,7 @@ scalar-wave literature as if it implied a new kind of radiation. It does not.
 It is an exact representation of the same two transverse degrees of freedom
 that Maxwell's equations already contain.
 
-## 2. Hertz vectors and the F and G construction
+## Hertz vectors and the F and G construction
 
 Choose a fixed axis \(\hat{\mathbf z}\). Define two scalars \(F\) and \(G\),
 each satisfying
@@ -57,7 +48,7 @@ Python
 [source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/whittaker_dipole.py)
 is on GitHub.
 
-## 3. TE/TM relative to the Hertz axis
+## TE/TM relative to the Hertz axis
 
 For a plane wave with wavevector \(\mathbf k\) and \(k_T\) the component of
 \(\mathbf k\) perpendicular to \(\hat{\mathbf z}\):
@@ -69,7 +60,7 @@ The labels are relative to the chosen axis. They are a decomposition of the
 two transverse polarizations, not a claim that the field has a longitudinal
 component in the direction of propagation.
 
-## 4. Plane-wave basis
+## Plane-wave basis
 
 Write the time-harmonic field with the \(e^{-i\omega t}\) convention and
 \(\omega=ck\). For a plane wave, the \(F\) and \(G\) contributions are
@@ -103,7 +94,7 @@ Their norms are
 
 In units with \(c=1\), \(\omega=k\) and the two norms are equal.
 
-## 5. Reconstruction and power fractions
+## Reconstruction and power fractions
 
 Given a transverse field \(\mathbf E\), the coefficients are projections:
 
@@ -133,7 +124,7 @@ For a field written as
 direction, the fractions are \(\cos^2\psi\) (TE) and \(\sin^2\psi\) (TM).
 The split is a choice of polarization basis, not a new mode count.
 
-## 6. Gauge invariance and non-uniqueness
+## Gauge invariance and non-uniqueness
 
 For a fixed axis, \(F\) and \(G\) are constructed from the gauge-invariant
 fields, so they are gauge invariant. Their non-uniqueness comes from the choice
@@ -144,7 +135,7 @@ The two scalars are not gauge potentials in the \(A^\mu\) sense. They are
 Hertz scalars: auxiliary functions whose curls generate the field. They carry
 the same two transverse polarizations, not a third one.
 
-## 7. The degenerate case
+## The degenerate case
 
 If \(\mathbf k\parallel\hat{\mathbf z}\), then \(k_T=0\), both basis vectors
 collapse, and the \(F,G\) construction needs a different axis or a
@@ -152,7 +143,7 @@ transverse-linear Hertz potential. The simulation defaults to
 \(\theta=35^\circ\) to stay away from this degeneracy. A representation that
 fails at one axis is not evidence for a new mode; it is a coordinate choice.
 
-## 8. Numerical check
+## Numerical check
 
 The [TE/TM animation](../lab/te-tm-decomposition.md) and
 [diagram](../figures/te_tm_decomposition.png) show the plane-wave basis, the
@@ -181,7 +172,7 @@ and
 *Left: a transverse field splits into \(F\) (TM) and \(G\) (TE) power
 fractions, and the fractions sum to one. Right: the Proca longitudinal weight
 rises at low frequency and vanishes in the massless limit. The curve is a
-model diagnostic, not a detection; no longitudinal vacuum mode is observed.*
+model diagnostic, not a detection.*
 
 **What this checks:** the representation algebra, transversality, and the
 TE/TM split of a plane wave.
@@ -192,7 +183,7 @@ mode exists. The Proca curve is a model, not a measurement.
 > **Interactive:** [Whittaker TE/TM lab](../lab/te-tm-decomposition.md) — rotate
 > the wavevector and polarization and watch the F/G split.
 
-## 9. Assessment
+## Assessment
 
 | Question | Assessment |
 |---|---|
@@ -201,10 +192,15 @@ mode exists. The Proca curve is a model, not a measurement.
 | Are \(F,G\) gauge potentials? | No; they are Hertz scalars constructed from the gauge-invariant field. |
 | Does the TE/TM split depend on the axis? | Yes; the split is a decomposition, not a physical invariant. |
 
-**Upgrade condition:** not applicable to the representation theorem. A detected
-longitudinal vacuum mode would upgrade
+A detected longitudinal vacuum mode would upgrade
 [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum), not this
 representation claim.
+
+## What this unlocks
+
+The representation is exact. The only route to a third vacuum polarization is a
+mass term, which would break gauge invariance and change the counting. That is
+the next page.
 
 ## References
 

@@ -1,26 +1,13 @@
 # Stargate as the best-supported organizing hypothesis
 
-**Claims covered:** [`stargate-scalar-thought`](../claims/taxonomy.md#stargate-scalar-thought),
-[`kautz-thoughts`](../claims/taxonomy.md#kautz-thoughts)
-
-**Claims touched:** [`stargate-rv`](../claims/taxonomy.md#stargate-rv),
-[`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum),
-[`light-scalar-field`](../claims/taxonomy.md#light-scalar-field)
-
-**Evidence tier:** T4/T6 for the program documents and the uploader claim; T1
-for the physics constraints.
-
-**Status:** synthesis and verdict. This page adds no claim ID, changes no status
-or tier, and does not move the frozen baseline.
-
-## The verdict
-
 Project Stargate is the best-supported organizing hypothesis for the
 scalar/Tesla/psi branch of the convergence. It is the only formulation with a
 sender, a candidate channel, a receiver, a decoder, and a protocol that can
 lose. It is not the best-supported physical mechanism: the scalar-thought
 channel remains `unsubstantiated`, and the Kautz sentence is its strongest
 slogan, not its measurement.
+
+## The verdict
 
 | Question | Verdict |
 |---|---|
@@ -135,6 +122,20 @@ No source states this equation, coupling, receiver, or decoder. The
 reconstruction is ours, not the claimant's; formalizing a claim is not evidence
 for it.
 
+## What the hypothesis would need
+
+The cleaned claim fixes what a physical version would have to supply:
+
+- a field equation for \(\phi\), with a mass \(m\);
+- a nonzero coupling \(g\) to a conserved neural source;
+- a receiver response \(h\) and a decoder \(D\);
+- a blinded protocol with a decision rule;
+- at least one measured field correlate that survives the photon-mass bound.
+
+None of these is currently supplied. The rest of this page records what the
+documents do support and why Stargate remains the best organizing hypothesis
+without becoming a measured mechanism.
+
 ## The evidential audit
 
 This audit is about the physical channel, not the organizing hypothesis. For
@@ -233,32 +234,26 @@ can lose.
 
 ## Scope of the verdict
 
-This page claims:
-
-- Stargate is the best formulation and test programme for the scalar/Tesla/psi
-  branch of the convergence.
-- The cleaned `kautz-thoughts` claim is testable once a field, coupling,
-  receiver, decoder, and protocol are specified.
-- The corpus supports candidate-mechanism interest: two program plans list
-  vector/scalar potentials.
-- The physical mechanism is `unsubstantiated`; the status is unchanged.
-
-This page does not claim:
-
-- that the scalar-thought mechanism is validated, or that remote viewing is
-  real;
-- that scalar waves have been detected, that the photon is massive, that
-  Kozyrev is correct, or that Tesla had a scalar theory;
-- that Kozyrev is part of Stargate or is cited by Stargate;
-- that the editorial likelihoods or the scorecard are measurements.
-
 The organizing verdict does not require `stargate-rv` to be true. It requires
 only that Stargate specifies a test that can fail. A better formulation with
 more coverage, more mechanism specificity, more discriminating tests, or better
-constraint awareness would overturn the organizing verdict. A measured nonzero
-coupling with a replicated blinded decoder, a detected longitudinal mode above
-the photon-mass bound, or a primary document stating the coupling would
-overturn the physical verdict.
+constraint awareness would overturn it. A measured nonzero coupling with a
+replicated blinded decoder, a detected longitudinal mode above the photon-mass
+bound, or a primary document stating the coupling would overturn the physical
+verdict.
+
+This page does not claim that the scalar-thought mechanism is validated, that
+remote viewing is real, that scalar waves have been detected, that the photon is
+massive, that Kozyrev is correct, or that Tesla had a scalar theory. It does not
+place Kozyrev inside Stargate: the corpus has no Kozyrev citation. The
+likelihoods and the scorecard are editorial, not measurements.
+
+## What this unlocks
+
+Part II has followed the three claims in their time. Part III turns from the
+claims to the machinery of adjudication: the ten claims, the tests that could
+move them, the formal layer, and the interactive models. Read
+[the ten claims](../claims/index.md) next.
 
 ## Reproduce
 
@@ -287,4 +282,3 @@ make verify
 - [The scalar-potential lineage](../maxwell/07-tesla-stargate-scalar-lineage.md)
 - [Longitudinal modes and Proca mass](../maxwell/05-longitudinal-proca-bounds.md)
 - [Stargate corpus concordance](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_concordance.md)
-- [Page-aware corpus analysis](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_pages.json)

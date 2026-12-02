@@ -1,13 +1,10 @@
 # Potentials, gauge freedom, and physical degrees of freedom
 
-**Claims covered:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition),
-[`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum)
+The fields are primary after Heaviside. The potentials remain a convenient way
+to solve the equations, but they are not unique. This page makes that
+bookkeeping explicit.
 
-**Evidence tier:** T1.
-
-**Status:** established gauge theory; potentials are not classical observables.
-
-## 1. Potentials from fields
+## Potentials from fields
 
 Because \(\nabla\cdot\mathbf B=0\), the magnetic field can be written as the
 curl of a vector potential:
@@ -26,7 +23,7 @@ curl-free, so it can be written as the gradient of a scalar potential:
 The pair \(A^\mu=(\phi,\mathbf A)\) is a convenient way to solve the field
 equations. It is not a unique description of the field.
 
-## 2. Gauge transformations
+## Gauge transformations
 
 For any sufficiently smooth function \(\Lambda(\mathbf r,t)\), the
 transformation
@@ -51,7 +48,7 @@ This is gauge freedom. It is a redundancy in the potential description, not a
 new physical field. A "scalar potential wave" is not automatically a physical
 mode; it may be a gauge choice.
 
-## 3. Coulomb gauge
+## Coulomb gauge
 
 The Coulomb gauge sets
 
@@ -76,7 +73,7 @@ instantaneously to a charge rearrangement, but this is a gauge artifact: the
 physical fields \(\mathbf E,\mathbf B\) still propagate causally. No signal
 travels instantaneously.
 
-## 4. Lorenz gauge
+## Lorenz gauge
 
 The Lorenz gauge sets
 
@@ -100,7 +97,7 @@ Even after imposing the Lorenz condition, a residual gauge freedom remains:
 any \(\Lambda\) with \(\Box\Lambda=0\) preserves the condition. Gauge fixing
 reduces the redundancy; it does not eliminate every representative.
 
-## 5. What is gauge invariant?
+## What is gauge invariant
 
 The field strength tensor
 
@@ -115,7 +112,7 @@ closed loop can be physical even when the local potentials are gauge
 dependent; that is a statement about holonomy, not about a new classical
 radiation mode.
 
-## 6. Counting degrees of freedom
+## Counting degrees of freedom
 
 For a massless vector field:
 
@@ -130,22 +127,21 @@ For a massive Proca field, gauge freedom is broken, the constraint is
 different, and there are three physical polarizations. The third is the
 longitudinal mode discussed on the next page.
 
-## 7. The scalar potential is not a scalar field
+## The scalar potential is not a scalar field
 
-The word "scalar" hides several different objects:
+The word "scalar" hides several objects. A scalar potential is the time
+component of \(A^\mu\), gauge dependent, and not an independent mode.
+Whittaker's \(F,G\) are Hertz scalars that generate the transverse field; they
+are a representation, not a third mode. A Proca longitudinal mode is the third
+polarization of a massive vector, allowed only if \(m_\gamma\neq0\). A light
+scalar field is a separate spin-0 field with its own coupling. The first two
+describe the same two transverse polarizations; the last two are genuine
+additional degrees of freedom that require a mass term or a new field.
 
-| Object | What it is | Independent mode? |
-|---|---|---|
-| Scalar potential \(\phi\) | Time component of \(A^\mu\); gauge dependent | No |
-| Whittaker's \(F,G\) | Scalar potentials generating the transverse field | No; a representation |
-| Proca longitudinal mode | Third polarization of a massive vector | Yes, if \(m_\gamma\neq0\) |
-| Light scalar field | Separate spin-0 field (e.g. axion-like) | Yes, as a different field |
+The canonical table is in
+[the glossary](../study/glossary.md#four-meanings-of-scalar).
 
-The first two are descriptions of the same two transverse polarizations. The
-last two are genuine additional degrees of freedom, but they require a mass
-term or a new field, not a relabeling of Maxwell's equations.
-
-## 8. Numerical check
+## Numerical check
 
 The [gauge animation](../lab/gauge-invariance.md) and
 [diagram](../figures/gauge_invariance.png) show one transverse plane wave in
@@ -178,8 +174,7 @@ configuration with no physical field produces zero \(\mathbf E\) and
 
 *Left: the Coulomb and Lorenz representatives have different \(\phi\) and
 \(A_z\). Right: their \(E_x\) and \(cB_y\) curves coincide. The plot is a toy
-plane-wave calculation, not a measurement; it does not show a new scalar or
-longitudinal mode.*
+plane-wave calculation, not a measurement.*
 
 **What this checks:** the exact invariance of \(\mathbf E,\mathbf B\) under a
 gauge transformation, and the gauge dependence of the potentials.
@@ -190,7 +185,7 @@ mode exists. A gauge-dependent signal is not a detection.
 > **Interactive:** [Gauge invariance lab](../lab/gauge-invariance.md) — change
 > the pure-gauge amplitude and watch the fields stay fixed.
 
-## 9. Assessment
+## Assessment
 
 | Question | Assessment |
 |---|---|
@@ -199,9 +194,15 @@ mode exists. A gauge-dependent signal is not a detection.
 | Does gauge fixing add a physical mode? | No; it removes redundancy. |
 | Can a gauge-dependent quantity be a detection? | No; a physical detection must be gauge invariant. |
 
-**Upgrade condition:** not applicable to gauge theory. A gauge-dependent
-"signal" would not upgrade any claim; a gauge-invariant longitudinal vacuum
-mode would upgrade [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum).
+A gauge-dependent "signal" would not upgrade any claim; a gauge-invariant
+longitudinal vacuum mode would upgrade
+[`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum).
+
+## What this unlocks
+
+The potentials are one representation of the field. Whittaker's two scalars are
+another. The next page shows that the second representation is exact, and that
+it still encodes only the two transverse polarizations.
 
 ## References
 

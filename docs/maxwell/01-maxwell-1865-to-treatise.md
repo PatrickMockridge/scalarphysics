@@ -1,26 +1,17 @@
 # Maxwell's 1865 equations and the 1873 Treatise
 
-**Claims covered:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition)
-
-**Evidence tier:** T0 for the 1865 and 1873 sources; T1 for the mathematical
-equivalence of the modern limit.
-
-**Status:** historical source analysis; no new physical mode is claimed.
-
-## What this page establishes
-
-The phrase "Maxwell's equations" usually means the four vector equations
-taught today. Maxwell did not write them in that form. The 1865 paper presents
-twenty equations in twenty variable quantities, largely in components; the
-quaternion presentation belongs to the 1873 *Treatise*; the four-equation form
-is a later reformulation by Heaviside and Hertz.
+"Maxwell's equations" usually means the four vector equations taught today.
+Maxwell did not write them in that form. The 1865 paper presents twenty
+equations in twenty variable quantities, largely in components; the quaternion
+presentation belongs to the 1873 *Treatise*; the four-equation form is a later
+reformulation by Heaviside and Hertz.
 
 This is not a pedantic correction. Claims about "Maxwell's scalar waves" often
 trade on the authority of the historical Maxwell while assuming the modern
 four-equation theory. The two are related, but they are not the same statement,
 and the historical aether is not a scalar field.
 
-## 1. What Maxwell published in 1865
+## What Maxwell published in 1865
 
 Maxwell's "A Dynamical Theory of the Electromagnetic Field" was read to the
 Royal Society on 8 December 1864 and published in the *Philosophical
@@ -61,7 +52,7 @@ The 1865 paper is still aether-based. The field is a state of a material
 medium, not a fundamental object in the modern sense. The equations survive;
 the ontology does not.
 
-### The model is disposable
+## The model is disposable
 
 Maxwell did not begin with the four equations. In the early 1860s he built a
 mechanical picture of a medium, complete with vortices and idle wheels, and used
@@ -74,14 +65,13 @@ explicit about the interpretation:
 > it assumes that in that space there is matter in motion, by which the observed
 > electromagnetic phenomena are produced.
 
-The vortices are gone from modern electrodynamics. The equations are not. That
-is the framework/application distinction in historical form: a model can be
-wrong, or merely provisional, while the constraints it helped to write down
-remain correct. The same is true of an application. A plane-wave problem, a
-circuit problem, and a cavity problem can all be exact applications of the same
-equations without any of them being the whole theory.
+The vortices are gone from modern electrodynamics. The equations are not. A
+model can be wrong, or merely provisional, while the constraints it helped to
+write down remain correct. The same is true of an application: a plane-wave
+problem, a circuit problem, and a cavity problem can all be exact applications of
+the same equations without any of them being the whole theory.
 
-## 2. The 1873 Treatise
+## The 1873 Treatise
 
 The *Treatise on Electricity and Magnetism* (Clarendon Press, Oxford, 1873)
 consolidates the theory in two volumes. It uses quaternion calculus and retains
@@ -94,11 +84,11 @@ volume 1, not the 1873 first edition. Page numbers differ. The catalog records
 the edition explicitly so a quotation can be checked against the right page
 image.
 
-The Treatise is the right source for the quaternion formulation and for
+The *Treatise* is the right source for the quaternion formulation and for
 Maxwell's own presentation of the theory. It is not the right source for the
 claim that Maxwell wrote the four vector equations in their modern form.
 
-## 3. What "Maxwell's equations" means
+## What "Maxwell's equations" means
 
 The four-equation form is the work of Oliver Heaviside and Heinrich Hertz in
 the 1880s, building on the vector notation of Gibbs and Wilson. Heaviside's
@@ -109,7 +99,8 @@ auxiliary quantities. Hertz's 1884 memoir, translated in *Electric Waves*
 Bodies at Rest," presents the field equations in vector form.
 
 This was a reformulation, not a new force. The physical content is equivalent
-in the appropriate limit; the notation and the ontology are different.
+in the appropriate limit; the notation and the ontology are different. The next
+page works through that compression.
 
 ## What the equations still need
 
@@ -119,25 +110,15 @@ boundaries are set, and a gauge is chosen. Maxwell's medium supplied the
 constitutive relations in 1865; a modern calculation supplies them explicitly.
 The equations do not tell you whether you are describing a vacuum, a conductor,
 a plasma, or the Earth-ionosphere cavity. That is the point developed on
-[the application-choices page](00-maxwell-as-a-framework.md).
+[the framework page](00-maxwell-as-a-framework.md).
 
 This is also why the historical slogan "Maxwell's equations allow scalar waves"
 and the modern slogan "Maxwell's equations forbid scalar waves" can both sound
-true. They are answers to different questions. The first is about the space of
+true. They answer different questions. The first is about the space of
 applications; the second is about the vacuum degrees of freedom of a massless
 field. Neither slogan is a substitute for saying which problem is being solved.
 
-## 4. Source versus assessment
-
-| The source says | The editor assesses |
-|---|---|
-| The 1865 paper has twenty equations in twenty variable quantities. | T0: this is what Maxwell published. |
-| The Treatise presents the theory with quaternions and an aether. | T0: the historical presentation is aether-based. |
-| The modern four equations are "Maxwell's equations." | A later Heaviside–Hertz reformulation; equivalent in the modern limit. |
-| The vacuum wave speed is \(1/\sqrt{\epsilon\mu}\), close to the speed of light. | T1: a central result, later confirmed by Hertz's experiments. |
-| The aether is a medium that supports the field. | Not retained in modern vacuum electrodynamics; the field is fundamental. |
-
-## 5. Why this matters for scalar claims
+## Why this matters for scalar claims
 
 The 1865 system contains potentials and a medium. It does not contain an
 independent scalar radiation mode. A scalar potential is a mathematical
@@ -151,8 +132,6 @@ things at once: specify a medium or a mass term that supplies a longitudinal
 mode, and show that the mode survives the transition to modern field theory.
 The historical authority of the 1865 paper does not do that work.
 
-## 6. Assessment
-
 | Question | Assessment |
 |---|---|
 | Did Maxwell write the four vector equations taught today? | No; the four-equation form is Heaviside–Hertz. |
@@ -160,10 +139,11 @@ The historical authority of the 1865 paper does not do that work.
 | Does the 1865 system contain a scalar radiation mode? | No; it contains potentials and a medium, not an independent scalar mode. |
 | Did Maxwell identify light with electromagnetic waves? | Yes; the prediction was confirmed by Hertz. |
 
-**Upgrade condition:** this page makes no new claim. A detected longitudinal
-vacuum mode would upgrade
-[`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum), not the
-historical record.
+## What this unlocks
+
+The 1865 paper is a twenty-equation theory inside a mechanical model. The
+compression that produced the modern four equations is the next step, and it is
+where the potentials acquire their later reputation as mere auxiliaries.
 
 ## References
 

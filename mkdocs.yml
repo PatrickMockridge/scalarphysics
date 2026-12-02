@@ -63,65 +63,71 @@ extra_javascript:
   - assets/js/lab.mjs
 nav:
   - Home: index.md
-  - The convergence: convergence.md
-  - Foundations:
-      - Overview: maxwell/index.md
-      - The equations are not an application: maxwell/00-maxwell-as-a-framework.md
+  - Start here: start-here.md
+  - "Part I — The premise: what the equations permit":
+      - Foundations: maxwell/index.md
+      - The equations are a framework: maxwell/00-maxwell-as-a-framework.md
       - "1. Maxwell's 1865 equations": maxwell/01-maxwell-1865-to-treatise.md
       - "2. Heaviside, Hertz, and the four equations": maxwell/02-heaviside-hertz-four-equations.md
       - "3. Potentials and gauge": maxwell/03-potentials-and-gauge.md
       - "4. Whittaker's two scalars": maxwell/04-whittaker-two-scalars.md
-      - "5. Longitudinal modes and Proca mass": maxwell/05-longitudinal-proca-bounds.md
-      - "6. The Tesla thread": maxwell/06-the-tesla-thread.md
-      - "7. Tesla, Stargate, and the scalar-potential lineage": maxwell/07-tesla-stargate-scalar-lineage.md
-      - Whittaker's two potentials: essays/0001-whittaker-two-potentials.md
-  - The lab:
-      - Overview: lab/index.md
-      - Transverse EM wave: lab/transverse-em-wave.md
-      - Gauge invariance: lab/gauge-invariance.md
-      - Whittaker TE/TM: lab/te-tm-decomposition.md
-      - Proca longitudinal mode: lab/proca-longitudinal.md
-      - Near/far dipole: lab/near-far-dipole.md
-      - Tesla resonator: lab/tesla-resonator.md
-      - Schumann cavity: lab/schumann-cavity.md
-      - Detection SNR: lab/detection-snr.md
-      - Kozyrev consistency: lab/kozyrev-consistency.md
-      - The convergence: lab/convergence.md
-      - Stargate evidence: lab/stargate-evidence.md
-      - Thread integration: lab/thread-integration.md
-  - The claims:
-      - Ten claims: claims/index.md
-      - How claims are judged: claims/how-we-grade.md
-      - Claim dossiers: claims/taxonomy.md
-      - What would change our mind: essays/0004-evidence-map.md
-  - Case files:
-      - Tesla: tesla/index.md
-      - Tesla wireless power: essays/0002-tesla-wireless-power.md
-      - Tesla patent families: tesla/patent-families.md
-      - Stargate scalar thought: essays/0003-stargate-scalar-thought.md
-      - "Stargate: the best-supported hypothesis": stargate/hypothesis.md
-      - Stargate provenance: study/provenance-notes.md
+      - "5. Longitudinal modes and the Proca bound": maxwell/05-longitudinal-proca-bounds.md
+      - "The Whittaker claim, assessed": essays/0001-whittaker-two-potentials.md
+  - "Part II — The claims in their time":
+      - Tesla:
+          - "The Tesla thread: history": maxwell/06-the-tesla-thread.md
+          - The engineering case: tesla/index.md
+          - "The wireless-power claim, assessed": essays/0002-tesla-wireless-power.md
       - Kozyrev: kozyrev/index.md
-  - Formal proofs:
-      - Overview: formal/index.md
-      - Electromagnetism: formal/electromagnetism.md
-      - Scalar hypotheses: formal/scalar-hypotheses.md
-      - Kozyrev reconstruction: formal/kozyrev.md
-      - Limits: formal/limits.md
-  - Experiments:
-      - Overview: experiments/index.md
-      - Longitudinal-mode null test: experiments/longitudinal-mode-null-test.md
-      - Blinded RV replication: experiments/blinded-rv-protocol.md
-      - Tesla coil efficiency: experiments/tesla-coil-efficiency.md
-      - Schumann observation: experiments/schumann-observation.md
-      - Kozyrev torsion-balance null test: experiments/kozyrev-torsion-balance.md
-  - Reading room:
-      - 12-week guide: study/study-guide.md
-      - Timeline: study/timeline.md
+      - Stargate:
+          - The scalar-potential lineage: maxwell/07-tesla-stargate-scalar-lineage.md
+          - Document triage: essays/0003-stargate-scalar-thought.md
+          - The best-supported hypothesis: stargate/hypothesis.md
+          - Provenance notes: study/provenance-notes.md
+  - "Part III — How the claims are tested":
+      - The claims:
+          - Ten claims: claims/index.md
+          - How claims are judged: claims/how-we-grade.md
+          - Claim dossiers: claims/taxonomy.md
+          - What would change our mind: essays/0004-evidence-map.md
+      - Experiments:
+          - Overview: experiments/index.md
+          - Longitudinal-mode null test: experiments/longitudinal-mode-null-test.md
+          - Blinded RV replication: experiments/blinded-rv-protocol.md
+          - Tesla coil efficiency: experiments/tesla-coil-efficiency.md
+          - Schumann observation: experiments/schumann-observation.md
+          - Kozyrev torsion-balance null test: experiments/kozyrev-torsion-balance.md
+      - Formal proofs:
+          - Overview: formal/index.md
+          - Electromagnetism: formal/electromagnetism.md
+          - Scalar hypotheses: formal/scalar-hypotheses.md
+          - Kozyrev reconstruction: formal/kozyrev.md
+          - Limits: formal/limits.md
+      - The lab:
+          - Overview: lab/index.md
+          - Transverse EM wave: lab/transverse-em-wave.md
+          - Gauge invariance: lab/gauge-invariance.md
+          - Whittaker TE/TM: lab/te-tm-decomposition.md
+          - Proca longitudinal mode: lab/proca-longitudinal.md
+          - Near/far dipole: lab/near-far-dipole.md
+          - Tesla resonator: lab/tesla-resonator.md
+          - Schumann cavity: lab/schumann-cavity.md
+          - Detection SNR: lab/detection-snr.md
+          - Kozyrev consistency: lab/kozyrev-consistency.md
+          - The convergence: lab/convergence.md
+          - Stargate evidence: lab/stargate-evidence.md
+          - Thread integration: lab/thread-integration.md
+  - "Part IV — Synthesis and open questions":
+      - The convergence: convergence.md
+      - Where the question stands: open-questions.md
+  - Reference:
       - Glossary: study/glossary.md
-      - Whittaker vol. 1 plan: study/whittaker-vol1-reading-plan.md
-      - Whittaker vol. 2 link-only: study/whittaker-vol2-link-only.md
+      - Timeline: study/timeline.md
       - Bibliography: bibliography/bibliography.md
-  - Appendices:
-      - Patent index: tesla/patent-index.md
+      - Tesla patent families: tesla/patent-families.md
+      - Tesla patent index: tesla/patent-index.md
       - Simulation review: figures/simulations.md
+      - Reading room:
+          - 12-week guide: study/study-guide.md
+          - Whittaker vol. 1 plan: study/whittaker-vol1-reading-plan.md
+          - Whittaker vol. 2 link-only: study/whittaker-vol2-link-only.md

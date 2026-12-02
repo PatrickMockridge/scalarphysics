@@ -16,6 +16,36 @@ The first two describe the same two transverse polarizations. The last two are
 genuine additional degrees of freedom, but they require a mass term or a new
 field and are constrained by experiment.
 
+**Evidence tier.** A label for the source, from `T0` (primary artifact) to `T6`
+(anecdote or unsourced claim). A tier says what kind of source it is, not
+whether its claim is true. See
+[How claims are judged](../claims/how-we-grade.md).
+
+**Claim status.** The assessment of a claim after the evidence is weighed:
+`established`, `supported`, `contested`, `unsupported`, `unsubstantiated`, or
+`no reliable evidence`. See
+[How claims are judged](../claims/how-we-grade.md).
+
+**Formal grade.** A label for a machine-checked result: `F`, `F-CANDIDATE`,
+`READING`, `N`, or `NONE`. It describes the proof and the model, not the truth
+of the physical hypothesis. See [Start here](../start-here.md) and the
+repository-only [grading rules](https://github.com/PatrickMockridge/scalarphysics/blob/main/docs/formal/grading.md).
+
+**QLF.** The pinned Quantum Logical Framework, a Lean project used here as a
+T3 structural-elucidation source. It is not empirical evidence, has no Tesla,
+Kozyrev, or Stargate content, and its physical bridges are open. See
+[the formal overview](../formal/index.md).
+
+**Kautz sentence.** The uploader-attributed slogan that thoughts themselves are
+scalar waves. It names no field, coupling, receiver, or decoder; the cleaned
+channel is this repository's reconstruction. See
+[the Stargate hypothesis](../stargate/hypothesis.md).
+
+**Bearden paper.** The 1984 third-party paper *STAR WARS Now!* included in the
+Stargate item. It supplies 90 of the item's 111 “scalar” occurrences and the
+explicit Tesla-to-scalar-weapon bridge. It is T6 advocacy, not a program result.
+See [the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md).
+
 **Aether.** A medium postulated to carry electromagnetic or gravitational
 effects. Whittaker's history traces mechanical and field-theoretic versions; the
 modern field concept does not require a material aether.

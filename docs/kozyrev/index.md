@@ -82,6 +82,13 @@ falsified. The [consistency demo](../lab/kozyrev-consistency.md) lets you move
 - Primary texts are link-only in this repository; see the claim ledger and the
   source catalog for locators.
 
+## What this unlocks
+
+Kozyrev supplies a specific model that fails on its own arithmetic. The next
+step is the reception history: how Tesla's earth-current vocabulary and a
+misreading of the Heaviside reformulation produced a scalar lineage, and what
+the Stargate documents actually contain.
+
 ## Where to go next
 
 - [C10 in the claim taxonomy](../claims/taxonomy.md#kozyrev-causal-mechanics)

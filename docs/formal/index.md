@@ -11,10 +11,14 @@ The useful distinction is between three kinds of statement:
 - an **empirical claim** is not proved by either.
 
 Every entry is tagged with its model, assumptions, grade, and exact Lean axiom
-footprint. The canonical registry is
+footprint. The grades are `F`, `F-CANDIDATE`, `READING`, `N`, and `NONE`; the
+compact table is in [Start here](../start-here.md), and the audit rules are
+repository-only:
+[proof grading](https://github.com/PatrickMockridge/scalarphysics/blob/main/docs/formal/grading.md).
+The canonical registry is
 [`claims/proof-registry.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/claims/proof-registry.yml);
-the generated table and the audit rules stay in the repository but are not part
-of the public reading path.
+the generated table and audit rules stay in the repository and are not part of
+the public reading path.
 
 ## What is proved
 
@@ -45,3 +49,16 @@ than dressed up as a theorem. [Limits](limits.md) lists the residue.
 The Lean package is `lean/` with toolchain `leanprover/lean4:v4.34.0-rc1` and
 the Mathlib revision pinned in `lean/lake-manifest.json`. QLF is not imported or
 built. A host grade is not a QLF grade; the two are reported separately.
+
+The pinned Quantum Logical Framework (QLF) is a separate Lean project used as a
+T3 structural-elucidation source, not as empirical evidence. Its physical
+bridges are open, and it has no Tesla, Kozyrev, or Stargate content. What it does
+and does not supply is recorded in [the QLF gap map](https://github.com/PatrickMockridge/scalarphysics/blob/main/docs/analysis/qlf/universal-gaps.md)
+and summarized in [the open questions](../open-questions.md).
+
+## What this unlocks
+
+The formal layer establishes what the stated models imply; the empirical
+questions remain. The [interactive lab](../lab/index.md) makes the same models
+manipulable, and [the open questions](../open-questions.md) list what no formal
+result closes.

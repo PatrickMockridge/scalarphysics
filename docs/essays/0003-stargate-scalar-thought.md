@@ -2,9 +2,12 @@
 
 **Claim ID:** `stargate-scalar-thought`
 
-**Evidence tier:** T4 for the program documents; T6 for the uploader/Kautz claim; T1 for the physics constraints
-
 **Status:** documented as a *candidate mechanism* in some program-adjacent documents; `unsubstantiated` as a physical theory; the cybernetics extension is `inferential`.
+
+This is the document triage for the Stargate claim. The organizing verdict is on
+[Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md);
+the provenance questions are in
+[the provenance notes](../study/provenance-notes.md).
 
 ## The hypothesis
 
@@ -40,12 +43,6 @@ Summary:
 | Stargate program/evaluation/adjacent documents with "scalar" | 2 |
 | JPRS cybernetics report "scalar" occurrences | 0 |
 
-[Page 7 of the Foundations section](../maxwell/07-tesla-stargate-scalar-lineage.md)
-tabulates where Tesla actually appears across the corpus. The counts matter
-because the two program plans that list vector/scalar potentials do not mention
-Tesla at all. For the four-tradition synthesis, including Kozyrev, see
-[the convergence](../convergence.md).
-
 The four documents with scalar mentions:
 
 - **CIA-RDP96-00788R001900680014-4** — T. E. Bearden, *STAR WARS Now! The
@@ -54,7 +51,7 @@ The four documents with scalar mentions:
   in the file, not a Stargate result.
 - **CIA-RDP96-00792R000500240001-6** — "Scalar Waves — Summary Statement,"
   15 occurrences on pp. 1–3. A program-adjacent memo summarizing scalar-wave
-  claims and a "Tesla connection"; it is a claim summary, not a measurement.
+  claims and a "Tesla connection"; a claim summary, not a measurement.
 - **CIA-RDP96-00789R002700020001-0** — *Project STAR GATE Research and Peer
   Review Plan* (1994), 4 occurrences on pp. 9, 14, and 19. It discusses
   vector/scalar potentials as a theoretical topic and a candidate detector.
@@ -74,11 +71,11 @@ conceptual extension is `provenance_status: unresolved`.
 
 | The document says | The editor assesses |
 |---|---|
-| "The vector and scalar potentials… might provide a transmission mechanism" (1993 research plan). | A candidate hypothesis in a research plan; not a measured effect. |
-| "Scalar waves… might represent an extension to Maxwell's understanding" (program-adjacent memo). | A claim summary; the physics constraints are in [the Whittaker essay](0001-whittaker-two-potentials.md). |
+| "The vector and scalar potentials… might provide a transmission mechanism" (1994 research plan). | A candidate hypothesis in a research plan; not a measured effect. |
+| "Scalar waves… might represent an extension to Maxwell's understanding" (program-adjacent memo). | A claim summary; the physics constraints are on [the Proca page](../maxwell/05-longitudinal-proca-bounds.md). |
 | Bearden's paper discusses scalar interferometry and weaponization. | A third-party advocacy paper in the file; not a program result. |
 | The JPRS report discusses Soviet cybernetics, computers, and automation. | No scalar content; the cybernetics-to-scalar link is inferential. |
-| The uploader description says "thoughts themselves are scalar waves," citing Harald Kautz. | An uploader/third-party claim (T6), not a document finding. The cleaned channel is our reconstruction; it remains `unsubstantiated`. See [the Stargate hypothesis](../stargate/hypothesis.md). |
+| The uploader description says "thoughts themselves are scalar waves," citing Harald Kautz. | An uploader/third-party claim (T6), not a document finding. |
 
 A text search found no passage in the 13 OCR texts that puts "thought" and
 "scalar" in the same immediate context, and no document states the literal Kautz
@@ -88,9 +85,9 @@ item*, not a proof that no such document exists elsewhere.
 ## Page-cited evidence
 
 Page text comes from `pdftotext` on the Internet Archive `_text.pdf`
-derivatives. The OCR is imperfect; quotations below preserve the OCR wording,
-mark `[sic]` where needed, and must be checked against the page image before
-being treated as authoritative.
+derivatives. The OCR is imperfect; quotations preserve the OCR wording, mark
+`[sic]` where needed, and must be checked against the page image before being
+treated as authoritative.
 
 ### 1994 research plan (CIA-RDP96-00789R002700020001-0)
 
@@ -132,11 +129,9 @@ being treated as authoritative.
 - **pp. 3+:** headings include "Scalar Electromagnetics," "Some Characteristics
   of a Scalar Wave Beam," and "Scalar Interferometry and Weaponization."
 
-This is a third-party paper included in the file, not a program result. Its
+Bearden's is a third-party paper included in the file, not a program result. Its
 presence shows that scalar-weapon claims circulated in the same file, not that
-the program validated them. The Tesla references in this paper, and in the rest
-of the corpus, are broken down on
-[page 7](../maxwell/07-tesla-stargate-scalar-lineage.md).
+the program validated them.
 
 ## Steelmanning the chain
 
@@ -155,8 +150,7 @@ a receiver \(y(t)=\int h(\tau)\phi(x_r,t-\tau)\,d\tau+n(t)\), and a decoder
 thought content above chance and \(I(T;Y)>0\). This is our reconstruction, not
 the claimant's: no document states the field, coupling, receiver, or decoder.
 The claim needs values or bounds for \(m\), \(g\), \(h\), and the noise model;
-without them, it is not testable. The full treatment is on
-[Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md).
+without them, it is not testable.
 
 ### Link 2: remote viewing as coupling
 
@@ -178,10 +172,10 @@ See [the claim dossier](../claims/taxonomy.md#stargate-rv).
 
 ### Link 3: cybernetics as extension
 
-The steelman is that if thought is a scalar signal, then the engineering
-discipline that studies control and communication — cybernetics — is the natural
-place to build receivers, filters, and feedback systems. A Soviet cybernetics
-report would then be relevant background.
+The steelman is that if thought is a scalar signal, then cybernetics — the
+engineering discipline of control and communication — is the natural place to
+build receivers, filters, and feedback systems. A Soviet cybernetics report
+would then be relevant background.
 
 The evidential gap is that the JPRS report contains no scalar content and no
 remote-viewing content. The link is a conceptual inference from the uploader's
@@ -196,42 +190,34 @@ document that cites cybernetics as the control layer for a scalar channel.
   that vector/scalar potentials were considered as candidate transmission
   mechanisms.
 - **Physical:** a longitudinal vacuum mode requires a photon mass or a medium;
-  the photon-mass bound is \(10^{-18}\) eV/\(c^2\) (see the Whittaker essay).
-  A scalar field coupled to matter is a legitimate dark-sector hypothesis, but
-  it is tightly constrained and has not been detected.
+  the photon-mass bound is \(10^{-18}\) eV/\(c^2\). A scalar field coupled to
+  matter is a legitimate dark-sector hypothesis, but it is tightly constrained
+  and has not been detected.
 - **Statistical:** the remote-viewing evidence has not replicated under tight
   blinding; protocol flaws and selection effects are documented in the critical
   literature.
 - **Provenance:** the JPRS report is a 1980 FBIS/JPRS translation with no scalar
   content; its inclusion is uploader curation, and no file-series link to
-  Stargate has been found. See [the provenance notes](../study/provenance-notes.md).
+  Stargate has been found.
 
 ## Tests
 
 1. **Corpus concordance (done).** All 13 IA-matched texts are scanned for
    scalar, Tesla, remote-viewing, psi, cybernetics, and related terms, using
-   page-level `_text.pdf` extraction. The local-only image-only document is
-   cataloged but not text-analyzed. See
-   [`stargate_pages.md`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_pages.md).
+   page-level `_text.pdf` extraction.
 2. **Provenance research (partly done).** CIA CREST, JPRS, and IA metadata were
    checked: the JPRS report is an official CREST document, but the IA item is
-   uploader-curated and no file-series link to Stargate was found. See
-   [the provenance notes](../study/provenance-notes.md). The institutional-link
-   question remains open.
+   uploader-curated and no file-series link to Stargate was found.
 3. **Blinded RV replication.** A pre-registered, adequately powered, blinded
-   protocol with field monitoring at the receiver. The claim predicts a
-   correlation between field and performance; the null predicts chance.
-4. **Longitudinal-mode null test.** A cavity or beam experiment searching for a
-   longitudinal vacuum mode, with the Proca dispersion as the target. A null
-   result sets a mass/coupling limit; a detection would be extraordinary and
-   require independent replication.
+   protocol with field monitoring at the receiver.
+4. **Longitudinal-mode null test.** A cavity or beam experiment with the Proca
+   dispersion as the target.
 
 ## Assessment and upgrade condition
 
 The hypothesis is **partially documented and physically unsubstantiated**.
 Stargate is the best-supported organizing hypothesis for the scalar/Tesla/psi
-branch, not a validated channel; the distinction is on
-[the Stargate hypothesis page](../stargate/hypothesis.md).
+branch, not a validated channel.
 
 - The program documents show genuine interest in vector/scalar potentials as
   candidate transmission mechanisms.
@@ -245,6 +231,13 @@ branch, not a validated channel; the distinction is on
 describes the coupling, or a replicated blinded RV effect with a measured field
 correlate, or a detected longitudinal vacuum mode above the current mass bound.
 Absent one of these, the status stays as above.
+
+## What this unlocks
+
+The documents support interest in a candidate mechanism, not a measured channel.
+The next page turns that distinction into the organizing verdict: why Stargate
+is the best-supported formulation of the question, and why that is not the same
+as evidence for the mechanism.
 
 ## References
 

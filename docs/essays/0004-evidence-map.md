@@ -2,12 +2,11 @@
 
 This is the claim-by-claim synthesis. It does not introduce new claims; it maps
 each claim to its strongest document, its strongest constraint, the next test,
-and the condition that would change its status. For how the four traditions
-are assembled into one narrative, see [the convergence](../convergence.md).
+and the condition that would change its status.
 
-Full dossiers: [claim taxonomy](../claims/taxonomy.md). Protocols:
-[experiments](../experiments/index.md). Corpus:
-[page-aware hits](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_pages.md).
+Full dossiers are in [the claim taxonomy](../claims/taxonomy.md); the test
+designs are in [the experiments](../experiments/index.md); the gaps that remain
+are in [the open questions](../open-questions.md).
 
 ## Matrix
 
@@ -26,40 +25,23 @@ Full dossiers: [claim taxonomy](../claims/taxonomy.md). Protocols:
 | `kozyrev-causal-mechanics` | `unsupported`; primary effect falsified; reconstruction only | Kozyrev 1958/1967; 1960 Academy commission | Null gyroscope replications; 1/r vs 3D Gauss flux; finite c2 vs instantaneous | Blinded torsion-balance/gyroscope protocol |
 <!-- END GENERATED: essay.0004.matrix -->
 
-## The Stargate chain, itemized
+## The Stargate chain in one paragraph
 
 The documented chain is weaker than the popular version but stronger than
-"nothing":
-
-1. **Scalar/vector potentials as candidate transmission mechanisms.** Two
-   program plans list them; the 1994 plan calls vector/scalar waves candidates
-   for AC propagation (p. 14) and proposes a detector (p. 19); the comprehensive
-   plan calls the existence of propagating potential-only waves an open question
-   (p. 41).
-2. **Scalar waves as a program-adjacent topic.** The "Scalar Waves" memo
-   summarizes the claim, including the statement that the proposed wave has
-   \(B=0\) and no EM power flow in its treatment (p. 2), and says its existence
-   is not proven (p. 3).
-3. **Thought as scalar.** The literal slogan is the Kautz/uploader claim. No
-   document in the item states it, and no page contains both "scalar" and
-   "thought". The cleaned channel is a testable reconstruction, not a document
-   finding: [Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md).
-4. **Cybernetics as extension.** The JPRS cybernetics report has zero scalar
-   occurrences. Its inclusion is uploader curation; the institutional link to
-   Stargate is not established.
-
-So the defensible statement is: *some Stargate-adjacent documents treated
-vector/scalar potentials as candidate mechanisms for anomalous cognition; no
-document in this item states the full thought-scalar-cybernetics theory, and the
-physics is unsubstantiated.* Stargate is the best-supported *organizing
-hypothesis* for this branch, not a validated mechanism; see
-[Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md).
+"nothing." Two program plans list vector and scalar potentials as candidate
+transmission mechanisms; a program-adjacent memo summarizes scalar-wave claims
+while saying their existence is not proven; the literal "thoughts are scalar
+waves" sentence is uploader/Kautz framing, and no document in the item states
+it. The cybernetics report contains zero scalar occurrences, so the
+cybernetics-to-scalar link is inferential. The documents are analyzed on
+[the document triage](0003-stargate-scalar-thought.md); the verdict is on
+[the Stargate hypothesis](../stargate/hypothesis.md); the Tesla citation counts
+are on [the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md).
 
 On the Tesla attribution specifically: the two plans that list the potentials
 have zero Tesla mentions; the Tesla-heavy 2 March 1992 memo has zero scalar
 mentions and concerns Tesla's estate and papers; Bearden's third-party paper and
-the "Scalar Waves" memo supply the bridge. The measured breakdown is on
-[page 7](../maxwell/07-tesla-stargate-scalar-lineage.md).
+the "Scalar Waves" memo supply the bridge.
 
 ## What would count
 
@@ -84,11 +66,16 @@ the "Scalar Waves" memo supply the bridge. The measured breakdown is on
 
 - For a claim's full steelman and formalization, open its dossier in
   [the taxonomy](../claims/taxonomy.md).
-- For the source text and page cites, open the relevant essay and the
-  [page-aware concordance](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_pages.md).
 - For a test design, open the relevant protocol under
   [experiments](../experiments/index.md).
 - For the four-tradition convergence narrative, see
   [the convergence](../convergence.md).
 - If a new result appears, update the status and the upgrade condition, not just
-  the prose.
+  the prose. The rules are in [How claims are judged](../claims/how-we-grade.md).
+
+## What this unlocks
+
+The map shows what each claim would need. The next step is to see which of those
+conditions is already formalized, and which remains open. Read
+[the formal layer](../formal/index.md), then
+[the open questions](../open-questions.md).

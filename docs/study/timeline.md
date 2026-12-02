@@ -2,6 +2,9 @@
 
 A selective timeline for orientation. Dates are historical; "claim" labels
 indicate where a document records a claim rather than an established result.
+Part I of the site covers the physics premise from 1865 to the Proca bound;
+Part II follows the claims in their time, Tesla (1888–1919), Kozyrev
+(1958–1971), and Stargate (1972–1995).
 
 | Date | Event | Relevance |
 |---|---|---|
@@ -22,11 +25,11 @@ indicate where a document records a claim rather than an established result.
 | 1900 | Tesla, "The Problem of Increasing Human Energy" | Public "World System" programme |
 | 1900–1905 | Tesla's resonant transmission and earth-resonance patents | Wireless-power claims |
 | 1901 | Marconi's transatlantic transmission; Wardenclyffe begun | Radio priority; Morgan funding |
+| 1903 | Whittaker, "On the Partial Differential Equations of Mathematical Physics" | Two-scalar representation |
+| 1904 | Whittaker, "On an Expression of the Electromagnetic Field…" | Two scalar potentials |
 | 1904 | Morgan declines further Wardenclyffe funding | Work stops; project collapses |
 | 1917 | Wardenclyffe tower demolished | Property lost |
 | 1919 | Tesla, "The True Wireless" | Earth-current polemic; no "scalar" or "non-Hertzian" in the text |
-| 1903 | Whittaker, "On the Partial Differential Equations of Mathematical Physics" | Two-scalar representation |
-| 1904 | Whittaker, "On an Expression of the Electromagnetic Field…" | Two scalar potentials |
 | 1936 | Proca's massive spin-1 equation | Longitudinal mode as a mass effect |
 | 1952 | Schumann's cavity-resonance paper | Earth-ionosphere resonances |
 | 1958 | Kozyrev, *Causal or Asymmetrical Mechanics in Linear Approximation* | Pseudo-scalar \(c_2\) model; no field equation |

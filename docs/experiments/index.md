@@ -16,12 +16,14 @@ completed experiment.
 ## Why most of these are null tests
 
 The interesting claims are not "does the apparatus work?" They are "is there a
-channel that ordinary physics cannot fit?" That makes the experiments
-exclusion measurements: a null result sets a limit, and a positive result is
-only the beginning. The longitudinal-mode and Kozyrev protocols are explicit
-null tests because the existing bounds are already below the claimed effect.
-The Tesla and Schumann protocols test whether a conventional model can account
-for the data before invoking a new channel.
+channel that ordinary physics cannot fit?" That makes the experiments exclusion
+measurements: a null result sets a limit, and a positive result is only the
+beginning.
+
+The longitudinal-mode and Kozyrev protocols are explicit null tests because the
+existing bounds are already below the claimed effect. The Tesla and Schumann
+protocols test whether a conventional model can account for the data before
+invoking a new channel.
 
 ## What a detection would require
 
@@ -30,6 +32,13 @@ analysis, a calibration that rules out the obvious systematics, an effect that
 survives a change of apparatus, and an independent replication. The claim
 dossiers state the upgrade condition for each case; see
 [How claims are judged](../claims/how-we-grade.md).
+
+## What this unlocks
+
+The protocols say what would move a claim. The next pages show what is already
+machine-checked and what is only a model: [the formal layer](../formal/index.md)
+and [the interactive lab](../lab/index.md). The conditions no protocol yet meets
+are collected in [the open questions](../open-questions.md).
 
 The protocols are linked from the relevant case pages:
 [Tesla](../tesla/index.md), [Kozyrev](../kozyrev/index.md), and

@@ -33,16 +33,18 @@ polyphase, resonant, and high-frequency equipment. The conventional readings of
 "earth resonance" are near-field coupling, ground return, and ELF cavity modes.
 The strong reading is a longitudinal vacuum mode, and no patent or demonstration
 in this corpus shows its signature. The history is on
-[page 6](../maxwell/06-the-tesla-thread.md); the later scalar-wave attribution
-is on [page 7](../maxwell/07-tesla-stargate-scalar-lineage.md).
+[the Tesla thread](../maxwell/06-the-tesla-thread.md); the technical case is on
+[the Tesla case](../tesla/index.md); the later attribution is on
+[the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md).
 
 **[`stargate-scalar-thought`](taxonomy.md#stargate-scalar-thought).** The
 hypothesis is that Stargate framed thoughts as scalar phenomena. The documents
 support something narrower: four of thirteen primary texts mention scalar, and
 two program documents list vector/scalar potentials as a candidate transmission
-mechanism. The thought-scalar thesis is uploader framing. The measured Tesla
+mechanism. The thought-scalar thesis is uploader framing. The document triage is
+[the Stargate essay](../essays/0003-stargate-scalar-thought.md); the measured
 citation trail is on
-[page 7](../maxwell/07-tesla-stargate-scalar-lineage.md).
+[the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md).
 
 **[`stargate-rv`](taxonomy.md#stargate-rv).** The program reported statistical
 anomalies, but the evidence is contested and has not survived controls. The
@@ -54,7 +56,7 @@ thoughts are scalar waves has no field equation, coupling, or encoding. It is
 restated in place as a neural scalar-field channel: specify the field, the
 coupling, the receiver, the decoder, and the noise model, then test whether a
 blinded held-out decoder beats chance. The status stays `unsubstantiated` (T6).
-[Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md).
+See [Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md).
 
 **[`zero-point-extraction`](taxonomy.md#zero-point-extraction).** Casimir and
 Lamb effects are real. Extracting net work from the vacuum is not. A passive
@@ -77,14 +79,20 @@ is falsified.
 
 The tier describes the source; the status describes the claim after assessment.
 A T0 patent establishes what Tesla claimed, not that the device worked as
-described. See [How claims are judged](how-we-grade.md) for the tiers, status
-vocabulary, and upgrade conditions. For how the four traditions are assembled
-into one narrative, see [the convergence](../convergence.md).
+described. The full rubric is in [How claims are judged](how-we-grade.md); the
+compact vocabulary is in [Start here](../start-here.md).
 
 Formal context is machine-readable in
 [`claims/qlf-crosswalk.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/claims/qlf-crosswalk.yml)
 and the host proof registry. No formal result changes an empirical status.
 
+## What this unlocks
+
+Ten claims, one question, and a status for each. The next pages turn the claims
+into test designs and formal results: [the experiments](../experiments/index.md)
+state what would decide each one, and [the formal layer](../formal/index.md)
+records what is machine-checked. The [open questions](../open-questions.md) page
+collects what none of them closes.
+
 The full dossiers, with steelman, formalization, signature, constraints, test,
-and upgrade condition, are in [the claim taxonomy](taxonomy.md). The test
-designs are in [the experiment protocols](../experiments/index.md).
+and upgrade condition, are in [the claim taxonomy](taxonomy.md).

@@ -1,25 +1,14 @@
 # The Tesla thread: an application interrupted
 
-**Claims touched:** [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian),
-[`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum)
-
-**Evidence tier:** T0 for Tesla's patents, lectures, notebook, 1919 article, and
-the contemporary fire report; T5 for the modern histories.
-
-**Status:** historical narrative. This page adds no physical claim and does not
-change the status of `tesla-non-hertzian`.
-
-## The question
-
 Did Tesla find a different application of Maxwell's equations, and was it lost?
 
 The short answer is yes to the first and partly to the second. Tesla worked in
 the quasi-static, near-field, and cavity regimes described on
-[the application-choices page](00-maxwell-as-a-framework.md). Those are ordinary
-Maxwell applications. The thread was interrupted twice: a fire in 1895 destroyed
-his laboratory and its records, and a funding collapse in 1904 stopped the
-Wardenclyffe project. The two events are usually told as one. They are nine years
-apart, and they interrupted different things.
+[the framework page](00-maxwell-as-a-framework.md). Those are ordinary Maxwell
+applications. The thread was interrupted twice: a fire in 1895 destroyed his
+laboratory and its records, and a funding collapse in 1904 stopped the
+Wardenclyffe project. The two events are usually told as one. They are nine
+years apart, and they interrupted different things.
 
 ## What he built
 
@@ -113,18 +102,18 @@ was not.
 ## The patents as a map of regimes
 
 The patents are best read as a map of applications, not as a single technology.
-The regimes are the ones on [page 0](00-maxwell-as-a-framework.md).
+The regimes are the ones on [the framework page](00-maxwell-as-a-framework.md).
 
 | Patent (year) | What it claims | Regime | What it demonstrates | What it does not demonstrate |
 |---|---|---|---|---|
 | US454622 (1891), System of Electric Lighting | high-frequency/resonant supply | quasi-static / lumped | resonant drive | wireless power or a new mode |
-| US613809 (1898), remote control | radio control via "natural media" | radiating / near-field signalling | demonstrated radio control | a scalar channel; "natural media" is the transmission medium |
+| US613809 (1898), remote control | radio control via "natural media" | radiating / near-field signalling | demonstrated radio control | a scalar channel |
 | US645576 (1900), System of Transmission of Electrical Energy | resonant transmission system | near-field / resonant | Tesla-coil apparatus | long-distance transfer |
 | US649621 (1900), Apparatus for Transmission of Electrical Energy | Tesla-coil apparatus | near-field / resonant | an apparatus claim | long-distance transfer |
-| US685957 (1901), Apparatus for the Utilization of Radiant Energy | rays/radiations charge a condenser; stored charge drives a circuit | source conversion | a conversion claim | zero-point extraction, over-unity, or measured efficiency |
+| US685957 (1901), Apparatus for the Utilization of Radiant Energy | rays charge a condenser; stored charge drives a circuit | source conversion | a conversion claim | zero-point extraction, over-unity, or measured efficiency |
 | US685958 (1901), Method of Utilizing Radiant Energy | method counterpart | source conversion | a conversion claim | the same |
 | US787412 (1905), Art of Transmitting Electrical Energy Through the Natural Mediums | "establishing stationary electrical waves in the earth" | earth resonance / ground return / cavity | a patent claim | a demonstrated channel |
-| US1119732 (1914), Apparatus for Transmitting Electrical Energy | high-\(Q\) resonant transformer / magnifying transmitter | near-field / resonant | an apparatus claim | a new vacuum mode |
+| US1119732 (1914), Apparatus for Transmitting Electrical Energy | high-\(Q\) resonant transformer | near-field / resonant | an apparatus claim | a new vacuum mode |
 
 A patent is T0 evidence of what Tesla claimed. It is not a measurement of
 efficiency, and it is not a field theory. The full generated list is in
@@ -194,15 +183,14 @@ Sources differ on Morgan's motive and on whether the break began as early as
 1902. Some accounts say Morgan withdrew when he learned the true purpose of the
 project; others treat it as a failed investment among many. The documents support
 the refusal and the collapse. They do not support a coordinated campaign of
-suppression, and this page does not assert one.
+suppression.
 
 ## The two disasters are nine years apart
 
-This is the point the popular story usually misses. The fire came first. It
-destroyed the record of the early work, at the moment when Tesla was becoming
-famous and the laboratory was the physical archive of the programme. The funding
-collapse came later. It killed the large-scale project, after the Colorado
-Springs work and after the patents.
+The fire came first. It destroyed the record of the early work, at the moment
+when Tesla was becoming famous and the laboratory was the physical archive of
+the programme. The funding collapse came later. It killed the large-scale
+project, after the Colorado Springs work and after the patents.
 
 Compressing the two into one story produces a simple narrative: Tesla was
 destroyed, and with him a technology. The actual chronology is more interesting.
@@ -212,28 +200,15 @@ physics of what he was doing: quasi-static coupling, near fields, and cavity
 modes are all ordinary Maxwell applications, and none of them becomes a new
 vacuum channel because the project failed.
 
-## What was cut off, and what was not
-
-What was cut off was a research programme. The plausible parts are the parts
-that survive in modern engineering: resonant near-field coupling, high-Q
-circuits, and the Earth-ionosphere cavity. Short-range wireless power is real.
-Schumann resonances are real. The quasi-static drive of a high-frequency coil is
-real. Those are the descendants of Tesla's better intuition.
-
-What was not cut off, and what the evidence does not support, is a long-distance
-power system based on a non-Hertzian channel. The patents claim earth-resonance
-transmission; they do not demonstrate a mechanism that beats the \(1/r^3\)
-falloff of a small coil pair, the bandwidth cost of high \(Q\), or the losses of
-the ground and the cavity. The strong reading needs a new vacuum degree of
-freedom. The cleanest version, a longitudinal polarization from a Proca mass, is
-excluded by about eleven orders of magnitude at 100 MHz. The historical
-interruption explains why the programme stopped. It does not explain away the
-physics.
-
-"Left undiscovered" is therefore true of the engineering path and false as proof
-of suppression. Tesla's alternative application was legitimate. The evidence
-that it could do what he hoped is missing, and the missing evidence is not all
-in the ashes of 1895.
+What was cut off was a research programme. The plausible parts survive in modern
+engineering: resonant near-field coupling, high-\(Q\) circuits, short-range
+wireless power, and the Earth-ionosphere cavity. What was not cut off — and what
+the evidence does not support — is a long-distance power system based on a
+non-Hertzian channel. The patents claim earth-resonance transmission; they do
+not demonstrate a mechanism that beats the \(1/r^3\) falloff of a small coil
+pair, the bandwidth cost of high \(Q\), or the losses of the ground and the
+cavity. The historical interruption explains why the programme stopped. It does
+not explain away the physics.
 
 ## What Tesla did not write
 
@@ -244,9 +219,10 @@ incident rays or radiations into stored charge; they do not claim extraction
 from the vacuum. No patent in this corpus claims over-unity efficiency. The 1919
 article's "absolutely unlimited" transmission is a claim, not a demonstration.
 
-The later "Tesla scalar wave" is an attribution, not a text. [Page 7](07-tesla-stargate-scalar-lineage.md)
-traces how the attribution was built, and measures how far the Stargate
-documents actually support it.
+The later "Tesla scalar wave" is an attribution, not a text.
+[The lineage page](07-tesla-stargate-scalar-lineage.md) traces how the
+attribution was built, and measures how far the Stargate documents actually
+support it.
 
 ## What would decide it
 
@@ -278,50 +254,31 @@ of the break. The Colorado Springs notebook records what Tesla observed and
 thought; it does not by itself establish that the Earth was resonating in the
 mode he inferred.
 
-The catalog records for these sources are in
-[`tesla-history.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/tesla-history.yml).
-The quotations are short, public-domain excerpts; no copyrighted biography text
-is reproduced.
-
-## Sources and tiers
-
 | Source | Tier | What it supports |
 |---|---|---|
 | *New York Times*, 14 March 1895 | T5 report; T0 artifact | the fire, the losses, Tesla's response |
 | Tesla, "On Light and Other High Frequency Phenomena," 1893 | T0 | the earth-resonance proposal and high-frequency programme |
 | Tesla, "The Problem of Increasing Human Energy," 1900 | T0 | the global wireless programme |
-| Tesla, "The True Wireless," 1919 | T0 artifact; Wikisource transcription | earth-current vocabulary; Hertz-wave critique; no "scalar" |
-| Tesla, *Colorado Springs Notes, 1899–1900* | T0 | the 1899 notebook and Tesla's interpretation |
+| Tesla, "The True Wireless," 1919 | T0 artifact; Wikisource transcription | earth-current vocabulary; no "scalar" |
+| Tesla, *Colorado Springs Notes, 1899–1900* | T0 | the notebook and Tesla's interpretation |
 | US645576, US649621, US787412, US1119732 | T0 | the patent claims |
 | US685957, US685958 | T0 | the radiant-energy conversion claims |
-| Carlson, *Tesla: Inventor of the Electrical Age*, 2013 | T5 | chronology, context, the fire and Wardenclyffe |
+| Carlson, *Tesla: Inventor of the Electrical Age*, 2013 | T5 | chronology and context |
 | Carlson, "Harnessing the Earth," 2007 | T5 | the earth-resonance programme |
 
-## Bottom line
+The catalog records are in
+[`tesla-history.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/tesla-history.yml).
+The quotations are short, public-domain excerpts; no copyrighted biography text
+is reproduced.
 
-The thread is worth studying because it shows how much of Maxwell's theory the
-textbook leaves out of the standard problem, not because it proves a hidden
-force. Tesla's better intuition was about regimes: resonance, near fields, and
-the Earth as a cavity. The fire and the funding explain why the programme
-stopped. The evidence explains why it did not become a technology.
+## What this unlocks
 
-Tesla's own physics was earth-current, resonant, high-frequency engineering, not
-a scalar field theory. The legend begins when later authors translate "earth
-current" into "scalar field." [Page 7](07-tesla-stargate-scalar-lineage.md)
-follows that translation and measures its documentary support.
-
-## What this page does not claim
-
-- No arson, sabotage, or coordinated suppression.
-- No working long-distance wireless-power system.
-- No scalar or longitudinal channel.
-- No claim that Tesla wrote a scalar field theory or published modified
-  Maxwell equations.
-- No claim that "scalar" or "non-Hertzian" is Tesla's own word in the 1893 or
-  1919 texts.
-- No claim that the fire or the funding changed the physics verdict.
-- No claim that Tesla was a fraud. The engineering was real; the strong
-  interpretation is what the evidence does not carry.
+Tesla's alternative was an application, not a new field. The technical case —
+what the engineering actually supports — is
+[the Tesla case](../tesla/index.md), and the claim assessment is
+[the wireless-power essay](../essays/0002-tesla-wireless-power.md). After
+Tesla, Part II turns to Kozyrev's different non-electromagnetic model, then
+returns to the Tesla-to-Stargate lineage and the documents that inherited it.
 
 ## References
 

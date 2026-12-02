@@ -4,6 +4,9 @@ The claim dossiers use two independent labels: a tier for the *source* and a
 status for the *claim* after assessment. The labels are bookkeeping, not the
 argument. The argument is in the dossier and in the test it implies.
 
+The compact version is in [Start here](../start-here.md). This page is the
+canonical rubric.
+
 ## Evidence tiers
 
 | Tier | Meaning | Example |
@@ -40,6 +43,19 @@ editor assesses. A research plan that lists vector and scalar potentials as a
 candidate mechanism is evidence that the idea was considered, not evidence that
 the mechanism exists. An uploader description is not a document finding.
 
+## Formal grades
+
+Formal results carry a separate grade: `F`, `F-CANDIDATE`, `READING`, `N`, or
+`NONE`. The grades describe the proof and the model, not the truth of the
+physical hypothesis. The audit rules are repository-only:
+[proof grading](https://github.com/PatrickMockridge/scalarphysics/blob/main/docs/formal/grading.md).
+The compact table is in [Start here](../start-here.md).
+
+A formal proof can establish what a stated model implies. It cannot establish
+that the model is nature, and it never changes an empirical status. The host
+Lean grades and their exact axiom footprints are recorded in
+[`claims/proof-registry.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/claims/proof-registry.yml).
+
 ## What would change our mind
 
 Every dossier ends with an upgrade condition: the observation that would move
@@ -49,9 +65,5 @@ mechanism, a replicated Kozyrev gyroscope effect at the claimed strength, or a
 calibrated Tesla transfer that no conventional near-field, ground-return, or
 cavity model can fit.
 
-A formal proof can establish what a stated model implies. It cannot establish
-that the model is nature, and it never changes an empirical status. The host
-Lean grades and their exact axiom footprints are recorded in
-[`claims/proof-registry.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/claims/proof-registry.yml).
-
-Continue with [the ten claims](index.md) or [the full dossiers](taxonomy.md).
+Continue with [the ten claims](index.md), [the experiment protocols](../experiments/index.md),
+or [the open questions](../open-questions.md).

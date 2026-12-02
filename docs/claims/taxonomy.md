@@ -2,9 +2,11 @@
 
 Each claim is steelmanned, formalized, and assigned an evidence tier and status.
 The tiers and status vocabulary are defined in
-[How claims are judged](how-we-grade.md). For the cross-claim synthesis, see
+[How claims are judged](how-we-grade.md); the compact version is in
+[Start here](../start-here.md). For the cross-claim synthesis, see
 [the evidence map](../essays/0004-evidence-map.md). For test designs, see
-[the experiment protocols](../experiments/index.md).
+[the experiment protocols](../experiments/index.md). For the gaps no claim
+closes, see [the open questions](../open-questions.md).
 
 ## whittaker-decomposition
 
