@@ -1,0 +1,259 @@
+schema_version: 1
+claim_id: kozyrev-causal-mechanics
+title: Time is a physical pseudo-scalar causal agent; rotation couples to its pattern and density.
+dossier: docs/claims/taxonomy.md#kozyrev-causal-mechanics
+senses:
+- kind: time_pseudoscalar
+  role: subject
+  note: Kozyrev assigns c2 a pseudo-scalar sign; Shikhobalov records opposite signs in early and later papers.
+- kind: causal_mechanics
+  role: subject
+  note: The linear force pair and the rotation-dependent additional force are the tractable formal core.
+- kind: torsion_balance
+  role: invokes
+  note: The claimed detector is a torsion balance or vibrating gyroscope, not an electromagnetic field probe.
+- kind: scalar_wave_claim
+  role: not_claimed
+  note: This is not an electromagnetic scalar or longitudinal wave claim; keep it distinct from longitudinal-vacuum.
+- kind: scalar_potential
+  role: not_claimed
+  note: Kozyrev does not supply a scalar potential or a gauge field.
+formalization:
+  kind: argument
+  statement: >-
+    Kozyrev asserts a pseudo-scalar c2 = dx/dt, a force pair, and a
+    rotation-dependent additional force of order (u/c2) F0 along the spin axis.
+    "Time density" is described verbally; no field equation, units, gradient
+    formula, Lagrangian, or coupling is supplied. The host reconstruction is
+    recorded separately in claims/proof-registry.yml and is not Kozyrev's
+    axiomatization.
+  assumptions:
+  - classical point mechanics
+  - linear response
+  - pseudo-scalar c2 (contested)
+  - cause/effect spatial and temporal separation
+  - three spatial dimensions
+  - no field equation for time density
+  - no independent replication
+  toy_model: true
+signature:
+  description: >-
+    A rotation-dependent weight or pendulum deflection proportional to weight
+    and rotation speed, with a sign fixed by the cause location; a variable
+    time density; and a claimed unshielded 1/r influence.
+  observable: Torsion-balance or gyroscope weight change; pendulum deflection; planetary asymmetry.
+  falsifiable: true
+constraints:
+- kind: theoretical
+  description: >-
+    No rigorous axiomatics or field equation. The pseudo-scalar c2 assignment is
+    not forced; Shikhobalov records sign changes across Kozyrev's papers and
+    recommends dropping pseudo-scalarity.
+  strength: qualitative
+  source_ids:
+  - kozyrev-1967-possibility
+  - shikhobalov-1996-critique
+- kind: experimental
+  description: >-
+    Multiple precision gyroscope-weighing experiments report null results at or
+    below the 1e-6 level, far below Kozyrev's claimed 1e-5.
+  strength: exclusion
+  source_ids:
+  - faller-1990-gyro-null
+  - quinn-picard-1990-gyro-null
+  - nitschke-wilmarth-1990-gyro-null
+  - imanishi-1991-gyro-null
+  - lorincz-tajmar-2015-gyro-null
+- kind: observational
+  description: >-
+    The 1960 Academy commission found no Saturn asymmetry and attributed
+    Jupiter's apparent asymmetry to banding rather than a geometric deformation.
+  strength: exclusion
+  source_ids:
+  - kozyrev-1960-commission
+- kind: documentary
+  description: >-
+    The 1958/1967/1971 texts are primary; Levich (1996) is the standard
+    scholarly secondary source and explicitly notes the absence of a rigorous
+    mathematical formulation.
+  strength: qualitative
+  source_ids:
+  - levich-1996-time
+- kind: theoretical
+  description: >-
+    A static conservative radial 1/r force in three dimensions is incompatible
+    with constant Gauss flux; a finite c2 gives a positive propagation delay and
+    contradicts an instantaneous influence.
+  strength: exclusion
+  source_ids:
+  - kozyrev-1967-possibility
+evidence:
+  tier:
+    primary: T0
+    additional: [T1, T4, T5]
+  status:
+    primary: unsupported
+    qualifier: primary_effect_falsified
+    components:
+    - axis: causal_mechanics_theory
+      status: unsupported
+    - axis: gyroscope_weight_change
+      status: unsupported
+    - axis: time_density_field
+      status: unsubstantiated
+    - axis: pseudoscalar_c2
+      status: unsubstantiated
+    - axis: primary_documentation
+      status: established
+  axes:
+    formal: NOT_ESTABLISHED
+    numerical: CANDIDATE
+    documentary: ESTABLISHED
+    empirical: UNSUPPORTED
+    bridge: NOT_APPLICABLE
+inputs:
+- name: claimed c2
+  value: 700 +/- 50 km/s (left-hand system)
+  provenance: fitted
+  source: kozyrev-1967-possibility
+- name: gyro rotor linear speed
+  value: 25 m/s
+  provenance: declared
+  source: kozyrev-1967-possibility
+- name: gyro rotor mass
+  value: 90 g
+  provenance: declared
+  source: kozyrev-1967-possibility
+- name: gyro weight change
+  value: -8 mg vertical; -4 mg horizontal
+  provenance: declared
+  source: kozyrev-1967-possibility
+- name: pendulum deflection
+  value: 0.07 mm at 2 m and 25 m/s
+  provenance: declared
+  source: kozyrev-1967-possibility
+- name: relaxation times
+  value: lead 14 s; aluminium 28 s; wood 70 s
+  provenance: declared
+  source: kozyrev-1967-possibility
+- name: planetary asymmetry
+  value: Jupiter eta = 3e-3 +/- 0.6e-3; Saturn eta = 7e-3 +/- 3e-3
+  provenance: declared
+  source: kozyrev-1967-possibility
+defeaters:
+  formal: No axiomatics or field equation; c2 sign and pseudo-scalarity are unstable.
+  interpretation: Treating a verbal time density as a field theory, or attributing Kaznacheyev's mirrors to Kozyrev.
+  numerical: The 8 mg gyro ratio is about 2.5 times u/c2; the 700 km/s and 2200 km/s values are incompatible; the relaxation fit depends on the wood density.
+  empirical: Precision gyroscope nulls; Saturn asymmetry not found; Jupiter bands explain the apparent asymmetry.
+  conceptual: A finite c2 contradicts instantaneous influence; energy transfer without momentum is frame-dependent if treated as a Lorentz four-vector; a 1/r radial law conflicts with 3D Gauss flux.
+dependencies:
+- relation: independent_of
+  target: longitudinal-vacuum
+  note: Kozyrev's time pattern is not a Proca longitudinal photon mode.
+- relation: independent_of
+  target: light-scalar-field
+  note: The closest formal home is a parity-odd scalar coupling, but Kozyrev does not state a Lagrangian.
+- relation: independent_of
+  target: stargate-scalar-thought
+  note: No documentary or formal link to Stargate in the primary texts.
+sources:
+- source_id: kozyrev-1958-causal-mechanics
+  statement_type: primary_document
+  locator: Pulkovo Observatory monograph
+- source_id: kozyrev-1967-possibility
+  statement_type: primary_document
+  locator: JPRS 45238 (1968); Zelmanov Journal 5 (2012), 188-220
+- source_id: kozyrev-1971-possibility
+  statement_type: primary_document
+  locator: Zeman (ed.), Time in Science and Philosophy, pp. 111-132
+- source_id: kozyrev-selected-works-1991
+  statement_type: primary_document
+  locator: Izbrannye trudy, Leningrad State University Press
+- source_id: kozyrev-1960-commission
+  statement_type: secondary_source
+  locator: Commission findings as summarized in later citations
+- source_id: levich-1996-time
+  statement_type: secondary_source
+  locator: World Scientific, 1996
+- source_id: shikhobalov-1996-critique
+  statement_type: secondary_source
+  locator: In Levich (ed.), 1996
+- source_id: faller-1990-gyro-null
+  statement_type: primary_document
+  locator: Phys. Rev. Lett. 64, 825
+- source_id: quinn-picard-1990-gyro-null
+  statement_type: primary_document
+  locator: Nature 343, 732
+- source_id: nitschke-wilmarth-1990-gyro-null
+  statement_type: primary_document
+  locator: Phys. Rev. Lett. 64, 2115
+- source_id: imanishi-1991-gyro-null
+  statement_type: primary_document
+  locator: J. Phys. Soc. Jpn. 60, 1150
+- source_id: lorincz-tajmar-2015-gyro-null
+  statement_type: primary_document
+  locator: Measurement 73 (2015)
+upgrade_conditions:
+- id: kc-upgrade-1
+  description: >-
+    A controlled, blinded torsion-balance or gyroscope experiment finds a
+    rotation-dependent weight change at the claimed 1e-5 level with thermal,
+    vibration, electrostatic, and bearing systematics excluded.
+  evidence_required: replication
+  independent_replication: true
+- id: kc-upgrade-2
+  description: >-
+    A complete axiomatization that derives c2 and the force law, fixes the sign
+    convention, and supplies a field equation for the claimed time density.
+  evidence_required: theory
+  independent_replication: false
+- id: kc-upgrade-3
+  description: >-
+    A primary document that resolves the 700 km/s, 550 km/s, and 2200 km/s
+    values and states which c2 convention is intended.
+  evidence_required: primary_document
+  independent_replication: false
+downgrade_conditions:
+- A further controlled null at or below 1e-6.
+- A demonstration that the 8 mg result is fully explained by geometry, vibration, or bearing effects.
+- A primary-text correction showing the 1/r influence claim is not Kozyrev's.
+tests:
+- protocol_path: docs/experiments/kozyrev-torsion-balance.md
+  sim_path: sims/kozyrev_causal.py
+  protocol_status: design_sketch
+  kill_condition: >-
+    A controlled blind torsion-balance or gyroscope experiment finds no
+    rotation-dependent weight change at the 1e-6 level.
+  decision_rule: >-
+    Run the protocol; a null at 1e-6 is consistent with the existing
+    replications and keeps C10 unsupported.
+qlf_crosswalk: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+constants:
+- kozyrev_c2_m_s
+- kozyrev_gyro_u_m_s
+- kozyrev_ratio_25_700000
+- kozyrev_claim_dm_over_m
+render:
+  surfaces:
+    taxonomy.dossier:
+    - unsupported
+    - falsified
+    - reconstruction
+    essay.0004.matrix:
+    - unsupported
+    - falsified
+    experiment.kozyrev-torsion-balance.status:
+    - unsupported
+  matrix:
+    claim: Time's pattern/density is a physical pseudo-scalar causal agent; rotation couples to it.
+    steelman: A parity-odd scalar coupled to rotation and entropy is coherent and testable; the laboratory effect has been tested and not found.
+    tier: T0/T1/T4/T5
+    status: '`unsupported`; primary effect falsified; reconstruction only'
+  essay:
+    document: Kozyrev 1958/1967; 1960 Academy commission
+    constraint: Null gyroscope replications; 1/r vs 3D Gauss flux; finite c2 vs instantaneous
+    test: Blinded torsion-balance/gyroscope protocol
+  maxwell: null
+provenance:
+  authored_by: formal proof layer migration
+  last_reviewed: '2026-12-02'

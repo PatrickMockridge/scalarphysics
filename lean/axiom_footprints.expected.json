@@ -1,0 +1,117 @@
+{
+  "ScalarPhysics.EM.Gauge.gauge_invariance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.EM.Polarization.finrank_transverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.EM.Proca.contract_proca": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.EM.Proca.proca_mass_shell": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.EM.Proca.proca_massless_gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.EM.Whittaker.eF_eG_orthogonal": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.EM.Whittaker.eF_transverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.EM.Whittaker.eG_transverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.EM.Whittaker.whittaker_basis_transverse": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Kozyrev.Arithmetic.c2_alpha_two": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Kozyrev.Arithmetic.weight_ratio_25_700000": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Kozyrev.Force.force_pair_cancels": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Kozyrev.Force.newtonian_limit": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Kozyrev.PseudoScalar.c2_parity": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Kozyrev.PseudoScalar.mirror_covariance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Kozyrev.Relativity.energy_only_has_momentum_after_boost": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Kozyrev.Relativity.exists_boost_reverses_spacelike": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Kozyrev.TimeDensity.delay_tendsto_zero_atTop": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Kozyrev.TimeDensity.delay_zero_iff": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Kozyrev.TimeDensity.finite_speed_delay_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Kozyrev.TimeDensity.inverse_square_of_constant_flux": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Kozyrev.TimeDensity.no_inverse_r_with_constant_flux": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Scalar.Coupling.derivative_coupling_no_force": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ]
+}

@@ -31,6 +31,7 @@ CLAIM_ORDER = [
     "kautz-thoughts",
     "zero-point-extraction",
     "electrogravitics",
+    "kozyrev-causal-mechanics",
 ]
 
 

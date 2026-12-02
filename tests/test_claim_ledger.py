@@ -10,12 +10,23 @@ def test_ledger_crosswalk_and_surfaces_validate() -> None:
     assert validate_claim_ledger.validate() == []
 
 
-def test_exactly_nine_claim_ids() -> None:
+def test_exactly_ten_claim_ids() -> None:
     ledgers = validate_claim_ledger.load_ledgers()
     assert set(ledgers) == validate_claim_ledger.CLAIM_IDS
     crosswalk = validate_claim_ledger.load_crosswalk()
     assert {claim["claim_id"] for claim in crosswalk["claims"]} == (
         validate_claim_ledger.CLAIM_IDS
+    )
+
+
+def test_kozyrev_claim_is_unsupported_and_not_empirical() -> None:
+    ledger = validate_claim_ledger.load_ledgers()["kozyrev-causal-mechanics"]
+    assert ledger["evidence"]["status"]["primary"] == "unsupported"
+    assert ledger["evidence"]["status"]["qualifier"] == "primary_effect_falsified"
+    assert ledger["evidence"]["axes"]["empirical"] == "UNSUPPORTED"
+    assert ledger["evidence"]["axes"]["bridge"] == "NOT_APPLICABLE"
+    assert ledger["qlf_crosswalk"] == (
+        "claims/qlf-crosswalk.yml#kozyrev-causal-mechanics"
     )
 
 

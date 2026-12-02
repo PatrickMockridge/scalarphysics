@@ -61,13 +61,17 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | `docs/claims/taxonomy.md` | Claim matrix and dossiers with evidence tiers and tests |
 | `claims/` | Typed claim ledger, frozen status baseline, constants, and the pinned QLF crosswalk |
 | `docs/analysis/qlf/` | Per-claim QLF physics crosswalk: what QLF does and does not supply |
+| `lean/` | Host Lean 4 + Mathlib proof package, axiom audit, and pinned manifest |
+| `claims/proof-registry.yml` | Canonical theorem/certificate registry with model tags and grades |
+| `docs/formal/` | Proof grading, generated registry, EM, scalar, Kozyrev, and limits |
+| `docs/kozyrev/` | Kozyrev overview, claims, sources, and reception |
 | `docs/methodology/` | Editorial stance, evidence tiers, review checklist |
 | `docs/study/` | Whittaker reading plan, timeline, 12-week study guide |
 | `docs/tesla/patent-index.md` | Generated index of the 111 local Tesla patents |
 | `sources/catalog/` | Source metadata, licenses, hashes, and relevance notes |
 | `sources/analysis/` | Generated Stargate corpus concordance and provenance triage |
 | `scripts/` | Fetch, validate, checksum, patent-index, and corpus-analysis tools |
-| `sims/` | Eight reproducible physics simulations |
+| `sims/` | Nine reproducible physics simulations (including the Kozyrev arithmetic/no-go checks) |
 
 ## Quickstart
 
@@ -90,7 +94,12 @@ make test
 make catalog
 make claims
 make claims-render
+make proofs-render
 make audit-math
+make lean-setup
+make lean-build
+make lean-audit
+make lean-verify
 make qlf-init
 make patents
 make stargate
@@ -111,6 +120,11 @@ make verify
 - The Quantum Logical Framework is an MIT-licensed git submodule pinned at
   `69f6ae2`. It is catalogued as a T3 structural-elucidation source, not
   empirical evidence; its physical bridges are `B-OPEN`.
+- Host proofs use Lean 4.34.0-rc1 and the Mathlib revision pinned in
+  `lean/lake-manifest.json`. QLF is not imported or built by the host package.
+  The Lean CI job is authoritative; `make verify` remains Python/MkDocs-only.
+- Kozyrev primary texts are link-only. The 1958, 1967, and 1971 publications
+  are distinct; no text is mirrored. See `sources/catalog/kozyrev.yml`.
 - MathJax 3.2.2 is self-hosted under `docs/assets/vendor/mathjax/`
   (Apache-2.0). There is no external math CDN; the site renders equations
   offline.
@@ -168,6 +182,9 @@ Milestone 2 (evidence hardening):
   parity fixtures, and a GitHub Pages workflow;
 - a typed claim ledger, a frozen status baseline, and a per-claim QLF physics
   crosswalk that grades formal results without changing empirical status;
+- a host Lean 4 + Mathlib proof layer with an exact `#print axioms` audit, a
+  proof registry, Python certificates, and a new canonical Kozyrev claim
+  (`kozyrev-causal-mechanics`, `unsupported` / `primary_effect_falsified`);
 - figure, checksum, and CI automation.
 
 MkDocs Material remains the final presentation step; the Markdown structure is

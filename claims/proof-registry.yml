@@ -1,0 +1,1116 @@
+schema_version: 1
+policy:
+  empirical_status_effect: none
+  allowed_axioms: [propext, Classical.choice, Quot.sound]
+  host_bridge: OPEN
+models:
+  - id: source-arithmetic
+    layer: STANDARD
+    model_tag: SOURCE_ARITHMETIC
+    assumptions:
+      - Exact arithmetic on numbers quoted by the source.
+  - id: standard-maxwell
+    layer: STANDARD
+    model_tag: STANDARD
+    assumptions:
+      - Source-free vacuum.
+      - Plane-wave mode with real field components.
+      - Classical Maxwell mode algebra.
+  - id: proca-massive
+    layer: EXTENSION
+    model_tag: HYPOTHETICAL
+    assumptions:
+      - A massive vector field with mass parameter m.
+      - Momentum-space Proca equation.
+      - Minkowski signature (+,-,-,-).
+  - id: light-scalar-derivative
+    layer: EXTENSION
+    model_tag: HYPOTHETICAL
+    assumptions:
+      - Massless scalar with purely derivative coupling to a conserved current.
+      - Momentum-space algebra.
+  - id: kozyrev-linear
+    layer: KOZYREV
+    model_tag: RECONSTRUCTION
+    assumptions:
+      - Classical point mechanics.
+      - Linear response.
+      - Pseudo-scalar c2 (contested; Shikhobalov 1996).
+      - Force pair of order (u/c2) F0 along the spin axis.
+      - Three spatial dimensions.
+      - No field equation for time density.
+  - id: kozyrev-gauss
+    layer: KOZYREV
+    model_tag: RECONSTRUCTION
+    assumptions:
+      - Static radial field in three dimensions.
+      - Constant flux through every sphere (Gauss premise).
+  - id: lorentz-sr
+    layer: STANDARD
+    model_tag: STANDARD
+    assumptions:
+      - 1+1D special relativity.
+      - Units c = 1.
+  - id: ideal-cavity
+    layer: TOY
+    model_tag: TOY
+    assumptions:
+      - Lossless identical LC resonators.
+      - Ideal spherical Earth-ionosphere cavity.
+  - id: statistical-null
+    layer: TOY
+    model_tag: TOY
+    assumptions:
+      - Exact binomial null.
+      - Friis link budget.
+  - id: interpretive-scope
+    layer: INTERPRETIVE
+    model_tag: INTERPRETIVE
+    assumptions:
+      - No field equation, coupling, or encoding is specified.
+entries:
+  - id: em-gauge-mode
+    claim_id: whittaker-decomposition
+    model: standard-maxwell
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.EM.Gauge.gauge_invariance
+    lean_module: ScalarPhysics/EM/Gauge.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Plane-wave mode.
+      - Real field components.
+    assumption_review:
+      exhaustive: true
+      reviewer: standard electromagnetism
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/em_symbolic.py::gauge_residuals
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#whittaker-decomposition
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      Lean proves that the plane-wave gauge shift A -> A + lam k,
+      phi -> phi + lam omega leaves the electric and magnetic mode vectors
+      unchanged.
+    scope: Mode algebra; the continuum statement is the pointwise extension.
+    kill_conditions:
+      - A mode whose E or B changes under the gauge shift.
+  - id: em-proca-contraction
+    claim_id: longitudinal-vacuum
+    model: proca-massive
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.EM.Proca.contract_proca
+    lean_module: ScalarPhysics/EM/Proca.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Massive vector extension.
+      - Momentum-space equation.
+    assumption_review:
+      exhaustive: true
+      reviewer: standard proca algebra
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/em_symbolic.py::proca_contraction
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#longitudinal-vacuum
+    physical_bridge: OPEN
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      Contracting the Proca equation with k gives -m^2 (k·A); the algebra is
+      exact in Minkowski signature.
+    scope: Massive-vector extension; not a claim that the photon has a mass.
+    kill_conditions:
+      - A Proca mode that violates the contraction identity.
+  - id: em-proca-mass-shell
+    claim_id: longitudinal-vacuum
+    model: proca-massive
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.EM.Proca.proca_mass_shell
+    lean_module: ScalarPhysics/EM/Proca.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Massive vector extension.
+      - Nonzero mode.
+    assumption_review:
+      exhaustive: true
+      reviewer: standard proca algebra
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/em_symbolic.py::proca_contraction
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#longitudinal-vacuum
+    physical_bridge: OPEN
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      A nonzero massive Proca mode satisfies k·A = 0 and k^2 = m^2; the
+      longitudinal mode is tied to the mass shell, not to a generic Maxwell
+      mode.
+    scope: Massive-vector extension; the physical mass bound remains empirical.
+    kill_conditions:
+      - A nonzero massive Proca mode with k·A != 0 or k^2 != m^2.
+  - id: em-proca-massless-gauge
+    claim_id: longitudinal-vacuum
+    model: standard-maxwell
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.EM.Proca.proca_massless_gauge
+    lean_module: ScalarPhysics/EM/Proca.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Massless limit.
+      - Gauge shift A -> A + lam k.
+    assumption_review:
+      exhaustive: true
+      reviewer: standard electromagnetism
+      reviewed_at: '2026-12-02'
+    python_certificate: null
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#longitudinal-vacuum
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      In the massless limit the Proca equation is invariant under A -> A + lam k;
+      the longitudinal polarization is gauge, not physical.
+    scope: Standard massless Maxwell algebra.
+    kill_conditions:
+      - A massless mode whose equation changes under the gauge shift.
+  - id: em-transverse-dimension
+    claim_id: whittaker-decomposition
+    model: standard-maxwell
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.EM.Polarization.finrank_transverse
+    lean_module: ScalarPhysics/EM/Polarization.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Nonzero wavevector.
+      - Three spatial dimensions.
+    assumption_review:
+      exhaustive: true
+      reviewer: standard electromagnetism
+      reviewed_at: '2026-12-02'
+    python_certificate: null
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#whittaker-decomposition
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      For nonzero k, the solutions of k·E = 0 form a 2-dimensional transverse
+      plane; these are the two physical polarizations.
+    scope: Euclidean mode space; the gauge quotient removes the longitudinal direction.
+    kill_conditions:
+      - A nonzero k whose transverse plane has dimension other than 2.
+  - id: em-whittaker-ef
+    claim_id: whittaker-decomposition
+    model: standard-maxwell
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.EM.Whittaker.eF_transverse
+    lean_module: ScalarPhysics/EM/Whittaker.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Plane-wave mode.
+    assumption_review:
+      exhaustive: true
+      reviewer: standard electromagnetism
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/em_symbolic.py::whittaker_basis
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#whittaker-decomposition
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: The TM basis vector e_F is transverse to k.
+    scope: Mode-level TE/TM algebra.
+    kill_conditions: []
+  - id: em-whittaker-eg
+    claim_id: whittaker-decomposition
+    model: standard-maxwell
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.EM.Whittaker.eG_transverse
+    lean_module: ScalarPhysics/EM/Whittaker.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Plane-wave mode.
+    assumption_review:
+      exhaustive: true
+      reviewer: standard electromagnetism
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/em_symbolic.py::whittaker_basis
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#whittaker-decomposition
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: The TE basis vector e_G is transverse to k.
+    scope: Mode-level TE/TM algebra.
+    kill_conditions: []
+  - id: em-whittaker-orthogonal
+    claim_id: whittaker-decomposition
+    model: standard-maxwell
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.EM.Whittaker.eF_eG_orthogonal
+    lean_module: ScalarPhysics/EM/Whittaker.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Plane-wave mode.
+    assumption_review:
+      exhaustive: true
+      reviewer: standard electromagnetism
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/em_symbolic.py::whittaker_basis
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#whittaker-decomposition
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: The TE and TM basis vectors are orthogonal.
+    scope: Mode-level TE/TM algebra.
+    kill_conditions: []
+  - id: em-whittaker-basis
+    claim_id: whittaker-decomposition
+    model: standard-maxwell
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.EM.Whittaker.whittaker_basis_transverse
+    lean_module: ScalarPhysics/EM/Whittaker.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Plane-wave mode.
+    assumption_review:
+      exhaustive: true
+      reviewer: standard electromagnetism
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/em_symbolic.py::whittaker_basis
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#whittaker-decomposition
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      The two Hertz/TE-TM basis vectors are transverse and orthogonal, the
+      mode-level core of the two-scalar representation.
+    scope: Mode-level; no third propagating mode is introduced.
+    kill_conditions:
+      - A mode whose TE/TM basis fails transversality or orthogonality.
+  - id: scalar-derivative-no-force
+    claim_id: light-scalar-field
+    model: light-scalar-derivative
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.Scalar.Coupling.derivative_coupling_no_force
+    lean_module: ScalarPhysics/Scalar/Coupling.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Purely derivative coupling.
+      - Conserved current k·J = 0.
+    assumption_review:
+      exhaustive: true
+      reviewer: scalar extension
+      reviewed_at: '2026-12-02'
+    python_certificate: null
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#light-scalar-field
+    physical_bridge: OPEN
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      A purely derivative coupling to a conserved current vanishes in
+      momentum space; a massless scalar with only this coupling has no static
+      force.
+    scope: Momentum-space algebra for the stated coupling class.
+    kill_conditions:
+      - Exhibit a derivative coupling that produces a static force with a conserved current.
+  - id: kc-c2-parity
+    claim_id: kozyrev-causal-mechanics
+    model: kozyrev-linear
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.Kozyrev.PseudoScalar.c2_parity
+    lean_module: ScalarPhysics/Kozyrev/PseudoScalar.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - c2 = dx/dt.
+    assumption_review:
+      exhaustive: true
+      reviewer: kozyrev reconstruction
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::pseudoscalar_sign_example
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: Reversing the spatial difference reverses the sign of c2.
+    scope: Definitional model of the pseudo-scalar assignment; the sign convention is contested.
+    kill_conditions: []
+  - id: kc-mirror-covariance
+    claim_id: kozyrev-causal-mechanics
+    model: kozyrev-linear
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.Kozyrev.PseudoScalar.mirror_covariance
+    lean_module: ScalarPhysics/Kozyrev/PseudoScalar.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - The additional force is j (u/c2) F0.
+    assumption_review:
+      exhaustive: true
+      reviewer: kozyrev reconstruction
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::pseudoscalar_sign_example
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      Under (u,c2,j) -> (-u,-c2,-j), the ratio u/c2 is invariant and the force
+      flips with j; the absolute pseudo-scalar sign is not observable in the
+      product.
+    scope: Model-level parity covariance.
+    kill_conditions: []
+  - id: kc-force-pair
+    claim_id: kozyrev-causal-mechanics
+    model: kozyrev-linear
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.Kozyrev.Force.force_pair_cancels
+    lean_module: ScalarPhysics/Kozyrev/Force.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Equal and opposite additional forces.
+    assumption_review:
+      exhaustive: true
+      reviewer: kozyrev reconstruction
+      reviewed_at: '2026-12-02'
+    python_certificate: null
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: The force pair sums to zero, so the model transfers no net momentum.
+    scope: Model-level force pair.
+    kill_conditions: []
+  - id: kc-newtonian-limit
+    claim_id: kozyrev-causal-mechanics
+    model: kozyrev-linear
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.Kozyrev.Force.newtonian_limit
+    lean_module: ScalarPhysics/Kozyrev/Force.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - The force scales as u F0 / c2.
+    assumption_review:
+      exhaustive: true
+      reviewer: kozyrev reconstruction
+      reviewed_at: '2026-12-02'
+    python_certificate: null
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: As c2 tends to infinity, the additional force tends to zero.
+    scope: Model-level limit; the physical value of c2 remains fitted.
+    kill_conditions: []
+  - id: kc-gauss-constant-flux
+    claim_id: kozyrev-causal-mechanics
+    model: kozyrev-gauss
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.Kozyrev.TimeDensity.inverse_square_of_constant_flux
+    lean_module: ScalarPhysics/Kozyrev/TimeDensity.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Static radial field.
+      - Constant flux through every sphere.
+    assumption_review:
+      exhaustive: true
+      reviewer: kozyrev reconstruction
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::gauss_flux_certificate
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: raises_burden
+    empirical_status_effect: none
+    statement: Constant radial flux forces E(r) = Q / (4 pi r^2).
+    scope: Conditional on the Gauss-flux premise.
+    kill_conditions: []
+  - id: kc-gauss-no-inverse-r
+    claim_id: kozyrev-causal-mechanics
+    model: kozyrev-gauss
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.Kozyrev.TimeDensity.no_inverse_r_with_constant_flux
+    lean_module: ScalarPhysics/Kozyrev/TimeDensity.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Static radial field.
+      - Constant flux through every sphere.
+    assumption_review:
+      exhaustive: true
+      reviewer: kozyrev reconstruction
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::gauss_flux_certificate
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: raises_burden
+    empirical_status_effect: none
+    statement: A literal 1/r radial field has non-constant flux unless Q = 0.
+    scope: Excludes a static conservative 3D 1/r law, not every non-conserved model.
+    kill_conditions:
+      - Supply a non-conserved or non-3D field equation that produces the claimed 1/r force.
+  - id: kc-delay-positive
+    claim_id: kozyrev-causal-mechanics
+    model: source-arithmetic
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.Kozyrev.TimeDensity.finite_speed_delay_pos
+    lean_module: ScalarPhysics/Kozyrev/TimeDensity.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::delay_table
+    constant_refs: [kozyrev_c2_m_s]
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: raises_burden
+    empirical_status_effect: none
+    statement: A finite c2 gives a positive delay for positive distance.
+    scope: Arithmetic dichotomy.
+    kill_conditions: []
+  - id: kc-delay-zero
+    claim_id: kozyrev-causal-mechanics
+    model: source-arithmetic
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.Kozyrev.TimeDensity.delay_zero_iff
+    lean_module: ScalarPhysics/Kozyrev/TimeDensity.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: null
+    constant_refs: [kozyrev_c2_m_s]
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: raises_burden
+    empirical_status_effect: none
+    statement: For nonzero c2, a zero delay is equivalent to zero distance.
+    scope: Arithmetic dichotomy.
+    kill_conditions: []
+  - id: kc-delay-limit
+    claim_id: kozyrev-causal-mechanics
+    model: source-arithmetic
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.Kozyrev.TimeDensity.delay_tendsto_zero_atTop
+    lean_module: ScalarPhysics/Kozyrev/TimeDensity.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: null
+    constant_refs: [kozyrev_c2_m_s]
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: raises_burden
+    empirical_status_effect: none
+    statement: The delay tends to zero as c2 tends to infinity, recovering the instantaneous limit.
+    scope: Arithmetic dichotomy.
+    kill_conditions: []
+  - id: kc-ftl-causality-lean
+    claim_id: kozyrev-causal-mechanics
+    model: lorentz-sr
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.Kozyrev.Relativity.exists_boost_reverses_spacelike
+    lean_module: ScalarPhysics/Kozyrev/Relativity.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - 1+1D special relativity.
+    assumption_review:
+      exhaustive: true
+      reviewer: special relativity
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev_lorentz.py::reverse_spacelike
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: raises_burden
+    empirical_status_effect: none
+    statement: >-
+      For 0 < t < x, a boost with |v| < 1 reverses the time order of a
+      spacelike pair.
+    scope: Signal interpretation; an acausal correlation is outside the theorem.
+    kill_conditions:
+      - Show that the influence is not a signal and is not Lorentz-covariant.
+  - id: kc-energy-momentum-lean
+    claim_id: kozyrev-causal-mechanics
+    model: lorentz-sr
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.Kozyrev.Relativity.energy_only_has_momentum_after_boost
+    lean_module: ScalarPhysics/Kozyrev/Relativity.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - The energy is the time component of a Lorentz four-vector.
+    assumption_review:
+      exhaustive: true
+      reviewer: special relativity
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev_lorentz.py::energy_momentum_certificate
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: raises_burden
+    empirical_status_effect: none
+    statement: >-
+      A zero-momentum, nonzero-energy state acquires nonzero momentum
+      -gamma v E after a boost.
+    scope: Four-vector interpretation; a non-four-vector construct is outside the theorem.
+    kill_conditions:
+      - Specify an operational non-four-vector energy transfer and its transformation law.
+  - id: kc-weight-ratio-lean
+    claim_id: kozyrev-causal-mechanics
+    model: source-arithmetic
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.Kozyrev.Arithmetic.weight_ratio_25_700000
+    lean_module: ScalarPhysics/Kozyrev/Arithmetic.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::weight_ratio_certificate
+    constant_refs: [kozyrev_gyro_u_m_s, kozyrev_c2_m_s, kozyrev_ratio_25_700000]
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      Lean proves weightRatio 25 700000 = 1/28000 for the source's spin-speed
+      and causal-speed example.
+    scope: Exact source arithmetic; not a measurement or a physical derivation.
+    kill_conditions: []
+  - id: kc-c2-alpha-lean
+    claim_id: kozyrev-causal-mechanics
+    model: source-arithmetic
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.Kozyrev.Arithmetic.c2_alpha_two
+    lean_module: ScalarPhysics/Kozyrev/Arithmetic.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::c2_alpha_certificate
+    constant_refs: [kozyrev_c2_m_s]
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      Lean proves the eq. (7) arithmetic with the free factor alpha = 2 and
+      the 350 km/s unit: 2 * 350 = 700.
+    scope: Source arithmetic; the alpha=2 choice is a fit, not a derivation.
+    kill_conditions: []
+  - id: kc-weight-ratio
+    claim_id: kozyrev-causal-mechanics
+    model: source-arithmetic
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::weight_ratio_certificate
+    constant_refs: [kozyrev_gyro_u_m_s, kozyrev_c2_m_s, kozyrev_ratio_25_700000]
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      The pendulum ratio 0.07 mm / 2 m is 3.5e-5, within about 2% of
+      u/c2 = 25/700000; the 8 mg gyro ratio is about 2.5 times u/c2.
+    scope: Source arithmetic only; not a measurement or a model derivation.
+    kill_conditions: []
+  - id: kc-c2-alpha
+    claim_id: kozyrev-causal-mechanics
+    model: source-arithmetic
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::c2_alpha_certificate
+    constant_refs: [kozyrev_c2_m_s]
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      Eq. (7) uses a free factor alpha; alpha=2 gives 700 km/s, while the
+      fine-structure value gives about 2.5 km/s. The 2200 km/s value is a
+      different normalization.
+    scope: Source arithmetic; the alpha=2 choice is a fit, not a derivation.
+    kill_conditions: []
+  - id: kc-c2-interval
+    claim_id: kozyrev-causal-mechanics
+    model: source-arithmetic
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::c2_interval_excludes_2200
+    constant_refs: [kozyrev_c2_m_s]
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: The quoted 2200 km/s value lies outside the 700 +/- 50 km/s interval.
+    scope: Source arithmetic.
+    kill_conditions: []
+  - id: kc-delays
+    claim_id: kozyrev-causal-mechanics
+    model: source-arithmetic
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::delay_table
+    constant_refs: [kozyrev_c2_m_s]
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: raises_burden
+    empirical_status_effect: none
+    statement: >-
+      A finite c2 gives positive delays: 1.43 us at 1 m, 14.3 us at 10 m,
+      about 2.47 days at 1 AU, and about 3.7e3 years from Sirius.
+    scope: Arithmetic dichotomy; not a claim about what Kozyrev intended by "instantaneous".
+    kill_conditions:
+      - Show that the claimed influence is not a signal and is not governed by c2.
+  - id: kc-relaxation
+    claim_id: kozyrev-causal-mechanics
+    model: source-arithmetic
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::relaxation_fit
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      The three quoted relaxation times fit tau ~ 1/sqrt(rho) to about 5%;
+      the fit depends on the assumed densities, especially wood.
+    scope: Three-point conditional fit; not an independent measurement.
+    kill_conditions: []
+  - id: kc-null-limits
+    claim_id: kozyrev-causal-mechanics
+    model: source-arithmetic
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::null_limit_table
+    constant_refs: [kozyrev_claim_dm_over_m]
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: adds_constraint
+    empirical_status_effect: none
+    statement: >-
+      The quoted precision experiments limit Delta m/m to the 1e-6 level or
+      below, an order of magnitude or more beneath the claimed 1e-5.
+    scope: Order-of-magnitude comparison from cited limits; no new data.
+    kill_conditions: []
+  - id: kc-frame-dragging
+    claim_id: kozyrev-causal-mechanics
+    model: source-arithmetic
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::frame_dragging_certificate
+    constant_refs: [kozyrev_gyro_u_m_s, kozyrev_claim_dm_over_m]
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: adds_constraint
+    empirical_status_effect: none
+    statement: >-
+      A laboratory Lense-Thirring estimate is about 1e-14 rad/s and an
+      equivalent Delta m/m ~ 1e-15, roughly 1e9 below the claimed effect.
+    scope: Order-of-magnitude comparison, not a derivation of the claimed effect.
+    kill_conditions: []
+  - id: kc-pseudoscalar-sign
+    claim_id: kozyrev-causal-mechanics
+    model: kozyrev-linear
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions:
+      - The observable is the ratio u/c2.
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::pseudoscalar_sign_example
+    constant_refs: [kozyrev_gyro_u_m_s, kozyrev_c2_m_s]
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: A ratio-only observable is invariant under a simultaneous sign flip of u and c2.
+    scope: Model-level observation; the absolute pseudo-scalar sign is not fixed by the ratio.
+    kill_conditions: []
+  - id: kc-gauss-no-go
+    claim_id: kozyrev-causal-mechanics
+    model: kozyrev-gauss
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions:
+      - The claimed influence is a static radial field with constant flux.
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev.py::gauss_flux_certificate
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: raises_burden
+    empirical_status_effect: none
+    statement: >-
+      A 1/r radial field has flux growing with r; constant flux requires a
+      1/r^2 field. A literal fixed-source 1/r law is not flux-conserving.
+    scope: Excludes a static conservative 3D 1/r law, not every non-conserved model.
+    kill_conditions:
+      - Supply a non-conserved or non-3D field equation that produces the claimed 1/r force.
+  - id: kc-ftl-causality
+    claim_id: kozyrev-causal-mechanics
+    model: lorentz-sr
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions:
+      - The instantaneous influence is a signal between spacelike-separated events.
+      - Lorentz covariance holds.
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev_lorentz.py::reverse_spacelike
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: raises_burden
+    empirical_status_effect: none
+    statement: >-
+      For a spacelike pair with 0 < t < x, a boost with |v| < 1 reverses the
+      time order; an instantaneous signal therefore admits a frame with the
+      effect before the cause.
+    scope: Applies to a signal; an acausal correlation is outside this no-go.
+    kill_conditions:
+      - Show that the influence is not a signal and that the model is not Lorentz-covariant.
+  - id: kc-energy-momentum
+    claim_id: kozyrev-causal-mechanics
+    model: lorentz-sr
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions:
+      - The transferred energy is the time component of a Lorentz four-vector.
+    assumption_review:
+      exhaustive: true
+      reviewer: source arithmetic
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/kozyrev_lorentz.py::energy_momentum_certificate
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: raises_burden
+    empirical_status_effect: none
+    statement: >-
+      If a state has zero momentum and nonzero energy in S, a boost gives
+      p' = -gamma v E, which is nonzero; "energy without momentum" is
+      frame-dependent under a four-vector interpretation.
+    scope: Applies to a Lorentz four-vector; a non-four-vector construct is outside the theorem.
+    kill_conditions:
+      - Specify an operational non-four-vector energy transfer and its transformation law.
+  - id: tesla-lc-modes
+    claim_id: tesla-non-hertzian
+    model: ideal-cavity
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions:
+      - Lossless identical LC resonators.
+    assumption_review:
+      exhaustive: true
+      reviewer: toy model
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/tesla.py::lc_normal_modes
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#tesla-non-hertzian
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: Coupled identical LC resonators have normal-mode frequencies omega0/sqrt(1 +/- k).
+    scope: Lossless toy model; not a measurement of a Tesla coil.
+    kill_conditions: []
+  - id: tesla-schumann
+    claim_id: tesla-non-hertzian
+    model: ideal-cavity
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions:
+      - Ideal spherical Earth-ionosphere cavity.
+    assumption_review:
+      exhaustive: true
+      reviewer: toy model
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/tesla.py::schumann
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#tesla-non-hertzian
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: The ideal cavity gives f_n = c/(2 pi R) sqrt(n(n+1)); the fundamental is about 10.6 Hz.
+    scope: Ideal cavity; observed Schumann frequencies differ.
+    kill_conditions: []
+  - id: tesla-efficiency
+    claim_id: tesla-non-hertzian
+    model: ideal-cavity
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions:
+      - Passive lossless coupling.
+    assumption_review:
+      exhaustive: true
+      reviewer: toy model
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/tesla.py::passive_efficiency
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#tesla-non-hertzian
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: The ideal passive transfer efficiency is at most one.
+    scope: Toy model; not a full network theorem.
+    kill_conditions: []
+  - id: stargate-rv-binomial
+    claim_id: stargate-rv
+    model: statistical-null
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions:
+      - Exact binomial null.
+    assumption_review:
+      exhaustive: true
+      reviewer: statistics
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/statistics.py::binomial_tail
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#stargate-rv
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: A binomial tail gives the null probability for a stated hit count and chance rate.
+    scope: Statistical certificate only; it does not establish anomalous cognition.
+    kill_conditions: []
+  - id: stargate-link-budget
+    claim_id: stargate-scalar-thought
+    model: statistical-null
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions:
+      - Friis link budget.
+    assumption_review:
+      exhaustive: true
+      reviewer: engineering
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/statistics.py::link_budget
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#stargate-scalar-thought
+    physical_bridge: NOT_APPLICABLE
+    status_effect: adds_constraint
+    empirical_status_effect: none
+    statement: Received power falls with distance squared for a fixed aperture and wavelength.
+    scope: Standard link budget; it does not model a hypothetical scalar channel.
+    kill_conditions: []
+  - id: zero-point-scope
+    claim_id: zero-point-extraction
+    model: interpretive-scope
+    proof_grade: NONE
+    audit_status: absent
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: scope review
+      reviewed_at: '2026-12-02'
+    python_certificate: null
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#zero-point-extraction
+    physical_bridge: NOT_APPLICABLE
+    status_effect: none
+    empirical_status_effect: none
+    statement: No host Lean thermodynamic no-go is claimed yet; the extraction claim remains unsupported.
+    scope: Recorded to prevent inventing a theorem.
+    kill_conditions: []
+  - id: electrogravitics-scope
+    claim_id: electrogravitics
+    model: interpretive-scope
+    proof_grade: NONE
+    audit_status: absent
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: scope review
+      reviewed_at: '2026-12-02'
+    python_certificate: null
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#electrogravitics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: none
+    empirical_status_effect: none
+    statement: No host Lean electrogravitics theorem is claimed; the ion-wind explanation remains the supported one.
+    scope: Recorded to prevent inventing a theorem.
+    kill_conditions: []
+  - id: kautz-scope
+    claim_id: kautz-thoughts
+    model: interpretive-scope
+    proof_grade: NONE
+    audit_status: absent
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: scope review
+      reviewed_at: '2026-12-02'
+    python_certificate: null
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kautz-thoughts
+    physical_bridge: NOT_APPLICABLE
+    status_effect: none
+    empirical_status_effect: none
+    statement: No field equation, coupling, or encoding is specified; the claim is not formalizable as stated.
+    scope: Recorded as NONE/interpretive.
+    kill_conditions: []
+  - id: kc-interpretive-scope
+    claim_id: kozyrev-causal-mechanics
+    model: interpretive-scope
+    proof_grade: NONE
+    audit_status: absent
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions: []
+    assumption_review:
+      exhaustive: true
+      reviewer: scope review
+      reviewed_at: '2026-12-02'
+    python_certificate: null
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
+    physical_bridge: NOT_APPLICABLE
+    status_effect: none
+    empirical_status_effect: none
+    statement: Kozyrev's later "time density" prose has no specified field equation, coupling, or encoding.
+    scope: Not formalizable as stated; recorded to prevent inventing a theorem.
+    kill_conditions: []

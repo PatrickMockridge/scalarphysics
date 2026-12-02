@@ -37,6 +37,16 @@ def test_bound_ratio_matches_the_derived_ratio() -> None:
     assert abs(actual - expected) <= 1e-12 * expected
 
 
+def test_kozyrev_ratio_matches_the_claimed_values() -> None:
+    constants = _constants()
+    expected = (
+        constants["kozyrev_gyro_u_m_s"]["value"]
+        / constants["kozyrev_c2_m_s"]["value"]
+    )
+    actual = constants["kozyrev_ratio_25_700000"]["value"]
+    assert abs(actual - expected) <= 1e-15 * expected
+
+
 def test_every_consumer_exists() -> None:
     for name, constant in _constants().items():
         for consumer in constant["consumers"]:

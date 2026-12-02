@@ -1,0 +1,124 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$title": "Scalar-physics host proof registry",
+  "type": "object",
+  "required": ["schema_version", "policy", "models", "entries"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "policy": {
+      "type": "object",
+      "required": ["empirical_status_effect", "allowed_axioms", "host_bridge"],
+      "properties": {
+        "empirical_status_effect": {"const": "none"},
+        "allowed_axioms": {
+          "type": "array",
+          "items": {"type": "string"},
+          "minItems": 1
+        },
+        "host_bridge": {"enum": ["OPEN", "NOT_APPLICABLE"]}
+      },
+      "additionalProperties": true
+    },
+    "models": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": ["id", "layer", "model_tag", "assumptions"],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+          "layer": {
+            "enum": ["STANDARD", "EXTENSION", "KOZYREV", "RECONSTRUCTION", "TOY", "INTERPRETIVE"]
+          },
+          "model_tag": {
+            "enum": ["STANDARD", "SOURCE_ARITHMETIC", "HYPOTHETICAL", "RECONSTRUCTION", "TOY", "INTERPRETIVE"]
+          },
+          "assumptions": {
+            "type": "array",
+            "items": {"type": "string", "minLength": 1}
+          }
+        },
+        "additionalProperties": true
+      }
+    },
+    "entries": {
+      "type": "array",
+      "minItems": 1,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "claim_id",
+          "model",
+          "proof_grade",
+          "audit_status",
+          "theorem",
+          "lean_module",
+          "axiom_footprint",
+          "assumptions",
+          "assumption_review",
+          "python_certificate",
+          "constant_refs",
+          "qlf_crosswalk_ref",
+          "physical_bridge",
+          "status_effect",
+          "empirical_status_effect",
+          "statement",
+          "scope",
+          "kill_conditions"
+        ],
+        "properties": {
+          "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+          "claim_id": {"type": "string", "minLength": 1},
+          "model": {"type": "string", "minLength": 1},
+          "proof_grade": {
+            "enum": ["F", "F-CANDIDATE", "F+N", "READING", "N", "NONE"]
+          },
+          "audit_status": {
+            "enum": ["audited", "declared_not_audited", "numerical", "reading", "absent"]
+          },
+          "theorem": {"type": ["string", "null"]},
+          "lean_module": {"type": ["string", "null"]},
+          "axiom_footprint": {
+            "type": "array",
+            "items": {"type": "string"}
+          },
+          "assumptions": {
+            "type": "array",
+            "items": {"type": "string", "minLength": 1}
+          },
+          "assumption_review": {
+            "type": "object",
+            "required": ["exhaustive", "reviewer", "reviewed_at"],
+            "properties": {
+              "exhaustive": {"type": "boolean"},
+              "reviewer": {"type": "string", "minLength": 1},
+              "reviewed_at": {"type": "string", "minLength": 1}
+            },
+            "additionalProperties": true
+          },
+          "python_certificate": {"type": ["string", "null"]},
+          "constant_refs": {
+            "type": "array",
+            "items": {"type": "string"}
+          },
+          "qlf_crosswalk_ref": {"type": ["string", "null"]},
+          "physical_bridge": {"enum": ["OPEN", "NOT_APPLICABLE"]},
+          "status_effect": {
+            "enum": ["none", "clarifies_formalization", "adds_constraint", "raises_burden"]
+          },
+          "empirical_status_effect": {"const": "none"},
+          "statement": {"type": "string", "minLength": 1},
+          "scope": {"type": "string", "minLength": 1},
+          "kill_conditions": {
+            "type": "array",
+            "items": {"type": "string", "minLength": 1}
+          },
+          "definitional": {"type": "boolean"}
+        },
+        "additionalProperties": true
+      }
+    }
+  },
+  "additionalProperties": true
+}

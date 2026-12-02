@@ -20,6 +20,9 @@ below records the rights basis for each class of material.
 | Wikipedia, *List of Nikola Tesla patents* | Wikipedia contributors, retrieved 2026 | CC BY-SA 4.0 | Secondary metadata for titles/grant dates; attributed | Attribution and share-alike apply to the list text |
 | Quantum Logical Framework (QLF) repository | Jim White Scarver, 2026 | MIT License | Pinned git submodule at `69f6ae274b8ec8a26d46125e83c06e1de76756b1`; short quotations in the QLF crosswalk; no bulk text redistribution | MIT requires the copyright and permission notice; inclusion does not imply endorsement |
 | MathJax 3.2.2 (`tex-svg-full.js`) | MathJax Consortium | Apache-2.0 | Self-hosted at `docs/assets/vendor/mathjax/tex-svg-full.js`; upstream `LICENSE` retained; SHA-256 in `README.txt` | Apache-2.0 notice and attribution retained |
+| Kozyrev primary texts and translations | N. A. Kozyrev, 1958–1991; JPRS translation 1968 | Copyright status varies; link-only | Metadata, locators, and short quotations only | No text mirrored; the 2012 reprint may carry separate terms |
+| Lean 4 | Lean FRO | Apache-2.0 | Build dependency fetched by elan; not vendored | Apache-2.0 notice retained by the toolchain |
+| Mathlib | Mathlib Community | Apache-2.0 | Build dependency pinned in `lean/lake-manifest.json`; olean cache not committed | Apache-2.0 notice retained by the dependency |
 
 QLF is used as a **structural-elucidation source**, not empirical evidence.
 Its physical bridges are graded `B-OPEN` in `claims/qlf-crosswalk.yml`, and

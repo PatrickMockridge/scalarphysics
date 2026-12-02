@@ -941,3 +941,41 @@ claims:
           - declared_not_audited
           - prior_failed
           - scope_limit
+
+  - claim_id: kozyrev-causal-mechanics
+    summary: >-
+      QLF contains no Kozyrev causal mechanics, pseudo-scalar time, torsion
+      balance, or time-density module. Its lattice gauge and dispersion results
+      are unrelated to Kozyrev's claims.
+    what_qlf_does_not_supply:
+      - No causal-mechanics force law or pseudo-scalar c2.
+      - No time-density field, gradient, or wave equation.
+      - No torsion-balance or gyroscope-weight formalization.
+      - No observational or planetary-asymmetry analysis.
+    entries:
+      - id: qlf-no-kozyrev
+        relation: no_result
+        theorem_grade: NONE
+        audit_status: absent
+        anchor_kind: absent
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: NOT_APPLICABLE
+        qlf_grade: NONE
+        qlf_module: null
+        anchors: []
+        qlf_docs: []
+        proven_statement: >-
+          No Kozyrev causal mechanics, pseudo-scalar c2, time density, or
+          torsion-balance result appears in QLF at the pinned commit.
+        gap_filled: >-
+          Nothing; QLF does not formalize C10. The host proof layer supplies a
+          separate reconstruction.
+        remains: >-
+          The force law, time-density interpretation, and empirical claims are
+          not addressed by QLF.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - absence_of_formalization
+          - no_empirical_comparator

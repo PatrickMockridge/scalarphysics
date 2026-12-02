@@ -23,6 +23,10 @@ site/
 # Generated validation artifacts
 claims/generated/
 
+# Lean build output and audit logs
+lean/.lake/
+lean/audit-output.txt
+
 # OS/editor noise
 .DS_Store
 *.swp

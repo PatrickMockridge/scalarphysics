@@ -65,3 +65,13 @@ claims:
       - {axis: ion_wind_thrust, status: supported}
       - {axis: antigravity, status: unsupported}
     tier: [T1, T5]
+  kozyrev-causal-mechanics:
+    primary: unsupported
+    qualifier: primary_effect_falsified
+    components:
+      - {axis: causal_mechanics_theory, status: unsupported}
+      - {axis: gyroscope_weight_change, status: unsupported}
+      - {axis: time_density_field, status: unsubstantiated}
+      - {axis: pseudoscalar_c2, status: unsubstantiated}
+      - {axis: primary_documentation, status: established}
+    tier: [T0, T1, T4, T5]

@@ -48,6 +48,14 @@ nav:
   - Analysis:
       - QLF crosswalk: analysis/qlf/index.md
       - QLF claim-by-claim: analysis/qlf/crosswalk.md
+  - Formal proofs:
+      - Overview: formal/index.md
+      - Grading: formal/grading.md
+      - Proof registry: formal/proof-registry.md
+      - Electromagnetism: formal/electromagnetism.md
+      - Scalar hypotheses: formal/scalar-hypotheses.md
+      - Kozyrev reconstruction: formal/kozyrev.md
+      - Limits: formal/limits.md
   - Maxwell to scalar physics:
       - Overview: maxwell/index.md
       - "1. Maxwell's 1865 equations": maxwell/01-maxwell-1865-to-treatise.md
@@ -68,6 +76,8 @@ nav:
       - Stargate scalar thought: essays/0003-stargate-scalar-thought.md
       - Evidence map: essays/0004-evidence-map.md
   - Claims: claims/taxonomy.md
+  - Kozyrev:
+      - Overview: kozyrev/index.md
   - Study:
       - Whittaker vol. 1 plan: study/whittaker-vol1-reading-plan.md
       - Whittaker vol. 2 link-only: study/whittaker-vol2-link-only.md
@@ -81,6 +91,7 @@ nav:
       - Blinded RV replication: experiments/blinded-rv-protocol.md
       - Tesla coil efficiency: experiments/tesla-coil-efficiency.md
       - Schumann observation: experiments/schumann-observation.md
+      - Kozyrev torsion-balance null test: experiments/kozyrev-torsion-balance.md
   - Tesla:
       - Patent index: tesla/patent-index.md
       - Patent families: tesla/patent-families.md

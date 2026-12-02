@@ -33,6 +33,7 @@ empirical status.
 | [`kautz-thoughts`](../../claims/taxonomy.md#kautz-thoughts) | F, NONE | no_result, tension | raises_burden | No scalar field carrying thought.; No encoding/decoding mechanism.; No psychokinetic channel. |
 | [`zero-point-extraction`](../../claims/taxonomy.md#zero-point-extraction) | F, F-CANDIDATE, NONE | constrains, no_result | adds_constraint, none | No net-work extraction mechanism.; No universal no-go theorem for every zero-point scheme.; No support for the retracted \(\Omega_\Lambda=\log 2\) headline. |
 | [`electrogravitics`](../../claims/taxonomy.md#electrogravitics) | F-CANDIDATE, NONE | no_result, tension | none | No asymmetric-capacitor thrust model.; No EM-gravity force mechanism.; No reactionless propulsion. |
+| [`kozyrev-causal-mechanics`](../../claims/taxonomy.md#kozyrev-causal-mechanics) | NONE | no_result | none | No causal-mechanics force law or pseudo-scalar c2.; No time-density field, gradient, or wave equation.; No torsion-balance or gyroscope-weight formalization.; No observational or planetary-asymmetry analysis. |
 
 ## `whittaker-decomposition`
 
@@ -497,3 +498,24 @@ QLF has no electrogravitics or reactionless-thrust content. Its gravity derivati
 - **What QLF proves or records:** Inertial reaction follows from an internal null-circulation shift; Haisch-Rueda-Puthoff is cited as a prior that did not converge.
 - **What it fills:** Clarifies that QLF's inertia mechanism is not a vacuum-field drag or reactionless thrust.
 - **What remains:** No EM-gravity force and no propulsion.
+
+## `kozyrev-causal-mechanics`
+
+QLF contains no Kozyrev causal mechanics, pseudo-scalar time, torsion balance, or time-density module. Its lattice gauge and dispersion results are unrelated to Kozyrev's claims.
+
+**What QLF does not supply**
+
+- No causal-mechanics force law or pseudo-scalar c2.
+- No time-density field, gradient, or wave equation.
+- No torsion-balance or gyroscope-weight formalization.
+- No observational or planetary-asymmetry analysis.
+
+### `qlf-no-kozyrev`
+
+- **Relation:** `no_result`
+- **QLF grade:** `NONE` (theorem `NONE`, audit `absent`, anchor `absent`, bridge `NOT_APPLICABLE`)
+- **Status effect:** `none`; empirical status effect: `none`
+- **Caveats:** `absence_of_formalization`, `no_empirical_comparator`
+- **What QLF proves or records:** No Kozyrev causal mechanics, pseudo-scalar c2, time density, or torsion-balance result appears in QLF at the pinned commit.
+- **What it fills:** Nothing; QLF does not formalize C10. The host proof layer supplies a separate reconstruction.
+- **What remains:** The force law, time-density interpretation, and empirical claims are not addressed by QLF.

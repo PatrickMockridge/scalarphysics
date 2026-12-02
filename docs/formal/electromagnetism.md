@@ -1,0 +1,46 @@
+# Electromagnetism: machine-checked mode algebra
+
+The host Lean package proves the finite-dimensional mode algebra behind the
+Maxwell-to-scalar derivation chain. The continuum statements are the standard
+pointwise extension; they are not claimed as a full PDE formalization.
+
+## Gauge invariance
+
+`ScalarPhysics.EM.Gauge.gauge_invariance` proves that the plane-wave shift
+\(A\mapsto A+\lambda k\), \(\varphi\mapsto\varphi+\lambda\omega\) leaves the
+electric and magnetic mode vectors unchanged. This is the algebraic core of
+gauge freedom.
+
+## Whittaker and TE/TM
+
+`ScalarPhysics.EM.Whittaker` defines the two Hertz/TE-TM basis vectors
+
+\[
+e_F=k^2\hat z-k_z k,
+\qquad
+e_G=-\omega\,(k\times\hat z),
+\]
+
+and proves that both are transverse to \(k\) and orthogonal to each other.
+`ScalarPhysics.EM.Polarization.finrank_transverse` proves that for nonzero
+\(k\) the plane \(k\cdot E=0\) has dimension two. This is a
+representation of the two transverse polarizations, not a third propagating
+scalar mode.
+
+## Proca
+
+`ScalarPhysics.EM.Proca` proves:
+
+- the contraction identity \(k\cdot[(k^2-m^2)A-k(k\cdot A)]=-m^2(k\cdot A)\);
+- a nonzero massive mode satisfies \(k\cdot A=0\) and \(k^2=m^2\);
+- the massless equation is invariant under \(A\mapsto A+\lambda k\).
+
+The physical photon-mass bound remains an empirical constraint; the Lean
+theorems do not assert that the photon is massive or massless.
+
+## What is not formalized
+
+The full continuum Helmholtz decomposition, the existence of Whittaker
+potentials for an arbitrary source-free field, Larmor power, and the near/far
+asymptotics are not fully formalized. They have numerical or symbolic
+certificates in `sims/` and `proofs/`; the Lean layer covers the mode algebra.

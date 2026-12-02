@@ -20,6 +20,7 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
 | `kautz-thoughts` | Thoughts themselves are scalar waves. | Neural activity has electromagnetic correlates. | T6 | `unsubstantiated` |
 | `zero-point-extraction` | Vacuum energy can be extracted as net work. | Casimir and Lamb effects are real. | T1/T5 | Vacuum energy `established`; extraction `unsupported` |
 | `electrogravitics` | Asymmetric capacitors produce gravity-like thrust. | Ion wind produces real thrust. | T1/T5 | Conventional ion wind; no antigravity |
+| `kozyrev-causal-mechanics` | Time's pattern/density is a physical pseudo-scalar causal agent; rotation couples to it. | A parity-odd scalar coupled to rotation and entropy is coherent and testable; the laboratory effect has been tested and not found. | T0/T1/T4/T5 | `unsupported`; primary effect falsified; reconstruction only |
 <!-- END GENERATED: taxonomy.matrix -->
 
 ## whittaker-decomposition
@@ -244,6 +245,45 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
 - **Upgrade condition:** a reproducible vacuum thrust that cannot be explained by
   ion wind, outgassing, or electromagnetic interaction with the chamber.
 - **Sources:** `bahder-fazi-2003`.
+
+## kozyrev-causal-mechanics
+
+!!! note "QLF crosswalk"
+    See [what QLF does and does not supply](../analysis/qlf/crosswalk.md#kozyrev-causal-mechanics).
+    The crosswalk is structural context only; it does not change this
+    claim's status or tier.
+
+- **Steelman:** a parity-odd scalar coupled to rotation and entropy is a
+  coherent, testable hypothesis. Kozyrev's linear force law is a definite
+  enough model to formalize, and the laboratory claim has been tested.
+- **Formalization:** a claimed pseudo-scalar \(c_2=dx/dt\), a force pair
+  \(\Delta\Phi+\Delta R=0\), and an additional axial force of order
+  \((u/c_2)F_0\) along the spin axis. "Time density" is described verbally;
+  no field equation, units, gradient, Lagrangian, or coupling is supplied.
+- **Signature:** a rotation-dependent weight or pendulum deflection
+  proportional to weight and rotation speed; a claimed variable time density;
+  a claimed unshielded \(1/r\) influence; planetary asymmetry.
+- **Constraints:** precision gyroscope-weighing experiments report nulls at or
+  below the \(10^{-6}\) level, far below the claimed \(10^{-5}\); the 1960
+  Academy commission found no Saturn asymmetry and attributed Jupiter's
+  apparent asymmetry to banding; Shikhobalov records opposite \(c_2\) signs
+  across Kozyrev's papers; a static conservative radial \(1/r\) force in three
+  dimensions conflicts with constant Gauss flux; a finite \(c_2\) contradicts
+  instantaneous influence.
+- **Test:** blinded torsion-balance/gyroscope protocol with thermal, vibration,
+  electrostatic, and bearing controls; arithmetic and no-go checks in
+  [`sims/kozyrev_causal.py`](../../sims/kozyrev_causal.py).
+- **Status:** `unsupported`; primary effect falsified by null replications;
+  reconstruction only.
+- **Upgrade condition:** an independent, controlled replication of the
+  rotation-dependent weight change at the claimed \(10^{-5}\) level, or a
+  complete axiomatization that derives \(c_2\) and the force law.
+- **Sources:** `kozyrev-1958-causal-mechanics`, `kozyrev-1967-possibility`,
+  `kozyrev-1971-possibility`, `kozyrev-selected-works-1991`,
+  `kozyrev-1960-commission`, `levich-1996-time`,
+  `shikhobalov-1996-critique`, `faller-1990-gyro-null`,
+  `quinn-picard-1990-gyro-null`, `nitschke-wilmarth-1990-gyro-null`,
+  `imanishi-1991-gyro-null`, `lorincz-tajmar-2015-gyro-null`.
 
 ## Cross-cutting note
 

@@ -52,6 +52,31 @@ Use this before adding or editing a claim, source note, or simulation result.
       relevant.
 - [ ] The frozen `claims/status-baseline.yml` is unchanged by the crosswalk.
 
+## Host proof
+
+- [ ] The theorem names a model and lists every assumption.
+- [ ] `F` is used only for a `STANDARD` or `SOURCE_ARITHMETIC` model with an
+      exact audited footprint; otherwise use `F-CANDIDATE`.
+- [ ] `READING` is used for definitional identities, not derivations.
+- [ ] `N` is used for Python certificates; they are not proofs.
+- [ ] The theorem is in `lean/Audit.lean` and
+      `lean/axiom_footprints.expected.json`.
+- [ ] No `sorry`, `admit`, new `axiom`, or `native_decide`.
+- [ ] `empirical_status_effect` is `none`; no status or tier changes.
+- [ ] The docs state the theorem's scope and what it does not prove.
+
+## Kozyrev
+
+- [ ] The 1958, 1967, and 1971 texts are not merged into one bibliographic
+      record.
+- [ ] `c_2` is reported with its source value and uncertainty, and the
+      \(700\) km/s, \(550\) km/s, and \(2200\) km/s values are distinguished.
+- [ ] The gyroscope nulls and the 1960 Academy commission are cited.
+- [ ] "Time density" is marked as prose, not as a field equation.
+- [ ] Kozyrev mirrors are attributed to Kaznacheyev, not Kozyrev.
+- [ ] The overall status remains `unsupported`; a reconstruction does not
+      upgrade it.
+
 ## Math formatting
 
 - [ ] `make audit-math` passes.

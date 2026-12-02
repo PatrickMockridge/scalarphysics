@@ -9,6 +9,16 @@ audit_file: lean/QLF_AxiomAudit.lean
 baseline_file: lean/axiom_footprints.expected.json
 build_policy: no_lean_build
 
+# Host-owned proofs are a separate Lake package. QLF is never imported or
+# built; it remains the grading vocabulary and crosswalk donor.
+host_lean:
+  build_policy: host_lean_build
+  toolchain: leanprover/lean4:v4.34.0-rc1
+  mathlib_commit: abec794dccc82583e8ac6f31968adf01c264d2da
+  audit_file: lean/Audit.lean
+  baseline_file: lean/axiom_footprints.expected.json
+  proof_registry: claims/proof-registry.yml
+
 # Shared vocabularies imported from QLF's validator. Fingerprints are
 # SHA-256 of the canonical text used by scripts/qlf_adapter.py. A mismatch
 # means the pinned donor changed a vocabulary and the crosswalk must be

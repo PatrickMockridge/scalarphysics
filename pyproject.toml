@@ -37,7 +37,7 @@ markers = [
 line-length = 100
 target-version = "py312"
 # The QLF submodule is a third-party checkout; lint the host repo, not it.
-extend-exclude = ["vendor"]
+extend-exclude = ["vendor", "lean/.lake"]
 
 [tool.ruff.lint]
 select = ["E", "F", "I", "UP", "B"]

@@ -22,6 +22,7 @@ Full dossiers: [claim taxonomy](../claims/taxonomy.md). Protocols:
 | `kautz-thoughts` | `unsubstantiated` | Uploader description | No primary document; no mechanism | Blinded field-thought correlation |
 | `zero-point-extraction` | Vacuum energy `established`; extraction `unsupported` | Casimir 1948; Lamb 1947 | Thermodynamics; quantum inequalities | Calorimetric null test |
 | `electrogravitics` | Conventional ion wind; no antigravity | Bahder & Fazi 2003 | Vacuum thrust-balance tests | Vacuum thrust balance |
+| `kozyrev-causal-mechanics` | `unsupported`; primary effect falsified; reconstruction only | Kozyrev 1958/1967; 1960 Academy commission | Null gyroscope replications; 1/r vs 3D Gauss flux; finite c2 vs instantaneous | Blinded torsion-balance/gyroscope protocol |
 <!-- END GENERATED: essay.0004.matrix -->
 
 ## The Stargate chain, itemized

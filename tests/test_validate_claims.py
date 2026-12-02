@@ -17,4 +17,5 @@ def test_parse_claims_finds_all_dossiers() -> None:
     claims = validate_claims.parse_claims(Path("docs/claims/taxonomy.md"))
     assert "stargate-scalar-thought" in claims
     assert "zero-point-extraction" in claims
-    assert len(claims) == 9
+    assert "kozyrev-causal-mechanics" in claims
+    assert len(claims) == 10

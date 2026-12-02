@@ -1,0 +1,416 @@
+schema_version: 1
+collection: kozyrev
+sources:
+  - id: kozyrev-1958-causal-mechanics
+    type: book
+    title: "Causal or Asymmetrical Mechanics in Linear Approximation"
+    creators:
+      - {family: Kozyrev, given: Nikolai A., role: author}
+    dates:
+      published: "1958"
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: https://rexresearch.com/kozyrev2/kozyrev2.htm
+    license:
+      name: Copyright status not determined; link-only
+      spdx: NOASSERTION
+      basis: unknown
+    copyright_status: unknown
+    access: link_only
+    download_policy: forbidden
+    provenance_status: primary_text_via_public_transcription
+    scope_note: >-
+      Pulkovo Observatory monograph. The linked rexresearch page is an amateur
+      OCR transcription, not a scan of the original; it is useful for locating
+      equations but is not a substitute for the printed text.
+    rights_note: >-
+      Link only. Short quotations for scholarship; no text is mirrored here.
+    relevance:
+      summary: >-
+        Kozyrev's linear causal-mechanics monograph: the pseudo-scalar c2, the
+        force pair, the rotation-dependent additional force, and the gyroscope
+        and torsion-balance experiments.
+      claim_ids: [kozyrev-causal-mechanics]
+      evidence_tier: T0
+    tags: [kozyrev, causal-mechanics, time, book, link-only]
+
+  - id: kozyrev-1967-possibility
+    type: paper
+    title: "Possibility of Experimental Study of the Properties of Time"
+    creators:
+      - {family: Kozyrev, given: Nikolai A., role: author}
+    dates:
+      published: "1967"
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: http://zelmanov.progress-in-physics.com/papers/zj-2012-09.pdf
+    license:
+      name: English JPRS translation (1968); 2012 journal reprint; link-only
+      spdx: NOASSERTION
+      basis: unknown
+    copyright_status: translation_and_reprint_terms_unclear
+    access: link_only
+    download_policy: forbidden
+    provenance_status: translation
+    scope_note: >-
+      English translation of the 1967 Pulkovo paper, distributed as JPRS 45238
+      (2 May 1968) and reprinted in The Abraham Zelmanov Journal 5 (2012),
+      188-220. The scan is not text-searchable. The submitter explicitly does
+      not endorse Kozyrev's metaphysical speculations.
+    rights_note: >-
+      Link only. The JPRS translation is a US government translation; the 2012
+      reprint may carry separate terms. Do not mirror.
+    relevance:
+      summary: >-
+        The fullest English statement of the linear formalism and the
+        gyroscope, pendulum, torsion-balance, and planetary-asymmetry claims.
+      claim_ids: [kozyrev-causal-mechanics]
+      evidence_tier: T4
+    tags: [kozyrev, causal-mechanics, time, translation, link-only]
+
+  - id: kozyrev-1971-possibility
+    type: paper
+    title: "On the Possibility of Experimental Investigation of the Properties of Time"
+    creators:
+      - {family: Kozyrev, given: Nikolai A., role: author}
+    dates:
+      published: "1971"
+      retrieved: "2026-12-02"
+    identifiers: {}
+    license:
+      name: Copyrighted volume chapter; citation only
+      spdx: NOASSERTION
+      basis: citation_only
+    copyright_status: in_copyright
+    access: link_only
+    download_policy: forbidden
+    provenance_status: library_held
+    scope_note: >-
+      In J. Zeman (ed.), Time in Science and Philosophy, Prague: Academia /
+      Amsterdam: Elsevier, 1971, pp. 111-132. No stable open copy located; the
+      entry is library-held.
+    rights_note: Citation only; no text mirrored.
+    relevance:
+      summary: >-
+        Develops the variable "density/intensity of time" and the cause/effect
+        asymmetry; the scalar density is described verbally, without a field
+        equation or Lagrangian.
+      claim_ids: [kozyrev-causal-mechanics]
+      evidence_tier: T0
+    tags: [kozyrev, time-density, causal-mechanics, paper, link-only]
+
+  - id: kozyrev-1977-astronomical
+    type: paper
+    title: "Astronomical Observations through the Physical Properties of Time"
+    creators:
+      - {family: Kozyrev, given: Nikolai A., role: author}
+    dates:
+      published: "1977"
+      retrieved: "2026-12-02"
+    identifiers: {}
+    license:
+      name: Copyrighted proceedings paper; citation only
+      spdx: NOASSERTION
+      basis: citation_only
+    copyright_status: in_copyright
+    access: link_only
+    download_policy: forbidden
+    provenance_status: citation_only
+    scope_note: >-
+      Yerevan flare-star symposium, 1977; reprinted in Selected Works
+      (1991), pp. 363-383. Citation details should be checked against the
+      printed Selected Works before any page-level quotation.
+    rights_note: Citation only; no text mirrored.
+    relevance:
+      summary: >-
+        The later astronomical "true/future position" observations. These are
+        not the same experiment as the 1967 laboratory claims.
+      claim_ids: [kozyrev-causal-mechanics]
+      evidence_tier: T0
+    tags: [kozyrev, astronomy, time, paper, link-only]
+
+  - id: kozyrev-selected-works-1991
+    type: book
+    title: "Selected Works"
+    creators:
+      - {family: Kozyrev, given: Nikolai A., role: author}
+      - {family: Dadaev, given: A. N., role: editor}
+      - {family: Shikhobalov, given: L. S., role: editor}
+    dates:
+      published: "1991"
+      retrieved: "2026-12-02"
+    identifiers:
+      isbn: "5-288-00626-1"
+    license:
+      name: Copyrighted; citation only
+      spdx: NOASSERTION
+      basis: citation_only
+    copyright_status: in_copyright
+    access: link_only
+    download_policy: forbidden
+    provenance_status: library_held
+    scope_note: >-
+      Izbrannye trudy, Leningrad State University Press, 1991, 448 pp. Russian
+      only. The standard collection for the primary papers.
+    rights_note: Citation only; no text mirrored.
+    relevance:
+      summary: >-
+        Primary collection containing the 1958 monograph and the later papers;
+        the bibliographic anchor for Kozyrev's own statements.
+      claim_ids: [kozyrev-causal-mechanics]
+      evidence_tier: T0
+    tags: [kozyrev, selected-works, book, link-only]
+
+  - id: kozyrev-1960-commission
+    type: report
+    title: "Commission of the USSR Academy of Sciences on N. A. Kozyrev's work"
+    creators:
+      - {family: USSR Academy of Sciences, given: "", role: institution}
+    dates:
+      published: "1960"
+      retrieved: "2026-12-02"
+    identifiers: {}
+    license:
+      name: Historical report; secondary citation
+      spdx: NOASSERTION
+      basis: citation_only
+    copyright_status: unknown
+    access: link_only
+    download_policy: forbidden
+    provenance_status: secondary_citation
+    scope_note: >-
+      Nine-member commission chaired by A. A. Mikhailov. The findings are known
+      through later citations, including Dadaev (2009) and the Wikipedia
+      biography; the primary report was not inspected for this catalog.
+    rights_note: Citation only; no text mirrored.
+    relevance:
+      summary: >-
+        Found the theory lacking a clearly formulated axiomatics, the laboratory
+        precision inadequate, Saturn's asymmetry absent, and Jupiter's apparent
+        asymmetry explainable by banding.
+      claim_ids: [kozyrev-causal-mechanics]
+      evidence_tier: T4
+    tags: [kozyrev, reception, commission, report, link-only]
+
+  - id: levich-1996-time
+    type: book
+    title: "On the Way to Understanding the Time Phenomenon: The Constructions of Time in Natural Science, Part 2"
+    creators:
+      - {family: Levich, given: A. P., role: editor}
+    dates:
+      published: "1996"
+      retrieved: "2026-12-02"
+    identifiers:
+      isbn: "9810216068"
+      canonical_url: https://www.worldscientific.com/worldscibooks/10.1142/2219
+    license:
+      name: Copyrighted; citation only
+      spdx: NOASSERTION
+      basis: citation_only
+    copyright_status: in_copyright
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      The standard scholarly secondary source. Levich is sympathetic but
+      explicit that Kozyrev did not provide a rigorous mathematical
+      formulation of the time substance.
+    rights_note: Link to the publisher; do not mirror the circulating PDF.
+    relevance:
+      summary: >-
+        Scholarly reconstruction and critique of Kozyrev's time program,
+        including the absence of a field equation and the c2 sign problems.
+      claim_ids: [kozyrev-causal-mechanics]
+      evidence_tier: T5
+    tags: [kozyrev, time, secondary, book, link-only]
+
+  - id: shikhobalov-1996-critique
+    type: paper
+    title: "Forces in Causal Mechanics"
+    creators:
+      - {family: Shikhobalov, given: L. S., role: author}
+    dates:
+      published: "1996"
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: https://web.archive.org/web/20130106212345/http://www.chronos.msu.ru/EREPORTS/levich_substan_inter/levich_substan_inter.htm
+    license:
+      name: Copyrighted; citation only
+      spdx: NOASSERTION
+      basis: citation_only
+    copyright_status: in_copyright
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Chapter in Levich (ed.), 1996. A careful proponent's formalization; it
+      records that Kozyrev used opposite c2 signs in early and later papers and
+      recommends dropping the pseudo-scalarity assumption.
+    rights_note: Link only; no text mirrored.
+    relevance:
+      summary: >-
+        The strongest internal critique of the pseudo-scalar c2 assignment and
+        the sign conventions.
+      claim_ids: [kozyrev-causal-mechanics]
+      evidence_tier: T5
+    tags: [kozyrev, causal-mechanics, critique, paper, link-only]
+
+  - id: faller-1990-gyro-null
+    type: paper
+    title: "Gyroscope-weighing experiment with a null result"
+    creators:
+      - {family: Faller, given: J. E., role: author}
+      - {family: Gundlach, given: J. H., role: author}
+      - {family: Kuhn, given: T. S., role: author}
+    dates:
+      published: "1990"
+      retrieved: "2026-12-02"
+    identifiers:
+      doi: 10.1103/PhysRevLett.64.825
+      canonical_url: https://doi.org/10.1103/PhysRevLett.64.825
+    license:
+      name: Copyrighted journal article; citation only
+      spdx: NOASSERTION
+      basis: citation_only
+    copyright_status: in_copyright
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: >-
+        Null gyroscope-weighing result with sensitivity far below Kozyrev's
+        claimed effect.
+      claim_ids: [kozyrev-causal-mechanics]
+      evidence_tier: T1
+    tags: [kozyrev, gyroscope, null-result, paper, link-only]
+
+  - id: quinn-picard-1990-gyro-null
+    type: paper
+    title: "The mass of a gyroscope"
+    creators:
+      - {family: Quinn, given: T. J., role: author}
+      - {family: Picard, given: A., role: author}
+    dates:
+      published: "1990"
+      retrieved: "2026-12-02"
+    identifiers:
+      doi: 10.1038/343732a0
+      canonical_url: https://doi.org/10.1038/343732a0
+    license:
+      name: Copyrighted journal article; citation only
+      spdx: NOASSERTION
+      basis: citation_only
+    copyright_status: in_copyright
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: >-
+        Precision test finding no spin-dependent weight change; residual
+        anomalies attributed to vibration, friction torque, and temperature
+        drift.
+      claim_ids: [kozyrev-causal-mechanics]
+      evidence_tier: T1
+    tags: [kozyrev, gyroscope, null-result, paper, link-only]
+
+  - id: nitschke-wilmarth-1990-gyro-null
+    type: paper
+    title: "Null result for the weight change of a spinning gyroscope"
+    creators:
+      - {family: Nitschke, given: J. M., role: author}
+      - {family: Wilmarth, given: P. A., role: author}
+    dates:
+      published: "1990"
+      retrieved: "2026-12-02"
+    identifiers:
+      doi: 10.1103/PhysRevLett.64.2115
+      canonical_url: https://doi.org/10.1103/PhysRevLett.64.2115
+    license:
+      name: Copyrighted journal article; citation only
+      spdx: NOASSERTION
+      basis: citation_only
+    copyright_status: in_copyright
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: >-
+        Null result at roughly 400 times below the claimed 10 mg effect.
+      claim_ids: [kozyrev-causal-mechanics]
+      evidence_tier: T1
+    tags: [kozyrev, gyroscope, null-result, paper, link-only]
+
+  - id: imanishi-1991-gyro-null
+    type: paper
+    title: "The weight change of a rotating gyroscope"
+    creators:
+      - {family: Imanishi, given: A., role: author}
+    dates:
+      published: "1991"
+      retrieved: "2026-12-02"
+    identifiers:
+      doi: 10.1143/JPSJ.60.1150
+      canonical_url: https://doi.org/10.1143/JPSJ.60.1150
+    license:
+      name: Copyrighted journal article; citation only
+      spdx: NOASSERTION
+      basis: citation_only
+    copyright_status: in_copyright
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: >-
+        Independent gyroscope-weighing test consistent with zero.
+      claim_ids: [kozyrev-causal-mechanics]
+      evidence_tier: T1
+    tags: [kozyrev, gyroscope, null-result, paper, link-only]
+
+  - id: lorincz-tajmar-2015-gyro-null
+    type: paper
+    title: "Identification of error sources in high precision weight measurements of gyroscopes"
+    creators:
+      - {family: Lorincz, given: A., role: author}
+      - {family: Tajmar, given: M., role: author}
+    dates:
+      published: "2015"
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: https://www.sciencedirect.com/science/article/abs/pii/S0263224115002997
+    license:
+      name: Copyrighted journal article; citation only
+      spdx: NOASSERTION
+      basis: citation_only
+    copyright_status: in_copyright
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: >-
+        Identifies precession, vibration, and sensor artifacts; limit
+        Delta m / m < 2.6e-6.
+      claim_ids: [kozyrev-causal-mechanics]
+      evidence_tier: T1
+    tags: [kozyrev, gyroscope, null-result, paper, link-only]
+
+  - id: kaznacheyev-mirrors
+    type: document
+    title: "Kozyrev mirrors (later Kaznacheyev apparatus)"
+    creators:
+      - {family: Kaznacheyev, given: V. P., role: originator}
+    dates:
+      published: "1990s"
+      retrieved: "2026-12-02"
+    identifiers: {}
+    license:
+      name: Popular and gray literature; citation only
+      spdx: NOASSERTION
+      basis: citation_only
+    copyright_status: unknown
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Not Kozyrev's apparatus. The aluminum-spiral "Kozyrev mirrors" are a
+      later development associated with V. P. Kaznacheyev and psi/telepathy
+      claims. They are excluded from C10 and mentioned only to prevent
+      misattribution.
+    rights_note: Citation only; no text mirrored.
+    relevance:
+      summary: >-
+        A later derivative apparatus, not part of Kozyrev's causal mechanics.
+      claim_ids: []
+      evidence_tier: T6
+    tags: [kozyrev, mirrors, derivative-claim, link-only]

@@ -1,4 +1,6 @@
-.PHONY: sync test lint catalog claims claims-render audit-math qlf-init patents stargate sims figures lab-fixtures test-js checksums docs verify clean
+.PHONY: sync test lint catalog claims claims-render proofs-render audit-math lean-setup lean-build lean-audit lean-verify qlf-init patents stargate sims figures lab-fixtures test-js checksums docs verify clean
+
+LEAN_ENV ?= env -u LD_LIBRARY_PATH
 
 TESLA_DIR ?= $(HOME)/Downloads/Tesla Patents
 
@@ -20,12 +22,29 @@ qlf-init:
 claims:
 	uv run python scripts/validate_claims.py
 	uv run python scripts/validate_claim_ledger.py --check
+	uv run python scripts/validate_proof_registry.py --static
 
 claims-render:
 	uv run python scripts/render_claim_matrix.py --write
 
+proofs-render:
+	uv run python scripts/render_proof_tables.py --write
+
 audit-math:
 	uv run python scripts/audit_math.py --check
+
+lean-setup:
+	cd lean && $(LEAN_ENV) lake exe cache get
+
+lean-build:
+	cd lean && $(LEAN_ENV) lake build
+
+lean-audit:
+	cd lean && $(LEAN_ENV) lake env lean Audit.lean > audit-output.txt
+	uv run python scripts/lean_audit.py --check --audit-output lean/audit-output.txt
+	uv run python scripts/validate_proof_registry.py --check
+
+lean-verify: lean-build lean-audit
 
 patents:
 	uv run python scripts/build_patent_index.py \
@@ -39,7 +58,7 @@ stargate:
 		--out sources/analysis/stargate_concordance.json
 
 sims:
-	for m in whittaker_dipole gauge_invariance te_tm_decomposition near_far_field tesla_resonator proca_dispersion earth_ionosphere detection_snr; do \
+	for m in whittaker_dipole gauge_invariance te_tm_decomposition near_far_field tesla_resonator proca_dispersion earth_ionosphere detection_snr kozyrev_causal; do \
 		uv run python -m "sims.$$m" --quick || exit 1; \
 	done
 
@@ -75,7 +94,9 @@ verify:
 	uv run python scripts/validate_claims.py
 	uv run python scripts/qlf_adapter.py
 	uv run python scripts/validate_claim_ledger.py --check
+	uv run python scripts/validate_proof_registry.py --static
 	uv run python scripts/render_claim_matrix.py --check
+	uv run python scripts/render_proof_tables.py --check
 	uv run pytest -q
 	$(MAKE) test-js
 	uv run python scripts/check_links.py --paths README.md NOTICE.md docs sources/analysis sources/manifests

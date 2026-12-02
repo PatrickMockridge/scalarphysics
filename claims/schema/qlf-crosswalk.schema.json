@@ -17,8 +17,8 @@
     },
     "claims": {
       "type": "array",
-      "minItems": 9,
-      "maxItems": 9,
+      "minItems": 10,
+      "maxItems": 10,
       "items": {
         "type": "object",
         "required": ["claim_id", "summary", "what_qlf_does_not_supply", "entries"],
@@ -33,7 +33,8 @@
               "stargate-rv",
               "kautz-thoughts",
               "zero-point-extraction",
-              "electrogravitics"
+              "electrogravitics",
+              "kozyrev-causal-mechanics"
             ]
           },
           "summary": {"type": "string", "minLength": 1},

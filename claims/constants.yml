@@ -45,3 +45,48 @@ constants:
     consumers:
       - docs/claims/taxonomy.md
       - docs/maxwell/05-longitudinal-proca-bounds.md
+
+  kozyrev_c2_m_s:
+    value: 700000.0
+    unit: m/s
+    provenance: fitted
+    source_ids: [kozyrev-1967-possibility]
+    display: "claimed c2 = 700 +/- 50 km/s"
+    consumers:
+      - sims/kozyrev_causal.py
+      - proofs/kozyrev.py
+      - docs/claims/taxonomy.md
+
+  kozyrev_gyro_u_m_s:
+    value: 25.0
+    unit: m/s
+    provenance: declared
+    source_ids: [kozyrev-1967-possibility]
+    display: "gyro rotor u = 25 m/s"
+    consumers:
+      - sims/kozyrev_causal.py
+      - proofs/kozyrev.py
+      - docs/claims/taxonomy.md
+
+  kozyrev_ratio_25_700000:
+    value: 0.000035714285714285716
+    unit: dimensionless
+    provenance: derived
+    formula: "kozyrev_gyro_u_m_s / kozyrev_c2_m_s"
+    source_ids: []
+    display: "3.57e-5"
+    consumers:
+      - sims/kozyrev_causal.py
+      - proofs/kozyrev.py
+      - docs/claims/taxonomy.md
+
+  kozyrev_claim_dm_over_m:
+    value: 0.00001
+    unit: dimensionless
+    provenance: declared
+    source_ids: [kozyrev-1967-possibility]
+    display: "claimed Delta m / m ~ 1e-5"
+    consumers:
+      - sims/kozyrev_causal.py
+      - proofs/kozyrev.py
+      - docs/claims/taxonomy.md

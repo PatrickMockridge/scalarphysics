@@ -13,6 +13,11 @@ def test_qlf_pin_license_and_validator_are_present() -> None:
     assert root.name == "quantum-logical-framework"
     assert contract["commit"] == "69f6ae274b8ec8a26d46125e83c06e1de76756b1"
     assert contract["build_policy"] == "no_lean_build"
+    host = contract["host_lean"]
+    assert host["build_policy"] == "host_lean_build"
+    assert host["toolchain"] == "leanprover/lean4:v4.34.0-rc1"
+    assert host["mathlib_commit"] == "abec794dccc82583e8ac6f31968adf01c264d2da"
+    assert (Path(__file__).resolve().parents[1] / host["audit_file"]).is_file()
 
 
 def test_shared_vocabularies_match_the_reviewed_fingerprints() -> None:

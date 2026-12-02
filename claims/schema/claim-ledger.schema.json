@@ -36,7 +36,8 @@
         "stargate-rv",
         "kautz-thoughts",
         "zero-point-extraction",
-        "electrogravitics"
+        "electrogravitics",
+        "kozyrev-causal-mechanics"
       ]
     },
     "title": {"type": "string", "minLength": 1},
@@ -55,7 +56,10 @@
               "longitudinal_mode",
               "light_scalar_field",
               "scalar_wave_claim",
-              "scalar_weapon_claim"
+              "scalar_weapon_claim",
+              "time_pseudoscalar",
+              "causal_mechanics",
+              "torsion_balance"
             ]
           },
           "role": {
@@ -218,7 +222,8 @@
               "stargate-rv",
               "kautz-thoughts",
               "zero-point-extraction",
-              "electrogravitics"
+              "electrogravitics",
+              "kozyrev-causal-mechanics"
             ]
           },
           "note": {"type": "string"}

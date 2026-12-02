@@ -42,6 +42,7 @@ CLAIM_IDS = {
     "kautz-thoughts",
     "zero-point-extraction",
     "electrogravitics",
+    "kozyrev-causal-mechanics",
 }
 
 GENERATED_SURFACES = {"taxonomy.matrix", "essay.0004.matrix", "maxwell.index.table"}
@@ -57,6 +58,7 @@ PROTOCOL_FILES = {
     "blinded-rv-protocol": ROOT / "docs" / "experiments" / "blinded-rv-protocol.md",
     "tesla-coil-efficiency": ROOT / "docs" / "experiments" / "tesla-coil-efficiency.md",
     "schumann-observation": ROOT / "docs" / "experiments" / "schumann-observation.md",
+    "kozyrev-torsion-balance": ROOT / "docs" / "experiments" / "kozyrev-torsion-balance.md",
 }
 
 HEADLINE_ALLOWED_EFFECTS = {
