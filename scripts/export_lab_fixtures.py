@@ -53,6 +53,11 @@ from sims.proca_dispersion import (  # noqa: E402
     omega0,
     required_mass_for_frequency,
 )
+from sims.stargate_evidence import (  # noqa: E402
+    bayes_audit,
+    organizing_scores,
+    resolution_ladder,
+)
 from sims.te_tm_decomposition import (  # noqa: E402
     decompose_transverse,
     reconstruct,
@@ -172,6 +177,17 @@ def build_fixtures() -> dict:
 
     kozyrev_frame = frame_dragging()
 
+    stargate_ladder = resolution_ladder()
+    stargate_audit = bayes_audit()
+    stargate_organizing = organizing_scores()
+    stargate_rungs = {
+        term: {
+            key: int(rung[key])
+            for key in ("documents", "pages", "contexts")
+        }
+        for term, rung in stargate_ladder["rungs"].items()
+    }
+
     return {
         "schema_version": 1,
         "generated_by": "scripts/export_lab_fixtures.py",
@@ -274,6 +290,24 @@ def build_fixtures() -> dict:
             "delay_sirius_years": float(delay_seconds(8.6 * LY_M) / (365.25 * 24 * 3600)),
             "frame_dragging": {
                 key: float(value) for key, value in kozyrev_frame.items()
+            },
+        },
+        "stargate_evidence": {
+            "resolution_ladder": stargate_rungs,
+            "bayes_evidence": [
+                {
+                    "id": item["id"],
+                    "bf": float(item["bf"]),
+                    "kind": item["kind"],
+                }
+                for item in stargate_audit["evidence"]
+            ],
+            "documentary_bf": float(stargate_audit["documentary_bf_base"]),
+            "total_bf": float(stargate_audit["total_bf_base"]),
+            "posterior_at_bf_1": 0.5,
+            "posterior_at_bf_0_1": 0.09090909090909091,
+            "organizing_totals": {
+                key: int(value) for key, value in stargate_organizing["totals"].items()
             },
         },
     }

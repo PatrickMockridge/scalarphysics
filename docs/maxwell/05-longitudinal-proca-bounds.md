@@ -164,10 +164,13 @@ mechanisms, and a program-adjacent memo summarizes scalar-wave claims while
 saying their existence is not proven. The 206-page JPRS cybernetics report in
 the uploader item contains zero occurrences of "scalar," and no document in the
 item states the full Kautz thought-scalar thesis. The physics constraints in
-this section apply to any such mechanism.
+this section apply to any such mechanism. The cleaned channel is our
+reconstruction and remains `unsubstantiated`; Stargate is the best-supported
+organizing hypothesis, not a validated mechanism.
 [Page 7](07-tesla-stargate-scalar-lineage.md) tabulates where Tesla actually
 appears in the corpus. See
 [The Stargate scalar-thought hypothesis](../essays/0003-stargate-scalar-thought.md),
+[Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md),
 [the evidence map](../essays/0004-evidence-map.md),
 [`stargate-scalar-thought`](../claims/taxonomy.md#stargate-scalar-thought), and
 the [blinded remote-viewing protocol](../experiments/blinded-rv-protocol.md).
@@ -176,7 +179,7 @@ the [blinded remote-viewing protocol](../experiments/blinded-rv-protocol.md).
 |---|---|
 | Vector/scalar potentials are candidate transmission mechanisms. | A candidate hypothesis in program plans; not a measured effect. |
 | A scalar wave has \(B=0\) and no EM power flow in the memo's treatment. | A claim summary; the memo itself says existence is not proven. |
-| Thoughts themselves are scalar waves. | An uploader/Kautz claim (T6); no primary document in the item states it. |
+| Thoughts themselves are scalar waves. | An uploader/Kautz claim (T6); no primary document in the item states it. The cleaned channel is our reconstruction, still `unsubstantiated`. |
 | Tesla used non-Hertzian earth/resonant transmission. | Near-field, ground-return, and cavity physics are real; the scalar interpretation is unsupported. |
 
 ## 7. What would change the assessment

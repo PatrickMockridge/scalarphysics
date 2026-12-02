@@ -1,37 +1,65 @@
 schema_version: 1
 claim_id: kautz-thoughts
-title: Thoughts themselves are scalar waves.
+title: A neural scalar-field channel encodes and transmits thought content.
 dossier: docs/claims/taxonomy.md#kautz-thoughts
 senses:
 - kind: scalar_wave_claim
   role: subject
-  note: Thoughts are identified with scalar waves.
+  note: A scalar field with nonzero coupling to neural activity carries decodable thought content.
 - kind: light_scalar_field
   role: invokes
-  note: A scalar field coupled to neural activity is implied.
+  note: A new spin-0 field or longitudinal mode coupled to neural currents; not the standard gauge
+    potential.
 - kind: scalar_potential
   role: confuses
-  note: Potential language is not a thought-field mechanism.
+  note: The gauge scalar potential is not the claimed channel; the claim needs a separate field or a
+    longitudinal mode.
 formalization:
-  kind: argument
-  statement: Thoughts are scalar waves. No field equation, coupling, or encoding/decoding mechanism is
-    specified.
+  kind: information_channel
+  statement: >-
+    There exists a scalar field phi with mass m and nonzero coupling g to neural activity J_neural, a
+    receiver coupling h and noise model n, and a decoder D such that a blinded held-out decoder recovers
+    thought content T above chance from the received signal y. Encoder: Box phi + m^2 phi = g J_neural.
+    Receiver: y(t) = integral h(tau) phi(x_r, t - tau) d tau + n(t). The literal slogan "thoughts are
+    scalar waves" is a metaphor for this channel claim, not an identity.
   assumptions:
-  - a scalar field exists
-  - it encodes thought content
-  - the content is recoverable
+  - a scalar field phi exists with a definite mass and coupling
+  - it couples to neural activity
+  - the coupling carries information
+  - a defined receiver and decoder can access the information
+  - a noise model and blinded protocol are specified
   toy_model: true
 signature:
-  description: A reproducible, blinded correlation between a defined scalar field and thought content.
-  observable: Blinded field-thought correlation.
+  description: >-
+    A pre-registered, blinded decoder recovers held-out thought content above chance, with a measured
+    field correlate and a coupling estimate whose confidence interval excludes zero.
+  observable: Held-out decoder accuracy and mutual information, plus a measured field quantity at the
+    receiver.
   falsifiable: true
 constraints:
 - kind: documentary
-  description: No primary evidence in the item; the claim appears in the uploader description, not a CIA
-    document; no mechanism for encoding thoughts in a scalar field.
+  description: >-
+    No primary document in the item states a neural scalar coupling or encoding; the literal slogan
+    appears in the uploader description, not a CIA document. The corpus puts scalar and thought on
+    zero shared pages and zero shared contexts, and mentions both in only two documents.
   strength: qualitative
   source_ids:
   - ia-project-stargate-scalar-waves
+- kind: theoretical
+  description: >-
+    Any EM scalar or longitudinal version is bounded by the photon-mass limit; a new spin-0 field is
+    constrained by fifth-force and dark-sector searches.
+  strength: bound
+  source_ids:
+  - pdg-2025-photon
+- kind: experimental
+  description: >-
+    No replicated blinded remote-viewing effect with a measured field correlate has been demonstrated
+    under controls.
+  strength: qualitative
+  source_ids:
+  - mumford-rose-goslin-1995
+  - utts-1995
 evidence:
   tier:
     primary: T6
@@ -50,34 +78,72 @@ evidence:
     bridge: OPEN
 inputs:
 - name: uploader description
-  value: Kautz-attributed claim in the Internet Archive item
+  value: Kautz-attributed literal slogan in the Internet Archive item
   provenance: documentary
   source: ia-project-stargate-scalar-waves
+- name: corpus_counts
+  value: scalar + thought co-occur on 0 pages and 0 scalar contexts; 2 documents mention both terms
+  provenance: derived
+  source: sources/analysis/stargate_pages.json
+- name: physics_bound
+  value: photon mass < 1e-18 eV/c^2
+  provenance: external
+  source: pdg-2025-photon
+- name: evidence_model
+  value: finite Bayes audit with assumed likelihood ratios and sensitivity ranges
+  provenance: declared
+  source: sims/stargate_evidence.py
 defeaters:
-  formal: A field equation, neural coupling, and encoding/decoding model.
-  interpretation: Ordinary neural electromagnetic correlates.
-  numerical: No quantitative prediction to test.
-  empirical: A replicated blinded field-thought correlation.
-  conceptual: A metaphor is not a mechanism.
+  formal: >-
+    A measured nonzero coupling and a decoder that beats chance under blinding, or a field equation
+    plus neural coupling and encoding model.
+  interpretation: >-
+    Ordinary neural electromagnetic correlates, sensory leakage, selection bias, or a non-scalar
+    channel.
+  numerical: >-
+    A pre-registered power calculation and a coupling confidence interval excluding zero.
+  empirical: >-
+    A replicated blinded field-thought correlation with a measured field correlate.
+  conceptual: >-
+    A metaphor or vocabulary co-occurrence is not a channel; a gauge potential is not a separate field.
 dependencies:
 - relation: presupposes
   target: stargate-scalar-thought
-  note: The Kautz claim is a stronger version of the scalar-thought chain.
+  note: The cleaned channel is the mechanistic core of the Stargate scalar-thought hypothesis.
+- relation: constrained_by
+  target: longitudinal-vacuum
+  note: Any EM scalar or longitudinal version inherits the Proca bound.
 sources:
 - source_id: ia-project-stargate-scalar-waves
   statement_type: primary_document
+- source_id: pdg-2025-photon
+  statement_type: secondary_source
+- source_id: mumford-rose-goslin-1995
+  statement_type: primary_document
+- source_id: utts-1995
+  statement_type: secondary_source
 upgrade_conditions:
-- id: kt-upgrade-1
-  description: A primary document that states the mechanism, or a replicated blinded correlation between
-    a defined field and thought content.
+- id: kt-upgrade-document
+  description: A primary document that states the neural scalar coupling or encoding.
   evidence_required: primary_document
+  independent_replication: false
+- id: kt-upgrade-replication
+  description: >-
+    A replicated blinded decoder with a measured field correlate and a coupling confidence interval
+    excluding zero.
+  evidence_required: replication
   independent_replication: true
 downgrade_conditions: []
 tests:
 - protocol_status: design_sketch
-  kill_condition: No blinded field-thought correlation.
-  decision_rule: Pre-registered blinded correlation with a defined field model.
+  kill_condition: >-
+    No held-out decoder accuracy above chance with a measured field correlate, or a coupling
+    confidence interval that includes zero.
+  decision_rule: >-
+    Pre-registered blinded decoder on held-out trials with a defined field model, receiver, and
+    noise model.
   protocol_path: docs/experiments/blinded-rv-protocol.md
+  sim_path: sims/stargate_evidence.py
 qlf_crosswalk: claims/qlf-crosswalk.yml#kautz-thoughts
 constants: []
 render:
@@ -89,15 +155,17 @@ render:
     - unsubstantiated
     - T6
   matrix:
-    claim: Thoughts themselves are scalar waves.
-    steelman: Neural activity has electromagnetic correlates.
+    claim: A neural scalar-field channel encodes thought content; a blinded decoder recovers it above
+      chance.
+    steelman: Neural activity has electromagnetic correlates; a scalar channel is a testable extension
+      with a defined coupling and decoder.
     tier: T6
-    status: '`unsubstantiated`'
+    status: '`unsubstantiated` (T6); restated as a testable channel, status unchanged'
   essay:
-    document: Uploader description
-    constraint: No primary document; no mechanism
-    test: Blinded field-thought correlation
+    document: Uploader description; no primary coupling/encoding document
+    constraint: No primary mechanism; zero scalar+thought pages; photon-mass/fifth-force bounds
+    test: Blinded held-out decoder with measured field correlate
   maxwell: null
 provenance:
-  authored_by: claim-ledger migration
+  authored_by: claim-ledger cleanup
   last_reviewed: '2026-12-02'

@@ -23,7 +23,10 @@ Tesla pursued through the 1895 lab fire and the 1904 Wardenclyffe funding
 collapse, and
 [the scalar-potential lineage](docs/maxwell/07-tesla-stargate-scalar-lineage.md)
 traces how later scalar-wave and Stargate literature took up Tesla's
-earth-current vocabulary.
+earth-current vocabulary. [The Stargate hypothesis](docs/stargate/hypothesis.md)
+restates the Kautz slogan as a testable neural scalar-field channel and argues
+that Stargate is the best-supported *organizing hypothesis* for the
+scalar/Tesla/psi branch, not a validated mechanism.
 
 The editorial stance is **sympathetic exploration**. Each claim is steelmanned,
 formalized, and turned into a predicted signature before the known constraints
@@ -61,7 +64,8 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 |---|---|
 | `docs/maxwell/` | Maxwell 1865 → Heaviside/Hertz → gauge → Whittaker → Proca; framework versus application; the Tesla thread and the scalar-potential lineage |
 | `docs/convergence.md` | The four-tradition synthesis: Kozyrev, Whittaker, Tesla, and Stargate |
-| `docs/lab/` | Ten browser-only interactive toy models; illustrations, not measurements |
+| `docs/stargate/hypothesis.md` | The cleaned Kautz channel, the resolution ladder, and why Stargate is the best-supported organizing hypothesis without validating the mechanism |
+| `docs/lab/` | Eleven browser-only interactive toy models; illustrations, not measurements |
 | `docs/assets/js/lib/physics.mjs` | Pure browser formulas used by the lab; parity-tested against `sims/` |
 | `docs/assets/vendor/mathjax/` | Self-hosted MathJax 3.2.2 SVG bundle (Apache-2.0) and its license |
 | `editorial/` | Contributor-only editorial stance, review checklist, math-formatting rules, and evidence tiers; not published |
@@ -81,7 +85,7 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | `sources/catalog/` | Source metadata, licenses, hashes, and relevance notes |
 | `sources/analysis/` | Generated Stargate corpus concordance and provenance triage |
 | `scripts/` | Fetch, validate, checksum, patent-index, and corpus-analysis tools |
-| `sims/` | Ten reproducible physics simulations (including the Kozyrev arithmetic/no-go checks and the convergence summary) |
+| `sims/` | Eleven reproducible physics simulations (including the Kozyrev arithmetic/no-go checks, the convergence summary, and the Stargate evidence audit) |
 
 ## Quickstart
 

@@ -308,3 +308,102 @@ export function kozyrevFrameDraggingRatio({ u, claimedDmOverM = 1e-5 }) {
     ratioClaimedToGr: claimedDmOverM / equivalentDmOverM,
   };
 }
+
+/** Committed Stargate resolution-ladder counts; parity-tested against Python. */
+export const RESOLUTION_LADDER = Object.freeze({
+  tesla: Object.freeze({ documents: 2, pages: 6, contexts: 0 }),
+  thought: Object.freeze({ documents: 2, pages: 0, contexts: 0 }),
+  remote_viewing: Object.freeze({ documents: 2, pages: 0, contexts: 0 }),
+  psi: Object.freeze({ documents: 2, pages: 0, contexts: 0 }),
+  cybernetics: Object.freeze({ documents: 0, pages: 0, contexts: 0 }),
+});
+
+/** Editorial Bayes factors from the Stargate evidence audit. */
+export const BAYES_EVIDENCE = Object.freeze([
+  Object.freeze({
+    id: "scalar_vocabulary",
+    label: "Scalar vocabulary",
+    bf: 1.0,
+    low: 0.5,
+    high: 2.0,
+    kind: "documentary",
+  }),
+  Object.freeze({
+    id: "candidate_mechanism",
+    label: "Candidate mechanism",
+    bf: 1.5,
+    low: 1.0,
+    high: 3.0,
+    kind: "documentary",
+  }),
+  Object.freeze({
+    id: "no_thought_scalar_page",
+    label: "No scalar+thought page",
+    bf: 0.5,
+    low: 0.25,
+    high: 1.0,
+    kind: "documentary",
+  }),
+  Object.freeze({
+    id: "no_mechanism_statement",
+    label: "No mechanism statement",
+    bf: 0.25,
+    low: 0.1,
+    high: 0.5,
+    kind: "documentary",
+  }),
+  Object.freeze({
+    id: "rv_null",
+    label: "RV null",
+    bf: 0.01,
+    low: 0.001,
+    high: 0.1,
+    kind: "physical",
+  }),
+  Object.freeze({
+    id: "photon_mass_bound",
+    label: "Photon-mass bound",
+    bf: 0.05,
+    low: 0.01,
+    high: 0.2,
+    kind: "physical",
+  }),
+]);
+
+/** Binary entropy in bits, zero at p = 0 and p = 1. */
+export function binaryEntropy(p) {
+  if (!(p >= 0 && p <= 1)) throw new Error("p must be in [0, 1]");
+  if (p === 0 || p === 1) return 0;
+  return -p * Math.log2(p) - (1 - p) * Math.log2(1 - p);
+}
+
+/** Finite binary symmetric channel; coupling 0 is chance. */
+export function binaryChannel({ coupling }) {
+  if (!(coupling >= 0 && coupling <= 1)) {
+    throw new Error("coupling must be in [0, 1]");
+  }
+  const error = (1 - coupling) / 2;
+  return {
+    error,
+    decoderAccuracy: 1 - error,
+    mutualInformation: 1 - binaryEntropy(error),
+  };
+}
+
+/** Two-hypothesis posterior from a prior probability and a Bayes factor. */
+export function posteriorProbability({ priorProbability, bayesFactor }) {
+  if (!(priorProbability > 0 && priorProbability < 1)) {
+    throw new Error("prior probability must be strictly between 0 and 1");
+  }
+  if (!(bayesFactor >= 0)) throw new Error("Bayes factor must be nonnegative");
+  const odds = priorProbability / (1 - priorProbability);
+  const updated = odds * bayesFactor;
+  return updated / (1 + updated);
+}
+
+/** Product of the documentary Bayes factors, optionally including nulls. */
+export function cumulativeBayesFactor({ includeNull = true } = {}) {
+  return BAYES_EVIDENCE.filter(
+    (item) => includeNull || item.kind !== "physical",
+  ).reduce((product, item) => product * item.bf, 1);
+}

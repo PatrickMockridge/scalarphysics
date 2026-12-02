@@ -150,20 +150,36 @@ The tiers and status vocabulary are defined in
 
 ## kautz-thoughts
 
-- **Steelman:** neural activity has electromagnetic correlates, and
-  bioelectromagnetics is a real field.
-- **Formalization:** specify a field equation, coupling to neural tissue, and an
-  encoding/decoding mechanism.
-- **Signature:** a reproducible, blinded correlation between a defined scalar
-  field and thought content.
-- **Constraints:** no primary evidence in the item; the claim appears in the
-  uploader description, not a CIA document; no mechanism for encoding thoughts
-  in a scalar field.
-- **Test:** blinded EEG/behavior experiment with a pre-registered field model.
-- **Status:** `unsubstantiated` (T6).
-- **Upgrade condition:** a primary document that states the mechanism, or a
-  replicated blinded correlation between a defined field and thought content.
-- **Sources:** item description; `ia-project-stargate-scalar-waves` editorial claims.
+- **Steelman:** a scalar field coupled to neural activity could carry decodable
+  thought content. Neural activity has electromagnetic correlates, so the
+  extension is not arbitrary; the strongest version specifies a field, a
+  coupling, a receiver, a decoder, and a noise model.
+- **Formalization:** a scalar field \(\phi(x,t)\) with mass \(m\) and coupling
+  \(g\) to neural activity \(J_{\rm neural}\), a receiver \(h\), a noise model,
+  and a decoder \(D\). The slogan "thoughts are scalar waves" is a metaphor;
+  the testable claim is that a blinded held-out decoder recovers \(T\) from
+  \(y\) above chance and \(I(T;Y)>0\). The field equation is our reconstruction,
+  not the claimant's.
+- **Signature:** held-out decoder accuracy and mutual information above chance,
+  with a measured field correlate and a coupling confidence interval excluding
+  zero.
+- **Constraints:** no primary document states the coupling or encoding; the
+  slogan appears only in the uploader description; the corpus puts scalar and
+  thought on zero shared pages and zero shared scalar contexts (two documents
+  mention both terms); any EM scalar or longitudinal version inherits the
+  photon-mass bound; a new spin-0 field is constrained by fifth-force and
+  dark-sector searches; no replicated blinded RV effect with a measured field
+  correlate has been demonstrated under controls.
+- **Test:** a pre-registered blinded decoder on held-out trials with a defined
+  field model, receiver, and noise model; no above-chance accuracy or a coupling
+  confidence interval including zero kills the claim.
+- **Status:** `unsubstantiated` (T6); restated as a testable channel, status
+  unchanged.
+- **Upgrade condition:** a primary document that states the neural scalar
+  coupling or encoding, or a replicated blinded decoder with a measured field
+  correlate and a coupling confidence interval excluding zero.
+- **Sources:** `ia-project-stargate-scalar-waves`, `pdg-2025-photon`,
+  `mumford-rose-goslin-1995`, `utts-1995`.
 
 ## zero-point-extraction
 
@@ -254,7 +270,7 @@ the four traditions are assembled into one narrative, see
 | `tesla-non-hertzian` | Tesla used non-Hertzian earth/resonant transmission. | Near-field resonant coupling and the Earth-ionosphere cavity are real. | T2/T4 | Engineering core `supported`; scalar interpretation `unsupported` |
 | `stargate-scalar-thought` | Stargate frames thought as scalar, enabling remote viewing; cybernetics extends it. | A coherent programmatic theory would connect psi, scalar fields, and control. | T4/T6 | `unsubstantiated` as physics; partially documented as a candidate mechanism |
 | `stargate-rv` | Stargate demonstrated anomalous cognition. | A funded program reported statistical anomalies. | T4 | `contested` / no reliable evidence under controls |
-| `kautz-thoughts` | Thoughts themselves are scalar waves. | Neural activity has electromagnetic correlates. | T6 | `unsubstantiated` |
+| `kautz-thoughts` | A neural scalar-field channel encodes thought content; a blinded decoder recovers it above chance. | Neural activity has electromagnetic correlates; a scalar channel is a testable extension with a defined coupling and decoder. | T6 | `unsubstantiated` (T6); restated as a testable channel, status unchanged |
 | `zero-point-extraction` | Vacuum energy can be extracted as net work. | Casimir and Lamb effects are real. | T1/T5 | Vacuum energy `established`; extraction `unsupported` |
 | `electrogravitics` | Asymmetric capacitors produce gravity-like thrust. | Ion wind produces real thrust. | T1/T5 | Conventional ion wind; no antigravity |
 | `kozyrev-causal-mechanics` | Time's pattern/density is a physical pseudo-scalar causal agent; rotation couples to it. | A parity-odd scalar coupled to rotation and entropy is coherent and testable; the laboratory effect has been tested and not found. | T0/T1/T4/T5 | `unsupported`; primary effect falsified; reconstruction only |

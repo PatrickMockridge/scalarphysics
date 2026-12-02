@@ -49,6 +49,26 @@
     "Quot.sound",
     "propext"
   ],
+  "ScalarPhysics.Evidence.Bayes.posterior_eq_prior_of_constant_likelihood": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Evidence.Bayes.posterior_odds_eq_prior_odds_mul_bayes_factor": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Evidence.Channel.zero_coupling_no_decoder_beats_chance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Evidence.Channel.zero_coupling_posterior_eq_prior": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
   "ScalarPhysics.Kozyrev.Arithmetic.c2_alpha_two": [
     "Classical.choice",
     "Quot.sound",

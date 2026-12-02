@@ -37,6 +37,22 @@ theorem for a claim that has no definite equation.
 
 ## Kautz and thought-as-scalar
 
-`kautz-thoughts` has no field equation, coupling, or encoding. Its registry
-status is `NONE` with the interpretive scope model. It is not formalizable as
-stated.
+The literal slogan has no field equation, coupling, or encoding. Its registry
+status remains `NONE` with the interpretive scope model: the slogan is not
+formalizable as stated.
+
+The cleaned channel is a separate reconstruction. Four `F-CANDIDATE`
+conditional results formalize its audit core:
+
+- `ScalarPhysics.Evidence.Bayes.posterior_eq_prior_of_constant_likelihood`:
+  non-discriminating evidence leaves the posterior at the prior;
+- `ScalarPhysics.Evidence.Bayes.posterior_odds_eq_prior_odds_mul_bayes_factor`:
+  posterior odds equal prior odds times the Bayes factor;
+- `ScalarPhysics.Evidence.Channel.zero_coupling_posterior_eq_prior`: at zero
+  coupling the posterior over thoughts is the prior;
+- `ScalarPhysics.Evidence.Channel.zero_coupling_no_decoder_beats_chance`: at
+  zero coupling every deterministic decoder is at chance.
+
+These are theorems about a finite audit model, not evidence that the channel
+exists. The cleaned channel is our reconstruction, not the claimant's. See
+[Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md).

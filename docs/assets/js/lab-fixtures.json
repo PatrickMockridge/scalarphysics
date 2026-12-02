@@ -579,6 +579,77 @@
       70.71067811865476
     ]
   },
+  "stargate_evidence": {
+    "bayes_evidence": [
+      {
+        "bf": 1.0,
+        "id": "scalar_vocabulary",
+        "kind": "documentary"
+      },
+      {
+        "bf": 1.5,
+        "id": "candidate_mechanism",
+        "kind": "documentary"
+      },
+      {
+        "bf": 0.5,
+        "id": "no_thought_scalar_page",
+        "kind": "documentary"
+      },
+      {
+        "bf": 0.25,
+        "id": "no_mechanism_statement",
+        "kind": "documentary"
+      },
+      {
+        "bf": 0.01,
+        "id": "rv_null",
+        "kind": "physical"
+      },
+      {
+        "bf": 0.05,
+        "id": "photon_mass_bound",
+        "kind": "physical"
+      }
+    ],
+    "documentary_bf": 0.1875,
+    "organizing_totals": {
+      "kozyrev": 5,
+      "psi_only": 3,
+      "stargate": 8,
+      "tesla": 4
+    },
+    "posterior_at_bf_0_1": 0.09090909090909091,
+    "posterior_at_bf_1": 0.5,
+    "resolution_ladder": {
+      "cybernetics": {
+        "contexts": 0,
+        "documents": 0,
+        "pages": 0
+      },
+      "psi": {
+        "contexts": 0,
+        "documents": 2,
+        "pages": 0
+      },
+      "remote_viewing": {
+        "contexts": 0,
+        "documents": 2,
+        "pages": 0
+      },
+      "tesla": {
+        "contexts": 0,
+        "documents": 2,
+        "pages": 6
+      },
+      "thought": {
+        "contexts": 0,
+        "documents": 2,
+        "pages": 0
+      }
+    },
+    "total_bf": 9.375e-05
+  },
   "te_tm": {
     "e1": [
       0.0,

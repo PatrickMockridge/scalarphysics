@@ -36,7 +36,11 @@ warrant pointing at one question, not four witnesses to one object.
 | How, then? | A reception network: Tesla to Bearden and the "Scalar Waves" memo to the program plans; Whittaker cited as warrant; Kozyrev annexed later. |
 
 The rest of this page separates those four answers. The conclusion is narrow and
-testable: they converge on the word "scalar," not on a field.
+testable: they converge on the word "scalar," not on a field. Stargate is the
+best-supported *formulation* of the question, because it is the only tradition
+that names a sender, a candidate channel, a receiver, a decoder, and a protocol
+that can fail. That is an organizing verdict, not a measurement. See
+[Stargate as the best-supported organizing hypothesis](stargate/hypothesis.md).
 
 ## Four traditions, four objects
 
@@ -252,6 +256,8 @@ toggling the four traditions changes the warrant count, never the mode count.
   validated a channel.
 - No claim that the Lean theorem unifies the four traditions; it formalizes the
   gauge/representation core only.
+- No claim that calling Stargate the best-supported formulation validates the
+  scalar-thought mechanism; the mechanism remains `unsubstantiated`.
 - No claim of a detected scalar or longitudinal mode, free energy, antigravity,
   or remote viewing.
 - No claim of arson, suppression, or motive.
@@ -278,7 +284,9 @@ toggling the four traditions changes the warrant count, never the mode count.
 - [The Stargate scalar-thought hypothesis](essays/0003-stargate-scalar-thought.md)
 - [The evidence map](essays/0004-evidence-map.md)
 - [Kozyrev: causal mechanics and the time-density claim](kozyrev/index.md)
+- [Stargate as the best-supported organizing hypothesis](stargate/hypothesis.md)
 - [The convergence lab](lab/convergence.md)
+- [The Stargate evidence lab](lab/stargate-evidence.md)
 - [Electromagnetism: machine-checked mode algebra](formal/electromagnetism.md)
 - [Longitudinal-mode null test](experiments/longitudinal-mode-null-test.md)
 - [Tesla coil efficiency](experiments/tesla-coil-efficiency.md)

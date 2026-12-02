@@ -49,9 +49,12 @@ anomalies, but the evidence is contested and has not survived controls. The
 steelman is a funded program with a positive internal result; the constraint is
 that later blinded replications did not establish the effect.
 
-**[`kautz-thoughts`](taxonomy.md#kautz-thoughts).** The claim that thoughts are
-scalar waves has no field equation, coupling, or encoding. Neural activity has
-electromagnetic correlates; that is not the same claim.
+**[`kautz-thoughts`](taxonomy.md#kautz-thoughts).** The literal slogan that
+thoughts are scalar waves has no field equation, coupling, or encoding. It is
+restated in place as a neural scalar-field channel: specify the field, the
+coupling, the receiver, the decoder, and the noise model, then test whether a
+blinded held-out decoder beats chance. The status stays `unsubstantiated` (T6).
+[Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md).
 
 **[`zero-point-extraction`](taxonomy.md#zero-point-extraction).** Casimir and
 Lamb effects are real. Extracting net work from the vacuum is not. A passive

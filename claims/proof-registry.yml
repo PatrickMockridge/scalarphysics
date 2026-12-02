@@ -80,6 +80,20 @@ models:
     model_tag: INTERPRETIVE
     assumptions:
       - No field equation, coupling, or encoding is specified.
+  - id: finite-bayes
+    layer: TOY
+    model_tag: TOY
+    assumptions:
+      - Finite hypothesis and evidence sets.
+      - Rational prior normalized to one.
+      - Conditional likelihoods; the posterior is Bayes' rule.
+  - id: finite-channel
+    layer: TOY
+    model_tag: TOY
+    assumptions:
+      - Binary input and output symbols.
+      - Uniform input prior.
+      - Symmetric channel with coupling g in [0, 1].
 entries:
   - id: em-gauge-mode
     claim_id: whittaker-decomposition
@@ -1183,9 +1197,124 @@ entries:
     physical_bridge: NOT_APPLICABLE
     status_effect: none
     empirical_status_effect: none
-    statement: No field equation, coupling, or encoding is specified; the claim is not formalizable as stated.
-    scope: Recorded as NONE/interpretive.
+    statement: >-
+      The literal slogan "thoughts are scalar waves" specifies no field equation, coupling, or
+      encoding; it remains NONE/interpretive. The cleaned channel is formalized in the separate
+      finite-audit entries.
+    scope: Literal slogan only; the cleaned channel entries are conditional model theorems.
     kill_conditions: []
+  - id: kautz-bayes-constant
+    claim_id: kautz-thoughts
+    model: finite-bayes
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.Evidence.Bayes.posterior_eq_prior_of_constant_likelihood
+    lean_module: ScalarPhysics/Evidence/Bayes.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Finite hypothesis and evidence sets.
+      - Rational prior normalized to one.
+      - The likelihood of the observed evidence is constant across hypotheses.
+    assumption_review:
+      exhaustive: true
+      reviewer: finite probability
+      reviewed_at: '2026-12-02'
+    python_certificate: sims/stargate_evidence.py::posterior_update
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kautz-thoughts
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      In a finite rational Bayes model, if the likelihood of the observed evidence is the same under
+      every hypothesis, the posterior equals the prior.
+    scope: >-
+      Finite probability algebra; it does not assert that any actual evidence is non-discriminating.
+    kill_conditions:
+      - A finite rational model with constant likelihood and a posterior unequal to the prior.
+  - id: kautz-bayes-factor
+    claim_id: kautz-thoughts
+    model: finite-bayes
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.Evidence.Bayes.posterior_odds_eq_prior_odds_mul_bayes_factor
+    lean_module: ScalarPhysics/Evidence/Bayes.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Finite hypothesis and evidence sets.
+      - Nonzero prior and likelihood for the reference hypothesis.
+      - Nonzero marginal likelihood.
+    assumption_review:
+      exhaustive: true
+      reviewer: finite probability
+      reviewed_at: '2026-12-02'
+    python_certificate: sims/stargate_evidence.py::posterior_odds
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kautz-thoughts
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      Posterior odds equal prior odds times the likelihood ratio (the Bayes factor).
+    scope: >-
+      Finite probability algebra; the multi-evidence product is the iterated application.
+    kill_conditions:
+      - A finite rational Bayes update where posterior odds differ from prior odds times the Bayes factor.
+  - id: kautz-zero-coupling-posterior
+    claim_id: kautz-thoughts
+    model: finite-channel
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.Evidence.Channel.zero_coupling_posterior_eq_prior
+    lean_module: ScalarPhysics/Evidence/Channel.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Binary input and output symbols.
+      - Uniform input prior.
+      - Zero channel coupling.
+    assumption_review:
+      exhaustive: true
+      reviewer: finite channel
+      reviewed_at: '2026-12-02'
+    python_certificate: sims/stargate_evidence.py::posterior_update
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kautz-thoughts
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      In a finite binary channel, zero coupling makes the likelihood constant, so the posterior over
+      thoughts equals the prior.
+    scope: Finite binary toy channel; not a physical field model.
+    kill_conditions:
+      - A zero-coupling binary channel with a posterior different from the uniform prior.
+  - id: kautz-zero-coupling-decoder
+    claim_id: kautz-thoughts
+    model: finite-channel
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.Evidence.Channel.zero_coupling_no_decoder_beats_chance
+    lean_module: ScalarPhysics/Evidence/Channel.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Binary input and output symbols.
+      - Uniform input prior.
+      - Zero channel coupling.
+    assumption_review:
+      exhaustive: true
+      reviewer: finite channel
+      reviewed_at: '2026-12-02'
+    python_certificate: sims/stargate_evidence.py::decoder_accuracy
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#kautz-thoughts
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      At zero coupling every deterministic decoder is at chance.
+    scope: Finite binary toy channel; not a physical field model.
+    kill_conditions:
+      - A zero-coupling binary channel where a deterministic decoder exceeds chance.
   - id: kc-interpretive-scope
     claim_id: kozyrev-causal-mechanics
     model: interpretive-scope

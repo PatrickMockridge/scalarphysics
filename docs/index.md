@@ -98,19 +98,25 @@ does not support that assembly. Whittaker supplies a representation theorem, Tes
 engineering regime, Kozyrev a model whose primary effect is falsified, and
 Stargate a document set that mentions vector/scalar potentials without
 measuring them. They converge on a question and a test programme, not on a
-shared field.
-[The convergence](convergence.md) · [the convergence lab](lab/convergence.md).
+shared field. Stargate is the best-supported *organizing hypothesis* for the
+scalar/Tesla/psi branch because it supplies a sender, channel, receiver,
+decoder, and protocol; that is not a measurement.
+[The convergence](convergence.md) · [the Stargate hypothesis](stargate/hypothesis.md) ·
+[the convergence lab](lab/convergence.md).
 
 ## Where to start
 
 - [The convergence: four traditions, one claimed field](convergence.md) — how
   the site's four cases are assembled, and what the record actually supports.
+- [Stargate as the best-supported organizing hypothesis](stargate/hypothesis.md)
+  — the cleaned Kautz channel, the resolution ladder, the Bayes audit, and why
+  the convergence lands on Stargate without validating it.
 - [Foundations: Maxwell's equations and the applications we chose](maxwell/index.md)
   — the derivation chain from Maxwell's 1865 equations to the Proca bound, the
   framework/application distinction, the Tesla thread, and the
   Stargate/scalar-potential lineage.
-- [The lab](lab/index.md) — ten browser models, including the new Tesla,
-  Schumann, SNR, Kozyrev, and convergence demos.
+- [The lab](lab/index.md) — eleven browser models, including the Tesla,
+  Schumann, SNR, Kozyrev, convergence, and Stargate evidence demos.
 - [Ten claims](claims/index.md) — the strongest version of each claim and the
   number or document that decides it.
 - [Formal proofs](formal/index.md) — what the host Lean package actually

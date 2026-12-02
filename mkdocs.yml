@@ -86,6 +86,7 @@ nav:
       - Detection SNR: lab/detection-snr.md
       - Kozyrev consistency: lab/kozyrev-consistency.md
       - The convergence: lab/convergence.md
+      - Stargate evidence: lab/stargate-evidence.md
   - The claims:
       - Ten claims: claims/index.md
       - How claims are judged: claims/how-we-grade.md
@@ -96,6 +97,7 @@ nav:
       - Tesla wireless power: essays/0002-tesla-wireless-power.md
       - Tesla patent families: tesla/patent-families.md
       - Stargate scalar thought: essays/0003-stargate-scalar-thought.md
+      - "Stargate: the best-supported hypothesis": stargate/hypothesis.md
       - Stargate provenance: study/provenance-notes.md
       - Kozyrev: kozyrev/index.md
   - Formal proofs:

@@ -39,7 +39,7 @@ documentary or formal link to Stargate in the primary texts.
 | Tesla's earth-current and stationary-wave language | "Tesla used scalar waves through the earth" | 1893 lecture, 1900 *Century*, 1919 article, patents, notebook | An engineering application; no scalar field theory |
 | Bearden 1984, *STAR WARS Now!* | "Tesla's secret is scalar weaponry" | Third-party paper included in the CIA file | T6 advocacy, not a program result |
 | "Scalar Waves" summary memo | An explicit "Tesla Connection" | 4 Tesla and 15 scalar mentions; the memo says existence is not proven | A claim summary, not a measurement |
-| Kautz/uploader framing | "Thoughts themselves are scalar waves" | T6 claim; no primary document in the item states it | Uploader framing, not a finding |
+| Kautz/uploader framing | "Thoughts themselves are scalar waves" | T6 claim; no primary document in the item states it | Uploader framing, not a finding; the cleaned channel is our reconstruction. See [the Stargate hypothesis](../stargate/hypothesis.md) |
 | 1994 and comprehensive research plans | Vector/scalar potentials as candidate transmission | 4 and 2 scalar mentions; **zero Tesla mentions** | Documented interest, not a result |
 | Whittaker 1903/1904 | "Scalar potential theory" | Two Hertz scalars generating the transverse field | An exact representation, not a third mode |
 | Proca mass / light scalar | A real third degree of freedom | T1 bounds and searches | Excluded or tightly constrained |
@@ -227,6 +227,7 @@ uploader description, a repeated anecdote, or a simulation would not count.
 - [The Stargate scalar-thought hypothesis](../essays/0003-stargate-scalar-thought.md)
 - [The evidence map](../essays/0004-evidence-map.md)
 - [The convergence: four traditions, one claimed field](../convergence.md)
+- [Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md)
 - [Stargate provenance notes](../study/provenance-notes.md)
 - [The Stargate corpus concordance](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_concordance.md)
 - [Tesla history catalog](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/tesla-history.yml)

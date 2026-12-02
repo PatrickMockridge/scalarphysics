@@ -78,12 +78,12 @@ conceptual extension is `provenance_status: unresolved`.
 | "Scalar waves… might represent an extension to Maxwell's understanding" (program-adjacent memo). | A claim summary; the physics constraints are in [the Whittaker essay](0001-whittaker-two-potentials.md). |
 | Bearden's paper discusses scalar interferometry and weaponization. | A third-party advocacy paper in the file; not a program result. |
 | The JPRS report discusses Soviet cybernetics, computers, and automation. | No scalar content; the cybernetics-to-scalar link is inferential. |
-| The uploader description says "thoughts themselves are scalar waves," citing Harald Kautz. | An uploader/third-party claim (T6), not a document finding. |
+| The uploader description says "thoughts themselves are scalar waves," citing Harald Kautz. | An uploader/third-party claim (T6), not a document finding. The cleaned channel is our reconstruction; it remains `unsubstantiated`. See [the Stargate hypothesis](../stargate/hypothesis.md). |
 
 A text search found no passage in the 13 OCR texts that puts "thought" and
-"scalar" in the same immediate context, and no document states the Kautz thesis.
-That is a negative result about *this item*, not a proof that no such document
-exists elsewhere.
+"scalar" in the same immediate context, and no document states the literal Kautz
+slogan or the cleaned coupling/encoding. That is a negative result about *this
+item*, not a proof that no such document exists elsewhere.
 
 ## Page-cited evidence
 
@@ -142,21 +142,21 @@ of the corpus, are broken down on
 
 ### Link 1: thought as a scalar phenomenon
 
-The strongest version is not "thoughts are literal sound-like waves." It is:
-consciousness or intent has a field-like aspect, and a scalar field is a
-candidate carrier because it is not blocked by ordinary matter in the way
-transverse electromagnetic fields can be. This is a metaphysical/mechanistic
-hypothesis, not a consequence of Maxwell's equations.
-
-Formalization: introduce a scalar field \(\phi(x,t)\) coupled to neural activity
-\(J(x,t)\),
+The literal sentence is a metaphor, not a model. The cleaned version is a
+neural scalar-field information channel: a scalar field \(\phi(x,t)\) sourced by
+neural activity \(J(x,t)\),
 
 \[
 \Box\phi + m^2\phi = gJ,
 \]
 
-with a receiver coupling \(g'\). The claim needs values or bounds for \(m\),
-\(g\), \(g'\), and a noise model. Without them, it is not testable.
+a receiver \(y(t)=\int h(\tau)\phi(x_r,t-\tau)\,d\tau+n(t)\), and a decoder
+\(\hat T=D(Y)\). The testable claim is that a blinded held-out decoder recovers
+thought content above chance and \(I(T;Y)>0\). This is our reconstruction, not
+the claimant's: no document states the field, coupling, receiver, or decoder.
+The claim needs values or bounds for \(m\), \(g\), \(h\), and the noise model;
+without them, it is not testable. The full treatment is on
+[Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md).
 
 ### Link 2: remote viewing as coupling
 
@@ -191,9 +191,10 @@ document that cites cybernetics as the control layer for a scalar channel.
 
 ## Constraints
 
-- **Documentary:** no primary document in this item states the Kautz thesis;
-  the strongest documentary claim is that vector/scalar potentials were
-  considered as candidate transmission mechanisms.
+- **Documentary:** no primary document in this item states the literal Kautz
+  slogan or the cleaned coupling/encoding; the strongest documentary claim is
+  that vector/scalar potentials were considered as candidate transmission
+  mechanisms.
 - **Physical:** a longitudinal vacuum mode requires a photon mass or a medium;
   the photon-mass bound is \(10^{-18}\) eV/\(c^2\) (see the Whittaker essay).
   A scalar field coupled to matter is a legitimate dark-sector hypothesis, but
@@ -227,7 +228,10 @@ document that cites cybernetics as the control layer for a scalar channel.
 
 ## Assessment and upgrade condition
 
-The hypothesis is **partially documented and physically unsubstantiated**:
+The hypothesis is **partially documented and physically unsubstantiated**.
+Stargate is the best-supported organizing hypothesis for the scalar/Tesla/psi
+branch, not a validated channel; the distinction is on
+[the Stargate hypothesis page](../stargate/hypothesis.md).
 
 - The program documents show genuine interest in vector/scalar potentials as
   candidate transmission mechanisms.
@@ -251,4 +255,5 @@ Absent one of these, the status stays as above.
   Research and Applications* (AIR, 1995).
 - J. Utts, "An Assessment of the Evidence for Psychic Functioning" (1995).
 - [Whittaker's two potentials](0001-whittaker-two-potentials.md)
+- [Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md)
 - [Claim taxonomy](../claims/taxonomy.md)

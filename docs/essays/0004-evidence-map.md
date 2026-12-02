@@ -20,7 +20,7 @@ Full dossiers: [claim taxonomy](../claims/taxonomy.md). Protocols:
 | `tesla-non-hertzian` | Engineering core `supported`; scalar interpretation `unsupported` | US613809; US787412; Schumann 1952 | Near-field coupling, finite cavity \(Q\), no over-unity | Two-coil efficiency vs distance |
 | `stargate-scalar-thought` | `unsubstantiated` as physics; partially documented as a candidate mechanism | 1994 research plan pp. 14, 19; comprehensive plan pp. 17, 41 | JPRS report has 0 "scalar"; no document states Kautz thesis; physics bounds | Page-cited corpus + blinded RV/field test |
 | `stargate-rv` | `contested` / no reliable evidence under controls | Program reports and Utts | AIR 1995; leakage/selection effects | Pre-registered blinded replication |
-| `kautz-thoughts` | `unsubstantiated` | Uploader description | No primary document; no mechanism | Blinded field-thought correlation |
+| `kautz-thoughts` | `unsubstantiated` (T6); restated as a testable channel, status unchanged | Uploader description; no primary coupling/encoding document | No primary mechanism; zero scalar+thought pages; photon-mass/fifth-force bounds | Blinded held-out decoder with measured field correlate |
 | `zero-point-extraction` | Vacuum energy `established`; extraction `unsupported` | Casimir 1948; Lamb 1947 | Thermodynamics; quantum inequalities | Calorimetric null test |
 | `electrogravitics` | Conventional ion wind; no antigravity | Bahder & Fazi 2003 | Vacuum thrust-balance tests | Vacuum thrust balance |
 | `kozyrev-causal-mechanics` | `unsupported`; primary effect falsified; reconstruction only | Kozyrev 1958/1967; 1960 Academy commission | Null gyroscope replications; 1/r vs 3D Gauss flux; finite c2 vs instantaneous | Blinded torsion-balance/gyroscope protocol |
@@ -40,8 +40,10 @@ The documented chain is weaker than the popular version but stronger than
    summarizes the claim, including the statement that the proposed wave has
    \(B=0\) and no EM power flow in its treatment (p. 2), and says its existence
    is not proven (p. 3).
-3. **Thought as scalar.** This is the Kautz/uploader claim. No document in the
-   item states it. The corpus has no immediate "thought + scalar" passage.
+3. **Thought as scalar.** The literal slogan is the Kautz/uploader claim. No
+   document in the item states it, and no page contains both "scalar" and
+   "thought". The cleaned channel is a testable reconstruction, not a document
+   finding: [Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md).
 4. **Cybernetics as extension.** The JPRS cybernetics report has zero scalar
    occurrences. Its inclusion is uploader curation; the institutional link to
    Stargate is not established.
@@ -49,7 +51,9 @@ The documented chain is weaker than the popular version but stronger than
 So the defensible statement is: *some Stargate-adjacent documents treated
 vector/scalar potentials as candidate mechanisms for anomalous cognition; no
 document in this item states the full thought-scalar-cybernetics theory, and the
-physics is unsubstantiated.*
+physics is unsubstantiated.* Stargate is the best-supported *organizing
+hypothesis* for this branch, not a validated mechanism; see
+[Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md).
 
 On the Tesla attribution specifically: the two plans that list the potentials
 have zero Tesla mentions; the Tesla-heavy 2 March 1992 memo has zero scalar

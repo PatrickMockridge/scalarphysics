@@ -27,10 +27,13 @@ Current figures:
 - `convergence_summary.png` — the four decisive records behind the convergence
   page: Whittaker reconstruction, Tesla near/far baseline, Kozyrev nulls, and
   Stargate counts.
+- `stargate_evidence.png` — the resolution ladder, the finite Bayes audit, the
+  zero-coupling channel, and the organizing-hypothesis rubric; used in
+  [the Stargate hypothesis page](../stargate/hypothesis.md).
 
-Interactive versions of the gauge, TE/TM, Proca, near/far, and convergence
-demonstrations live under [`docs/lab/`](../lab/index.md); the PNGs remain static
-fallbacks.
+Interactive versions of the gauge, TE/TM, Proca, near/far, convergence, and
+Stargate evidence demonstrations live under [`docs/lab/`](../lab/index.md); the
+PNGs remain static fallbacks.
 The lab is browser-only and is not a measurement.
 
 See the [simulation review](simulations.md) for every script's animation,
@@ -38,5 +41,5 @@ diagram, and absolute GitHub source link.
 
 Single-panel figures are 896×672; the two-panel figures
 (`gauge_invariance.png`, `te_tm_decomposition.png`, `proca_dispersion.png`,
-`tesla_resonator.png`) are 1400×560; the four-panel
-`convergence_summary.png` is 1260×980.
+`tesla_resonator.png`) are 1400×560; the four-panel figures
+(`convergence_summary.png`, `stargate_evidence.png`) are 1260×980.

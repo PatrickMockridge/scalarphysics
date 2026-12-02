@@ -95,8 +95,12 @@ report was collected for Stargate.
 
 - No file-series record found that places JPRS L/9161 in a Stargate file.
 - No passage in the 13 OCR texts puts "thought" and "scalar" in the same
-  immediate context.
-- No document states the Kautz claim; it appears in the uploader description.
+  immediate context. Zero pages contain both terms, and zero scalar contexts
+  contain "thought"; two program plans mention both terms somewhere in the
+  document.
+- No document states the literal Kautz slogan or the cleaned coupling/encoding;
+  the uploader description is the only source for the slogan. See
+  [the Stargate hypothesis](../stargate/hypothesis.md).
 - No document puts Tesla, scalar, and a mechanism in one citation chain. The
   two plans that list vector/scalar potentials have zero Tesla mentions; the
   Tesla-heavy 1992 memo has zero scalar mentions.

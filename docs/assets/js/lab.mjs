@@ -9,6 +9,7 @@ const DEMOS = Object.freeze({
   "detection-snr": () => import("./demos/detection-snr.mjs"),
   "kozyrev-consistency": () => import("./demos/kozyrev-consistency.mjs"),
   "convergence": () => import("./demos/convergence.mjs"),
+  "stargate-evidence": () => import("./demos/stargate-evidence.mjs"),
 });
 
 export async function mountAll(root = document) {

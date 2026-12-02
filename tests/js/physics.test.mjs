@@ -3,13 +3,19 @@ import assert from "node:assert/strict";
 import { readFileSync } from "node:fs";
 
 import {
+  BAYES_EVIDENCE,
   C,
   DISPLAY_SPAN,
   EPS0,
   EV_J,
   HBAR_J_S,
   MU0,
+  RESOLUTION_LADDER,
+  binaryChannel,
+  binaryEntropy,
   convergenceModes,
+  cumulativeBayesFactor,
+  posteriorProbability,
   coupledResonatorState,
   crestCount,
   dipoleFieldsNormalized,
@@ -256,4 +262,67 @@ test("normalized dipole fields and slopes match Python", () => {
     fixture.dipole.slopes.far_B_phi,
     1e-9,
   );
+});
+
+test("stargate ladder matches the committed corpus counts", () => {
+  assert.deepEqual(RESOLUTION_LADDER.tesla, {
+    documents: 2,
+    pages: 6,
+    contexts: 0,
+  });
+  assert.deepEqual(RESOLUTION_LADDER.thought, {
+    documents: 2,
+    pages: 0,
+    contexts: 0,
+  });
+  assert.deepEqual(RESOLUTION_LADDER.remote_viewing, {
+    documents: 2,
+    pages: 0,
+    contexts: 0,
+  });
+  assert.deepEqual(RESOLUTION_LADDER.psi, {
+    documents: 2,
+    pages: 0,
+    contexts: 0,
+  });
+  assert.deepEqual(RESOLUTION_LADDER.cybernetics, {
+    documents: 0,
+    pages: 0,
+    contexts: 0,
+  });
+  assert.deepEqual(
+    RESOLUTION_LADDER,
+    fixture.stargate_evidence.resolution_ladder,
+  );
+});
+
+test("stargate documentary and total Bayes factors match the audit", () => {
+  assert.deepEqual(
+    BAYES_EVIDENCE.map(({ id, bf, kind }) => ({ id, bf, kind })),
+    fixture.stargate_evidence.bayes_evidence,
+  );
+  close(cumulativeBayesFactor({ includeNull: false }), 0.1875);
+  close(cumulativeBayesFactor(), 9.375e-5);
+  assert.equal(
+    posteriorProbability({ priorProbability: 0.5, bayesFactor: 1 }),
+    0.5,
+  );
+  close(
+    posteriorProbability({ priorProbability: 0.5, bayesFactor: 0.1 }),
+    0.0909090909,
+    1e-9,
+  );
+});
+
+test("stargate finite channel is chance at zero coupling", () => {
+  const zero = binaryChannel({ coupling: 0 });
+  assert.equal(zero.mutualInformation, 0);
+  assert.equal(zero.decoderAccuracy, 0.5);
+  assert.equal(binaryEntropy(0.5), 1);
+  const half = binaryChannel({ coupling: 0.5 });
+  close(half.decoderAccuracy, 0.75);
+  close(half.mutualInformation, 0.1887218755, 1e-9);
+  const one = binaryChannel({ coupling: 1 });
+  close(one.mutualInformation, 1);
+  close(one.decoderAccuracy, 1);
 });

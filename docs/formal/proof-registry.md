@@ -12,7 +12,7 @@ not formalized.
 | Claim | Entries | F | F-CANDIDATE | N | NONE |
 |---|---|---|---|---|---|
 | `electrogravitics` | 1 | 0 | 0 | 0 | 1 |
-| `kautz-thoughts` | 1 | 0 | 0 | 0 | 1 |
+| `kautz-thoughts` | 5 | 0 | 4 | 0 | 1 |
 | `kozyrev-causal-mechanics` | 25 | 7 | 6 | 11 | 1 |
 | `light-scalar-field` | 1 | 0 | 1 | 0 | 0 |
 | `longitudinal-vacuum` | 4 | 2 | 2 | 0 | 0 |
@@ -70,7 +70,11 @@ not formalized.
 | `stargate-scalar-thought` | `stargate-link-budget` | `N` | `statistical-null` | `proofs/statistics.py::link_budget` | `Received power falls with distance squared for a fixed aperture and wavelength.` |
 | `zero-point-extraction` | `zero-point-scope` | `NONE` | `interpretive-scope` | `—` | `No host Lean thermodynamic no-go is claimed yet; the extraction claim remains unsupported.` |
 | `electrogravitics` | `electrogravitics-scope` | `NONE` | `interpretive-scope` | `—` | `No host Lean electrogravitics theorem is claimed; the ion-wind explanation remains the supported one.` |
-| `kautz-thoughts` | `kautz-scope` | `NONE` | `interpretive-scope` | `—` | `No field equation, coupling, or encoding is specified; the claim is not formalizable as stated.` |
+| `kautz-thoughts` | `kautz-scope` | `NONE` | `interpretive-scope` | `—` | `The literal slogan "thoughts are scalar waves" specifies no field equation, coupling, or encoding; it remains NONE/interpretive. The cleaned channel is formalized in the separate finite-audit entries.` |
+| `kautz-thoughts` | `kautz-bayes-constant` | `F-CANDIDATE` | `finite-bayes` | `ScalarPhysics.Evidence.Bayes.posterior_eq_prior_of_constant_likelihood` | `In a finite rational Bayes model, if the likelihood of the observed evidence is the same under every hypothesis, the posterior equals the prior.` |
+| `kautz-thoughts` | `kautz-bayes-factor` | `F-CANDIDATE` | `finite-bayes` | `ScalarPhysics.Evidence.Bayes.posterior_odds_eq_prior_odds_mul_bayes_factor` | `Posterior odds equal prior odds times the likelihood ratio (the Bayes factor).` |
+| `kautz-thoughts` | `kautz-zero-coupling-posterior` | `F-CANDIDATE` | `finite-channel` | `ScalarPhysics.Evidence.Channel.zero_coupling_posterior_eq_prior` | `In a finite binary channel, zero coupling makes the likelihood constant, so the posterior over thoughts equals the prior.` |
+| `kautz-thoughts` | `kautz-zero-coupling-decoder` | `F-CANDIDATE` | `finite-channel` | `ScalarPhysics.Evidence.Channel.zero_coupling_no_decoder_beats_chance` | `At zero coupling every deterministic decoder is at chance.` |
 | `kozyrev-causal-mechanics` | `kc-interpretive-scope` | `NONE` | `interpretive-scope` | `—` | `Kozyrev's later "time density" prose has no specified field equation, coupling, or encoding.` |
 
 ## Models
@@ -89,3 +93,5 @@ not formalized.
 | `ideal-cavity` | `TOY` | `TOY` | `Lossless identical LC resonators.; Ideal spherical Earth-ionosphere cavity.` |
 | `statistical-null` | `TOY` | `TOY` | `Exact binomial null.; Friis link budget.` |
 | `interpretive-scope` | `INTERPRETIVE` | `INTERPRETIVE` | `No field equation, coupling, or encoding is specified.` |
+| `finite-bayes` | `TOY` | `TOY` | `Finite hypothesis and evidence sets.; Rational prior normalized to one.; Conditional likelihoods; the posterior is Bayes' rule.` |
+| `finite-channel` | `TOY` | `TOY` | `Binary input and output symbols.; Uniform input prior.; Symmetric channel with coupling g in [0, 1].` |

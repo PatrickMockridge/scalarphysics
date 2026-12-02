@@ -6,8 +6,13 @@ nature. The following are outside the formal layer:
 - **Empirical claims.** A detected effect, a null result, and a measurement
   uncertainty are not Lean theorems. They remain evidence-graded in the claim
   ledger.
-- **Kautz thoughts.** No field equation, coupling, or encoding is specified.
-  The registry records this as `NONE` / interpretive, not as a theorem.
+- **Kautz thoughts, literal slogan.** No field equation, coupling, or encoding
+  is specified. The registry records the literal slogan as `NONE` /
+  interpretive, not as a theorem.
+- **Kautz thoughts, cleaned channel.** The finite Bayes/channel audit is
+  `F-CANDIDATE`; its four theorems are about the audit model, not the physical
+  channel. The cleaned channel is our reconstruction, not the claimant's. See
+  [the Stargate hypothesis](../stargate/hypothesis.md).
 - **Remote viewing as physics.** The statistical protocol can be formalized as
   a binomial or matched-filter bound; that does not establish anomalous
   cognition.
