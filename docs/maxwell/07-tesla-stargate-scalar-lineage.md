@@ -172,6 +172,10 @@ appeared:
 None of these exists. A patent claim, a research plan that lists a mechanism, an
 uploader description, a repeated anecdote, or a simulation would not count.
 
+A near-tower earth-return model and its validity limits are on
+[the convergence page](../convergence.md#the-wardenclyffe-premise-and-the-scaled-tesla-anchor).
+It is a conditional consistency check, not one of the items above.
+
 ## Source versus assessment
 
 | The source says | The editor assesses |

@@ -100,8 +100,13 @@ Stargate a document set that mentions vector/scalar potentials without
 measuring them. They converge on a question and a test programme, not on a
 shared field. Stargate is the best-supported *organizing hypothesis* for the
 scalar/Tesla/psi branch because it supplies a sender, channel, receiver,
-decoder, and protocol; that is not a measurement.
+decoder, and protocol; that is not a measurement. The convergence page also
+places the four in one conditional ansatz with three sectors: two traditions add
+no field, and the near-tower Tesla anchor is reproduced in the Maxwell sector
+with the scalar couplings at zero.
 [The convergence](convergence.md) · [the Stargate hypothesis](stargate/hypothesis.md) ·
+[the integration section](convergence.md#the-positive-complement-one-ansatz-three-sectors) ·
+[the thread integration lab](lab/thread-integration.md) ·
 [the convergence lab](lab/convergence.md).
 
 ## Where to start
@@ -115,8 +120,9 @@ decoder, and protocol; that is not a measurement.
   — the derivation chain from Maxwell's 1865 equations to the Proca bound, the
   framework/application distinction, the Tesla thread, and the
   Stargate/scalar-potential lineage.
-- [The lab](lab/index.md) — eleven browser models, including the Tesla,
-  Schumann, SNR, Kozyrev, convergence, and Stargate evidence demos.
+- [The lab](lab/index.md) — twelve browser models, including the Tesla,
+  Schumann, SNR, Kozyrev, convergence, Stargate evidence, and thread
+  integration demos.
 - [Ten claims](claims/index.md) — the strongest version of each claim and the
   number or document that decides it.
 - [Formal proofs](formal/index.md) — what the host Lean package actually

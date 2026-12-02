@@ -63,9 +63,9 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | Path | Contents |
 |---|---|
 | `docs/maxwell/` | Maxwell 1865 → Heaviside/Hertz → gauge → Whittaker → Proca; framework versus application; the Tesla thread and the scalar-potential lineage |
-| `docs/convergence.md` | The four-tradition synthesis: Kozyrev, Whittaker, Tesla, and Stargate |
+| `docs/convergence.md` | The four-tradition synthesis: Kozyrev, Whittaker, Tesla, and Stargate; the conditional three-sector integration and the near-tower earth-return anchor |
 | `docs/stargate/hypothesis.md` | The cleaned Kautz channel, the resolution ladder, and why Stargate is the best-supported organizing hypothesis without validating the mechanism |
-| `docs/lab/` | Eleven browser-only interactive toy models; illustrations, not measurements |
+| `docs/lab/` | Twelve browser-only interactive toy models; illustrations, not measurements |
 | `docs/assets/js/lib/physics.mjs` | Pure browser formulas used by the lab; parity-tested against `sims/` |
 | `docs/assets/vendor/mathjax/` | Self-hosted MathJax 3.2.2 SVG bundle (Apache-2.0) and its license |
 | `editorial/` | Contributor-only editorial stance, review checklist, math-formatting rules, and evidence tiers; not published |
@@ -85,7 +85,7 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | `sources/catalog/` | Source metadata, licenses, hashes, and relevance notes |
 | `sources/analysis/` | Generated Stargate corpus concordance and provenance triage |
 | `scripts/` | Fetch, validate, checksum, patent-index, and corpus-analysis tools |
-| `sims/` | Eleven reproducible physics simulations (including the Kozyrev arithmetic/no-go checks, the convergence summary, and the Stargate evidence audit) |
+| `sims/` | Twelve reproducible physics simulations (including the Kozyrev arithmetic/no-go checks, the convergence summary, the Stargate evidence audit, and the thread integration model) |
 
 ## Quickstart
 
@@ -200,12 +200,13 @@ Milestone 2 (evidence hardening):
 - claim/source validator, experiment protocols, and evidence map;
 - a Maxwell-to-scalar foundations section with gauge-invariance and TE/TM
   decomposition checks;
-- an embedded interactive lab with ten Canvas 2D toy models (including Tesla,
-  Schumann, detection-SNR, Kozyrev consistency, and the convergence ledger),
-  Python-generated parity fixtures, a wavelength-domain regression test, and a
-  light/dark theme;
+- an embedded interactive lab with twelve Canvas 2D toy models (including Tesla,
+  Schumann, detection-SNR, Kozyrev consistency, the convergence ledger,
+  Stargate evidence, and the earth-return anchor), Python-generated parity
+  fixtures, a wavelength-domain regression test, and a light/dark theme;
 - a convergence synthesis page and figure comparing the Whittaker, Tesla,
-  Kozyrev, and Stargate records without adding a claim;
+  Kozyrev, and Stargate records without adding a claim, plus a conditional
+  three-sector integration and a near-tower earth-return anchor;
 - a typed claim ledger, a frozen status baseline, and a per-claim QLF physics
   crosswalk that grades formal results without changing empirical status;
 - a host Lean 4 + Mathlib proof layer with an exact `#print axioms` audit, a

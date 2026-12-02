@@ -69,6 +69,46 @@
     "Quot.sound",
     "propext"
   ],
+  "ScalarPhysics.Integration.Sectors.sector_form_zero_coupling_additive": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Integration.TeslaTransfer.ground_voltage_double_distance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Integration.TeslaTransfer.ground_voltage_pos": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Integration.TeslaTransfer.passive_fraction_bounds": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_le_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_nonneg": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_one": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_zero": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
   "ScalarPhysics.Kozyrev.Arithmetic.c2_alpha_two": [
     "Classical.choice",
     "Quot.sound",

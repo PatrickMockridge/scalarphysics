@@ -12,11 +12,11 @@ a reading, a note, and a check.
 | 5 | Whittaker vol. 1, ch. VIII | Maxwell | Derive the displacement current qualitatively |
 | 6 | Whittaker 1903/1904 + [essay](../essays/0001-whittaker-two-potentials.md) | Two scalars | Run `sims.whittaker_dipole --check` |
 | 7 | Tesla patents: US381968, US382280, US454622 | Polyphase and resonance | Summarize one claim |
-| 8 | Tesla patents: US645576, US649621, US787412, US1119732 + [essay](../essays/0002-tesla-wireless-power.md) | Wireless power | Run `sims.tesla_resonator --quick` |
+| 8 | Tesla patents: US645576, US649621, US787412, US1119732 + [essay](../essays/0002-tesla-wireless-power.md) + [the integration section](../convergence.md#the-positive-complement-one-ansatz-three-sectors) | Wireless power and the earth-return anchor | Run `sims.tesla_resonator --quick` and `sims.thread_integration --quick` |
 | 9 | [Stargate essay](../essays/0003-stargate-scalar-thought.md) + [the Stargate hypothesis](../stargate/hypothesis.md) + concordance + [the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md) | Source vs assessment | Re-derive the count table and the resolution ladder |
 | 10 | [Claim taxonomy](../claims/taxonomy.md), rows 1–5 | Steelman and constrain | Write one dossier |
 | 11 | [Claim taxonomy](../claims/taxonomy.md), rows 6–9 | Tests and statuses | Design a null test |
-| 12 | [The convergence](../convergence.md) + [the Stargate hypothesis](../stargate/hypothesis.md) + [evidence map](../essays/0004-evidence-map.md) | What would change your mind? | Update one status with a reason |
+| 12 | [The convergence](../convergence.md) + [the Stargate hypothesis](../stargate/hypothesis.md) + [evidence map](../essays/0004-evidence-map.md) + [thread integration lab](../lab/thread-integration.md) | What would change your mind? | Update one status with a reason; state what the anchor does not show |
 
 ## Deliverables
 

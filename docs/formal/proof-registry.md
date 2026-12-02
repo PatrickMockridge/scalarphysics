@@ -18,7 +18,7 @@ not formalized.
 | `longitudinal-vacuum` | 4 | 2 | 2 | 0 | 0 |
 | `stargate-rv` | 1 | 0 | 0 | 1 | 0 |
 | `stargate-scalar-thought` | 2 | 1 | 0 | 1 | 0 |
-| `tesla-non-hertzian` | 3 | 0 | 0 | 3 | 0 |
+| `tesla-non-hertzian` | 7 | 1 | 3 | 3 | 0 |
 | `whittaker-decomposition` | 6 | 6 | 0 | 0 | 0 |
 | `zero-point-extraction` | 2 | 0 | 1 | 0 | 1 |
 
@@ -76,6 +76,10 @@ not formalized.
 | `kautz-thoughts` | `kautz-zero-coupling-posterior` | `F-CANDIDATE` | `finite-channel` | `ScalarPhysics.Evidence.Channel.zero_coupling_posterior_eq_prior` | `In a finite binary channel, zero coupling makes the likelihood constant, so the posterior over thoughts equals the prior.` |
 | `kautz-thoughts` | `kautz-zero-coupling-decoder` | `F-CANDIDATE` | `finite-channel` | `ScalarPhysics.Evidence.Channel.zero_coupling_no_decoder_beats_chance` | `At zero coupling every deterministic decoder is at chance.` |
 | `kozyrev-causal-mechanics` | `kc-interpretive-scope` | `NONE` | `interpretive-scope` | `—` | `Kozyrev's later "time density" prose has no specified field equation, coupling, or encoding.` |
+| `tesla-non-hertzian` | `integration-sector-zero-coupling` | `F-CANDIDATE` | `sector-ansatz` | `ScalarPhysics.Integration.Sectors.sector_form_zero_coupling_additive` | `At zero coupling the Maxwell-like and scalar quadratic forms separate into the sum of their sector energies.` |
+| `tesla-non-hertzian` | `tesla-ground-voltage-scaling` | `F` | `tesla-ground-return` | `ScalarPhysics.Integration.TeslaTransfer.ground_voltage_double_distance` | `In the quasi-static half-space model, doubling the range quarters the ground-return voltage across a fixed radial separation.` |
+| `tesla-non-hertzian` | `tesla-two-mode-efficiency` | `F-CANDIDATE` | `two-mode-coupled` | `ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_le_one` | `The normalized two-mode transfer 4 kappa^2 / (1 + kappa^2)^2 is at most one, with value zero at zero coupling and one at unit coupling.` |
+| `tesla-non-hertzian` | `tesla-passive-fraction` | `F-CANDIDATE` | `two-mode-coupled` | `ScalarPhysics.Integration.TeslaTransfer.passive_fraction_bounds` | `The passive certificate fraction 1/(1+k) lies in the interval (0, 1] for nonnegative coupling.` |
 
 ## Models
 
@@ -95,3 +99,6 @@ not formalized.
 | `interpretive-scope` | `INTERPRETIVE` | `INTERPRETIVE` | `No field equation, coupling, or encoding is specified.` |
 | `finite-bayes` | `TOY` | `TOY` | `Finite hypothesis and evidence sets.; Rational prior normalized to one.; Conditional likelihoods; the posterior is Bayes' rule.` |
 | `finite-channel` | `TOY` | `TOY` | `Binary input and output symbols.; Uniform input prior.; Symmetric channel with coupling g in [0, 1].` |
+| `sector-ansatz` | `TOY` | `TOY` | `Two finite sectors, a Maxwell-like quadratic block and one scalar block.; A single bilinear coupling term.; The zero-coupling limit is separable.` |
+| `two-mode-coupled` | `TOY` | `TOY` | `Two weakly coupled modes with a normalized coupling kappa.; Transfer efficiency 4 kappa^2 / (1 + kappa^2)^2.; Passive normalization; no gain channel.` |
+| `tesla-ground-return` | `STANDARD` | `STANDARD` | `Uniform half-space resistivity.; Hemispherical electrode; remote return.; Quasi-static limit r much less than the skin depth.; Radial electrode separation d much less than r.` |

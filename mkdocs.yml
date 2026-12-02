@@ -87,6 +87,7 @@ nav:
       - Kozyrev consistency: lab/kozyrev-consistency.md
       - The convergence: lab/convergence.md
       - Stargate evidence: lab/stargate-evidence.md
+      - Thread integration: lab/thread-integration.md
   - The claims:
       - Ten claims: claims/index.md
       - How claims are judged: claims/how-we-grade.md

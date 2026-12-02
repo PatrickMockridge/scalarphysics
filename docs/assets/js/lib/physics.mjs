@@ -407,3 +407,129 @@ export function cumulativeBayesFactor({ includeNull = true } = {}) {
     (item) => includeNull || item.kind !== "physical",
   ).reduce((product, item) => product * item.bf, 1);
 }
+
+/** Field-mode count for the integrated ansatz: Maxwell plus two scalars. */
+export function sectorModeCount({ maxwell = 2, phi = 1, chi = 1 } = {}) {
+  return { maxwell, phi, chi, total: maxwell + phi + chi };
+}
+
+/** Conditional mode count: a scalar counts only when its coupling is nonzero. */
+export function ansatzSpectrum({
+  mPhiEv = 0,
+  mChiEv = 0,
+  g = 0,
+  theta = 0,
+  lambda = 0,
+} = {}) {
+  const field = sectorModeCount();
+  const coupled = {
+    maxwell: 2,
+    phi: g !== 0 ? 1 : 0,
+    chi: theta !== 0 || lambda !== 0 ? 1 : 0,
+  };
+  coupled.total = coupled.maxwell + coupled.phi + coupled.chi;
+  const cutoff = (massEv) => (massEv * EV_J) / HBAR_J_S / TAU;
+  return {
+    field,
+    coupled,
+    massesEv: { phi: mPhiEv, chi: mChiEv },
+    cutoffsHz: { phi: cutoff(mPhiEv), chi: cutoff(mChiEv) },
+  };
+}
+
+/** Quasi-static potential of a hemispherical electrode in a half-space. */
+export function teslaGroundPotential({ rho, current, r }) {
+  if (!(r > 0)) throw new Error("range must be positive");
+  return (rho * current) / (TAU * r);
+}
+
+/** Radial gradient times electrode separation: the buried-bulb voltage. */
+export function teslaGroundVoltage({ rho, current, r, separation, angle = 0 }) {
+  if (!(r > 0)) throw new Error("range must be positive");
+  return (teslaGroundPotential({ rho, current, r }) * separation * Math.cos(angle)) / r;
+}
+
+/** Near-field voltage of two small coaxial loops; valid for r much less than lambda. */
+export function teslaInductiveVoltage({
+  current,
+  frequencyHz,
+  areaTx,
+  areaRx,
+  r,
+  mu0 = MU0,
+}) {
+  if (!(r > 0)) throw new Error("range must be positive");
+  return (mu0 * frequencyHz * current * areaTx * areaRx) / r ** 3;
+}
+
+/** Far-field voltage of short dipoles; valid only for r much greater than lambda. */
+export function teslaRadiatedVoltage({
+  current,
+  frequencyHz,
+  lengthTx,
+  lengthRx,
+  r,
+  c = C,
+  mu0 = MU0,
+  eps0 = EPS0,
+}) {
+  if (!(r > 0)) throw new Error("range must be positive");
+  const wavelength = c / frequencyHz;
+  return (
+    (Math.sqrt(mu0 / eps0) * current * lengthTx * lengthRx) /
+    (2 * wavelength * r)
+  );
+}
+
+/** Electromagnetic skin depth in a conducting half-space. */
+export function teslaSkinDepth({ rho, frequencyHz, mu0 = MU0 }) {
+  if (!(rho > 0)) throw new Error("resistivity must be positive");
+  if (!(frequencyHz > 0)) throw new Error("frequency must be positive");
+  return Math.sqrt((2 * rho) / (TAU * frequencyHz * mu0));
+}
+
+/** Solve V(r) = threshold for one conventional path; null if unreachable. */
+export function teslaLightingDistance({
+  path,
+  rho,
+  current,
+  separation,
+  frequencyHz,
+  thresholdV,
+  areaTx,
+  areaRx,
+  lengthTx,
+  lengthRx,
+}) {
+  if (!(thresholdV > 0)) throw new Error("threshold must be positive");
+  if (path === "ground") {
+    const coefficient = (rho * current * separation) / TAU;
+    if (!(coefficient > 0)) return null;
+    return Math.sqrt(coefficient / thresholdV);
+  }
+  if (path === "inductive") {
+    const coefficient = MU0 * frequencyHz * current * areaTx * areaRx;
+    if (!(coefficient > 0)) return null;
+    return (coefficient / thresholdV) ** (1 / 3);
+  }
+  if (path === "radiated") {
+    const wavelength = C / frequencyHz;
+    const coefficient =
+      (Math.sqrt(MU0 / EPS0) * current * lengthTx * lengthRx) /
+      (2 * wavelength);
+    if (!(coefficient > 0)) return null;
+    return coefficient / thresholdV;
+  }
+  throw new Error(`unknown path: ${path}`);
+}
+
+/** Normalized two-mode transfer efficiency, 0 <= eta <= 1. */
+export function twoModeEfficiency(kappa) {
+  return (4 * kappa ** 2) / (1 + kappa ** 2) ** 2;
+}
+
+/** The existing passive-efficiency certificate formula, 1/(1+k). */
+export function passiveFraction(k) {
+  if (!(k >= 0)) throw new Error("coupling must be nonnegative");
+  return 1 / (1 + k);
+}

@@ -38,6 +38,15 @@ The Tesla item
 pattern and is also an uploader-curated collection of 111 patent PDFs. Its
 description points to the Wikipedia list of Tesla patents.
 
+The Wikipedia article on Wardenclyffe Tower is cataloged separately as
+`wikipedia-wardenclyffe-tower` (T5, tertiary). It documents the 186-ft tower,
+the 200 kW generator, the 120-ft ground shaft, and a Colorado Springs
+demonstration of lamps lit outside the building. It does not document bulbs
+placed in the ground, a measured distance, or named witnesses, and it states
+that Tesla "did not scientifically test his theories." The stronger
+bulbs-in-ground premise used on [the convergence page](../convergence.md) is
+therefore labeled T6, not attributed to this article or to US787412.
+
 ## 2. The JPRS report is an official CREST document, not a Stargate file
 
 The linked record

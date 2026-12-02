@@ -23,6 +23,11 @@ nature. The following are outside the formal layer:
 - **Full continuum PDEs.** The Lean layer covers mode algebra and selected
   algebraic identities. The continuum Helmholtz/Whittaker existence theorem,
   Larmor power, and near/far asymptotics are not fully formalized.
+- **The Wardenclyffe boundary-value problem.** The new
+  `Integration.TeslaTransfer` theorems cover the finite ground-return scaling
+  and the two-mode efficiency bound. The full conducting-earth boundary-value
+  problem, the capacitive return, and the tower-scale transfer are not
+  formalized.
 - **Quantum thermodynamics.** A two-level passive no-work lemma is in Lean
   (`F-CANDIDATE`); a general thermodynamic no-go for every zero-point scheme is
   not. The extraction claim remains `unsupported`.

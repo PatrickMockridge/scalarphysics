@@ -94,6 +94,28 @@ models:
       - Binary input and output symbols.
       - Uniform input prior.
       - Symmetric channel with coupling g in [0, 1].
+  - id: sector-ansatz
+    layer: TOY
+    model_tag: TOY
+    assumptions:
+      - Two finite sectors, a Maxwell-like quadratic block and one scalar block.
+      - A single bilinear coupling term.
+      - The zero-coupling limit is separable.
+  - id: two-mode-coupled
+    layer: TOY
+    model_tag: TOY
+    assumptions:
+      - Two weakly coupled modes with a normalized coupling kappa.
+      - Transfer efficiency 4 kappa^2 / (1 + kappa^2)^2.
+      - Passive normalization; no gain channel.
+  - id: tesla-ground-return
+    layer: STANDARD
+    model_tag: STANDARD
+    assumptions:
+      - Uniform half-space resistivity.
+      - Hemispherical electrode; remote return.
+      - Quasi-static limit r much less than the skin depth.
+      - Radial electrode separation d much less than r.
 entries:
   - id: em-gauge-mode
     claim_id: whittaker-decomposition
@@ -1337,3 +1359,119 @@ entries:
     statement: Kozyrev's later "time density" prose has no specified field equation, coupling, or encoding.
     scope: Not formalizable as stated; recorded to prevent inventing a theorem.
     kill_conditions: []
+  - id: integration-sector-zero-coupling
+    claim_id: tesla-non-hertzian
+    model: sector-ansatz
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.Integration.Sectors.sector_form_zero_coupling_additive
+    lean_module: ScalarPhysics/Integration/Sectors.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Two finite sectors with quadratic energies.
+      - One bilinear coupling term.
+      - Zero coupling.
+    assumption_review:
+      exhaustive: true
+      reviewer: finite sector algebra
+      reviewed_at: '2026-12-02'
+    python_certificate: sims/thread_integration.py::ansatz_spectrum
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#tesla-non-hertzian
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      At zero coupling the Maxwell-like and scalar quadratic forms separate into
+      the sum of their sector energies.
+    scope: Finite algebraic ansatz; not a field theory or evidence for a scalar channel.
+    kill_conditions:
+      - A zero-coupling two-sector form with a nonzero cross term.
+  - id: tesla-ground-voltage-scaling
+    claim_id: tesla-non-hertzian
+    model: tesla-ground-return
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.Integration.TeslaTransfer.ground_voltage_double_distance
+    lean_module: ScalarPhysics/Integration/TeslaTransfer.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Uniform half-space resistivity.
+      - Hemispherical electrode with remote return.
+      - Quasi-static limit r much less than the skin depth.
+      - Radial electrode separation d much less than r.
+    assumption_review:
+      exhaustive: true
+      reviewer: standard electrostatics
+      reviewed_at: '2026-12-02'
+    python_certificate: sims/thread_integration.py::ground_voltage
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#tesla-non-hertzian
+    physical_bridge: OPEN
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      In the quasi-static half-space model, doubling the range quarters the
+      ground-return voltage across a fixed radial separation.
+    scope: Standard electrostatics for a hemispherical electrode; not a measurement of Wardenclyffe.
+    kill_conditions:
+      - A ground-return model in the stated regime where doubling range does not quarter the voltage.
+  - id: tesla-two-mode-efficiency
+    claim_id: tesla-non-hertzian
+    model: two-mode-coupled
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_le_one
+    lean_module: ScalarPhysics/Integration/TeslaTransfer.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Two weakly coupled modes.
+      - Normalized coupling kappa.
+      - Passive normalization with no gain channel.
+    assumption_review:
+      exhaustive: true
+      reviewer: two-mode toy
+      reviewed_at: '2026-12-02'
+    python_certificate: sims/thread_integration.py::two_mode_efficiency
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#tesla-non-hertzian
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      The normalized two-mode transfer 4 kappa^2 / (1 + kappa^2)^2 is at most
+      one, with value zero at zero coupling and one at unit coupling.
+    scope: >-
+      Toy coupled-mode normalization; not the same quantity as the 1/(1+k)
+      passive certificate, and not a measurement.
+    kill_conditions:
+      - A normalized two-mode transfer above one.
+  - id: tesla-passive-fraction
+    claim_id: tesla-non-hertzian
+    model: two-mode-coupled
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.Integration.TeslaTransfer.passive_fraction_bounds
+    lean_module: ScalarPhysics/Integration/TeslaTransfer.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Nonnegative coupling k.
+      - Passive fraction 1/(1+k).
+    assumption_review:
+      exhaustive: true
+      reviewer: passive fraction
+      reviewed_at: '2026-12-02'
+    python_certificate: sims/thread_integration.py::passive_fraction
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#tesla-non-hertzian
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      The passive certificate fraction 1/(1+k) lies in the interval (0, 1] for
+      nonnegative coupling.
+    scope: >-
+      Formalizes the existing passive-efficiency certificate formula; not a
+      measurement and not the normalized two-mode transfer.
+    kill_conditions:
+      - A nonnegative coupling with a passive fraction outside (0, 1].

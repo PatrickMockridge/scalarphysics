@@ -11,6 +11,7 @@ import {
   HBAR_J_S,
   MU0,
   RESOLUTION_LADDER,
+  ansatzSpectrum,
   binaryChannel,
   binaryEntropy,
   convergenceModes,
@@ -26,15 +27,23 @@ import {
   kozyrevWeightRatio,
   matchedFilterSnr,
   minimumDetectableAmplitude,
+  passiveFraction,
   phaseMarker,
   procaLongitudinalFraction,
   requiredMassForFrequency,
   resonatorEfficiency,
   schumannFrequency,
   sectorFractions,
+  sectorModeCount,
   teTmBasis,
+  teslaGroundVoltage,
+  teslaInductiveVoltage,
+  teslaLightingDistance,
+  teslaRadiatedVoltage,
+  teslaSkinDepth,
   transverseBasis,
   transverseWave,
+  twoModeEfficiency,
   wavePhase,
   wavenumber,
 } from "../../docs/assets/js/lib/physics.mjs";
@@ -325,4 +334,101 @@ test("stargate finite channel is chance at zero coupling", () => {
   const one = binaryChannel({ coupling: 1 });
   close(one.mutualInformation, 1);
   close(one.decoderAccuracy, 1);
+});
+
+test("thread integration sector counts match the fixture", () => {
+  const data = fixture.thread_integration;
+  assert.deepEqual(sectorModeCount(), data.ansatz.field_modes);
+  assert.deepEqual(ansatzSpectrum().coupled, data.ansatz.coupled_modes);
+  assert.equal(ansatzSpectrum({ g: 1, theta: 1 }).coupled.total, 4);
+  assert.deepEqual(
+    data.sector_ledger.map((row) => row.new_modes),
+    [0, 0, 1, 1],
+  );
+});
+
+test("Tesla ground, inductive, and radiated paths match Python", () => {
+  const data = fixture.thread_integration;
+  const defaults = data.defaults;
+  data.range_m.forEach((r, index) => {
+    close(
+      teslaGroundVoltage({
+        rho: defaults.rho_ohm_m,
+        current: defaults.current_a,
+        r,
+        separation: defaults.separation_m,
+      }),
+      data.ground_v[index],
+      1e-9,
+    );
+    close(
+      teslaInductiveVoltage({
+        current: defaults.current_a,
+        frequencyHz: defaults.frequency_hz,
+        areaTx: defaults.area_tx_m2,
+        areaRx: defaults.area_rx_m2,
+        r,
+      }),
+      data.inductive_v[index],
+      1e-9,
+    );
+    close(
+      teslaRadiatedVoltage({
+        current: defaults.current_a,
+        frequencyHz: defaults.frequency_hz,
+        lengthTx: defaults.length_tx_m,
+        lengthRx: defaults.length_rx_m,
+        r,
+      }),
+      data.radiated_v[index],
+      1e-9,
+    );
+  });
+  close(
+    teslaSkinDepth({
+      rho: defaults.rho_ohm_m,
+      frequencyHz: defaults.frequency_hz,
+    }),
+    data.skin_depth_m,
+    1e-9,
+  );
+  assert.equal(data.validity.radiated_threshold_within_domain, false);
+});
+
+test("Tesla lighting distances invert the three path laws", () => {
+  const data = fixture.thread_integration;
+  const defaults = data.defaults;
+  const base = {
+    rho: defaults.rho_ohm_m,
+    current: defaults.current_a,
+    separation: defaults.separation_m,
+    frequencyHz: defaults.frequency_hz,
+    thresholdV: defaults.threshold_v,
+    areaTx: defaults.area_tx_m2,
+    areaRx: defaults.area_rx_m2,
+    lengthTx: defaults.length_tx_m,
+    lengthRx: defaults.length_rx_m,
+  };
+  for (const path of ["ground", "inductive", "radiated"]) {
+    close(
+      teslaLightingDistance({ path, ...base }),
+      data.lighting_distance_m[path],
+      1e-9,
+    );
+  }
+});
+
+test("two-mode efficiency is bounded and distinct from the passive fraction", () => {
+  assert.equal(twoModeEfficiency(0), 0);
+  assert.equal(twoModeEfficiency(1), 1);
+  close(twoModeEfficiency(0.5), 0.64);
+  fixture.thread_integration.transfer.kappa.forEach((kappa, index) => {
+    close(
+      twoModeEfficiency(kappa),
+      fixture.thread_integration.transfer.eta[index],
+      1e-12,
+    );
+  });
+  close(passiveFraction(1), 0.5);
+  assert.notEqual(twoModeEfficiency(1), passiveFraction(1));
 });

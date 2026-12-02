@@ -25,8 +25,29 @@ representation, Tesla's engineering, Kozyrev's time model, and the Stargate
 documents into one claimed non-transverse channel. It is a reception pattern,
 not a citation chain, a shared field equation, or a measurement. Stargate is
 the best-supported *organizing hypothesis* for the scalar/Tesla/psi branch, not
-a validated mechanism. See [the convergence](../convergence.md) and
+a validated mechanism. The convergence page also gives the positive complement:
+one ansatz, three sectors, four traditions, conditional on the Wardenclyffe
+premise. See [the convergence](../convergence.md) and
 [the Stargate hypothesis](../stargate/hypothesis.md).
+
+**Ansatz space.** The minimal field content plus the six application choices
+from [the framework page](../maxwell/00-maxwell-as-a-framework.md):
+constitutive relations, gauge, source model, boundary, regime, and solution
+basis. Whittaker and Tesla occupy the Maxwell sector; Stargate and Kozyrev are
+conditional scalar reconstructions. See
+[the integration section](../convergence.md#the-positive-complement-one-ansatz-three-sectors).
+
+**Wardenclyffe premise.** The working assumption, adopted at the user's
+direction, that Tesla's ground-coupled lighting worked to a practical degree and
+that the tower scales the same physics. It is a T6 assumption and a boundary
+condition for a model, not a measurement or a status upgrade. See
+[the convergence page](../convergence.md#the-wardenclyffe-premise-and-the-scaled-tesla-anchor).
+
+**Earth-return anchor.** The near-tower model in which a hemispherical electrode
+injects current into a conducting half-space and a buried bulb sees the radial
+voltage gradient \(V_g=\rho I d/(2\pi r^2)\). It is valid for \(r\ll\delta\),
+where \(\delta\) is the skin depth. See
+[the thread integration lab](../lab/thread-integration.md).
 
 **Organizing hypothesis.** A formulation that names the sender, the candidate
 channel, the coupling, the receiver, the decoder, and a protocol that can fail.

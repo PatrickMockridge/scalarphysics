@@ -5,6 +5,8 @@ import ScalarPhysics.EM.Whittaker
 import ScalarPhysics.Convergence.LongitudinalGauge
 import ScalarPhysics.Evidence.Bayes
 import ScalarPhysics.Evidence.Channel
+import ScalarPhysics.Integration.Sectors
+import ScalarPhysics.Integration.TeslaTransfer
 import ScalarPhysics.Kozyrev.Arithmetic
 import ScalarPhysics.Kozyrev.Force
 import ScalarPhysics.Kozyrev.PseudoScalar

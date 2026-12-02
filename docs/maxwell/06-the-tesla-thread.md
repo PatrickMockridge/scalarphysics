@@ -131,6 +131,10 @@ efficiency, and it is not a field theory. The full generated list is in
 [the patent index](../tesla/patent-index.md); the checked claim excerpts are in
 [`sources/excerpts/tesla/`](https://github.com/PatrickMockridge/scalarphysics/tree/main/sources/excerpts/tesla/).
 
+The quantitative near-tower anchor, with its validity domains, is on
+[the convergence page](../convergence.md#the-wardenclyffe-premise-and-the-scaled-tesla-anchor).
+It is a conditional consistency model, not a measurement.
+
 ## First interruption: the 1895 fire
 
 On the morning of 13 March 1895, fire destroyed Tesla's laboratory in the

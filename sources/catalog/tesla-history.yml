@@ -248,6 +248,43 @@ sources:
       evidence_tier: T5
     tags: [tesla, earth-resonance, history, secondary, link-only]
 
+  - id: wikipedia-wardenclyffe-tower
+    type: document
+    title: "Wardenclyffe Tower"
+    creators:
+      - {family: "Wikipedia contributors", given: "", role: publisher}
+    dates:
+      published: "n.d."
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: https://en.wikipedia.org/wiki/Wardenclyffe_Tower
+    license:
+      name: "Wikipedia text is CC BY-SA 4.0; link-only"
+      spdx: CC-BY-SA-4.0
+      basis: publisher_copyright
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Tertiary encyclopedia article on the Wardenclyffe Tower (1901-1917).
+      It documents the 186-ft tower, the 200 kW Westinghouse generator, the
+      120-ft ground shaft with iron pipes, and Tesla's claims that the tower
+      would transmit signals and power through the earth. It reports that at
+      Colorado Springs Tesla lit lamps mounted outside the building and that
+      "he did not scientifically test his theories." It does not document
+      bulbs placed in the ground, a measured distance, or named witnesses.
+      Use for orientation and for its citations, not as primary evidence.
+    relevance:
+      summary: >-
+        Tertiary source for the Wardenclyffe programme and the Colorado
+        Springs lamp demonstration; its own citations point to Tesla's 1900
+        Century article and Carlson's biography. The stronger bulbs-in-ground
+        premise used in the convergence page is a T6 working assumption, not a
+        finding of this article.
+      claim_ids: [tesla-non-hertzian]
+      evidence_tier: T5
+    tags: [tesla, wardenclyffe, wikipedia, tertiary, history, link-only]
+
   - id: jackson-classical-electrodynamics-1999
     type: book
     title: "Classical Electrodynamics"

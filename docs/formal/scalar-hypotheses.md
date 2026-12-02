@@ -28,6 +28,22 @@ Friis \(1/d^2\) scaling also has a Lean proof
 (`ScalarPhysics.Scalar.Signal.link_power_double_distance`, `F`). These are
 numerical or algebraic checks, not measurements.
 
+The integration layer adds three finite statements about the near-tower anchor:
+
+- `ScalarPhysics.Integration.TeslaTransfer.ground_voltage_double_distance`
+  (`F`) proves that doubling range quarters the quasi-static ground-return
+  voltage;
+- `ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_le_one`
+  (`F-CANDIDATE`) proves that the normalized two-mode transfer is bounded by
+  one; this is not the same quantity as the \(1/(1+k)\) passive certificate;
+- `ScalarPhysics.Integration.Sectors.sector_form_zero_coupling_additive`
+  (`F-CANDIDATE`) records that the Maxwell and scalar quadratic forms separate
+  at zero coupling.
+
+These are finite algebra and standard electrostatics. They do not formalize the
+continuum boundary-value problem and do not validate the Wardenclyffe claim. See
+[the convergence integration section](../convergence.md#the-positive-complement-one-ansatz-three-sectors).
+
 Zero-point extraction now has a Lean-proved two-level passive no-work lemma
 (`ScalarPhysics.Scalar.Thermo.passive_no_work`, `F-CANDIDATE`). It is a toy
 model, not a general thermodynamic theorem; the extraction claim remains

@@ -714,6 +714,163 @@
     ],
     "quality_factor": 1000.0
   },
+  "thread_integration": {
+    "ansatz": {
+      "coupled_modes": {
+        "chi": 0,
+        "maxwell": 2,
+        "phi": 0,
+        "total": 2
+      },
+      "cutoffs_hz": {
+        "chi": 0.0,
+        "phi": 0.0
+      },
+      "field_modes": {
+        "chi": 1,
+        "maxwell": 2,
+        "phi": 1,
+        "total": 4
+      },
+      "masses_ev": {
+        "chi": 0.0,
+        "phi": 0.0
+      },
+      "note": "The scalar sectors are new fields, not a third massless electromagnetic polarization."
+    },
+    "defaults": {
+      "area_rx_m2": 10.0,
+      "area_tx_m2": 10.0,
+      "current_a": 10.0,
+      "frequency_hz": 100000.0,
+      "length_rx_m": 10.0,
+      "length_tx_m": 10.0,
+      "rho_ohm_m": 100.0,
+      "separation_m": 1.0,
+      "threshold_v": 100.0
+    },
+    "ground_v": [
+      15915.494309189535,
+      1768.388256576615,
+      159.15494309189535,
+      17.68388256576615,
+      1.5915494309189533,
+      0.17683882565766149,
+      0.015915494309189534,
+      0.0017683882565766149,
+      0.00015915494309189535,
+      1.768388256576615e-05,
+      1.5915494309189533e-06
+    ],
+    "inductive_v": [
+      125663.70621199996,
+      4654.211341185186,
+      125.663706212,
+      4.654211341185185,
+      0.125663706212,
+      0.004654211341185184,
+      0.000125663706212,
+      4.654211341185184e-06,
+      1.2566370621199998e-07,
+      4.654211341185185e-09,
+      1.25663706212e-10
+    ],
+    "lighting_distance_m": {
+      "ground": 1.2615662610100802,
+      "inductive": 1.0791205294817818,
+      "radiated": 0.62831853106
+    },
+    "near_field_edge_m": 477.1345159236942,
+    "radiated_v": [
+      628.3185310599999,
+      209.43951035333333,
+      62.831853106,
+      20.94395103533333,
+      6.2831853106,
+      2.0943951035333335,
+      0.62831853106,
+      0.20943951035333333,
+      0.062831853106,
+      0.020943951035333332,
+      0.0062831853106
+    ],
+    "range_m": [
+      0.1,
+      0.3,
+      1.0,
+      3.0,
+      10.0,
+      30.0,
+      100.0,
+      300.0,
+      1000.0,
+      3000.0,
+      10000.0
+    ],
+    "sector_ledger": [
+      {
+        "claim_id": "whittaker-decomposition",
+        "id": "whittaker",
+        "new_modes": 0,
+        "relation": "exact representation",
+        "sector": "maxwell",
+        "status": "established"
+      },
+      {
+        "claim_id": "tesla-non-hertzian",
+        "id": "tesla",
+        "new_modes": 0,
+        "relation": "boundary-value application",
+        "sector": "maxwell",
+        "status": "engineering core supported; scalar interpretation unsupported"
+      },
+      {
+        "claim_id": "stargate-scalar-thought",
+        "id": "stargate",
+        "new_modes": 1,
+        "relation": "conditional reconstruction",
+        "sector": "phi",
+        "status": "unsubstantiated"
+      },
+      {
+        "claim_id": "kozyrev-causal-mechanics",
+        "id": "kozyrev",
+        "new_modes": 1,
+        "relation": "conditional reconstruction",
+        "sector": "chi",
+        "status": "unsupported"
+      }
+    ],
+    "skin_depth_m": 15.91549430485753,
+    "transfer": {
+      "eta": [
+        0.0,
+        0.03921184197627684,
+        0.64,
+        1.0,
+        0.64,
+        0.039211841976276834
+      ],
+      "kappa": [
+        0.0,
+        0.1,
+        0.5,
+        1.0,
+        2.0,
+        10.0
+      ],
+      "passive_fraction_at_1": 0.5
+    },
+    "validity": {
+      "ground_quasi_static_edge_m": 15.91549430485753,
+      "ground_threshold_within_domain": true,
+      "inductive_near_field_edge_m": 477.1345159236942,
+      "inductive_threshold_within_domain": true,
+      "radiated_far_field_edge_m": 2997.92458,
+      "radiated_threshold_within_domain": false
+    },
+    "wavelength_m": 2997.92458
+  },
   "transverse_wave": {
     "crest_counts": {
       "12": 2,

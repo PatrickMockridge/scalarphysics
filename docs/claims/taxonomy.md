@@ -86,6 +86,10 @@ The tiers and status vocabulary are defined in
   [earth_ionosphere.py](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/earth_ionosphere.py).
 - **Status:** engineering core `supported`; "scalar" interpretation
   `unsupported`.
+- **Anchor:** the near-tower earth-return model on
+  [the convergence page](../convergence.md#the-wardenclyffe-premise-and-the-scaled-tesla-anchor)
+  is a conditional consistency check, not an upgrade. The frozen status is
+  unchanged.
 - **Upgrade condition:** a replicated long-distance transfer whose distance or
   shielding dependence cannot be fit by near-field, ground-return, or cavity
   models.

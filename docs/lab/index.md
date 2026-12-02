@@ -1,4 +1,4 @@
-# Interactive lab: eleven windows into the argument
+# Interactive lab: twelve windows into the argument
 
 The lab turns the derivation chain and the case files into browser models. Each
 page isolates one idea, exposes a few parameters, and says what the static
@@ -15,7 +15,7 @@ transverse modes, not a third force. The lab keeps that distinction visible.
 For why the same equations support several regimes, see
 [the framework page](../maxwell/00-maxwell-as-a-framework.md).
 
-## The eleven demonstrations
+## The twelve demonstrations
 
 | Demo | What it shows |
 |---|---|
@@ -30,6 +30,7 @@ For why the same equations support several regimes, see
 | [Kozyrev consistency](kozyrev-consistency.md) | The \(c_2\) arithmetic, the 1 AU delay, the \(1/r\) versus \(1/r^2\) conflict, and frame dragging. |
 | [The convergence](convergence.md) | Four warrants feeding one claimed channel; toggling them changes the warrant count, never the mode count. |
 | [Stargate evidence](stargate-evidence.md) | The resolution ladder, the documentary/physical Bayes factors, and the zero-coupling channel; Stargate wins as an organizing hypothesis, not as a mechanism. |
+| [Thread integration](thread-integration.md) | Three conventional near-tower paths; ground return reaches a lighting threshold with the scalar sectors at zero, and the matching efficiency is bounded by one. |
 
 ## How to read a demo
 

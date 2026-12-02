@@ -14,6 +14,14 @@ import ScalarPhysics
 #print axioms ScalarPhysics.Evidence.Bayes.posterior_odds_eq_prior_odds_mul_bayes_factor
 #print axioms ScalarPhysics.Evidence.Channel.zero_coupling_posterior_eq_prior
 #print axioms ScalarPhysics.Evidence.Channel.zero_coupling_no_decoder_beats_chance
+#print axioms ScalarPhysics.Integration.Sectors.sector_form_zero_coupling_additive
+#print axioms ScalarPhysics.Integration.TeslaTransfer.ground_voltage_double_distance
+#print axioms ScalarPhysics.Integration.TeslaTransfer.ground_voltage_pos
+#print axioms ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_nonneg
+#print axioms ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_le_one
+#print axioms ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_zero
+#print axioms ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_one
+#print axioms ScalarPhysics.Integration.TeslaTransfer.passive_fraction_bounds
 #print axioms ScalarPhysics.Scalar.Coupling.derivative_coupling_no_force
 #print axioms ScalarPhysics.Scalar.Signal.link_power_double_distance
 #print axioms ScalarPhysics.Scalar.Thermo.passive_no_work

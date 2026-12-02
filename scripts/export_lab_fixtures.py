@@ -71,6 +71,7 @@ from sims.tesla_resonator import (  # noqa: E402
     quality_factor,
     steady_state_efficiency,
 )
+from sims.thread_integration import build_summary as thread_integration_summary  # noqa: E402
 
 FIXTURE_PATH = ROOT / "docs" / "assets" / "js" / "lab-fixtures.json"
 THETA = 0.9
@@ -180,6 +181,8 @@ def build_fixtures() -> dict:
     stargate_ladder = resolution_ladder()
     stargate_audit = bayes_audit()
     stargate_organizing = organizing_scores()
+    thread_summary = thread_integration_summary()
+    thread_tesla = thread_summary["tesla"]
     stargate_rungs = {
         term: {
             key: int(rung[key])
@@ -309,6 +312,21 @@ def build_fixtures() -> dict:
             "organizing_totals": {
                 key: int(value) for key, value in stargate_organizing["totals"].items()
             },
+        },
+        "thread_integration": {
+            "defaults": thread_summary["defaults"],
+            "range_m": thread_tesla["r_m"],
+            "ground_v": thread_tesla["ground_v"],
+            "inductive_v": thread_tesla["inductive_v"],
+            "radiated_v": thread_tesla["radiated_v"],
+            "lighting_distance_m": thread_tesla["lighting_distance_m"],
+            "skin_depth_m": thread_tesla["skin_depth_m"],
+            "wavelength_m": thread_tesla["wavelength_m"],
+            "near_field_edge_m": thread_tesla["near_field_edge_m"],
+            "validity": thread_tesla["validity"],
+            "transfer": thread_summary["transfer"],
+            "sector_ledger": thread_summary["sector_ledger"],
+            "ansatz": thread_summary["ansatz"],
         },
     }
 
