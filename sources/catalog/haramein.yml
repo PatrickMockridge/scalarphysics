@@ -1,0 +1,92 @@
+schema_version: 1
+collection: haramein
+sources:
+  - id: haramein-2010-schwarzschild-proton
+    type: paper
+    title: "The Schwarzschild Proton"
+    creators:
+      - {family: Haramein, given: Nassim, role: author}
+    dates:
+      published: "2010"
+    identifiers:
+      doi: 10.1063/1.3527190
+      canonical_url: https://doi.org/10.1063/1.3527190
+    license:
+      name: AIP conference proceedings; link-only
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "Origin of the Schwarzschild-proton and holographic-mass program."
+      evidence_tier: T3
+    tags: [haramein, schwarzschild-proton, holographic-mass, link-only]
+
+  - id: haramein-2013-holographic-mass
+    type: paper
+    title: "Quantum Gravity and the Holographic Mass"
+    creators:
+      - {family: Haramein, given: Nassim, role: author}
+    dates:
+      published: "2013"
+    identifiers:
+      canonical_url: https://www.researchgate.net/publication/302941651_Quantum_Gravity_and_the_Holographic_Mass
+    license:
+      name: Journal terms; link-only
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "PSU surface/volume counting, holographic mass, proton relations, and the 2019 precursor."
+      evidence_tier: T3
+    tags: [haramein, holographic-mass, planck-spherical-unit, link-only]
+
+  - id: haramein-2019-vacuum-catastrophe
+    type: paper
+    title: "Resolving the Vacuum Catastrophe: A Generalized Holographic Approach"
+    creators:
+      - {family: Haramein, given: Nassim, role: author}
+      - {family: Val Baker, given: Amira, role: author}
+    dates:
+      published: "2019"
+    identifiers:
+      doi: 10.4236/jhepgc.2019.52023
+      canonical_url: https://doi.org/10.4236/jhepgc.2019.52023
+    license:
+      name: Creative Commons Attribution 4.0
+      spdx: CC-BY-4.0
+      basis: open_access
+    copyright_status: cc_by_4_0
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "Critical-density identity rho_l/eta_H = rho_crit and the vacuum-catastrophe framing."
+      evidence_tier: T2
+    tags: [haramein, vacuum-catastrophe, critical-density, link-only]
+
+  - id: haramein-2023-origin-mass
+    type: paper
+    title: "The Origin of Mass and the Nature of Gravity"
+    creators:
+      - {family: Haramein, given: Nassim, role: author}
+      - {family: Guermonprez, given: Cyprien, role: author}
+      - {family: Alirol, given: Olivier, role: author}
+    dates:
+      published: "2023"
+    identifiers:
+      doi: 10.5281/zenodo.10125315
+      canonical_url: https://doi.org/10.5281/zenodo.10125315
+    license:
+      name: Creative Commons Attribution 4.0
+      spdx: CC-BY-4.0
+      basis: open_access
+    copyright_status: cc_by_4_0
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "Screening model for the proton mass and the cosmological density; qualitative companion to the 2013/2019 identities."
+      evidence_tier: T3
+    tags: [haramein, origin-of-mass, screening, link-only]

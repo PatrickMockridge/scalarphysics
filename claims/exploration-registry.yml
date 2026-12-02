@@ -17,7 +17,10 @@ entries:
       - One-dimensional neck with an open outer end.
       - Lumped cavity compliance C = V/(rho c^2).
       - No end correction, radiation, or viscothermal loss.
-    scope: Pure acoustics; not a scalar or gravitational measurement.
+    scope: >-
+      Field-agnostic duct-cavity boundary-value theorem; the acoustic pressure
+      is one realization. A scalar realization assumes Neumann cavity walls, a
+      Dirichlet aperture, and an independent scalar block. Not a measurement.
 
   - id: adm-clock-field
     kind: symbolic
@@ -81,3 +84,122 @@ entries:
     scope: >-
       Conditional on the channel model; the corpus does not specify g, the
       receiver, the decoder, or the noise.
+
+  - id: scalar-helmholtz-realization
+    kind: combined
+    statement: >-
+      The duct-cavity condition x tan x = alpha is field-agnostic: it depends
+      on the wave equation, Neumann cavity walls, a Dirichlet aperture, the
+      lumped compliance C = V/(rho c^2), and impedance matching, not on the
+      field's physical identity. Acoustic pressure and an independent scalar
+      field are realizations.
+    artifact: proofs/scalar_helmholtz.py::certificate
+    numerical: sims/helmholtz_scalar.py::build_result
+    assumptions:
+      - One-dimensional neck with a Dirichlet aperture.
+      - Neumann cavity walls and a lumped cavity compliance.
+      - The field has a canonical kinetic term and the stated boundary conditions.
+    scope: >-
+      Field-agnostic boundary-value theorem. A scalar realization is an
+      independent scalar field, not the conducting-cavity electrostatic
+      potential. No claim about a physical scalar sector.
+
+  - id: massive-scalar-helmholtz
+    kind: combined
+    statement: >-
+      For Box(phi) - mu^2 phi = 0 the condition is x tan x = alpha with
+      x = kappa L and kappa^2 = omega^2/c^2 - mu^2. The lumped frequency is
+      omega0^2 = c^2 mu^2 + c^2 S/(LV), and the relative correction is
+      -(alpha/6) alpha/(mu^2 L^2 + alpha) + O(alpha^2).
+    artifact: proofs/scalar_helmholtz.py::certificate
+    numerical: sims/helmholtz_scalar.py::build_result
+    assumptions:
+      - Same duct-cavity boundary-value problem as the massless case.
+      - A massive scalar with the stated dispersion.
+      - Lumped cavity compliance.
+    scope: >-
+      The mass shifts the leading frequency, imposes the cutoff omega > c mu,
+      and suppresses the finite-length correction. No physical-scalar claim.
+
+  - id: haramein-holographic-mass
+    kind: combined
+    statement: >-
+      With l_r = l/2, eta = A/(pi l_r^2), R = V/(4/3 pi l_r^3), and
+      m_h = (R/eta) m_l, a sphere has R/eta = r/(2l) and
+      m_h = c^2 r/(2G) = m_s. The proton branch is m_p = 2 phi m_l,
+      phi = 2l/r_p = m_p/(2m_l), r_p = 4 lambda_bar_p, and
+      4 phi^2 = (m_p/m_l)^2 = G m_p^2/(hbar c).
+    artifact: proofs/holofractal_identities.py::certificate
+    numerical: sims/holofractal_identities.py::build_result
+    assumptions:
+      - Planck spherical unit radius l_r = l/2.
+      - Surface count uses the equatorial disk pi l_r^2; volume count uses the sphere 4/3 pi l_r^3.
+      - The factor-2-corrected proton branch, matching the paper's numerical value.
+    scope: >-
+      Algebraic identities. The empirical content is r_p = 4 lambda_bar_p, a
+      numerical near-hit. The identity is not a derivation of the proton mass
+      from gravitational dynamics.
+
+  - id: haramein-critical-density-identity
+    kind: combined
+    statement: >-
+      With rho_l = m_l/V_ls, eta_H = 16 r_H^2/l^2, and r_H = c/H_0,
+      rho_l/eta_H = 3 H_0^2/(8 pi G) = rho_crit, and
+      M_crit = m_l/phi_H = c^2 r_H/(2G) = M_s(r_H).
+    artifact: proofs/holofractal_identities.py::certificate
+    numerical: sims/holofractal_identities.py::build_result
+    assumptions:
+      - The PSU counting of the 2013 paper.
+      - The Hubble radius r_H = c/H_0.
+      - Flat Friedmann critical density.
+    scope: >-
+      The identity is exact algebra. It relocates the vacuum-catastrophe ratio
+      into the surface count eta_H; a microscopic derivation of the dilution is
+      open. It does not by itself resolve the vacuum catastrophe.
+
+  - id: psu-entropy-ratio
+    kind: symbolic
+    statement: >-
+      For a sphere, the PSU surface count eta = 4A/(pi l^2) is
+      (16/pi) times the Bekenstein-Hawking entropy S_BH/k_B = A/(4 l^2).
+    artifact: proofs/holofractal_identities.py::certificate
+    numerical: null
+    assumptions:
+      - Spherical horizon area.
+      - Bekenstein-Hawking entropy S_BH = k_B A/(4 l^2).
+      - PSU surface count with the equatorial disk.
+    scope: >-
+      Algebraic ratio 16/pi; it is not a derivation of the Bekenstein-Hawking
+      entropy from the PSU model.
+
+  - id: entropic-gravity
+    kind: symbolic
+    statement: >-
+      With screen entropy S = 2 pi k_B m c x/hbar, Unruh temperature
+      T = hbar a/(2 pi k_B c), N = A c^3/(G hbar), and equipartition,
+      F = T dS/dx = m a and a = G M/r^2.
+    artifact: proofs/entropic_gravity.py::certificate
+    numerical: null
+    assumptions:
+      - Holographic screen with N = A c^3/(G hbar) bits.
+      - Unruh temperature and equipartition.
+      - Screen entropy proportional to the Compton wavelength.
+    scope: >-
+      Algebraic derivation under the stated inputs; not a derivation of the
+      Einstein equations and not a claim that the screen is physical.
+
+  - id: thermal-time-modular-flow
+    kind: symbolic
+    statement: >-
+      For a two-level Gibbs state rho = exp(-beta H)/Z, the modular flow
+      rho^(i t) A rho^(-i t) equals exp(-i beta t H) A exp(i beta t H) and
+      satisfies the KMS condition omega(A sigma_(i beta)(B)) = omega(B A).
+    artifact: proofs/thermal_time.py::certificate
+    numerical: null
+    assumptions:
+      - Finite-dimensional two-level system.
+      - Gibbs state with a diagonal Hamiltonian.
+      - Modular flow rho^(i t) A rho^(-i t).
+    scope: >-
+      Identity for Gibbs states; the finite-dimensional form of the thermal-time
+      hypothesis. It does not derive physical time for an arbitrary state.

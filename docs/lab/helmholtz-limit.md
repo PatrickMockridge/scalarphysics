@@ -4,9 +4,10 @@
 [time, proper time, and the scalar sectors](../study/time-and-scalar-sectors.md)
 
 !!! warning "Computational report, not a measurement"
-    This page reports a symbolic certificate and a numerical convergence study.
-    It is not a measurement of a scalar field, a gravitational clock, or a
-    physical Helmholtz resonator.
+    This page reports a theorem and its numerical certificate. The theorem is
+    field-agnostic: it holds for acoustic pressure and for an independent
+    scalar field with the same boundary conditions. The table is the
+    certificate, not a measurement of a scalar field or a resonator.
 
 ## The model
 
@@ -60,6 +61,91 @@ The symbolic certificate is
 It reports a residual of zero through the retained order and a leading
 coefficient of \(-1/6\).
 
+## The scalar realization
+
+The condition is field-agnostic. The derivation uses the one-dimensional wave
+equation in the neck, a Neumann cavity, a Dirichlet aperture, the lumped
+compliance \(C=V/(\rho c^2)\), and impedance matching. It does not use the
+equation of state of a gas.
+
+For an independent scalar field \(u=\phi\) with the same boundary conditions,
+define the conjugate velocity and the characteristic impedance
+
+\[
+v_u=-\frac{\partial_xu}{i\omega\rho_u},
+\qquad
+Z_u=\frac{\rho_uc}{S}.
+\]
+
+The neck and cavity impedances are
+
+\[
+Z_{\rm neck}=Z_u\tan(kL),
+\qquad
+Z_{\rm cav}=\frac{1}{i\omega C_u}.
+\]
+
+The resonance condition \(Z_{\rm neck}+Z_{\rm cav}=0\) gives
+\(\tan(kL)=S/(kV)\), hence \(x\tan x=\alpha\). The acoustic pressure is the
+case \(u=p\); the scalar field is the case \(u=\phi\). The condition is the
+same because the wave equation, the boundary conditions, the lumped
+compliance, and the impedance ratio are the same.
+
+A conducting cavity with Dirichlet walls is a different boundary-value problem:
+it has no uniform interior mode and does not supply the lumped compliance. It
+is not claimed here. The scalar realization is an independent scalar field with
+Neumann cavity walls and a Dirichlet aperture.
+
+The symbolic certificate is
+[`proofs/scalar_helmholtz.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/scalar_helmholtz.py).
+
+## The massive scalar
+
+For a massive scalar, \(\partial_\mu\partial^\mu\phi-\mu^2\phi=0\), the neck
+wavenumber is
+
+\[
+\kappa^2=\frac{\omega^2}{c^2}-\mu^2,
+\qquad
+x=\kappa L.
+\]
+
+The same impedance matching gives \(x\tan x=\alpha\). The lumped frequency is
+
+\[
+\omega_0^2=c^2\mu^2+\frac{c^2S}{LV},
+\]
+
+and the relative frequency correction is
+
+\[
+\frac{\omega}{\omega_0}-1
+=-\frac{\alpha}{6}\frac{\alpha}{\mu^2L^2+\alpha}
++O(\alpha^2).
+\]
+
+The mass shifts the leading frequency, imposes the cutoff \(\omega>c\mu\), and
+suppresses the finite-length correction. For \(\mu=0\), the correction is
+\(-\alpha/6\).
+
+The numerical certificate uses the geometry \(V=2\) L, \(L=5\) cm, neck radius
+\(1.5\) cm, and \(c=343\) m s\(^{-1}\), with \(\alpha=0.01\):
+
+| \(\beta=\mu L\) | Exact \(\omega\) (rad s\(^{-1}\)) | Lumped \(\omega\) (rad s\(^{-1}\)) | Relative error | Predicted |
+|---:|---:|---:|---:|---:|
+| 0 | 684.859 | 686.000 | \(-1.664\times10^{-3}\) | \(-1.667\times10^{-3}\) |
+| 1 | 6894.101 | 6894.215 | \(-1.646\times10^{-5}\) | \(-1.650\times10^{-5}\) |
+| 5 | 34306.837 | 34306.859 | \(-6.646\times10^{-7}\) | \(-6.664\times10^{-7}\) |
+| 10 | 68603.419 | 68603.430 | \(-1.662\times10^{-7}\) | \(-1.667\times10^{-7}\) |
+
+![Scalar and massive-scalar Helmholtz convergence](../figures/helmholtz_scalar.png#only-light)
+![Scalar and massive-scalar Helmholtz convergence (dark)](../figures/helmholtz_scalar-dark.png#only-dark)
+
+*Left: the massless exact-to-lumped error against \(\alpha\), with the
+\(\alpha/6\) line. Right: the massive correction against \(\beta=\mu L\), with
+the predicted suppression. The mass leaves the leading frequency and suppresses
+the finite-length correction.*
+
 ## The numerical convergence
 
 The script solves \(x\tan x=\alpha\) on the first branch and compares the exact
@@ -104,17 +190,31 @@ uv run pytest -q tests/test_proofs_helmholtz.py tests/test_sims_helmholtz_limit.
 The numerical table and the figure are deterministic. The source is
 [`sims/helmholtz_limit.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/helmholtz_limit.py).
 
-## What this does not show
+## What the theorem covers
 
-- No scalar-vacuum mode.
-- No physical clock field.
-- No end correction, radiation, or loss model.
-- No measurement of a resonator.
+- Acoustic pressure with Neumann cavity walls and a Dirichlet aperture.
+- An independent scalar field with the same boundary conditions.
+- A massive scalar, with the mass shift, cutoff, and suppressed correction.
+- The exact-to-lumped limit and the numerical certificate.
 
-The result is a mathematical statement about the one-dimensional duct-cavity
-model. It is the acoustic clock analogue used in
-[the convergence](../convergence.md), not an identification of acoustic and
-gravitational proper time.
+The theorem does not model end corrections, radiation, or viscothermal losses;
+those are separate boundary-layer terms. The existence of a physical scalar
+sector with the stated boundary conditions and a coupling is the empirical
+question. The conducting-cavity electrostatic potential is a different
+boundary-value problem and is not claimed.
+
+The resonator is a scalar clock in the precise sense that its frequency is a
+scalar rate of the cavity mode. The ADM lapse is a separate geometric rate; the
+thermal time of the state is a third. The three are linked by the mathematics
+of a scalar rate, not by an identity of the fields.
+
+## What remains empirical
+
+The theorem is conditional on the boundary conditions and on the existence of a
+physical scalar sector. The mass shift \(c^2\mu^2\) is a falsifiable signature:
+a massive scalar cavity has a cutoff and a suppressed correction; a massless
+scalar does not. The end correction, radiation, and loss terms are separate
+corrections that this model omits.
 
 ## References
 

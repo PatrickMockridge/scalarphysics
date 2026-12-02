@@ -1,0 +1,113 @@
+schema_version: 1
+collection: gravity-entropy
+sources:
+  - id: bekenstein-1973-black-holes
+    type: paper
+    title: "Black Holes and Entropy"
+    creators:
+      - {family: Bekenstein, given: Jacob D., role: author}
+    dates:
+      published: "1973"
+    identifiers:
+      doi: 10.1103/PhysRevD.7.2333
+      canonical_url: https://doi.org/10.1103/PhysRevD.7.2333
+    license:
+      name: Publisher copyright; link-only
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "Bekenstein-Hawking entropy S = k_B A/(4 l^2)."
+      evidence_tier: T1
+    tags: [black-holes, entropy, holography, link-only]
+
+  - id: hawking-1975-particle-creation
+    type: paper
+    title: "Particle Creation by Black Holes"
+    creators:
+      - {family: Hawking, given: Stephen W., role: author}
+    dates:
+      published: "1975"
+    identifiers:
+      doi: 10.1007/BF02345020
+      canonical_url: https://doi.org/10.1007/BF02345020
+    license:
+      name: Publisher copyright; link-only
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "Hawking temperature and the black-hole entropy relation."
+      evidence_tier: T1
+    tags: [black-holes, hawking-radiation, link-only]
+
+  - id: verlinde-2011-origin-gravity
+    type: paper
+    title: "On the Origin of Gravity and the Laws of Newton"
+    creators:
+      - {family: Verlinde, given: Erik, role: author}
+    dates:
+      published: "2011"
+    identifiers:
+      doi: 10.1007/JHEP04(2011)029
+      canonical_url: https://doi.org/10.1007/JHEP04(2011)029
+    license:
+      name: Publisher copyright; link-only
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "Entropic derivation of Newton's law from a holographic screen."
+      evidence_tier: T2
+    tags: [entropic-gravity, holography, link-only]
+
+  - id: connes-rovelli-1994-thermal-time
+    type: paper
+    title: "Von Neumann Algebra Automorphisms and Time-Thermodynamics Relation in Generally Covariant Quantum Theories"
+    creators:
+      - {family: Connes, given: Alain, role: author}
+      - {family: Rovelli, given: Carlo, role: author}
+    dates:
+      published: "1994"
+    identifiers:
+      doi: 10.1088/0264-9381/11/12/007
+      canonical_url: https://doi.org/10.1088/0264-9381/11/12/007
+    license:
+      name: Publisher copyright; link-only
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "Thermal-time hypothesis: time as the modular flow of a thermal state."
+      evidence_tier: T2
+    tags: [thermal-time, modular-flow, link-only]
+
+  - id: jacobson-1995-thermodynamics
+    type: paper
+    title: "Thermodynamics of Spacetime: The Einstein Equation of State"
+    creators:
+      - {family: Jacobson, given: Ted, role: author}
+    dates:
+      published: "1995"
+    identifiers:
+      doi: 10.1103/PhysRevLett.75.1260
+      canonical_url: https://doi.org/10.1103/PhysRevLett.75.1260
+    license:
+      name: Publisher copyright; link-only
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "Einstein equation from the first law of thermodynamics on local horizons."
+      evidence_tier: T1
+    tags: [thermodynamics, einstein-equations, link-only]

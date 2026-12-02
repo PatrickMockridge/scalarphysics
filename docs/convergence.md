@@ -155,6 +155,61 @@ The certificate is in
 the numerical table and figure are in
 [the Helmholtz convergence lab](lab/helmholtz-limit.md).
 
+### Theorem 1a: the scalar realization
+
+The condition is field-agnostic. The derivation uses the one-dimensional wave
+equation in the neck, a Neumann cavity, a Dirichlet aperture, the lumped
+compliance \(C=V/(\rho c^2)\), and impedance matching. It does not use the
+equation of state of a gas. For an independent scalar field \(\phi\) with the
+same boundary conditions, the conjugate velocity and impedance are
+
+\[
+v_\phi=-\frac{\partial_x\phi}{i\omega\rho_\phi},
+\qquad
+Z_\phi=\frac{\rho_\phi c}{S}.
+\]
+
+The neck and cavity impedances are \(Z_{\rm neck}=Z_\phi\tan(kL)\) and
+\(Z_{\rm cav}=1/(i\omega C_\phi)\). The resonance condition is the same,
+\(x\tan x=\alpha\). The acoustic pressure is the case \(u=p\); the scalar
+field is the case \(u=\phi\). The conducting-cavity electrostatic potential has
+Dirichlet walls and is a different boundary-value problem; it is not claimed.
+
+For a massive scalar, \(\partial_\mu\partial^\mu\phi-\mu^2\phi=0\), the neck
+wavenumber is \(\kappa^2=\omega^2/c^2-\mu^2\), and the condition is
+\(x\tan x=\alpha\) with \(x=\kappa L\). The lumped frequency is
+
+\[
+\omega_0^2=c^2\mu^2+\frac{c^2S}{LV},
+\]
+
+and the relative correction is
+
+\[
+\frac{\omega}{\omega_0}-1
+=-\frac{\alpha}{6}\frac{\alpha}{\mu^2L^2+\alpha}
++O(\alpha^2).
+\]
+
+The mass shifts the leading frequency, imposes the cutoff \(\omega>c\mu\), and
+suppresses the finite-length correction. The massless case recovers
+\(-\alpha/6\).
+
+The mode count is the algebraic count \(N_{\rm modes}=2+I_\phi+I_\chi\). A
+cavity realizes \(I_\phi=1\) when it is modelled as supporting an independent
+scalar mode with the stated boundary conditions; the two transverse
+electromagnetic modes are the Maxwell block. The count is \(3\) for
+\(I_\phi=1\), \(I_\chi=0\), matching Theorem 3.
+
+**Proof.** The acoustic and scalar problems have the same wave equation, the
+same boundary conditions, the same lumped compliance, and the same impedance
+ratio. The field's physical identity never enters the derivation, so the
+resonance condition is the same. The massive case uses the same algebra with
+\(k\) replaced by \(\kappa\). The certificate is in
+[`proofs/scalar_helmholtz.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/scalar_helmholtz.py);
+the numerical table and figure are in
+[the Helmholtz convergence lab](lab/helmholtz-limit.md).
+
 ### Theorem 2: proper time and the clock field
 
 For a normal observer in an ADM metric, \(d\tau=N\,dt\). For a scalar \(\Phi\)
@@ -286,6 +341,37 @@ probability \(p\) is \(1-H_b(p)\). At \(p=1/2\), \(H_b=1\) and \(I=0\); at
 The corpus does not specify \(g\), the field equation, the receiver, the
 decoder, or the noise; the bounds are conditional on the model. The case is
 developed in [the Stargate channel case](stargate/channel.md).
+
+### The holographic vacuum
+
+The PSU counting of the holofractographic model supplies a candidate
+realization of the scalar sector. Two identities matter here. For a sphere of
+radius \(r\), the surface-to-volume count reproduces the Schwarzschild mass:
+
+\[
+\frac{R}{\eta}=\frac{r}{2l_P},
+\qquad
+m_h=\frac{r}{2l_P}m_l=\frac{c^2r}{2G}=m_s.
+\]
+
+For the Hubble horizon, the PSU density divided by the surface count is the
+Friedmann critical density:
+
+\[
+\frac{\rho_l}{\eta_H}
+=\frac{3H_0^2}{8\pi G}
+=\rho_{\rm crit}.
+\]
+
+Both identities are exact algebra. The first says the holographic mass is not a
+new mass; it is the Schwarzschild mass written in surface and volume counts.
+The second relocates the vacuum-catastrophe ratio into the surface count
+\(\eta_H\); the microscopic derivation of the dilution is open. The PSU vacuum
+is a vacuum model for the \(\phi\) sector, not a fifth record. The full
+treatment, including the proton relations, the entropy count, the entropic
+gravity derivation, and the thermal-time identity, is in
+[the holofractographic universe](study/holofractographic-universe.md) and
+[the holofractal identities lab](lab/holofractal-identities.md).
 
 ## Numerical convergence table
 

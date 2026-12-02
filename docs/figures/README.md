@@ -24,6 +24,9 @@ Current figures:
 - `helmholtz_limit.png` — exact duct-cavity resonance versus the lumped
   Helmholtz limit; used in
   [the Helmholtz convergence lab](../lab/helmholtz-limit.md).
+- `helmholtz_scalar.png` — scalar realization of the duct-cavity condition and
+  the massive-scalar correction suppression; used in
+  [the Helmholtz convergence lab](../lab/helmholtz-limit.md).
 - `detection_snr.png` — matched-filter SNR vs integration time.
 - `kozyrev_causal.png` — Kozyrev force ratios, finite-\(c_2\) delays, and the
   frame-dragging comparison.
@@ -38,6 +41,9 @@ Current figures:
 - `thread_integration.png` — the three-sector ansatz, three conventional Tesla
   paths with validity edges, and the matching efficiency; used in
   [the earth-return lab](../lab/thread-integration.md).
+- `holofractal_identities.png` — the proton-radius relation and the holographic
+  density identity; used in
+  [the holofractal identities lab](../lab/holofractal-identities.md).
 
 Interactive versions of the gauge, TE/TM, Proca, near/far, Tesla, Schumann, SNR,
 and Kozyrev demonstrations live under [`docs/lab/`](../lab/index.md); the
@@ -48,7 +54,8 @@ See the [simulation review](simulations.md) for every script's lab page,
 diagram, and absolute GitHub source link.
 
 Single-panel figures are 896×672; the two-panel figures (`gauge_invariance.png`,
-`te_tm_decomposition.png`, `proca_dispersion.png`, `tesla_resonator.png`, and
-`sector_convergence.png`) are 1400×560; the four-panel figures
+`te_tm_decomposition.png`, `proca_dispersion.png`, `tesla_resonator.png`,
+`sector_convergence.png`, `helmholtz_scalar.png`, and
+`holofractal_identities.png`) are 1400×560; the four-panel figures
 (`convergence_summary.png`, `stargate_evidence.png`, `thread_integration.png`)
 are 1260×980.

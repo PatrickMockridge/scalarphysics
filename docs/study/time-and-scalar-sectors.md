@@ -185,6 +185,38 @@ with a 5 cm neck of radius 1.5 cm and \(c=343\) m/s, the exact first mode is
 
 The full table is in [the Helmholtz convergence lab](../lab/helmholtz-limit.md).
 
+### The scalar realization
+
+The condition is field-agnostic. The derivation uses only the one-dimensional
+wave equation, a Neumann cavity, a Dirichlet aperture, the lumped compliance
+\(C=V/(\rho c^2)\), and impedance matching. It does not use the equation of
+state of a gas. For an independent scalar field \(\phi\) with the same boundary
+conditions, the condition is the same \(x\tan x=\alpha\). The acoustic pressure
+is the case \(u=p\); the scalar field is the case \(u=\phi\). The
+conducting-cavity electrostatic potential has Dirichlet walls and is a
+different boundary-value problem; it is not claimed.
+
+For a massive scalar, \(\partial_\mu\partial^\mu\phi-\mu^2\phi=0\), the neck
+wavenumber is \(\kappa^2=\omega^2/c^2-\mu^2\), and the condition is
+\(x\tan x=\alpha\) with \(x=\kappa L\). The lumped frequency is
+
+\[
+\omega_0^2=c^2\mu^2+\frac{c^2S}{LV},
+\]
+
+and the relative correction is
+
+\[
+\frac{\omega}{\omega_0}-1
+=-\frac{\alpha}{6}\frac{\alpha}{\mu^2L^2+\alpha}
++O(\alpha^2).
+\]
+
+The mass shifts the leading frequency, imposes the cutoff \(\omega>c\mu\), and
+suppresses the finite-length correction. The massless case recovers
+\(-\alpha/6\). The certificate is
+[`proofs/scalar_helmholtz.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/scalar_helmholtz.py).
+
 ### What the resonator says about time
 
 A resonator is a clock because its frequency is a stable time standard. The
@@ -193,11 +225,35 @@ oscillator when \(\alpha\) is small. The exact-to-lumped error is first order in
 \(\alpha\), not second order: the naive expectation that a lumped model is
 quadratically accurate is wrong. That is the useful mathematical result.
 
-The analogy to the ADM clock is structural, not physical. The lapse \(N\) is a
-local proper-time rate; the resonator frequency is a local acoustic rate. Both
-are scalar fields on a background, and both have a limit in which a distributed
-system is replaced by a lumped parameter. The analogy does not identify the
-acoustic mode with a gravitational or scalar-vacuum mode.
+The resonator and the ADM clock share a mathematical structure: both have a
+local rate and a lumped limit. The Helmholtz theorem is field-agnostic. The same
+condition \(x\tan x=\alpha\) holds for any field with a Neumann cavity and a
+Dirichlet aperture; the acoustic pressure is one realization, and an independent
+scalar field with the same boundary conditions is another. The open condition is
+whether a physical scalar sector supplies those boundary conditions and a
+coupling. The theorem does not identify the acoustic mode with a gravitational
+mode, and it does not need to: it is a boundary-value result about the scalar
+sector when that sector is given.
+
+### Thermal time
+
+The geometric clock and the resonator are two time concepts. A third is the
+modular flow of a thermal state. For a finite-dimensional Gibbs state
+\(\rho=e^{-\beta H}/Z\), the modular flow is
+
+\[
+\sigma_t(A)=\rho^{it}A\rho^{-it}
+=e^{-i\beta tH}Ae^{i\beta tH}.
+\]
+
+This is Hamiltonian evolution in the rescaled parameter \(\tau=\beta t\) (with
+\(\hbar=1\)). It satisfies the KMS condition
+\(\omega(A\sigma_{i\beta}(B))=\omega(BA)\). The finite-dimensional certificate
+is
+[`proofs/thermal_time.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/thermal_time.py).
+The holofractographic chapter develops the proton characteristic time and the
+near-horizon dilation in
+[the holofractographic universe](holofractographic-universe.md).
 
 ## Four records and three sectors
 
@@ -291,7 +347,12 @@ documents would have to supply.
 | Result | Status | What it does not establish |
 |---|---|---|
 | ADM proper-time and unit-normal identities | symbolic certificate, zero residual | Einstein equations or a physical clock field |
-| Helmholtz exact-to-lumped convergence | symbolic and numerical certificate | end corrections, losses, or a scalar vacuum mode |
+| Helmholtz exact-to-lumped convergence | symbolic and numerical certificate | end corrections, losses, or a physical scalar sector |
+| Scalar realization of the Helmholtz condition | symbolic certificate, zero residual | a physical scalar with Neumann walls and a Dirichlet aperture |
+| Massive-scalar Helmholtz shift | symbolic and numerical certificate | a measurement of a massive scalar |
+| Holographic mass and critical-density identities | symbolic certificate, exact identities | a microscopic derivation of the PSU dilution |
+| Entropic gravity | symbolic certificate under four inputs | a derivation of the Einstein equations |
+| Thermal time | finite-dimensional certificate | the thermal-time hypothesis for an arbitrary state |
 | Block determinant and mode count | symbolic certificate | existence of the scalar blocks |
 | Kozyrev delay, flux, and passive no-gos | arithmetic certificate | exclusion of every possible parity-odd model |
 | Stargate channel bounds | finite-channel certificate | a measured coupling or a field equation |

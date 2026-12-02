@@ -29,7 +29,7 @@ several regimes, see
 | [Whittaker TE/TM](te-tm-decomposition.md) | The F (TM) and G (TE) Hertz sectors of a plane wave, with live power fractions. |
 | [Proca longitudinal mode](proca-longitudinal.md) | The massive-vector weight and the photon-mass bound. |
 | [Near/far dipole](near-far-dipole.md) | The \(1/r^3\), \(1/r^2\), and \(1/r\) regimes and the radiating field. |
-| [Helmholtz convergence](helmholtz-limit.md) | The exact duct-cavity condition, the lumped limit, and the measured first-order error. |
+| [Helmholtz convergence](helmholtz-limit.md) | The exact duct-cavity condition, the lumped limit, the scalar realization, and the massive-scalar shift. |
 
 ### Part II: the claims in their time
 
@@ -50,6 +50,7 @@ several regimes, see
 | Page | What it shows |
 |---|---|
 | [The convergence](convergence.md) | Certificate residuals, the four-record map, conditional mode counts, and the Helmholtz table. No canvas. |
+| [Holofractal identities](holofractal-identities.md) | PSU counts, the proton-radius near-hit, the critical-density identity, the entropy ratio, and the proton clock. No canvas. |
 | [Earth-return model](thread-integration.md) | The quasi-static, inductive, and radiated boundary-value expressions, their validity edges, and the matching efficiency. No canvas. |
 
 ## How to read a lab page

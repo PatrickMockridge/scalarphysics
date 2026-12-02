@@ -67,7 +67,7 @@ stargate:
 		--out sources/analysis/stargate_concordance.json
 
 sims:
-	for m in whittaker_dipole gauge_invariance te_tm_decomposition near_far_field tesla_resonator proca_dispersion earth_ionosphere helmholtz_limit detection_snr kozyrev_causal convergence_summary sector_convergence stargate_evidence thread_integration; do \
+	for m in whittaker_dipole gauge_invariance te_tm_decomposition near_far_field tesla_resonator proca_dispersion earth_ionosphere helmholtz_limit helmholtz_scalar detection_snr kozyrev_causal convergence_summary sector_convergence stargate_evidence thread_integration holofractal_identities; do \
 		uv run python -m "sims.$$m" --quick || exit 1; \
 	done
 
@@ -82,7 +82,7 @@ test-js:
 	fi
 
 figures:
-	for m in whittaker_dipole gauge_invariance te_tm_decomposition near_far_field tesla_resonator proca_dispersion earth_ionosphere helmholtz_limit detection_snr kozyrev_causal convergence_summary sector_convergence stargate_evidence thread_integration; do \
+	for m in whittaker_dipole gauge_invariance te_tm_decomposition near_far_field tesla_resonator proca_dispersion earth_ionosphere helmholtz_limit helmholtz_scalar detection_snr kozyrev_causal convergence_summary sector_convergence stargate_evidence thread_integration holofractal_identities; do \
 		SCALAR_FIGURE_THEME=light uv run python -m "sims.$$m" --quick || exit 1; \
 		cp "artifacts/$$m/$$m.png" docs/figures/; \
 		SCALAR_FIGURE_THEME=dark uv run python -m "sims.$$m" --quick || exit 1; \

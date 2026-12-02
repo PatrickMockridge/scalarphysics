@@ -13,7 +13,8 @@ omega0 = c sqrt(S/(L V)). This module proves the leading correction:
     x / sqrt(alpha) = 1 - alpha/6 + O(alpha^2),
 
 so the relative frequency error is O((kL)^2). The certificate is symbolic; it
-does not model end corrections, radiation, or a scalar field.
+does not model end corrections, radiation, or losses. The condition is
+field-agnostic; the scalar realization is in proofs/scalar_helmholtz.py.
 """
 
 from __future__ import annotations
@@ -83,8 +84,10 @@ def certificate() -> dict[str, object]:
         "residual": sp.sstr(residual),
         "residual_is_zero": residual == 0,
         "scope": (
-            "One-dimensional duct-cavity model with an open outer end; no end "
-            "correction, radiation, or viscothermal losses. Pure acoustics."
+            "One-dimensional duct-cavity boundary-value problem with a Neumann "
+            "cavity and a Dirichlet aperture; no end correction, radiation, or "
+            "viscothermal losses. The condition is field-agnostic; the acoustic "
+            "pressure is one realization."
         ),
     }
 

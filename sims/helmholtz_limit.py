@@ -136,9 +136,10 @@ def build_result() -> dict[str, object]:
         "leading_coefficient_expected": -1.0 / 6.0,
         "geometry_example": geometry_example(),
         "scope": (
-            "One-dimensional duct-cavity model, open outer end, lumped cavity "
-            "compliance. No end correction, radiation, or viscothermal losses. "
-            "Pure acoustics; not a scalar or gravitational measurement."
+            "One-dimensional duct-cavity boundary-value problem with a Neumann "
+            "cavity and a Dirichlet aperture; no end correction, radiation, or "
+            "viscothermal losses. The condition is field-agnostic; the acoustic "
+            "pressure is one realization. No measurement."
         ),
     }
 

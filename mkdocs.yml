@@ -110,6 +110,7 @@ nav:
           - Proca longitudinal mode: lab/proca-longitudinal.md
           - Near/far dipole: lab/near-far-dipole.md
           - Helmholtz convergence: lab/helmholtz-limit.md
+          - Holofractal identities: lab/holofractal-identities.md
           - Tesla resonator: lab/tesla-resonator.md
           - Schumann cavity: lab/schumann-cavity.md
           - Detection SNR: lab/detection-snr.md
@@ -119,6 +120,7 @@ nav:
   - "Part IV — Synthesis and open questions":
       - The convergence: convergence.md
       - Time and scalar sectors: study/time-and-scalar-sectors.md
+      - The holofractographic universe: study/holofractographic-universe.md
       - Where the question stands: open-questions.md
   - Reference:
       - Glossary: study/glossary.md

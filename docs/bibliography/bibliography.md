@@ -158,6 +158,59 @@ channel.
 - **Bahder & Fazi 2003, *Force on an Asymmetric Capacitor*.** Army Research
   Laboratory analysis; ion-wind interpretation of Biefeld-Brown thrust.
 
+## Holofractographic and entropic-gravity literature
+
+These sources support
+[the holofractographic universe](../study/holofractographic-universe.md).
+The Haramein papers are catalogued as T3 (the 2019 paper is T2), not as
+established physics. The standard references are T1/T2. All are link-only; no
+text is stored.
+
+- **Haramein 2010, "The Schwarzschild Proton."** *AIP Conference Proceedings*
+  1303, 95–100. [doi:10.1063/1.3527190](https://doi.org/10.1063/1.3527190).
+  Link-only; in copyright. The origin of the Schwarzschild-proton and
+  holographic-mass programme.
+- **Haramein 2013, "Quantum Gravity and the Holographic Mass."** *Physical
+  Review & Research International* 3(4), 270–292. Link-only; in copyright. PSU
+  surface/volume counting and the proton relations. The paper prints
+  \(m_p'=(\eta/R)m_l\) but its own numerical proton mass requires the
+  factor-2-corrected \(m_p=2(\eta/R)m_l\); the certificate uses the corrected
+  branch.
+- **Haramein & Val Baker 2019, "Resolving the Vacuum Catastrophe: A
+  Generalized Holographic Approach."** *Journal of High Energy Physics,
+  Gravitation and Cosmology* 5(2), 412–424.
+  [doi:10.4236/jhepgc.2019.52023](https://doi.org/10.4236/jhepgc.2019.52023).
+  Link-only; CC BY 4.0. The critical-density identity
+  \(\rho_l/\eta_H=\rho_{\rm crit}\) is exact algebra; the microscopic
+  derivation of the dilution is open.
+- **Haramein, Guermonprez & Alirol 2023, "The Origin of Mass and the Nature of
+  Gravity."** Zenodo.
+  [doi:10.5281/zenodo.10125315](https://doi.org/10.5281/zenodo.10125315).
+  Link-only; CC BY 4.0. The screening model; qualitative companion to the
+  2013/2019 identities.
+- **Bekenstein 1973, "Black Holes and Entropy."** *Physical Review D* 7, 2333.
+  [doi:10.1103/PhysRevD.7.2333](https://doi.org/10.1103/PhysRevD.7.2333).
+  Link-only; in copyright. The entropy-area relation
+  \(S_{\rm BH}=k_BA/(4l^2)\).
+- **Hawking 1975, "Particle Creation by Black Holes."** *Communications in
+  Mathematical Physics* 43, 199–220.
+  [doi:10.1007/BF02345020](https://doi.org/10.1007/BF02345020). Link-only; in
+  copyright. The Hawking temperature and the black-hole entropy relation.
+- **Verlinde 2011, "On the Origin of Gravity and the Laws of Newton."**
+  *Journal of High Energy Physics* 2011(4), 029.
+  [doi:10.1007/JHEP04(2011)029](https://doi.org/10.1007/JHEP04(2011)029).
+  Link-only; in copyright. The entropic derivation of Newton's law.
+- **Connes & Rovelli 1994, "Von Neumann Algebra Automorphisms and
+  Time-Thermodynamics Relation in Generally Covariant Quantum Theories."**
+  *Classical and Quantum Gravity* 11, 2899.
+  [doi:10.1088/0264-9381/11/12/007](https://doi.org/10.1088/0264-9381/11/12/007).
+  Link-only; in copyright. The thermal-time hypothesis.
+- **Jacobson 1995, "Thermodynamics of Spacetime: The Einstein Equation of
+  State."** *Physical Review Letters* 75, 1260.
+  [doi:10.1103/PhysRevLett.75.1260](https://doi.org/10.1103/PhysRevLett.75.1260).
+  Link-only; in copyright. The Einstein equation from the first law on local
+  horizons.
+
 ## Stargate and psi literature
 
 - **Mumford, Rose & Goslin 1995, *An Evaluation of Remote Viewing*.** The AIR

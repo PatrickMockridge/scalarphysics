@@ -1,0 +1,156 @@
+# Computational lab: the holofractal identities
+
+**Companion:** [the holofractographic universe](../study/holofractographic-universe.md)
+and [the convergence](../convergence.md)
+
+!!! warning "Computational report, not a measurement"
+    This page reports a symbolic certificate and a numerical table. The
+    identities are exact given the PSU definitions; the proton-radius relation
+    is an empirical near-hit. It is not a measurement of a proton, a vacuum
+    medium, or a gravitational screen.
+
+## The model
+
+A Planck spherical unit has radius \(l_r=l_P/2\), volume
+\(V_{ls}=\frac{4}{3}\pi l_r^3\), and equatorial area
+\(A_{lc}=\pi l_r^2\). For a sphere of radius \(r\),
+
+\[
+\eta=\frac{A}{A_{lc}}=\frac{16r^2}{l_P^2},
+\qquad
+R=\frac{V}{V_{ls}}=\frac{8r^3}{l_P^3},
+\qquad
+\frac{R}{\eta}=\frac{r}{2l_P}.
+\]
+
+The holographic mass is \(m_h=(R/\eta)m_l\). The proton branch is the
+factor-2-corrected
+
+\[
+m_p=2\frac{\eta}{R}m_l=2\phi m_l,
+\qquad
+\phi=\frac{2l_P}{r_p}=\frac{m_p}{2m_l}.
+\]
+
+The 2013 paper prints \(m_p'=(\eta/R)m_l\); its own numerical proton mass
+requires the factor two. The certificate uses the corrected branch.
+
+## The proton table
+
+The predicted radius is \(r_p'=4l_Pm_P/m_p=0.841236\) fm. The table evaluates
+the relation at three measured radii.
+
+| Radius | Value (fm) | \(r_p/\bar\lambda_p\) | Predicted mass residual | \(4\phi^2\) |
+|---|---:|---:|---:|---:|
+| Muonic, 2010 | 0.84184 | 4.0029 | \(-7.2\times10^{-4}\) | \(5.8977\times10^{-39}\) |
+| CODATA 2018 | 0.8414 | 4.0008 | \(-2.0\times10^{-4}\) | \(5.9038\times10^{-39}\) |
+| CODATA 2014 | 0.8751 | 4.1610 | \(-3.9\times10^{-2}\) | \(5.4579\times10^{-39}\) |
+
+The gravitational coupling is
+\(Gm_p^2/(\hbar c)=5.9061\times10^{-39}\) for every row. The identity
+\(4\phi^2=(m_p/m_l)^2\) is exact; the table's variation is the radius relation,
+not a variation of the coupling.
+
+## The critical-density table
+
+With \(r_H=c/H_0\), \(H_0=67.4\) km s\(^{-1}\) Mpc\(^{-1}\), and
+\(\eta_H=16r_H^2/l_P^2\):
+
+| Quantity | Value |
+|---|---:|
+| \(r_H\) | \(1.3725\times10^{26}\) m |
+| \(\eta_H\) | \(1.1538\times10^{123}\) |
+| \(\rho_l\) | \(9.8450\times10^{96}\) kg m\(^{-3}\) |
+| \(\rho_{\rm vac,QFT}\) | \(5.1548\times10^{96}\) kg m\(^{-3}\) |
+| \(\rho_l/\eta_H\) | \(8.532854\times10^{-27}\) kg m\(^{-3}\) |
+| \(\rho_{\rm crit}\) | \(8.532855\times10^{-27}\) kg m\(^{-3}\) |
+| \(M_{\rm crit}\) | \(9.240958\times10^{52}\) kg |
+| \(M_s(r_H)\) | \(9.240959\times10^{52}\) kg |
+
+The identity \(\rho_l/\eta_H=\rho_{\rm crit}\) is exact up to the constant
+rounding. The standard vacuum-catastrophe ratio is
+\(\rho_{\rm vac,QFT}/\rho_{\rm crit}=6.04\times10^{122}\). The PSU surface
+count is \(1.1538\times10^{123}\). The identity relocates the ratio into the
+surface count; it does not derive the dilution.
+
+## Entropy and time
+
+For the CODATA 2018 proton radius,
+
+\[
+\eta_p=4.3362\times10^{40},
+\qquad
+\frac{S_{\rm BH}}{k_B}=8.5140\times10^{39},
+\qquad
+\frac{\eta_p}{S_{\rm BH}/k_B}=5.092958=\frac{16}{\pi}.
+\]
+
+The characteristic proton time and the near-horizon quantities are
+
+\[
+t_p=\frac{8\pi\hbar}{m_pc^2}=1.7631\times10^{-23}\ {\rm s},
+\]
+
+\[
+m_h'=\frac{m_p}{2\phi^2}=5.6662\times10^{11}\ {\rm kg},
+\qquad
+\gamma=\frac{m_h'}{m_p}=3.3876\times10^{38},
+\qquad
+1-\frac{v}{c}=2\phi^4=4.3569\times10^{-78}.
+\]
+
+The holographic mass \(m_h'\) is not a proton-scale mass; it is the mass the
+holographic relation assigns to the near-horizon frame. The dilation is a
+conditional identification, not a consequence of the PSU counting alone.
+
+![Proton radius relation and the holographic density identity](../figures/holofractal_identities.png#only-light)
+![Proton radius relation and the holographic density identity (dark)](../figures/holofractal_identities-dark.png#only-dark)
+
+*Left: the measured proton radius divided by the reduced Compton wavelength,
+against the value four. Right: the PSU density, the QFT vacuum density, the
+holographic density \(\rho_l/\eta_H\), and the Friedmann critical density on a
+logarithmic scale. The identity is the match between the last two bars.*
+
+## Reproduce
+
+```bash
+SCALAR_FIGURE_THEME=light uv run python -m sims.holofractal_identities --quick
+uv run python -m proofs.holofractal_identities
+uv run pytest -q tests/test_proofs_holofractal_identities.py \
+  tests/test_sims_holofractal_identities.py
+```
+
+The source is
+[`sims/holofractal_identities.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/holofractal_identities.py).
+The symbolic certificate is
+[`proofs/holofractal_identities.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/holofractal_identities.py).
+
+## What the calculation assumes
+
+- The PSU radius is half the Planck length, \(l_r=l_P/2\). This convention
+  produces the factors 2 and 4.
+- The surface count uses the equatorial disk \(\pi l_r^2\); the volume count
+  uses the sphere \(\frac{4}{3}\pi l_r^3\).
+- The proton branch is the factor-2-corrected one, matching the paper's own
+  numerical mass.
+- The cosmological radius is the Hubble radius \(r_H=c/H_0\), and the density
+  is the flat Friedmann critical density.
+- The proton radius relation is evaluated at the measured radii, not derived.
+
+The open conditions are a microscopic derivation of the dilution \(\eta_H\), a
+dynamical derivation of \(r_p=4\bar\lambda_p\), and a physical realization of
+the PSU medium. The lab reports the algebra and the numerical residuals; it
+does not close those conditions.
+
+## References
+
+- [The holofractographic universe](../study/holofractographic-universe.md)
+- [The convergence](../convergence.md)
+- [The Helmholtz convergence lab](helmholtz-limit.md)
+- [Simulation review](../figures/simulations.md)
+- N. Haramein, "Quantum Gravity and the Holographic Mass," *Physical Review &
+  Research International* 3(4), 270-292 (2013).
+- N. Haramein and A. Val Baker, "Resolving the Vacuum Catastrophe: A
+  Generalized Holographic Approach," *Journal of High Energy Physics,
+  Gravitation and Cosmology* 5(2), 412-424 (2019).
+  [doi:10.4236/jhepgc.2019.52023](https://doi.org/10.4236/jhepgc.2019.52023).
