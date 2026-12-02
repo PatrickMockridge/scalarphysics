@@ -203,3 +203,106 @@ entries:
     scope: >-
       Identity for Gibbs states; the finite-dimensional form of the thermal-time
       hypothesis. It does not derive physical time for an arbitrary state.
+
+  - id: scalar-sector-classification
+    kind: combined
+    statement: >-
+      The scalar sector separates into four objects by invariant content and
+      mode count: the gauge potential (zero gauge-invariant content), Whittaker
+      Hertz scalars (an exact rank-two representation of the two transverse
+      modes), a Proca longitudinal mode (one extra mode only for m > 0), and an
+      independent light scalar (one mode with its own coupling). For a null
+      plane wave F^2 = F Ftilde = 0 and the longitudinal potential is pure
+      gauge.
+    artifact: proofs/scalar_sector.py::certificate
+    numerical: sims/scalar_sector.py::build_result
+    assumptions:
+      - Four-dimensional Minkowski space with signature (+,-,-,-).
+      - Plane-wave mode with real field components.
+      - Whittaker reconstruction for a fixed axis with nonzero transverse
+        wavevector.
+      - Proca mass parameter m; light scalar with a dimension-five coupling.
+    scope: >-
+      Plane-wave and mode-level classification. The invariant-ring generation
+      statement is standard, not proved here. Continuum Whittaker existence for
+      an arbitrary source-free field remains open (gap G6). No physical-scalar
+      claim.
+
+  - id: two-mode-transfer-bound
+    kind: combined
+    statement: >-
+      For two passively coupled linear modes with normalized coupling kappa,
+      eta = 4 kappa^2/(1+kappa^2)^2 satisfies 0 <= eta <= 1, with
+      1 - eta = (kappa^2-1)^2/(1+kappa^2)^2; the maximum one is at kappa = 1.
+    artifact: proofs/coupled_modes.py::certificate
+    numerical: sims/coupled_modes.py::build_result
+    assumptions:
+      - Two coupled linear modes.
+      - Passive normalization; no gain channel.
+      - Normalized coupling kappa >= 0.
+    scope: >-
+      Two-port passive model. It does not exclude a third port, active gain, or
+      a non-Maxwell field equation; those are separate models.
+
+  - id: kozyrev-axiomatization-conjunction
+    kind: symbolic
+    statement: >-
+      The 1958 Kozyrev model, as stated, cannot simultaneously have a finite
+      c2 > 0, an instantaneous 1/r influence, constant three-dimensional flux,
+      a passive single-pole detector, and a net internal force: a finite c2
+      gives a positive delay, constant flux forces a 1/r^2 field, a passive
+      resonator has positive group delay, an equal-and-opposite force pair
+      cancels net momentum, and a ratio-only observable is invariant under a
+      sign flip.
+    artifact: proofs/kozyrev_conjunction.py::certificate
+    numerical: null
+    assumptions:
+      - Linear Kozyrev model with c2 = 700 km/s for the delay table.
+      - Static radial field with constant flux in three dimensions.
+      - Single-pole passive response.
+      - Equal and opposite force pair.
+    scope: >-
+      Conditional no-go for the stated 1958 axiomatization. It does not exclude
+      every parity-odd scalar model; the steelman is a different model.
+
+  - id: horizon-thermodynamics-chain
+    kind: combined
+    statement: >-
+      With the PSU horizon object eta(A) = 4A/(pi l_P^2), R(A) = 8r^3/l_P^3,
+      and S_BH = (pi/16) k_B eta, H1-H4 and the mass/dilation part of H7 are
+      evaluations of one algebraic chain: m_h = (R/eta) m_l = c^2 r/(2G),
+      phi = eta/R = 2 l_P/r, rho_l/eta_H = rho_crit,
+      m_h' = m_h(r_p) = c^2 r_p/(2G), gamma = 1/(2 phi^2) = 2/alpha_G =
+      r_p/r_{S,p}, t_p = 4 t_C, and t_p beta_H = 64 pi^2 t_P^2 with
+      beta_H = 8 pi G m_p/c^3.
+    artifact: proofs/horizon_thermodynamics.py::certificate
+    numerical: sims/horizon_thermodynamics.py::build_result
+    assumptions:
+      - PSU radius l_r = l_P/2; surface count uses the equatorial disk.
+      - m_l = l_P c^2/G; for the gamma and r_p/r_S identities,
+        m_l = hbar/(c l_P).
+      - The factor-2-corrected proton branch r_p = 4 l_P m_l/m_p.
+      - beta_H is the Hawking period 8 pi G m_p/c^3.
+    scope: >-
+      Exact algebra for the PSU definitions. The proton-radius relation is an
+      empirical near-hit. The dilation is a ratio of scales, not a physical
+      horizon boost; QLF's sub-Planck Compton theorem constrains a literal
+      Schwarzschild-proton reading. H5 and H6 are separate model
+      identifications, not consequences of the chain.
+
+  - id: horizon-qlf-normalization-comparison
+    kind: numerical
+    statement: >-
+      The PSU count/entropy ratio is 16/pi ~ 5.092958; QLF's one-bit count
+      ratio is 4 log 2 ~ 2.772589; the two fixed ratios differ by
+      4/(pi log 2) ~ 1.836896. They are structurally analogous normalizations,
+      not the same constant.
+    artifact: proofs/horizon_thermodynamics.py::qlf_comparison
+    numerical: sims/horizon_thermodynamics.py::build_result
+    assumptions:
+      - PSU surface count eta = 4A/(pi l_P^2).
+      - Bekenstein-Hawking S_BH = k_B A/(4 l_P^2).
+      - QLF holographic_bh_ratio = 4 log 2.
+    scope: >-
+      Numerical comparison of two fixed normalizations. It is not a derivation
+      of either constant and not empirical evidence.
