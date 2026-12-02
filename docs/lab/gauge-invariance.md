@@ -100,5 +100,6 @@ a measurement.*
 
 - [Potentials, gauge freedom, and physical degrees of freedom](../maxwell/03-potentials-and-gauge.md)
 - [Whittaker's two scalars](../maxwell/04-whittaker-two-scalars.md)
-- [`sims/gauge_invariance.py`](../../sims/gauge_invariance.py)
+- [Gauge-invariance diagram](../figures/gauge_invariance.png)
+- [Python source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/gauge_invariance.py)
 - [Interactive lab overview](index.md)

@@ -50,9 +50,12 @@ Then, up to sign conventions,
 The \(F\) sector is the electric (TM) sector; the \(G\) sector is the magnetic
 (TE) sector. For a \(z\)-directed electric dipole, \(G=0\) and
 \(F\propto e^{ikr}/r\), which reproduces the standard dipole field. The
-near/far-field structure of that case is checked in
-[`sims/whittaker_dipole.py`](../../sims/whittaker_dipole.py) and discussed in
-[Whittaker's two potentials](../essays/0001-whittaker-two-potentials.md).
+near/far-field structure of that case is checked in the
+[dipole diagram](../figures/whittaker_dipole.png) and discussed in
+[Whittaker's two potentials](../essays/0001-whittaker-two-potentials.md). The
+Python
+[source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/whittaker_dipole.py)
+is on GitHub.
 
 ## 3. TE/TM relative to the Hertz axis
 
@@ -151,10 +154,13 @@ fails at one axis is not evidence for a new mode; it is a coordinate choice.
 
 ## 8. Numerical check
 
-[`sims/te_tm_decomposition.py`](../../sims/te_tm_decomposition.py) builds the
-plane-wave basis, decomposes a general transverse field, reconstructs it, and
-computes the TE/TM power fractions. It also contrasts the massless
-longitudinal fraction (zero) with the Proca weight.
+The [TE/TM animation](../lab/te-tm-decomposition.md) and
+[diagram](../figures/te_tm_decomposition.png) show the plane-wave basis, the
+decomposition of a general transverse field, and the TE/TM power fractions.
+The Python
+[source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/te_tm_decomposition.py)
+also contrasts the massless longitudinal fraction (zero) with the Proca
+weight.
 
 ```bash
 uv run python -m sims.te_tm_decomposition --check --quick --no-plot
@@ -164,8 +170,10 @@ uv run python -m sims.whittaker_dipole --check --quick --no-plot
 The tests assert that the basis is transverse and orthogonal, that the
 reconstruction is exact, that the fractions follow the polarization angle, and
 that a purely longitudinal field is not representable by the \(F,G\) basis.
-See [`tests/test_sims_te_tm.py`](../../tests/test_sims_te_tm.py) and
-[`tests/test_sims_whittaker.py`](../../tests/test_sims_whittaker.py).
+See the tests
+[`test_sims_te_tm.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/tests/test_sims_te_tm.py)
+and
+[`test_sims_whittaker.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/tests/test_sims_whittaker.py).
 
 ![TE/TM power fractions and Proca longitudinal weight](../figures/te_tm_decomposition.png)
 

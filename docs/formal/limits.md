@@ -18,8 +18,9 @@ nature. The following are outside the formal layer:
 - **Full continuum PDEs.** The Lean layer covers mode algebra and selected
   algebraic identities. The continuum Helmholtz/Whittaker existence theorem,
   Larmor power, and near/far asymptotics are not fully formalized.
-- **Quantum thermodynamics.** The passive no-net-work theorem is not yet in
-  Lean; the claim remains `unsupported` on thermodynamic grounds.
+- **Quantum thermodynamics.** A two-level passive no-work lemma is in Lean
+  (`F-CANDIDATE`); a general thermodynamic no-go for every zero-point scheme is
+  not. The extraction claim remains `unsupported`.
 - **The truth of a model.** `F` means "kernel-checked under the listed
   assumptions," not "physically true."
 

@@ -27,8 +27,8 @@ derivatives. The repository downloads only the 13 `_djvu.txt` derivatives
 (1,116,012 bytes) for analysis.
 
 The generated concordance is
-[`sources/analysis/stargate_concordance.md`](../../sources/analysis/stargate_concordance.md)
-(JSON: [`stargate_concordance.json`](../../sources/analysis/stargate_concordance.json)).
+[`sources/analysis/stargate_concordance.md`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_concordance.md)
+(JSON: [`stargate_concordance.json`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_concordance.json)).
 Summary:
 
 | Finding | Count |
@@ -203,7 +203,7 @@ document that cites cybernetics as the control layer for a scalar channel.
    scalar, Tesla, remote-viewing, psi, cybernetics, and related terms, using
    page-level `_text.pdf` extraction. The local-only image-only document is
    cataloged but not text-analyzed. See
-   [`stargate_pages.md`](../../sources/analysis/stargate_pages.md).
+   [`stargate_pages.md`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_pages.md).
 2. **Provenance research (partly done).** CIA CREST, JPRS, and IA metadata were
    checked: the JPRS report is an official CREST document, but the IA item is
    uploader-curated and no file-series link to Stargate was found. See
@@ -236,9 +236,9 @@ Absent one of these, the status stays as above.
 
 ## References
 
-- [`sources/analysis/stargate_concordance.md`](../../sources/analysis/stargate_concordance.md)
-- [`sources/catalog/cia-rdp82.yml`](../../sources/catalog/cia-rdp82.yml)
-- [`sources/catalog/archive-items.yml`](../../sources/catalog/archive-items.yml)
+- [`sources/analysis/stargate_concordance.md`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_concordance.md)
+- [`sources/catalog/cia-rdp82.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/cia-rdp82.yml)
+- [`sources/catalog/archive-items.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/archive-items.yml)
 - M. D. Mumford, A. M. Rose, and D. A. Goslin, *An Evaluation of Remote Viewing:
   Research and Applications* (AIR, 1995).
 - J. Utts, "An Assessment of the Evidence for Psychic Functioning" (1995).

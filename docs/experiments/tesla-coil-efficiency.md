@@ -47,9 +47,11 @@
 
 ## Prediction
 
-The toy model in [`sims/tesla_resonator.py`](../../sims/tesla_resonator.py)
-predicts a resonance curve and an efficiency that falls with coupling. It has no
-gain channel. The protocol should compare the measured \(\eta(d)\) to that model
+The toy model in the [coupled-resonator diagram](../figures/tesla_resonator.png)
+predicts a resonance curve and an efficiency that falls with coupling; the
+Python
+[source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/tesla_resonator.py)
+is on GitHub. It has no gain channel. The protocol should compare the measured \(\eta(d)\) to that model
 and to a near-field/ground-return model, not just to a straight line.
 
 ## Decision

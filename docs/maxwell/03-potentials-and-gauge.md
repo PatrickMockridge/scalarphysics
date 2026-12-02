@@ -147,8 +147,11 @@ term or a new field, not a relabeling of Maxwell's equations.
 
 ## 8. Numerical check
 
-[`sims/gauge_invariance.py`](../../sims/gauge_invariance.py) constructs one
-transverse plane wave in two potential representations:
+The [gauge animation](../lab/gauge-invariance.md) and
+[diagram](../figures/gauge_invariance.png) show one transverse plane wave in
+two potential representations; the Python
+[source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/gauge_invariance.py)
+constructs:
 
 - a transverse/Coulomb representative with \(\phi=0\) and
   \(\nabla\cdot\mathbf A=0\);
@@ -168,7 +171,7 @@ The test suite asserts field invariance, the Coulomb divergence condition, the
 Lorenz residual, the vanishing of the shifted \(E_z\), and that a pure-gauge
 configuration with no physical field produces zero \(\mathbf E\) and
 \(\mathbf B\). See
-[`tests/test_sims_gauge.py`](../../tests/test_sims_gauge.py).
+[`tests/test_sims_gauge.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/tests/test_sims_gauge.py).
 
 ![Gauge-dependent potentials with invariant fields](../figures/gauge_invariance.png)
 

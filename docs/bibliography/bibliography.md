@@ -3,7 +3,7 @@
 Access status is recorded for each item. "Link-only" means the repo stores
 metadata but not the text. Full machine-readable entries are in
 [`references.bib`](references.bib) and the catalogs under
-[`sources/catalog/`](../../sources/catalog/).
+[`sources/catalog/`](https://github.com/PatrickMockridge/scalarphysics/tree/main/sources/catalog/).
 
 ## Foundations: Maxwell, Heaviside, Hertz
 

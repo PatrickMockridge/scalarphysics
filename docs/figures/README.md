@@ -22,10 +22,15 @@ Current figures:
 - `proca_dispersion.png` — massive-photon dispersion and required mass.
 - `earth_ionosphere.png` — ideal Schumann modes vs observed values.
 - `detection_snr.png` — matched-filter SNR vs integration time.
+- `kozyrev_causal.png` — Kozyrev force ratios, finite-\(c_2\) delays, and the
+  frame-dragging comparison.
 
 Interactive versions of the gauge, TE/TM, Proca, and near/far demonstrations
 live under [`docs/lab/`](../lab/index.md); the PNGs remain static fallbacks.
 The lab is browser-only and is not a measurement.
+
+See the [simulation review](simulations.md) for every script's animation,
+diagram, and absolute GitHub source link.
 
 Single-panel figures are 896×672; the two-panel figures
 (`gauge_invariance.png`, `te_tm_decomposition.png`, `proca_dispersion.png`,

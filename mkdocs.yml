@@ -96,4 +96,6 @@ nav:
       - Patent index: tesla/patent-index.md
       - Patent families: tesla/patent-families.md
   - Bibliography: bibliography/bibliography.md
-  - Figures: figures/README.md
+  - Figures:
+      - Overview: figures/README.md
+      - Simulation review: figures/simulations.md

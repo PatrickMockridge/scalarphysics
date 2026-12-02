@@ -30,7 +30,7 @@ paste substantial text into the repository.
 ## Catalog status
 
 The catalog entry is
-[`whittaker-aether-vol2-1953`](../../sources/catalog/archive-items.yml) with:
+[`whittaker-aether-vol2-1953`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/archive-items.yml) with:
 
 ```yaml
 access: link_only

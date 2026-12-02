@@ -53,8 +53,10 @@ therefore primarily an exclusion/limit measurement, not a discovery search.
 
 ## Sensitivity
 
-Use the matched-filter scaling from
-[`sims/detection_snr.py`](../../sims/detection_snr.py):
+Use the matched-filter scaling shown in the
+[diagram](../figures/detection_snr.png); the Python
+[source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/detection_snr.py)
+is on GitHub:
 
 \[
 \rho = A\sqrt{\frac{T}{2}}\frac{1}{S_n},

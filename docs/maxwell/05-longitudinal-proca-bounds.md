@@ -71,8 +71,11 @@ v_g=\frac{d\omega}{dk}
 =\frac{c^2k}{\omega}<c.
 \]
 
-The model in [`sims/proca_dispersion.py`](../../sims/proca_dispersion.py)
-defines the dimensionless longitudinal weight
+The [Proca animation](../lab/proca-longitudinal.md) and
+[diagram](../figures/proca_dispersion.png) define the dimensionless
+longitudinal weight; the Python
+[source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/proca_dispersion.py)
+is on GitHub:
 
 \[
 \left(\frac{\omega_0}{\omega}\right)^2,
@@ -134,10 +137,11 @@ in the near zone. That component is reactive: it stores and exchanges energy
 but carries no net time-averaged power to infinity. Only the transverse
 \(1/r\) term radiates. The radial component is sometimes called
 "longitudinal" in a loose geometric sense, but it is not a propagating
-longitudinal vacuum mode. See
-[`sims/near_far_field.py`](../../sims/near_far_field.py),
-[Whittaker's two potentials](../essays/0001-whittaker-two-potentials.md), and
-the [near-field figure](../figures/near_far_field.png).
+longitudinal vacuum mode. See the
+[near/far animation](../lab/near-far-dipole.md),
+[Whittaker's two potentials](../essays/0001-whittaker-two-potentials.md), the
+[near-field figure](../figures/near_far_field.png), and the Python
+[source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/near_far_field.py).
 
 ### Tesla
 
@@ -192,9 +196,9 @@ uv run python -m sims.near_far_field --quick --no-plot
 The tests cover the massless limit, the cutoff, the group velocity, the
 required mass at 100 MHz, the longitudinal weight, and the near/far-field
 power separation. See
-[`tests/test_sims_proca.py`](../../tests/test_sims_proca.py),
-[`tests/test_sims_te_tm.py`](../../tests/test_sims_te_tm.py), and
-[`tests/test_sims_near_far.py`](../../tests/test_sims_near_far.py).
+[`tests/test_sims_proca.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/tests/test_sims_proca.py),
+[`tests/test_sims_te_tm.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/tests/test_sims_te_tm.py), and
+[`tests/test_sims_near_far.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/tests/test_sims_near_far.py).
 
 > **Interactive:** [Proca longitudinal-mode lab](../lab/proca-longitudinal.md)
 > and [near/far dipole lab](../lab/near-far-dipole.md) — model diagnostics, not

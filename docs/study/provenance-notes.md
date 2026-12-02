@@ -30,7 +30,7 @@ it is not a document finding.
 The repo records `uploader_match: likely_project_owner`,
 `item_type: uploader_curated_collection`, and `institutional_link:
 not_established` in
-[`sources/catalog/archive-items.yml`](../../sources/catalog/archive-items.yml).
+[`sources/catalog/archive-items.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/archive-items.yml).
 The uploader email is deliberately **not** published.
 
 The Tesla item
@@ -67,7 +67,7 @@ Computers*. The series is not Stargate-specific.
 ## 3. What the Stargate documents do say
 
 The corpus analysis in
-[`sources/analysis/stargate_concordance.md`](../../sources/analysis/stargate_concordance.md)
+[`sources/analysis/stargate_concordance.md`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_concordance.md)
 finds 111 "scalar" occurrences across 4 of the 13 primary documents (page-aware counts):
 
 | Document | Classification | Scalar count | What it is |

@@ -24,7 +24,7 @@ Two patents are often conflated:
 US613809 is the wireless remote-control patent. US334823 is an early dynamo
 patent that happens to be inside the same bundle. The full generated index is
 [`docs/tesla/patent-index.md`](../tesla/patent-index.md); the machine-readable
-catalog is [`sources/catalog/tesla-patents.yml`](../../sources/catalog/tesla-patents.yml).
+catalog is [`sources/catalog/tesla-patents.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/tesla-patents.yml).
 A first-pass grouping by technology is in
 [`docs/tesla/patent-families.md`](../tesla/patent-families.md).
 
@@ -52,8 +52,10 @@ Tesla's intuition has three real cores.
 
 Two high-Q LC circuits exchange energy efficiently when their resonant
 frequencies match. The coupling falls with distance, but the efficiency can be
-high at short range. A toy coupled-resonator model is in
-[`sims/tesla_resonator.py`](../../sims/tesla_resonator.py):
+high at short range. A toy coupled-resonator model is shown in the
+[diagram](../figures/tesla_resonator.png); the Python
+[source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/tesla_resonator.py)
+is on GitHub:
 
 \[
 L_1\ddot q_1+\frac{q_1}{C_1}+M\ddot q_2=0,\qquad
@@ -88,8 +90,9 @@ f_n=\frac{c}{2\pi R}\sqrt{n(n+1)},
 \]
 
 which gives about 10.6 Hz for \(n=1\). The offset from the observed 7.8 Hz is a
-real limitation of the toy model, not a refutation of the cavity. See
-[`sims/earth_ionosphere.py`](../../sims/earth_ionosphere.py).
+real limitation of the toy model, not a refutation of the cavity. See the
+[diagram](../figures/earth_ionosphere.png) and the Python
+[source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/earth_ionosphere.py).
 
 ![Ideal Schumann modes vs observed values](../figures/earth_ionosphere.png)
 
@@ -100,9 +103,11 @@ difference is a model limitation, not a measurement of a scalar channel.*
 
 A Hertzian dipole has \(1/r^3\), \(1/r^2\), and \(1/r\) terms. Only the
 transverse \(1/r\) terms radiate; the radial near field is reactive. The
-simulation [`sims/near_far_field.py`](../../sims/near_far_field.py) shows the
-scaling and recovers the Larmor power. This is the quantitative reason a strong
-near-field component is not evidence of a new propagating mode.
+[near/far animation](../lab/near-far-dipole.md) and
+[diagram](../figures/near_far_field.png) show the scaling; the Python
+[source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/near_far_field.py)
+recovers the Larmor power. This is the quantitative reason a strong near-field
+component is not evidence of a new propagating mode.
 
 ## What would make it "non-Hertzian"?
 
@@ -159,5 +164,5 @@ cannot be fit by conventional near-field, ground-return, or cavity models.
 - W. O. Schumann, "Über die strahlungslosen Eigenschwingungen einer leitenden
   Kugel…," *Zeitschrift für Naturforschung* 7a (1952), 149.
 - [`docs/tesla/patent-index.md`](../tesla/patent-index.md)
-- [`sources/analysis/stargate_concordance.md`](../../sources/analysis/stargate_concordance.md)
+- [`sources/analysis/stargate_concordance.md`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_concordance.md)
   for the separate Stargate corpus context.

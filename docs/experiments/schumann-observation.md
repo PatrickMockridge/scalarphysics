@@ -11,8 +11,9 @@ scalar channel
 ## Goal
 
 Observe the Earth-ionosphere cavity resonances and compare them with the ideal
-spherical-cavity model in
-[`sims/earth_ionosphere.py`](../../sims/earth_ionosphere.py).
+spherical-cavity model in the [Schumann diagram](../figures/earth_ionosphere.png)
+and the Python
+[source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/earth_ionosphere.py).
 
 ## Apparatus
 

@@ -40,8 +40,11 @@ For each chapter, record:
 4. What would a Proca mass change?
 5. What numerical check would catch a sign or factor error?
 
-See [Whittaker's two potentials](../essays/0001-whittaker-two-potentials.md) and
-[`sims/whittaker_dipole.py`](../../sims/whittaker_dipole.py).
+See [Whittaker's two potentials](../essays/0001-whittaker-two-potentials.md),
+the [TE/TM animation](../lab/te-tm-decomposition.md), and the
+[dipole diagram](../figures/whittaker_dipole.png). The Python
+[source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/whittaker_dipole.py)
+is on GitHub.
 
 ## Copyright note
 

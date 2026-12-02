@@ -23,13 +23,17 @@ the current photon-mass bound is empirical.
 
 The Tesla claim has `N` certificates for the ideal LC normal modes, the
 Schumann formula, and the passive efficiency bound. The Stargate claims have
-`N` certificates for the exact binomial null and the Friis link budget. These
-are numerical or algebraic checks, not Lean proofs.
+`N` certificates for the exact binomial null and the Friis link budget; the
+Friis \(1/d^2\) scaling also has a Lean proof
+(`ScalarPhysics.Scalar.Signal.link_power_double_distance`, `F`). These are
+numerical or algebraic checks, not measurements.
 
-Zero-point extraction and electrogravitics are `NONE` in the host registry:
-the thermodynamic no-go and the ion-wind model are not yet Lean theorems. The
-proof registry does not invent a theorem for a claim that has no definite
-equation.
+Zero-point extraction now has a Lean-proved two-level passive no-work lemma
+(`ScalarPhysics.Scalar.Thermo.passive_no_work`, `F-CANDIDATE`). It is a toy
+model, not a general thermodynamic theorem; the extraction claim remains
+unsupported. Electrogravitics is still `NONE` in the host registry: the
+ion-wind model is not yet a Lean theorem. The proof registry does not invent a
+theorem for a claim that has no definite equation.
 
 ## Kautz and thought-as-scalar
 

@@ -8,3 +8,5 @@ import ScalarPhysics.Kozyrev.PseudoScalar
 import ScalarPhysics.Kozyrev.Relativity
 import ScalarPhysics.Kozyrev.TimeDensity
 import ScalarPhysics.Scalar.Coupling
+import ScalarPhysics.Scalar.Signal
+import ScalarPhysics.Scalar.Thermo

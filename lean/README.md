@@ -54,7 +54,7 @@ The audit allows only `propext`, `Classical.choice`, and `Quot.sound`. Any
 |---|---|
 | `ScalarPhysics/EM/` | gauge, Whittaker/TE-TM, Proca |
 | `ScalarPhysics/Kozyrev/` | pseudo-scalar, force, time-density, relativity |
-| `ScalarPhysics/Scalar/` | derivative-coupling no-force |
+| `ScalarPhysics/Scalar/` | derivative-coupling no-force, passive two-level no-work, Friis link budget |
 | `Audit.lean` | `#print axioms` lines |
 | `axiom_footprints.expected.json` | reviewed exact footprints |
 | `axioms.expected` | declared axioms; empty |

@@ -111,5 +111,6 @@ a measurement.*
 
 - [Longitudinal modes: Proca mass, modern bounds, and the scalar claims](../maxwell/05-longitudinal-proca-bounds.md)
 - [The longitudinal-mode null test](../experiments/longitudinal-mode-null-test.md)
-- [`sims/proca_dispersion.py`](../../sims/proca_dispersion.py)
+- [Proca dispersion diagram](../figures/proca_dispersion.png)
+- [Python source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/proca_dispersion.py)
 - [Interactive lab overview](index.md)

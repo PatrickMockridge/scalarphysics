@@ -1,7 +1,7 @@
 # Tesla patent families: a first-pass classification
 
 **Source:** the 111 local PDFs in `~/Downloads/Tesla Patents/`, cataloged in
-[`sources/catalog/tesla-patents.yml`](../../sources/catalog/tesla-patents.yml)
+[`sources/catalog/tesla-patents.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/tesla-patents.yml)
 and indexed in [the generated patent index](patent-index.md).
 
 The family labels are heuristic, derived from patent titles by
@@ -42,7 +42,7 @@ what each patent demonstrates. Read the claim text before drawing conclusions.
 - The counts depend on the classifier's keyword rules; the `other` bucket needs
   manual review.
 - A family assignment is not a claim summary. Use
-  [`sources/excerpts/tesla/`](../../sources/excerpts/tesla/) for the checked
+  [`sources/excerpts/tesla/`](https://github.com/PatrickMockridge/scalarphysics/tree/main/sources/excerpts/tesla/) for the checked
   claim excerpts.
 - Filing dates are missing for some older patents; the generated index shows
   `?` and the YAML records `needs_review` where metadata is incomplete.

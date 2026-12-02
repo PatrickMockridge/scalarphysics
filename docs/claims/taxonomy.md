@@ -39,8 +39,10 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
   Maxwell exactly.
 - **Constraints:** it is an identity. Two scalars encode two transverse
   polarizations; there is no third propagating mode in vacuum.
-- **Test:** numerical reconstruction and \(\nabla\cdot\mathbf E=0\); see
-  [`sims/whittaker_dipole.py`](../../sims/whittaker_dipole.py).
+- **Test:** numerical reconstruction and \(\nabla\cdot\mathbf E=0\); see the
+  [TE/TM animation](../lab/te-tm-decomposition.md), the
+  [diagram](../figures/whittaker_dipole.png), and the Python
+  [source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/whittaker_dipole.py).
 - **Status:** `established` mathematics.
 - **Upgrade condition:** not applicable to the representation theorem; a detected
   longitudinal vacuum mode would upgrade `longitudinal-vacuum`, not this claim.
@@ -85,8 +87,10 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
 - **Constraints:** PDG benchmark \(m_\gamma<10^{-18}\) eV/\(c^2\). A 100 MHz
   longitudinal mode would require \(m_\gamma\approx4.1\times10^{-7}\) eV/\(c^2\),
   excluded by many orders of magnitude.
-- **Test:** cavity/antenna null test; dispersion measurement; see
-  [`sims/proca_dispersion.py`](../../sims/proca_dispersion.py).
+- **Test:** cavity/antenna null test; dispersion measurement; see the
+  [Proca animation](../lab/proca-longitudinal.md), the
+  [diagram](../figures/proca_dispersion.png), and the Python
+  [source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/proca_dispersion.py).
 - **Status:** no evidence; strongly constrained.
 - **Upgrade condition:** a cavity/beam detection of a longitudinal vacuum mode at
   a frequency implying a photon mass above the current bound, independently
@@ -112,8 +116,11 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
   demonstrated superluminal or free-energy transmission; the patents describe
   conventional electromagnetic apparatus.
 - **Test:** calibrated two-coil efficiency vs distance; Schumann observation;
-  see [`sims/tesla_resonator.py`](../../sims/tesla_resonator.py) and
-  [`sims/earth_ionosphere.py`](../../sims/earth_ionosphere.py).
+  see the [coupled-resonator diagram](../figures/tesla_resonator.png), the
+  [Schumann diagram](../figures/earth_ionosphere.png), and the Python sources
+  [tesla_resonator.py](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/tesla_resonator.py)
+  and
+  [earth_ionosphere.py](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/earth_ionosphere.py).
 - **Status:** engineering core `supported`; "scalar" interpretation
   `unsupported`.
 - **Upgrade condition:** a replicated long-distance transfer whose distance or
@@ -177,7 +184,9 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
   not been demonstrated, while the statistical dispute (Utts vs. Hyman)
   continues.
 - **Test:** a pre-registered, blinded, adequately powered replication; the
-  sensitivity design can use [`sims/detection_snr.py`](../../sims/detection_snr.py).
+  sensitivity design can use the [SNR diagram](../figures/detection_snr.png)
+  and the Python
+  [source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/detection_snr.py).
 - **Status:** `contested`; no reliable evidence under controls.
 - **Upgrade condition:** a pre-registered, blinded replication with a stable
   effect size across laboratories and no evidence of sensory leakage.
@@ -271,8 +280,10 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
   dimensions conflicts with constant Gauss flux; a finite \(c_2\) contradicts
   instantaneous influence.
 - **Test:** blinded torsion-balance/gyroscope protocol with thermal, vibration,
-  electrostatic, and bearing controls; arithmetic and no-go checks in
-  [`sims/kozyrev_causal.py`](../../sims/kozyrev_causal.py).
+  electrostatic, and bearing controls; arithmetic and no-go checks are shown in
+  the [Kozyrev diagram](../figures/kozyrev_causal.png), with the Python
+  [source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/kozyrev_causal.py)
+  on GitHub.
 - **Status:** `unsupported`; primary effect falsified by null replications;
   reconstruction only.
 - **Upgrade condition:** an independent, controlled replication of the

@@ -112,5 +112,6 @@ a measurement.*
 
 - [Whittaker's two scalars: TE/TM without a third mode](../maxwell/04-whittaker-two-scalars.md)
 - [Whittaker's two potentials: a representation, not a new radiation mode](../essays/0001-whittaker-two-potentials.md)
-- [`sims/te_tm_decomposition.py`](../../sims/te_tm_decomposition.py)
+- [TE/TM diagram](../figures/te_tm_decomposition.png)
+- [Python source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/te_tm_decomposition.py)
 - [Interactive lab overview](index.md)

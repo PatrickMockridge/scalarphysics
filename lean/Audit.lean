@@ -10,6 +10,9 @@ import ScalarPhysics
 #print axioms ScalarPhysics.EM.Whittaker.eF_eG_orthogonal
 #print axioms ScalarPhysics.EM.Whittaker.whittaker_basis_transverse
 #print axioms ScalarPhysics.Scalar.Coupling.derivative_coupling_no_force
+#print axioms ScalarPhysics.Scalar.Signal.link_power_double_distance
+#print axioms ScalarPhysics.Scalar.Thermo.passive_no_work
+#print axioms ScalarPhysics.Scalar.Thermo.ground_state_no_work
 #print axioms ScalarPhysics.Kozyrev.Force.force_pair_cancels
 #print axioms ScalarPhysics.Kozyrev.Force.newtonian_limit
 #print axioms ScalarPhysics.Kozyrev.PseudoScalar.c2_parity

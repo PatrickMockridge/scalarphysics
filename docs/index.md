@@ -26,8 +26,8 @@ documents say, what the mathematics implies, and what a test would look like.
 ### 1. Source criticism: what is actually in the Stargate item?
 
 - [The Stargate scalar-thought hypothesis](essays/0003-stargate-scalar-thought.md)
-- [Corpus concordance](../sources/analysis/stargate_concordance.md) (generated)
-- [Page-aware corpus hits](../sources/analysis/stargate_pages.md) (generated)
+- [Corpus concordance](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_concordance.md) (generated)
+- [Page-aware corpus hits](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_pages.md) (generated)
 - [Provenance notes](study/provenance-notes.md)
 - [Claim dossier: `stargate-scalar-thought`](claims/taxonomy.md#stargate-scalar-thought)
 
@@ -44,7 +44,7 @@ documents say, what the mathematics implies, and what a test would look like.
 - [Tesla patent index](tesla/patent-index.md)
 - [Tesla patent families](tesla/patent-families.md)
 - [Tesla, wireless power, and earth resonance](essays/0002-tesla-wireless-power.md)
-- [Full patent catalog](../sources/catalog/tesla-patents.yml)
+- [Full patent catalog](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/tesla-patents.yml)
 
 ### 4. Claims and tests
 

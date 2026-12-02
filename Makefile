@@ -82,6 +82,7 @@ figures:
 	cp artifacts/proca_dispersion/proca_dispersion.png docs/figures/
 	cp artifacts/earth_ionosphere/earth_ionosphere.png docs/figures/
 	cp artifacts/detection_snr/detection_snr.png docs/figures/
+	cp artifacts/kozyrev_causal/kozyrev_causal.png docs/figures/
 
 checksums:
 	uv run python scripts/verify_checksums.py --strict --allow-missing

@@ -105,5 +105,6 @@ a measurement.*
 
 - [Longitudinal modes: Proca mass, modern bounds, and the scalar claims](../maxwell/05-longitudinal-proca-bounds.md)
 - [Whittaker's two potentials: a representation, not a new radiation mode](../essays/0001-whittaker-two-potentials.md)
-- [`sims/near_far_field.py`](../../sims/near_far_field.py)
+- [Near/far-field diagram](../figures/near_far_field.png)
+- [Python source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/near_far_field.py)
 - [Interactive lab overview](index.md)

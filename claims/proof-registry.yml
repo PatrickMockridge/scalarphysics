@@ -29,6 +29,18 @@ models:
     assumptions:
       - Massless scalar with purely derivative coupling to a conserved current.
       - Momentum-space algebra.
+  - id: two-level-passive
+    layer: TOY
+    model_tag: TOY
+    assumptions:
+      - Two energy levels with E0 <= E1.
+      - Passive population p0 >= p1.
+  - id: standard-link
+    layer: STANDARD
+    model_tag: STANDARD
+    assumptions:
+      - Friis link budget.
+      - Fixed apertures and wavelength.
   - id: kozyrev-linear
     layer: KOZYREV
     model_tag: RECONSTRUCTION
@@ -911,6 +923,59 @@ entries:
     scope: Applies to a Lorentz four-vector; a non-four-vector construct is outside the theorem.
     kill_conditions:
       - Specify an operational non-four-vector energy transfer and its transformation law.
+  - id: zero-point-passive-lean
+    claim_id: zero-point-extraction
+    model: two-level-passive
+    proof_grade: F-CANDIDATE
+    audit_status: audited
+    theorem: ScalarPhysics.Scalar.Thermo.passive_no_work
+    lean_module: ScalarPhysics/Scalar/Thermo.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Two-level system.
+      - Passive population.
+      - E0 <= E1.
+    assumption_review:
+      exhaustive: true
+      reviewer: toy thermodynamics
+      reviewed_at: '2026-12-02'
+    python_certificate: null
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#zero-point-extraction
+    physical_bridge: NOT_APPLICABLE
+    status_effect: adds_constraint
+    empirical_status_effect: none
+    statement: >-
+      A passive two-level state cannot gain energy by swapping its populations;
+      the ground state pays energy for the swap.
+    scope: Two-level toy model; not a general thermodynamic no-go.
+    kill_conditions:
+      - A passive two-level state that gains energy from a population swap.
+  - id: stargate-link-budget-lean
+    claim_id: stargate-scalar-thought
+    model: standard-link
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.Scalar.Signal.link_power_double_distance
+    lean_module: ScalarPhysics/Scalar/Signal.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Friis link budget.
+      - Fixed apertures and wavelength.
+    assumption_review:
+      exhaustive: true
+      reviewer: engineering
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/statistics.py::link_budget
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#stargate-scalar-thought
+    physical_bridge: NOT_APPLICABLE
+    status_effect: adds_constraint
+    empirical_status_effect: none
+    statement: Doubling the distance quarters the Friis received power.
+    scope: Standard link budget; it does not model a hypothetical scalar channel.
+    kill_conditions:
+      - A fixed-aperture channel whose received power does not fall as 1/d^2.
   - id: tesla-lc-modes
     claim_id: tesla-non-hertzian
     model: ideal-cavity

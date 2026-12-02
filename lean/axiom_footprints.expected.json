@@ -113,5 +113,20 @@
     "Classical.choice",
     "Quot.sound",
     "propext"
+  ],
+  "ScalarPhysics.Scalar.Signal.link_power_double_distance": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Scalar.Thermo.ground_state_no_work": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
+  "ScalarPhysics.Scalar.Thermo.passive_no_work": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
   ]
 }

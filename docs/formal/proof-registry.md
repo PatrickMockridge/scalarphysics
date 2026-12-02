@@ -17,10 +17,10 @@ not formalized.
 | `light-scalar-field` | 1 | 0 | 1 | 0 | 0 |
 | `longitudinal-vacuum` | 3 | 1 | 2 | 0 | 0 |
 | `stargate-rv` | 1 | 0 | 0 | 1 | 0 |
-| `stargate-scalar-thought` | 1 | 0 | 0 | 1 | 0 |
+| `stargate-scalar-thought` | 2 | 1 | 0 | 1 | 0 |
 | `tesla-non-hertzian` | 3 | 0 | 0 | 3 | 0 |
 | `whittaker-decomposition` | 6 | 6 | 0 | 0 | 0 |
-| `zero-point-extraction` | 1 | 0 | 0 | 0 | 1 |
+| `zero-point-extraction` | 2 | 0 | 1 | 0 | 1 |
 
 ## Entries
 
@@ -60,6 +60,8 @@ not formalized.
 | `kozyrev-causal-mechanics` | `kc-gauss-no-go` | `N` | `kozyrev-gauss` | `proofs/kozyrev.py::gauss_flux_certificate` | `A 1/r radial field has flux growing with r; constant flux requires a 1/r^2 field. A literal fixed-source 1/r law is not flux-conserving.` |
 | `kozyrev-causal-mechanics` | `kc-ftl-causality` | `N` | `lorentz-sr` | `proofs/kozyrev_lorentz.py::reverse_spacelike` | `For a spacelike pair with 0 < t < x, a boost with \lvertv\lvert < 1 reverses the time order; an instantaneous signal therefore admits a frame with the effect before the cause.` |
 | `kozyrev-causal-mechanics` | `kc-energy-momentum` | `N` | `lorentz-sr` | `proofs/kozyrev_lorentz.py::energy_momentum_certificate` | `If a state has zero momentum and nonzero energy in S, a boost gives p' = -gamma v E, which is nonzero; "energy without momentum" is frame-dependent under a four-vector interpretation.` |
+| `zero-point-extraction` | `zero-point-passive-lean` | `F-CANDIDATE` | `two-level-passive` | `ScalarPhysics.Scalar.Thermo.passive_no_work` | `A passive two-level state cannot gain energy by swapping its populations; the ground state pays energy for the swap.` |
+| `stargate-scalar-thought` | `stargate-link-budget-lean` | `F` | `standard-link` | `ScalarPhysics.Scalar.Signal.link_power_double_distance` | `Doubling the distance quarters the Friis received power.` |
 | `tesla-non-hertzian` | `tesla-lc-modes` | `N` | `ideal-cavity` | `proofs/tesla.py::lc_normal_modes` | `Coupled identical LC resonators have normal-mode frequencies omega0/sqrt(1 +/- k).` |
 | `tesla-non-hertzian` | `tesla-schumann` | `N` | `ideal-cavity` | `proofs/tesla.py::schumann` | `The ideal cavity gives f_n = c/(2 pi R) sqrt(n(n+1)); the fundamental is about 10.6 Hz.` |
 | `tesla-non-hertzian` | `tesla-efficiency` | `N` | `ideal-cavity` | `proofs/tesla.py::passive_efficiency` | `The ideal passive transfer efficiency is at most one.` |
@@ -78,6 +80,8 @@ not formalized.
 | `standard-maxwell` | `STANDARD` | `STANDARD` | `Source-free vacuum.; Plane-wave mode with real field components.; Classical Maxwell mode algebra.` |
 | `proca-massive` | `EXTENSION` | `HYPOTHETICAL` | `A massive vector field with mass parameter m.; Momentum-space Proca equation.; Minkowski signature (+,-,-,-).` |
 | `light-scalar-derivative` | `EXTENSION` | `HYPOTHETICAL` | `Massless scalar with purely derivative coupling to a conserved current.; Momentum-space algebra.` |
+| `two-level-passive` | `TOY` | `TOY` | `Two energy levels with E0 <= E1.; Passive population p0 >= p1.` |
+| `standard-link` | `STANDARD` | `STANDARD` | `Friis link budget.; Fixed apertures and wavelength.` |
 | `kozyrev-linear` | `KOZYREV` | `RECONSTRUCTION` | `Classical point mechanics.; Linear response.; Pseudo-scalar c2 (contested; Shikhobalov 1996).; Force pair of order (u/c2) F0 along the spin axis.; Three spatial dimensions.; No field equation for time density.` |
 | `kozyrev-gauss` | `KOZYREV` | `RECONSTRUCTION` | `Static radial field in three dimensions.; Constant flux through every sphere (Gauss premise).` |
 | `lorentz-sr` | `STANDARD` | `STANDARD` | `1+1D special relativity.; Units c = 1.` |

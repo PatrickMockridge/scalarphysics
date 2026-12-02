@@ -202,8 +202,11 @@ radiation channel.
 
 ## 6. Numerical verification
 
-[`sims/whittaker_dipole.py`](../../sims/whittaker_dipole.py) reconstructs the
-field from the Hertz construction in two independent ways:
+The [TE/TM animation](../lab/te-tm-decomposition.md) and
+[dipole diagram](../figures/whittaker_dipole.png) reconstruct the field from
+the Hertz construction; the Python
+[source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/whittaker_dipole.py)
+does so in two independent ways:
 
 - Cartesian derivatives of the full \(F,G\) construction;
 - spherical \(E_r,E_\theta,E_\phi,B_r,B_\theta,B_\phi\) formulas converted to
@@ -218,7 +221,7 @@ uv run python -m sims.whittaker_dipole --check --quick --no-plot
 ```
 
 The test suite asserts the same properties, plus cross-polarization structure and
-linearity, in [`tests/test_sims_whittaker.py`](../../tests/test_sims_whittaker.py).
+linearity, in [`tests/test_sims_whittaker.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/tests/test_sims_whittaker.py).
 
 **What this checks:** the representation algebra and the source-free field
 identities.
