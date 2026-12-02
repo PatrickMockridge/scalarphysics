@@ -28,7 +28,7 @@ jobs:
       - run: uv run python scripts/validate_proof_registry.py --static
       - run: uv run python scripts/render_claim_matrix.py --check
       - run: uv run python scripts/render_proof_tables.py --check
-      - run: uv run python scripts/check_links.py --paths README.md CONTRIBUTING.md NOTICE.md docs editorial sources/analysis sources/manifests
+      - run: uv run python scripts/check_links.py --paths README.md CONTRIBUTING.md NOTICE.md docs editorial sources/analysis sources/manifests sources/excerpts
       - run: uv run python scripts/verify_checksums.py --strict --allow-missing
       - run: uv run mkdocs build --strict
       - run: uv run python scripts/audit_site_links.py --check

@@ -14,8 +14,15 @@ indicate where a document records a claim rather than an established result.
 | 1887 | Hertz's electromagnetic-wave experiments | Transverse radiation confirmed |
 | 1888 | Tesla's AC induction motor patents | Polyphase engineering |
 | 1892–1893 | Heaviside, *Electrical Papers*; Hertz, *Electric Waves* | Vector formulation and wave experiments collected |
+| 1893 | Tesla's Franklin Institute and St. Louis lectures | High-frequency oscillators; earth-resonance proposal |
+| 1895 | Fire destroys Tesla's South Fifth Avenue laboratory | Notes, apparatus, and models lost; uninsured |
 | 1898 | Tesla's wireless remote-control patent (US613809) | Demonstrated radio control |
+| 1899–1900 | Tesla's Colorado Springs experiments | Stationary-wave interpretation; notebook |
+| 1900 | Tesla, "The Problem of Increasing Human Energy" | Public "World System" programme |
 | 1900–1905 | Tesla's resonant transmission and earth-resonance patents | Wireless-power claims |
+| 1901 | Marconi's transatlantic transmission; Wardenclyffe begun | Radio priority; Morgan funding |
+| 1904 | Morgan declines further Wardenclyffe funding | Work stops; project collapses |
+| 1917 | Wardenclyffe tower demolished | Property lost |
 | 1903 | Whittaker, "On the Partial Differential Equations of Mathematical Physics" | Two-scalar representation |
 | 1904 | Whittaker, "On an Expression of the Electromagnetic Field…" | Two scalar potentials |
 | 1936 | Proca's massive spin-1 equation | Longitudinal mode as a mass effect |
@@ -28,3 +35,8 @@ indicate where a document records a claim rather than an established result.
 | 2007 | Ryutov solar-wind photon-mass analysis | PDG benchmark \(10^{-18}\) eV/\(c^2\) |
 | 2010 | Goldhaber & Nieto review | Photon/graviton mass limits |
 | 2026 | This repository, milestone 1 | Catalog, simulations, claim taxonomy |
+
+Tesla dates follow the primary documents and Carlson's biography; the
+chronology and the two interruptions are set out on
+[the Tesla thread](../maxwell/06-the-tesla-thread.md). Sources are listed in the
+[Tesla history bibliography](../bibliography/bibliography.md#tesla-history-and-context).

@@ -6,6 +6,10 @@
 
 **Status:** engineering core `supported`; "scalar wave" interpretation `unsupported`.
 
+For the 1895 fire, the Colorado Springs notebook, and the 1904 Wardenclyffe
+funding collapse, see [the Tesla thread](../maxwell/06-the-tesla-thread.md).
+This essay is the technical case; that page is the historical chronology.
+
 ## The archive-item correction
 
 The Internet Archive item cited in the project brief is

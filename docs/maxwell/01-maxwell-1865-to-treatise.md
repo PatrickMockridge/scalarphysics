@@ -61,6 +61,26 @@ The 1865 paper is still aether-based. The field is a state of a material
 medium, not a fundamental object in the modern sense. The equations survive;
 the ontology does not.
 
+### The model is disposable
+
+Maxwell did not begin with the four equations. In the early 1860s he built a
+mechanical picture of a medium, complete with vortices and idle wheels, and used
+it to organize the mathematics; the 1865 paper retains the medium. The paper is
+explicit about the interpretation:
+
+> The theory I propose may therefore be called a theory of the Electromagnetic
+> Field, because it has to do with the space in the neighbourhood of the
+> electric or magnetic bodies, and it may be called a Dynamical Theory, because
+> it assumes that in that space there is matter in motion, by which the observed
+> electromagnetic phenomena are produced.
+
+The vortices are gone from modern electrodynamics. The equations are not. That
+is the framework/application distinction in historical form: a model can be
+wrong, or merely provisional, while the constraints it helped to write down
+remain correct. The same is true of an application. A plane-wave problem, a
+circuit problem, and a cavity problem can all be exact applications of the same
+equations without any of them being the whole theory.
+
 ## 2. The 1873 Treatise
 
 The *Treatise on Electricity and Magnetism* (Clarendon Press, Oxford, 1873)
@@ -90,6 +110,22 @@ Bodies at Rest," presents the field equations in vector form.
 
 This was a reformulation, not a new force. The physical content is equivalent
 in the appropriate limit; the notation and the ontology are different.
+
+## What the equations still need
+
+The four equations are not a complete physical problem. They become one only
+after the constitutive relations are supplied, the sources are specified, the
+boundaries are set, and a gauge is chosen. Maxwell's medium supplied the
+constitutive relations in 1865; a modern calculation supplies them explicitly.
+The equations do not tell you whether you are describing a vacuum, a conductor,
+a plasma, or the Earth-ionosphere cavity. That is the point developed on
+[the application-choices page](00-maxwell-as-a-framework.md).
+
+This is also why the historical slogan "Maxwell's equations allow scalar waves"
+and the modern slogan "Maxwell's equations forbid scalar waves" can both sound
+true. They are answers to different questions. The first is about the space of
+applications; the second is about the vacuum degrees of freedom of a massless
+field. Neither slogan is a substitute for saying which problem is being solved.
 
 ## 4. Source versus assessment
 

@@ -78,6 +78,55 @@ list [*List of Nikola Tesla patents*](https://en.wikipedia.org/wiki/List_of_Niko
 (CC BY-SA 4.0; secondary source) and, where available, Google Patents pages.
 The generated catalog records the confidence and `needs_review` status.
 
+## Tesla history and context
+
+These sources support [the Tesla thread](../maxwell/06-the-tesla-thread.md) and
+[the application-choices page](../maxwell/00-maxwell-as-a-framework.md). They
+are historical and methodological sources, not new evidence for a scalar
+channel.
+
+- **Tesla 1893, "On Light and Other High Frequency Phenomena."** Lecture before
+  the Franklin Institute (24 February 1893) and the National Electric Light
+  Association (1 March 1893); collected in *The Inventions, Researches and
+  Writings of Nikola Tesla* (New York: The Electrical Engineer, 1894).
+  [Internet Archive](https://archive.org/details/inventionsresear00martiala).
+  Link-only; US public domain. Tesla's own account of the high-frequency
+  oscillator programme and his disagreement with a purely Hertzian account of
+  long-distance signalling. The lecture does not use the later label
+  "non-Hertzian".
+- **Tesla 1900, "The Problem of Increasing Human Energy."** *Century
+  Illustrated Magazine* 60(2), June 1900.
+  [Internet Archive](https://archive.org/details/tesla-1900-the-problem-of-increasing-human-energy).
+  Link-only; US public domain. The public statement of the global wireless
+  programme later called the "World System": wireless signals and power,
+  terrestrial resonance, and global reception. A programme statement, not a
+  demonstration.
+- **Tesla 1978, *Colorado Springs Notes, 1899–1900*.** Nolit, Belgrade, for the
+  Nikola Tesla Museum; scientific commentaries by Aleksandar Marinčić.
+  [Internet Archive](https://archive.org/details/nikolateslanikolateslacoloradospringsnotes18991900).
+  Link-only. The 1899–1900 notebook is public domain in the US; the 1978
+  editorial matter is in copyright. Quote short passages only.
+- **The New York Times, 14 March 1895, "Mr. Tesla's Great Loss."** Contemporary
+  report of the fire at 33–35 South Fifth Avenue.
+  [Times archive listing](https://www.nytimes.com/sitemap/1895/03/14/).
+  Link-only; US public domain. A primary witness to the loss and a secondary
+  report on its cause.
+- **Carlson 2013, *Tesla: Inventor of the Electrical Age*.** Princeton
+  University Press. ISBN 9780691057767. Link-only; in copyright. Chapters
+  12–15 (pp. 214–367) are the most careful scholarly account of the 1895 fire,
+  Colorado Springs, Wardenclyffe, and the Morgan financing.
+- **Carlson 2007, "Harnessing the Earth: Nikola Tesla and the Idea of
+  Broadcasting Electric Power, 1890–1905."** 2007 IEEE Conference on the History
+  of Electric Power.
+  [doi:10.1109/HEP.2007.4510256](https://doi.org/10.1109/HEP.2007.4510256).
+  Link-only; in copyright.
+- **Jackson 1999, *Classical Electrodynamics*, 3rd ed.** Wiley. Standard
+  reference for boundary-value problems, gauge choices, retarded potentials,
+  and the near-field/far-field expansion. Link-only; in copyright.
+- **Balanis 2016, *Antenna Theory*, 4th ed.** Wiley. Standard reference for the
+  near-field/far-field boundary and the quasistatic approximation. Link-only;
+  in copyright.
+
 ## Physics constraints
 
 - **Proca 1936.** Massive spin-1 field; three polarizations including the

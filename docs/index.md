@@ -12,6 +12,19 @@ as a result, and a Pulkovo astronomer fits a pseudo-scalar to a laboratory
 anomaly that later experiments do not find. This site follows the mathematics
 and the documents far enough to see which parts survive.
 
+## The foundation: the equations are not the application
+
+The vacuum plane wave is one application of Maxwell's equations, not the whole
+theory. The equations also describe quasi-static circuits, near-field coupling,
+and cavity modes; the choice is made by the constitutive relations, the sources,
+the boundaries, and the scale, not by the equations themselves. Tesla worked in
+that wider space. His programme was interrupted twice: a fire destroyed his New
+York laboratory and its records in 1895, and the Wardenclyffe funding collapsed
+in 1904. The interruption explains why the programme stopped. It does not turn
+near-field engineering into a new vacuum mode.
+[The framework](maxwell/00-maxwell-as-a-framework.md) ·
+[the Tesla thread](maxwell/06-the-tesla-thread.md).
+
 ## Five places the claim changes shape
 
 ### Whittaker: two scalars, two polarizations
@@ -66,8 +79,9 @@ calorimetry and replication.
 
 ## Where to start
 
-- [Maxwell to scalar physics](maxwell/index.md) — the derivation chain from
-  Maxwell's 1865 equations to the Proca bound.
+- [Foundations: Maxwell's equations and the applications we chose](maxwell/index.md)
+  — the derivation chain from Maxwell's 1865 equations to the Proca bound, the
+  framework/application distinction, and the Tesla thread.
 - [The lab](lab/index.md) — nine browser models, including the new Tesla,
   Schumann, SNR, and Kozyrev demos.
 - [Ten claims](claims/index.md) — the strongest version of each claim and the

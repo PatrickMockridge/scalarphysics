@@ -135,6 +135,13 @@ Either way, the answer is two, not three.
   additional field with its own coupling, not a relabeling of \(\mathbf E\) and
   \(\mathbf B\).
 
+They also leave open the application. The four equations do not say whether the
+problem is a vacuum plane wave, a quasi-static circuit, a near-field coil pair,
+or a cavity mode. Those are different choices of constitutive relations,
+sources, boundaries, and scale. All of them are applications of the same
+equations, and none of them adds a third vacuum polarization.
+[The framework page](00-maxwell-as-a-framework.md) lays out the choices.
+
 > **Interactive:** [Transverse EM wave lab](../lab/transverse-em-wave.md) — a
 > time-compressed browser schematic of the same transverse field.
 

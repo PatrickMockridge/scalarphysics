@@ -2,7 +2,9 @@
 
 The host Lean package proves the finite-dimensional mode algebra behind the
 Maxwell-to-scalar derivation chain. The continuum statements are the standard
-pointwise extension; they are not claimed as a full PDE formalization.
+pointwise extension; they are not claimed as a full PDE formalization. The mode
+algebra constrains the vacuum; it does not choose the application. For that
+distinction, see [the framework page](../maxwell/00-maxwell-as-a-framework.md).
 
 ## Gauge invariance
 

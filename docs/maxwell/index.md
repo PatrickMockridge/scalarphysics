@@ -1,4 +1,4 @@
-# Maxwell to scalar physics: a derivation-first route
+# Foundations: Maxwell's equations and the applications we chose
 
 **Claims covered:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition),
 [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum),
@@ -9,23 +9,46 @@
 **Evidence tier:** T0 for the historical sources; T1 for the derivations and
 constraints.
 
-**Status:** established mathematics and constraints; no new physical scalar or
-longitudinal mode is claimed.
+**Status:** established mathematics and constraints. No new physical scalar or
+longitudinal mode is claimed. The historical thread adds no claim.
+
+## Two questions, often confused
+
+The scalar-wave argument runs together two different questions.
+
+The first is physical: do Maxwell's equations permit a third, propagating,
+longitudinal mode in vacuum? The answer is no for a massless field, and the
+Proca route that would add one is excluded by the photon-mass bound. Pages 1–5
+establish that result.
+
+The second is interpretive and historical: are the equations applied today in a
+narrower way than they could be? The answer is yes. The vacuum plane-wave
+problem is one application among several. Quasi-static circuits, near-field
+coupling, cavity modes, and medium modes are the same equations under different
+choices. [Page 0](00-maxwell-as-a-framework.md) separates those choices, and
+[page 6](06-the-tesla-thread.md) follows the one Tesla pursued and the two
+interruptions that stopped it.
+
+Keeping the questions apart is the point of this section. The first has a sharp
+mathematical answer. The second is a question about engineering and history, and
+it does not reopen the first.
 
 ## How to read this section
 
-This is the mathematical spine behind the case studies. It starts with what
-Maxwell actually published, moves through the Heaviside–Hertz formulation, the
-potentials and gauge freedom, Whittaker's two scalars, and the Proca mass, and
-ends at the Tesla and Stargate claims.
+This is the mathematical and historical foundation behind the case studies. It
+starts with what Maxwell actually published, moves through the Heaviside–Hertz
+formulation, the potentials and gauge freedom, Whittaker's two scalars, and the
+Proca mass, then widens to the application choices and the Tesla thread.
 
 | Page | What it establishes |
 |---|---|
-| [1. Maxwell's 1865 equations and the 1873 Treatise](01-maxwell-1865-to-treatise.md) | What Maxwell wrote; why the four-equation form is later |
-| [2. Heaviside, Hertz, and the four equations](02-heaviside-hertz-four-equations.md) | The modern equations; wave equation; transversality |
+| [The equations are a framework](00-maxwell-as-a-framework.md) | The equations constrain; the application chooses; the freedom is real but does not add a vacuum mode |
+| [1. Maxwell's 1865 equations and the 1873 Treatise](01-maxwell-1865-to-treatise.md) | What Maxwell wrote; the mechanical model was disposable; why the four-equation form is later |
+| [2. Heaviside, Hertz, and the four equations](02-heaviside-hertz-four-equations.md) | The modern equations; wave equation; transversality; what the four equations leave open |
 | [3. Potentials and gauge](03-potentials-and-gauge.md) | Gauge freedom; scalar potential is not a scalar wave; two modes |
 | [4. Whittaker's two scalars](04-whittaker-two-scalars.md) | Exact \(F,G\) TE/TM representation; no third mode |
 | [5. Longitudinal modes and Proca mass](05-longitudinal-proca-bounds.md) | The only vacuum route to a longitudinal mode; bounds; claims |
+| [6. The Tesla thread](06-the-tesla-thread.md) | The alternative application, the 1895 fire, the 1904 funding collapse, and what was actually lost |
 
 Each derivation also has a browser toy model in the [interactive lab](../lab/index.md);
 the lab introduces no new claims and is not a measurement.
@@ -44,15 +67,15 @@ any status or tier.
   \(\partial_t\to-i\omega\) and \(\partial_t^2\to-\omega^2\).
 - \(\Box=\nabla^2-\frac{1}{c^2}\partial_t^2\); in \(c=1\),
   \(\Box=\nabla^2-\partial_t^2\).
-- \(k=|\mathbf k|=\omega/c\); \(k_T\) is the component perpendicular to the
-  chosen Hertz axis; \(k_z=\mathbf k\cdot\hat{\mathbf z}\).
+- \(k=\lvert\mathbf k\rvert=\omega/c\); \(k_T\) is the component perpendicular
+  to the chosen Hertz axis; \(k_z=\mathbf k\cdot\hat{\mathbf z}\).
 
 ## The arc in one page
 
 1. **Maxwell 1865.** Twenty equations in twenty variables, the displacement
    current, and the electromagnetic theory of light. The presentation is
    component-based and aether-based; the quaternion formulation is the 1873
-   *Treatise*.
+   *Treatise*. The mechanical medium was a model; the equations survived it.
 2. **Heaviside and Hertz.** The four vector equations now called "Maxwell's
    equations," the wave equation, and the transverse character of vacuum
    radiation.
@@ -67,6 +90,14 @@ any status or tier.
    the photon-mass bound excludes a 100 MHz vacuum mode by about eleven orders
    of magnitude. Tesla's near-field engineering and the Stargate documents are
    separate claims that need their own evidence.
+6. **The framework and the application.** The equations do not choose the
+   problem. Vacuum radiation is one regime; quasi-static circuits, near fields,
+   and cavity modes are others. The freedom is in the application, not in the
+   particle content.
+7. **The Tesla thread.** Tesla worked in the quasi-static and near-field
+   regimes. The 1895 fire destroyed the records of the early work; the 1904
+   funding collapse stopped Wardenclyffe. The programme was interrupted, but the
+   strong non-Hertzian reading is still excluded.
 
 ## Four meanings of "scalar"
 
@@ -85,6 +116,7 @@ is in [the glossary](../study/glossary.md#four-meanings-of-scalar); the
 | The 1873 Treatise uses quaternions and an aether. | T0; the modern field theory keeps the field content, not the aether ontology. |
 | Whittaker represents the field with two scalar potentials. | T1; an exact representation of two transverse polarizations. |
 | A Proca mass gives a longitudinal mode. | T1; constrained by \(m_\gamma<10^{-18}\) eV/\(c^2\). |
+| Tesla's 1893 lecture proposes an Earth-resonance experiment. | T0; a proposal, not a measurement. |
 | Tesla or Stargate documents describe scalar transmission. | T4/T6 documentary claims; the physics is not demonstrated. |
 
 ## What this section does not claim
@@ -93,7 +125,10 @@ is in [the glossary](../study/glossary.md#four-meanings-of-scalar); the
 - No claim that Maxwell wrote the modern four equations.
 - No claim that Whittaker's scalars are a new radiation mode.
 - No claim that Tesla's or Stargate's hardware worked as claimed.
-- No new claim ID; the section maps existing claims to the derivation.
+- No claim that the 1895 fire or the 1904 funding collapse suppressed a working
+  technology.
+- No new claim ID; the section maps existing claims to the derivation and adds
+  historical context.
 
 ## Claims covered
 
@@ -103,7 +138,7 @@ is in [the glossary](../study/glossary.md#four-meanings-of-scalar); the
 | [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition) | `established` mathematics | Pages 1–4 |
 | [`light-scalar-field`](../claims/taxonomy.md#light-scalar-field) | No detection; tightly constrained | Page 5 |
 | [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum) | No evidence; \(m_\gamma<10^{-18}\) eV/\(c^2\) | Pages 2–5 |
-| [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) | Engineering core `supported`; scalar interpretation `unsupported` | Page 5 |
+| [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) | Engineering core `supported`; scalar interpretation `unsupported` | Pages 5–6 |
 | [`stargate-scalar-thought`](../claims/taxonomy.md#stargate-scalar-thought) | `unsubstantiated` as physics; partially documented as a candidate mechanism | Page 5 |
 <!-- END GENERATED: maxwell.index.table -->
 

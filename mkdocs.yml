@@ -62,13 +62,15 @@ extra_javascript:
   - assets/js/lab.mjs
 nav:
   - Home: index.md
-  - The argument:
+  - Foundations:
       - Overview: maxwell/index.md
+      - The equations are not an application: maxwell/00-maxwell-as-a-framework.md
       - "1. Maxwell's 1865 equations": maxwell/01-maxwell-1865-to-treatise.md
       - "2. Heaviside, Hertz, and the four equations": maxwell/02-heaviside-hertz-four-equations.md
       - "3. Potentials and gauge": maxwell/03-potentials-and-gauge.md
       - "4. Whittaker's two scalars": maxwell/04-whittaker-two-scalars.md
       - "5. Longitudinal modes and Proca mass": maxwell/05-longitudinal-proca-bounds.md
+      - "6. The Tesla thread": maxwell/06-the-tesla-thread.md
       - Whittaker's two potentials: essays/0001-whittaker-two-potentials.md
   - The lab:
       - Overview: lab/index.md

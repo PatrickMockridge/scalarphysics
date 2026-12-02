@@ -99,7 +99,7 @@ verify:
 	uv run python scripts/render_proof_tables.py --check
 	uv run pytest -q
 	$(MAKE) test-js
-	uv run python scripts/check_links.py --paths README.md CONTRIBUTING.md NOTICE.md docs editorial sources/analysis sources/manifests
+	uv run python scripts/check_links.py --paths README.md CONTRIBUTING.md NOTICE.md docs editorial sources/analysis sources/manifests sources/excerpts
 	uv run python scripts/verify_checksums.py --strict --allow-missing
 	uv run mkdocs build --strict
 	$(MAKE) audit-site-links

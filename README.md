@@ -13,10 +13,14 @@ material:
    scalar potentials; and
 3. Nikola Tesla's patents and inventions, especially resonant wireless power.
 
-The [Maxwell to scalar physics](docs/maxwell/index.md) section supplies the
+The [Maxwell foundations](docs/maxwell/index.md) section supplies the
 derivation chain that connects them: Maxwell's 1865 equations, the
 Heaviside–Hertz reformulation, gauge freedom, Whittaker's two scalars, and the
-Proca longitudinal-mode bound.
+Proca longitudinal-mode bound. It also separates the equations from the
+application: the vacuum plane-wave problem is one regime among several, and
+[the Tesla thread](docs/maxwell/06-the-tesla-thread.md) follows the application
+Tesla pursued through the 1895 lab fire and the 1904 Wardenclyffe funding
+collapse.
 
 The editorial stance is **sympathetic exploration**. Each claim is steelmanned,
 formalized, and turned into a predicted signature before the known constraints
@@ -52,7 +56,7 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 
 | Path | Contents |
 |---|---|
-| `docs/maxwell/` | Maxwell 1865 → Heaviside/Hertz → gauge → Whittaker → Proca, and the bridge to Tesla/Stargate |
+| `docs/maxwell/` | Maxwell 1865 → Heaviside/Hertz → gauge → Whittaker → Proca; framework versus application; the Tesla thread |
 | `docs/lab/` | Nine browser-only interactive toy models; illustrations, not measurements |
 | `docs/assets/js/lib/physics.mjs` | Pure browser formulas used by the lab; parity-tested against `sims/` |
 | `docs/assets/vendor/mathjax/` | Self-hosted MathJax 3.2.2 SVG bundle (Apache-2.0) and its license |

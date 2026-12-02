@@ -6,6 +6,11 @@ resonant transfer are engineering. The idea that the same apparatus launched a
 non-Hertzian scalar wave through the Earth is a separate claim, and the patents
 do not demonstrate it.
 
+For the historical chronology — the 1895 laboratory fire, the Colorado Springs
+notebook, and the 1904 collapse of Wardenclyffe funding — see
+[the Tesla thread](../maxwell/06-the-tesla-thread.md). This page is the
+technical case; that page is the history.
+
 ## The archive correction
 
 The Internet Archive item often cited as `us-613809` is not a single patent. It

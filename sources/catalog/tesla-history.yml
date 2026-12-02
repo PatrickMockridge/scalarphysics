@@ -1,0 +1,267 @@
+schema_version: 1
+collection: tesla-history
+sources:
+  - id: tesla-franklin-1893
+    type: document
+    title: "On Light and Other High Frequency Phenomena"
+    creators:
+      - {family: Tesla, given: Nikola, role: author}
+    dates:
+      published: "1893"
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: https://archive.org/details/inventionsresear00martiala
+      ia_identifier: inventionsresear00martiala
+      item_url: https://archive.org/details/inventionsresear00martiala
+      metadata_url: https://archive.org/metadata/inventionsresear00martiala
+    license:
+      name: Public domain in the US; published before 1929
+      spdx: NOASSERTION
+      basis: published_before_1929
+    copyright_status: public_domain_us
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Tesla's 1893 lecture before the Franklin Institute (24 February) and the
+      National Electric Light Association (1 March), collected in The
+      Inventions, Researches and Writings of Nikola Tesla (New York: The
+      Electrical Engineer, 1894). Tesla describes high-frequency oscillators,
+      wireless transmission experiments, and his disagreement with a purely
+      Hertzian account of long-distance signalling. The lecture does not use
+      the later label "non-Hertzian".
+    jurisdiction_note: >-
+      Published 1894; US public domain. The linked Internet Archive scan is
+      marked NOT_IN_COPYRIGHT. No text is stored in this repository.
+    relevance:
+      summary: >-
+        Primary source for Tesla's high-frequency programme and for the
+        distinction between his earth-current approach and Hertzian radiation.
+      claim_ids: [tesla-non-hertzian]
+      evidence_tier: T0
+    tags: [tesla, high-frequency, lecture, history, link-only]
+
+  - id: tesla-century-1900
+    type: document
+    title: "The Problem of Increasing Human Energy, with Special Reference to the Harnessing of the Sun's Energy"
+    creators:
+      - {family: Tesla, given: Nikola, role: author}
+    dates:
+      published: "1900-06"
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: https://archive.org/details/tesla-1900-the-problem-of-increasing-human-energy
+      ia_identifier: tesla-1900-the-problem-of-increasing-human-energy
+      item_url: https://archive.org/details/tesla-1900-the-problem-of-increasing-human-energy
+      metadata_url: https://archive.org/metadata/tesla-1900-the-problem-of-increasing-human-energy
+    license:
+      name: Public domain in the US; published before 1929
+      spdx: NOASSERTION
+      basis: published_before_1929
+    copyright_status: public_domain_us
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Century Illustrated Magazine 60(2), June 1900. Tesla's public statement
+      of the global wireless programme later called the "World System":
+      wireless transmission of signals and power, terrestrial resonance, and
+      global reception. It is a programme statement, not an engineering
+      demonstration.
+    jurisdiction_note: >-
+      Published 1900; US public domain. The Internet Archive item is a
+      public-domain scan of the Century article. No text is stored here.
+    relevance:
+      summary: >-
+        Tesla's own 1900 formulation of the global wireless-power programme
+        that Wardenclyffe was built to test.
+      claim_ids: [tesla-non-hertzian]
+      evidence_tier: T0
+    tags: [tesla, century-magazine, world-system, history, link-only]
+
+  - id: tesla-cs-notes-1978
+    type: book
+    title: "Colorado Springs Notes, 1899-1900"
+    creators:
+      - {family: Tesla, given: Nikola, role: author}
+      - {family: Marincic, given: Aleksandar, role: commentator}
+    dates:
+      published: "1978"
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: https://archive.org/details/nikolateslanikolateslacoloradospringsnotes18991900
+      ia_identifier: nikolateslanikolateslacoloradospringsnotes18991900
+      item_url: https://archive.org/details/nikolateslanikolateslacoloradospringsnotes18991900
+      metadata_url: https://archive.org/metadata/nikolateslanikolateslacoloradospringsnotes18991900
+      isbn: "9780913022269"
+    license:
+      name: Primary notebook is public domain in the US; the 1978 editorial matter is in copyright; link-only
+      spdx: NOASSERTION
+      basis: mixed
+    copyright_status: mixed
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Tesla's Colorado Springs research diary, prepared for publication by the
+      Nikola Tesla Museum (Belgrade) and published by Nolit in 1978 with
+      scientific commentaries by Aleksandar Marincic. The 1899-1900 manuscript
+      is a primary document; the 1978 introduction, commentary, and apparatus
+      are copyrighted. Quote only short passages with page cites; do not store
+      the scan or OCR text in this repository.
+    relevance:
+      summary: >-
+        Primary record of the 1899 Colorado Springs experiments and Tesla's
+        stationary-wave interpretation; the interpretation itself is assessed
+        separately.
+      claim_ids: [tesla-non-hertzian]
+      evidence_tier: T0
+    tags: [tesla, colorado-springs, notebook, history, mixed-rights, link-only]
+
+  - id: nyt-tesla-fire-1895
+    type: document
+    title: "Mr. Tesla's Great Loss; All of the Electrician's Valuable Instruments Burned"
+    creators:
+      - {family: "New York Times", given: "", role: publisher}
+    dates:
+      published: "1895-03-14"
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: https://www.nytimes.com/sitemap/1895/03/14/
+    license:
+      name: Public domain in the US; published before 1929
+      spdx: NOASSERTION
+      basis: published_before_1929
+    copyright_status: public_domain_us
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Contemporary report of the 13 March 1895 fire at 33-35 South Fifth
+      Avenue. The headline and Tesla's quoted response are used as a primary
+      witness to the loss; the report is secondary for the cause of the fire.
+      The linked Times sitemap lists the article; the page image has not been
+      independently checked in this repository.
+    relevance:
+      summary: >-
+        Contemporary account of the fire that destroyed Tesla's laboratory,
+        notes, apparatus, and models.
+      claim_ids: [tesla-non-hertzian]
+      evidence_tier: T5
+    tags: [tesla, fire, "1895", newspaper, history, link-only]
+
+  - id: carlson-tesla-2013
+    type: book
+    title: "Tesla: Inventor of the Electrical Age"
+    creators:
+      - {family: Carlson, given: W. Bernard, role: author}
+    dates:
+      published: "2013"
+      retrieved: "2026-12-02"
+    identifiers:
+      isbn: "9780691057767"
+      canonical_url: https://press.princeton.edu/books/hardcover/9780691057767/tesla
+    license:
+      name: Princeton University Press; in copyright
+      spdx: NOASSERTION
+      basis: publisher_copyright
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Chapters 12-15 cover the period used here: ch. 12 "Looking for
+      Alternatives" (1895-1898, pp. 214-261), ch. 13 "Stationary Waves"
+      (1899-1900, pp. 262-301), ch. 14 "Wardenclyffe" (1900-1901,
+      pp. 302-330), and ch. 15 "The Dark Tower" (1901-1905, pp. 331-367).
+      Cite the book; do not reproduce its text.
+    relevance:
+      summary: >-
+        The most careful scholarly account of the 1895 fire, the Colorado
+        Springs work, Wardenclyffe, and the Morgan financing.
+      claim_ids: [tesla-non-hertzian]
+      evidence_tier: T5
+    tags: [tesla, biography, history, secondary, link-only]
+
+  - id: carlson-harnessing-earth-2007
+    type: paper
+    title: "Harnessing the Earth: Nikola Tesla and the Idea of Broadcasting Electric Power, 1890-1905"
+    creators:
+      - {family: Carlson, given: W. Bernard, role: author}
+    dates:
+      published: "2007"
+      retrieved: "2026-12-02"
+    identifiers:
+      doi: 10.1109/HEP.2007.4510256
+      canonical_url: https://doi.org/10.1109/HEP.2007.4510256
+    license:
+      name: IEEE; in copyright
+      spdx: NOASSERTION
+      basis: publisher_copyright
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Conference paper, 2007 IEEE Conference on the History of Electric Power.
+      Focused account of Tesla's earth-resonance programme and its place in the
+      history of electric-power broadcasting.
+    relevance:
+      summary: >-
+        Secondary analysis of Tesla's earth-resonance and wireless-power
+        programme, 1890-1905.
+      claim_ids: [tesla-non-hertzian]
+      evidence_tier: T5
+    tags: [tesla, earth-resonance, history, secondary, link-only]
+
+  - id: jackson-classical-electrodynamics-1999
+    type: book
+    title: "Classical Electrodynamics"
+    creators:
+      - {family: Jackson, given: John David, role: author}
+    dates:
+      published: "1999"
+      retrieved: "2026-12-02"
+    identifiers:
+      isbn: "9780471309321"
+    license:
+      name: Wiley; in copyright
+      spdx: NOASSERTION
+      basis: publisher_copyright
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Third edition. Standard reference for boundary-value problems, gauge
+      choices, retarded potentials, and the near-field/far-field expansion
+      used on the application-choices page.
+    relevance:
+      summary: >-
+        Standard electrodynamics reference for the choices that turn the field
+        equations into a boundary-value or radiation problem.
+      claim_ids: [longitudinal-vacuum]
+      evidence_tier: T1
+    tags: [electrodynamics, textbook, regimes, link-only]
+
+  - id: balanis-antenna-theory-2016
+    type: book
+    title: "Antenna Theory: Analysis and Design"
+    creators:
+      - {family: Balanis, given: Constantine A., role: author}
+    dates:
+      published: "2016"
+      retrieved: "2026-12-02"
+    identifiers:
+      isbn: "9781118642061"
+    license:
+      name: Wiley; in copyright
+      spdx: NOASSERTION
+      basis: publisher_copyright
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Fourth edition. Standard reference for the near-field/far-field
+      boundary, reactive versus radiating terms, and the quasistatic
+      approximation for electrically small antennas.
+    relevance:
+      summary: >-
+        Standard antenna reference for the regimes that separate reactive near
+        fields from radiation.
+      claim_ids: [tesla-non-hertzian]
+      evidence_tier: T1
+    tags: [antenna-theory, near-field, regimes, textbook, link-only]

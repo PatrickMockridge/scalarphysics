@@ -12,6 +12,8 @@ figure cannot show.
 The central distinction is the one from [the glossary](../study/glossary.md#four-meanings-of-scalar):
 a scalar potential or Whittaker scalar is a representation of the two
 transverse modes, not a third force. The lab keeps that distinction visible.
+For why the same equations support several regimes, see
+[the framework page](../maxwell/00-maxwell-as-a-framework.md).
 
 ## The nine demonstrations
 

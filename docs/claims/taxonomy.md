@@ -89,7 +89,9 @@ The tiers and status vocabulary are defined in
 - **Upgrade condition:** a replicated long-distance transfer whose distance or
   shielding dependence cannot be fit by near-field, ground-return, or cavity
   models.
-- **Sources:** Tesla patents; `schumann-1952`.
+- **Sources:** Tesla patents; `schumann-1952`; `tesla-franklin-1893`;
+  `tesla-century-1900`; `tesla-cs-notes-1978`; `nyt-tesla-fire-1895`;
+  `carlson-tesla-2013`; `carlson-harnessing-earth-2007`.
 
 ## stargate-scalar-thought
 

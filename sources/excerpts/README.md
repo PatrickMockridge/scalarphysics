@@ -35,5 +35,10 @@ Rules:
 - `tesla/` — claim 1 from US613809, US787412, and US1119732, extracted from the
   local patent PDFs with `pdftotext`; page-image verification is still pending,
   so the headers say `ocr_uncertain: true`.
+- `tesla-history/` — three short public-domain quotations: Tesla's 1893
+  earth-resonance proposal (p. 347), the 1900 *Century* "World System"
+  statement (pp. 193–194), and Maxwell's 1865 "matter in motion" passage
+  (p. 460). The Tesla excerpts are from Internet Archive OCR and remain
+  `ocr_uncertain: true` pending page-image checks.
 - `whittaker/` — empty; short quotations from the public-domain 1910 volume may
   be added with page numbers.

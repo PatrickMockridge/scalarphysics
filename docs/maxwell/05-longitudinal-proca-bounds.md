@@ -150,7 +150,8 @@ Tesla's engineering core is real: high-\(Q\) resonant coupling, near-field
 power transfer, ground return, and the Earth–ionosphere cavity. The Schumann
 resonances are the physical descendant of the "earth resonance" intuition.
 What is not supported is a new scalar or superluminal channel, or over-unity
-efficiency. See
+efficiency. The historical thread is on
+[page 6](06-the-tesla-thread.md); the physics verdict is here. See also
 [Tesla, wireless power, and earth resonance](../essays/0002-tesla-wireless-power.md),
 [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian), and the
 [two-coil efficiency protocol](../experiments/tesla-coil-efficiency.md).
