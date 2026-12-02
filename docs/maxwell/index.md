@@ -27,6 +27,9 @@ ends at the Tesla and Stargate claims.
 | [4. Whittaker's two scalars](04-whittaker-two-scalars.md) | Exact \(F,G\) TE/TM representation; no third mode |
 | [5. Longitudinal modes and Proca mass](05-longitudinal-proca-bounds.md) | The only vacuum route to a longitudinal mode; bounds; claims |
 
+Each derivation also has a browser toy model in the [interactive lab](../lab/index.md);
+the lab introduces no new claims and is not a measurement.
+
 ## Notation and conventions
 
 - SI units throughout; page 4 notes the \(c=1\) simplification where

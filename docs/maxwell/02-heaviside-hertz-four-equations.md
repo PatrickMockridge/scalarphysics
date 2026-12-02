@@ -133,6 +133,9 @@ Either way, the answer is two, not three.
   additional field with its own coupling, not a relabeling of \(\mathbf E\) and
   \(\mathbf B\).
 
+> **Interactive:** [Transverse EM wave lab](../lab/transverse-em-wave.md) — a
+> time-compressed browser schematic of the same transverse field.
+
 ## 6. Source versus assessment
 
 | The source says | The editor assesses |

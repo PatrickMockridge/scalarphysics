@@ -196,6 +196,10 @@ power separation. See
 [`tests/test_sims_te_tm.py`](../../tests/test_sims_te_tm.py), and
 [`tests/test_sims_near_far.py`](../../tests/test_sims_near_far.py).
 
+> **Interactive:** [Proca longitudinal-mode lab](../lab/proca-longitudinal.md)
+> and [near/far dipole lab](../lab/near-far-dipole.md) — model diagnostics, not
+> measurements.
+
 ## 9. Assessment
 
 | Question | Assessment |

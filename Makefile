@@ -1,4 +1,4 @@
-.PHONY: sync test lint catalog claims patents stargate sims figures checksums docs verify clean
+.PHONY: sync test lint catalog claims patents stargate sims figures lab-fixtures test-js checksums docs verify clean
 
 TESLA_DIR ?= $(HOME)/Downloads/Tesla Patents
 
@@ -33,6 +33,16 @@ sims:
 		uv run python -m "sims.$$m" --quick || exit 1; \
 	done
 
+lab-fixtures:
+	uv run python scripts/export_lab_fixtures.py
+
+test-js:
+	@if command -v node >/dev/null 2>&1; then \
+		node --test tests/js/*.test.mjs; \
+	else \
+		echo "node not found; skipping JS tests"; \
+	fi
+
 figures:
 	$(MAKE) sims
 	cp artifacts/whittaker_dipole/whittaker_dipole.png docs/figures/
@@ -54,6 +64,7 @@ verify:
 	uv run python scripts/validate_catalog.py
 	uv run python scripts/validate_claims.py
 	uv run pytest -q
+	$(MAKE) test-js
 	uv run python scripts/check_links.py --paths README.md NOTICE.md docs sources/analysis sources/manifests
 	uv run python scripts/verify_checksums.py --strict --allow-missing
 	uv run mkdocs build --strict

@@ -51,6 +51,8 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | Path | Contents |
 |---|---|
 | `docs/maxwell/` | Maxwell 1865 → Heaviside/Hertz → gauge → Whittaker → Proca, and the bridge to Tesla/Stargate |
+| `docs/lab/` | Five browser-only interactive toy models; illustrations, not measurements |
+| `docs/assets/js/lib/physics.mjs` | Pure browser formulas used by the lab; parity-tested against `sims/` |
 | `docs/essays/0001-whittaker-two-potentials.md` | The two-scalar representation and why it is not scalar radiation |
 | `docs/essays/0002-tesla-wireless-power.md` | Tesla's patents, near-field power, earth resonance, and the archive-item correction |
 | `docs/essays/0003-stargate-scalar-thought.md` | The Stargate scalar-thought hypothesis, corpus triage, and provenance |
@@ -86,6 +88,8 @@ make patents
 make stargate
 make sims
 make figures
+make lab-fixtures
+make test-js
 make checksums
 make verify
 ```
@@ -146,6 +150,8 @@ Milestone 2 (evidence hardening):
 - claim/source validator, experiment protocols, and evidence map;
 - a Maxwell-to-scalar foundations section with gauge-invariance and TE/TM
   decomposition checks;
+- an embedded interactive lab with five Canvas 2D toy models, Python-generated
+  parity fixtures, and a GitHub Pages workflow;
 - figure, checksum, and CI automation.
 
 MkDocs Material remains the final presentation step; the Markdown structure is

@@ -180,6 +180,9 @@ TE/TM split of a plane wave.
 **What this does not check:** whether a new physical scalar or longitudinal
 mode exists. The Proca curve is a model, not a measurement.
 
+> **Interactive:** [Whittaker TE/TM lab](../lab/te-tm-decomposition.md) — rotate
+> the wavevector and polarization and watch the F/G split.
+
 ## 9. Assessment
 
 | Question | Assessment |

@@ -183,6 +183,9 @@ gauge transformation, and the gauge dependence of the potentials.
 **What this does not check:** whether a new physical scalar or longitudinal
 mode exists. A gauge-dependent signal is not a detection.
 
+> **Interactive:** [Gauge invariance lab](../lab/gauge-invariance.md) — change
+> the pure-gauge amplitude and watch the fields stay fixed.
+
 ## 9. Assessment
 
 | Question | Assessment |

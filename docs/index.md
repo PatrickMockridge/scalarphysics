@@ -14,6 +14,9 @@ documents say, what the mathematics implies, and what a test would look like.
 - [Maxwell to scalar physics](maxwell/index.md) — the derivation chain from
   Maxwell's 1865 equations through Heaviside/Hertz, gauge freedom, Whittaker's
   two scalars, and the Proca bound, ending at the Tesla and Stargate claims.
+- [Interactive lab](lab/index.md) — five browser toy models for the transverse
+  wave, gauge invariance, TE/TM decomposition, the Proca bound, and near/far
+  dipole fields. Illustrations, not measurements.
 
 ## Four reading paths
 

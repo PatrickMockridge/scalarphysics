@@ -23,6 +23,10 @@ Current figures:
 - `earth_ionosphere.png` — ideal Schumann modes vs observed values.
 - `detection_snr.png` — matched-filter SNR vs integration time.
 
+Interactive versions of the gauge, TE/TM, Proca, and near/far demonstrations
+live under [`docs/lab/`](../lab/index.md); the PNGs remain static fallbacks.
+The lab is browser-only and is not a measurement.
+
 Single-panel figures are 896×672; the two-panel figures
 (`gauge_invariance.png`, `te_tm_decomposition.png`, `proca_dispersion.png`,
 `tesla_resonator.png`) are 1400×560.

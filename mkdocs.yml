@@ -1,5 +1,8 @@
 site_name: Scalar Physics
+site_url: https://patrickmockridge.github.io/scalarphysics/
 site_description: Source-grounded notes on scalar potentials, aether history, Tesla, and the scalar-wave question
+repo_url: https://github.com/PatrickMockridge/scalarphysics
+repo_name: PatrickMockridge/scalarphysics
 docs_dir: docs
 # The docs link to repository files outside docs/ (sims, sources, tests).
 # GitHub Markdown remains the source-of-truth renderer; MkDocs does not validate
@@ -17,6 +20,7 @@ theme:
     - navigation.top
     - content.code.copy
 markdown_extensions:
+  - admonition
   - attr_list
   - footnotes
   - md_in_html
@@ -25,8 +29,11 @@ markdown_extensions:
   - pymdownx.superfences
   - toc:
       permalink: true
+extra_css:
+  - assets/css/lab.css
 extra_javascript:
   - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - assets/js/lab.mjs
 nav:
   - Home: index.md
   - Methodology:
@@ -40,6 +47,13 @@ nav:
       - "3. Potentials and gauge": maxwell/03-potentials-and-gauge.md
       - "4. Whittaker's two scalars": maxwell/04-whittaker-two-scalars.md
       - "5. Longitudinal modes and Proca mass": maxwell/05-longitudinal-proca-bounds.md
+  - Interactive lab:
+      - Overview: lab/index.md
+      - Transverse EM wave: lab/transverse-em-wave.md
+      - Gauge invariance: lab/gauge-invariance.md
+      - Whittaker TE/TM: lab/te-tm-decomposition.md
+      - Proca longitudinal mode: lab/proca-longitudinal.md
+      - Near/far dipole: lab/near-far-dipole.md
   - Essays:
       - Whittaker's two potentials: essays/0001-whittaker-two-potentials.md
       - Tesla wireless power: essays/0002-tesla-wireless-power.md
