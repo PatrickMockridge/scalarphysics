@@ -9,6 +9,7 @@ import ScalarPhysics
 #print axioms ScalarPhysics.EM.Whittaker.eG_transverse
 #print axioms ScalarPhysics.EM.Whittaker.eF_eG_orthogonal
 #print axioms ScalarPhysics.EM.Whittaker.whittaker_basis_transverse
+#print axioms ScalarPhysics.Convergence.LongitudinalGauge.longitudinal_part_is_gauge
 #print axioms ScalarPhysics.Scalar.Coupling.derivative_coupling_no_force
 #print axioms ScalarPhysics.Scalar.Signal.link_power_double_distance
 #print axioms ScalarPhysics.Scalar.Thermo.passive_no_work

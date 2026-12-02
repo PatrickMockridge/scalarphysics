@@ -157,6 +157,7 @@ is in [the glossary](../study/glossary.md#four-meanings-of-scalar); the
 ## References
 
 - [Annotated bibliography](../bibliography/bibliography.md)
+- [The convergence: four traditions, one claimed field](../convergence.md)
 - [The scalar-potential lineage](07-tesla-stargate-scalar-lineage.md)
 - [How claims are judged](../claims/how-we-grade.md) ·
   [Ten claims](../claims/index.md)

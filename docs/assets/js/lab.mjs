@@ -8,6 +8,7 @@ const DEMOS = Object.freeze({
   "schumann-cavity": () => import("./demos/schumann-cavity.mjs"),
   "detection-snr": () => import("./demos/detection-snr.mjs"),
   "kozyrev-consistency": () => import("./demos/kozyrev-consistency.mjs"),
+  "convergence": () => import("./demos/convergence.mjs"),
 });
 
 export async function mountAll(root = document) {

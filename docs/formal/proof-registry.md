@@ -15,7 +15,7 @@ not formalized.
 | `kautz-thoughts` | 1 | 0 | 0 | 0 | 1 |
 | `kozyrev-causal-mechanics` | 25 | 7 | 6 | 11 | 1 |
 | `light-scalar-field` | 1 | 0 | 1 | 0 | 0 |
-| `longitudinal-vacuum` | 3 | 1 | 2 | 0 | 0 |
+| `longitudinal-vacuum` | 4 | 2 | 2 | 0 | 0 |
 | `stargate-rv` | 1 | 0 | 0 | 1 | 0 |
 | `stargate-scalar-thought` | 2 | 1 | 0 | 1 | 0 |
 | `tesla-non-hertzian` | 3 | 0 | 0 | 3 | 0 |
@@ -30,6 +30,7 @@ not formalized.
 | `longitudinal-vacuum` | `em-proca-contraction` | `F-CANDIDATE` | `proca-massive` | `ScalarPhysics.EM.Proca.contract_proca` | `Contracting the Proca equation with k gives -m^2 (k·A); the algebra is exact in Minkowski signature.` |
 | `longitudinal-vacuum` | `em-proca-mass-shell` | `F-CANDIDATE` | `proca-massive` | `ScalarPhysics.EM.Proca.proca_mass_shell` | `A nonzero massive Proca mode satisfies k·A = 0 and k^2 = m^2; the longitudinal mode is tied to the mass shell, not to a generic Maxwell mode.` |
 | `longitudinal-vacuum` | `em-proca-massless-gauge` | `F` | `standard-maxwell` | `ScalarPhysics.EM.Proca.proca_massless_gauge` | `In the massless limit the Proca equation is invariant under A -> A + lam k; the longitudinal polarization is gauge, not physical.` |
+| `longitudinal-vacuum` | `em-longitudinal-gauge` | `F` | `standard-maxwell` | `ScalarPhysics.Convergence.LongitudinalGauge.longitudinal_part_is_gauge` | `Splitting a plane-wave potential into a transverse part and a piece along k, the removed piece is a gauge shift; E and B are unchanged and the transverse part satisfies k · A_perp = 0.` |
 | `whittaker-decomposition` | `em-transverse-dimension` | `F` | `standard-maxwell` | `ScalarPhysics.EM.Polarization.finrank_transverse` | `For nonzero k, the solutions of k·E = 0 form a 2-dimensional transverse plane; these are the two physical polarizations.` |
 | `whittaker-decomposition` | `em-whittaker-ef` | `F` | `standard-maxwell` | `ScalarPhysics.EM.Whittaker.eF_transverse` | `The TM basis vector e_F is transverse to k.` |
 | `whittaker-decomposition` | `em-whittaker-eg` | `F` | `standard-maxwell` | `ScalarPhysics.EM.Whittaker.eG_transverse` | `The TE basis vector e_G is transverse to k.` |

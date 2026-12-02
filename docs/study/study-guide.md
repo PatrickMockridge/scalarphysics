@@ -16,7 +16,7 @@ a reading, a note, and a check.
 | 9 | [Stargate essay](../essays/0003-stargate-scalar-thought.md) + concordance + [the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md) | Source vs assessment | Re-derive the count table |
 | 10 | [Claim taxonomy](../claims/taxonomy.md), rows 1–5 | Steelman and constrain | Write one dossier |
 | 11 | [Claim taxonomy](../claims/taxonomy.md), rows 6–9 | Tests and statuses | Design a null test |
-| 12 | Synthesis | What would change your mind? | Update one status with a reason |
+| 12 | [The convergence](../convergence.md) + [evidence map](../essays/0004-evidence-map.md) | What would change your mind? | Update one status with a reason |
 
 ## Deliverables
 

@@ -1,6 +1,6 @@
 site_name: Scalar Physics
 site_url: https://patrickmockridge.github.io/scalarphysics/
-site_description: Source-grounded notes on scalar potentials, aether history, Tesla, and the scalar-wave question
+site_description: Source-grounded notes on scalar potentials, aether history, Tesla, Kozyrev, Stargate, and the scalar-wave question
 repo_url: https://github.com/PatrickMockridge/scalarphysics
 repo_name: PatrickMockridge/scalarphysics
 docs_dir: docs
@@ -62,6 +62,7 @@ extra_javascript:
   - assets/js/lab.mjs
 nav:
   - Home: index.md
+  - The convergence: convergence.md
   - Foundations:
       - Overview: maxwell/index.md
       - The equations are not an application: maxwell/00-maxwell-as-a-framework.md
@@ -84,6 +85,7 @@ nav:
       - Schumann cavity: lab/schumann-cavity.md
       - Detection SNR: lab/detection-snr.md
       - Kozyrev consistency: lab/kozyrev-consistency.md
+      - The convergence: lab/convergence.md
   - The claims:
       - Ten claims: claims/index.md
       - How claims are judged: claims/how-we-grade.md

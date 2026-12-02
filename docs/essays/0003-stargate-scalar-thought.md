@@ -43,7 +43,8 @@ Summary:
 [Page 7 of the Foundations section](../maxwell/07-tesla-stargate-scalar-lineage.md)
 tabulates where Tesla actually appears across the corpus. The counts matter
 because the two program plans that list vector/scalar potentials do not mention
-Tesla at all.
+Tesla at all. For the four-tradition synthesis, including Kozyrev, see
+[the convergence](../convergence.md).
 
 The four documents with scalar mentions:
 

@@ -29,7 +29,10 @@ indicate where a document records a claim rather than an established result.
 | 1904 | Whittaker, "On an Expression of the Electromagnetic Field…" | Two scalar potentials |
 | 1936 | Proca's massive spin-1 equation | Longitudinal mode as a mass effect |
 | 1952 | Schumann's cavity-resonance paper | Earth-ionosphere resonances |
+| 1958 | Kozyrev, *Causal or Asymmetrical Mechanics in Linear Approximation* | Pseudo-scalar \(c_2\) model; no field equation |
+| 1967 | Kozyrev, "Possibility of Experimental Study of the Properties of Time" | Laboratory claims; JPRS 45238 translation, 1968 |
 | 1972–1995 | US remote-viewing program (later "Stargate") | Documents and evaluations |
+| 1990 | Kaznacheyev and Trofimov "Kozyrev mirror" experiments | Later apparatus, T6; not Kozyrev's and outside C10 |
 | 1980 | JPRS report on Soviet cybernetics (CIA-RDP82-00850R000200090047-9) | In the Stargate uploader item; no scalar content |
 | 1984 | Bearden, *STAR WARS Now!* | Third-party scalar-weapon claim in the file |
 | 1995 | AIR evaluation of remote viewing | Critical assessment |
@@ -42,3 +45,6 @@ Tesla dates follow the primary documents and Carlson's biography; the
 chronology and the two interruptions are set out on
 [the Tesla thread](../maxwell/06-the-tesla-thread.md). Sources are listed in the
 [Tesla history bibliography](../bibliography/bibliography.md#tesla-history-and-context).
+The Kozyrev dates and the later mirror attribution are set out on
+[the Kozyrev case](../kozyrev/index.md) and in
+[the convergence](../convergence.md).

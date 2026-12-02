@@ -18,9 +18,10 @@ of the public reading path.
 
 ## What is proved
 
-- **Electromagnetism:** gauge invariance at the mode level, Whittaker/TE-TM
-  reconstruction, the two-polarization count, and the Proca mass/no-mass
-  dichotomy. See [Electromagnetism](electromagnetism.md).
+- **Electromagnetism:** gauge invariance at the mode level, removal of the
+  longitudinal potential as pure gauge, Whittaker/TE-TM reconstruction, the
+  two-polarization count, and the Proca mass/no-mass dichotomy. See
+  [Electromagnetism](electromagnetism.md).
 - **Scalar hypotheses:** derivative-coupling no-force, the massless longitudinal
   no-go, the passive no-work lemma, and the link-budget bound. See
   [Scalar hypotheses](scalar-hypotheses.md).

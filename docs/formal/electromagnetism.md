@@ -13,6 +13,17 @@ distinction, see [the framework page](../maxwell/00-maxwell-as-a-framework.md).
 electric and magnetic mode vectors unchanged. This is the algebraic core of
 gauge freedom.
 
+## Longitudinal parts are pure gauge
+
+`ScalarPhysics.Convergence.LongitudinalGauge.longitudinal_part_is_gauge` proves
+that the piece of a plane-wave vector potential along \(k\) is removable by a
+gauge shift. With \(c=(k\cdot A)/(k\cdot k)\), replacing \(A\) by
+\(A-c\,k\) and \(\varphi\) by \(\varphi-c\,\omega\) leaves \(E\) and \(B\)
+unchanged, and the new \(A\) satisfies \(k\cdot A=0\). The longitudinal
+component of the standard potential therefore cannot supply an independent
+third mode. This is the finite-dimensional Helmholtz removal; the continuum
+statement is the pointwise extension.
+
 ## Whittaker and TE/TM
 
 `ScalarPhysics.EM.Whittaker` defines the two Hertz/TE-TM basis vectors

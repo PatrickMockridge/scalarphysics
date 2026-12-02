@@ -237,7 +237,9 @@ The tiers and status vocabulary are defined in
 A mathematical representation (`whittaker-decomposition`) can be true while a
 physical channel claim (`longitudinal-vacuum`) is false or unobserved. Keep the
 two separate. A document can show that a program considered a mechanism
-(`stargate-scalar-thought`) without showing that the mechanism works.
+(`stargate-scalar-thought`) without showing that the mechanism works. For how
+the four traditions are assembled into one narrative, see
+[the convergence](../convergence.md).
 
 ## Reference
 

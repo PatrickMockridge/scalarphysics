@@ -12,6 +12,8 @@ notebook, and the 1904 collapse of Wardenclyffe funding — see
 technical case; that page is the history. The later scalar-wave attribution, and
 the measured Stargate citation trail, are on
 [the scalar-potential lineage](../maxwell/07-tesla-stargate-scalar-lineage.md).
+For how the Tesla thread is assembled with Whittaker, Kozyrev, and Stargate,
+see [the convergence](../convergence.md).
 
 ## The archive correction
 

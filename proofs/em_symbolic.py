@@ -56,6 +56,42 @@ def whittaker_basis() -> dict[str, object]:
     }
 
 
+def longitudinal_gauge() -> dict[str, object]:
+    """Check that the longitudinal part of A is a pure gauge shift."""
+    omega, phi = sp.symbols("omega phi", real=True)
+    A = sp.symbols("A0:3", real=True)
+    k = sp.symbols("k0:3", real=True)
+
+    def dot(a: tuple[sp.Expr, ...], b: tuple[sp.Expr, ...]) -> sp.Expr:
+        return sum(a[i] * b[i] for i in range(3))
+
+    def cross(a: tuple[sp.Expr, ...], b: tuple[sp.Expr, ...]) -> list[sp.Expr]:
+        return [
+            a[1] * b[2] - a[2] * b[1],
+            a[2] * b[0] - a[0] * b[2],
+            a[0] * b[1] - a[1] * b[0],
+        ]
+
+    coefficient = dot(k, A) / dot(k, k)
+    transverse = tuple(A[i] - coefficient * k[i] for i in range(3))
+    e_before = [omega * A[i] - k[i] * phi for i in range(3)]
+    e_after = [
+        omega * transverse[i] - k[i] * (phi - coefficient * omega)
+        for i in range(3)
+    ]
+    b_before = cross(k, A)
+    b_after = cross(k, transverse)
+    residuals = [
+        sp.simplify(dot(k, transverse)),
+        *[sp.simplify(e_after[i] - e_before[i]) for i in range(3)],
+        *[sp.simplify(b_after[i] - b_before[i]) for i in range(3)],
+    ]
+    return {
+        "residuals": [str(item) for item in residuals],
+        "ok": all(item == 0 for item in residuals),
+    }
+
+
 def proca_contraction() -> dict[str, object]:
     """Check k·[(k²-m²)A - k(k·A)] = -m²(k·A) in Minkowski signature."""
     m2 = sp.symbols("m2", real=True)
@@ -80,6 +116,7 @@ if __name__ == "__main__":
         json.dumps(
             {
                 "gauge": gauge_residuals(),
+                "longitudinal_gauge": longitudinal_gauge(),
                 "whittaker": whittaker_basis(),
                 "proca": proca_contraction(),
             },

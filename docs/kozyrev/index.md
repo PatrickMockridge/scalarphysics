@@ -85,6 +85,7 @@ falsified. The [consistency demo](../lab/kozyrev-consistency.md) lets you move
 ## Where to go next
 
 - [C10 in the claim taxonomy](../claims/taxonomy.md#kozyrev-causal-mechanics)
+- [The convergence: Kozyrev alongside Whittaker, Tesla, and Stargate](../convergence.md)
 - [Kozyrev consistency demo](../lab/kozyrev-consistency.md)
 - [Kozyrev torsion-balance protocol](../experiments/kozyrev-torsion-balance.md)
 - [`claims/ledger/kozyrev-causal-mechanics.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/claims/ledger/kozyrev-causal-mechanics.yml)

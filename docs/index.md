@@ -89,14 +89,28 @@ work than it stores, and the proposed extraction schemes have not survived
 calorimetry and replication.
 [The claim](claims/taxonomy.md#zero-point-extraction) · [the experiments](experiments/index.md).
 
+## Where the four threads converge
+
+The four cases are often assembled into one narrative: a hidden scalar, time,
+or other non-transverse field behind Tesla's transmission, Whittaker's
+potentials, Kozyrev's time, and Stargate's remote viewing. The primary record
+does not support that assembly. Whittaker supplies a representation theorem, Tesla an
+engineering regime, Kozyrev a model whose primary effect is falsified, and
+Stargate a document set that mentions vector/scalar potentials without
+measuring them. They converge on a question and a test programme, not on a
+shared field.
+[The convergence](convergence.md) · [the convergence lab](lab/convergence.md).
+
 ## Where to start
 
+- [The convergence: four traditions, one claimed field](convergence.md) — how
+  the site's four cases are assembled, and what the record actually supports.
 - [Foundations: Maxwell's equations and the applications we chose](maxwell/index.md)
   — the derivation chain from Maxwell's 1865 equations to the Proca bound, the
   framework/application distinction, the Tesla thread, and the
   Stargate/scalar-potential lineage.
-- [The lab](lab/index.md) — nine browser models, including the new Tesla,
-  Schumann, SNR, and Kozyrev demos.
+- [The lab](lab/index.md) — ten browser models, including the new Tesla,
+  Schumann, SNR, Kozyrev, and convergence demos.
 - [Ten claims](claims/index.md) — the strongest version of each claim and the
   number or document that decides it.
 - [Formal proofs](formal/index.md) — what the host Lean package actually

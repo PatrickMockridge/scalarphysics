@@ -75,7 +75,8 @@ is falsified.
 The tier describes the source; the status describes the claim after assessment.
 A T0 patent establishes what Tesla claimed, not that the device worked as
 described. See [How claims are judged](how-we-grade.md) for the tiers, status
-vocabulary, and upgrade conditions.
+vocabulary, and upgrade conditions. For how the four traditions are assembled
+into one narrative, see [the convergence](../convergence.md).
 
 Formal context is machine-readable in
 [`claims/qlf-crosswalk.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/claims/qlf-crosswalk.yml)

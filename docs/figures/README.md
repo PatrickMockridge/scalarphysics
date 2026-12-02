@@ -24,9 +24,13 @@ Current figures:
 - `detection_snr.png` — matched-filter SNR vs integration time.
 - `kozyrev_causal.png` — Kozyrev force ratios, finite-\(c_2\) delays, and the
   frame-dragging comparison.
+- `convergence_summary.png` — the four decisive records behind the convergence
+  page: Whittaker reconstruction, Tesla near/far baseline, Kozyrev nulls, and
+  Stargate counts.
 
-Interactive versions of the gauge, TE/TM, Proca, and near/far demonstrations
-live under [`docs/lab/`](../lab/index.md); the PNGs remain static fallbacks.
+Interactive versions of the gauge, TE/TM, Proca, near/far, and convergence
+demonstrations live under [`docs/lab/`](../lab/index.md); the PNGs remain static
+fallbacks.
 The lab is browser-only and is not a measurement.
 
 See the [simulation review](simulations.md) for every script's animation,
@@ -34,4 +38,5 @@ diagram, and absolute GitHub source link.
 
 Single-panel figures are 896×672; the two-panel figures
 (`gauge_invariance.png`, `te_tm_decomposition.png`, `proca_dispersion.png`,
-`tesla_resonator.png`) are 1400×560.
+`tesla_resonator.png`) are 1400×560; the four-panel
+`convergence_summary.png` is 1260×980.

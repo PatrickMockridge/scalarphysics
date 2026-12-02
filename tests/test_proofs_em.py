@@ -9,6 +9,12 @@ def test_gauge_shift_is_exact() -> None:
     assert result["residuals"] == ["0"] * 6
 
 
+def test_longitudinal_part_is_pure_gauge() -> None:
+    result = em_symbolic.longitudinal_gauge()
+    assert result["ok"] is True
+    assert result["residuals"] == ["0"] * 7
+
+
 def test_whittaker_basis_is_transverse_and_orthogonal() -> None:
     result = em_symbolic.whittaker_basis()
     assert result["ok"] is True

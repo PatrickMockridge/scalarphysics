@@ -27,7 +27,10 @@ first is documented. The second is a history of interpretation. The third is
 thinner than the reputation suggests.
 
 The chain from Tesla to Stargate is real as a history of reading, weaker as a
-history of citation, and absent as a history of measurement.
+history of citation, and absent as a history of measurement. This page follows
+the Tesla–Stargate branch. The four-tradition synthesis, including Kozyrev, is
+on [the convergence](../convergence.md); it records that Kozyrev has no
+documentary or formal link to Stargate in the primary texts.
 
 ## The chain in one table
 
@@ -223,6 +226,7 @@ uploader description, a repeated anecdote, or a simulation would not count.
 - [Tesla wireless power](../essays/0002-tesla-wireless-power.md)
 - [The Stargate scalar-thought hypothesis](../essays/0003-stargate-scalar-thought.md)
 - [The evidence map](../essays/0004-evidence-map.md)
+- [The convergence: four traditions, one claimed field](../convergence.md)
 - [Stargate provenance notes](../study/provenance-notes.md)
 - [The Stargate corpus concordance](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_concordance.md)
 - [Tesla history catalog](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/tesla-history.yml)

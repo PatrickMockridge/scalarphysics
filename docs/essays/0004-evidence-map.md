@@ -1,8 +1,9 @@
 # Evidence map: what is documented, what is constrained, what would decide
 
-This is the synthesis page. It does not introduce new claims; it maps each claim
-to its strongest document, its strongest constraint, the next test, and the
-condition that would change its status.
+This is the claim-by-claim synthesis. It does not introduce new claims; it maps
+each claim to its strongest document, its strongest constraint, the next test,
+and the condition that would change its status. For how the four traditions
+are assembled into one narrative, see [the convergence](../convergence.md).
 
 Full dossiers: [claim taxonomy](../claims/taxonomy.md). Protocols:
 [experiments](../experiments/index.md). Corpus:
@@ -83,5 +84,7 @@ the "Scalar Waves" memo supply the bridge. The measured breakdown is on
   [page-aware concordance](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_pages.md).
 - For a test design, open the relevant protocol under
   [experiments](../experiments/index.md).
+- For the four-tradition convergence narrative, see
+  [the convergence](../convergence.md).
 - If a new result appears, update the status and the upgrade condition, not just
   the prose.

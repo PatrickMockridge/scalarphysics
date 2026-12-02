@@ -9,6 +9,7 @@ import {
   EV_J,
   HBAR_J_S,
   MU0,
+  convergenceModes,
   coupledResonatorState,
   crestCount,
   dipoleFieldsNormalized,
@@ -135,6 +136,21 @@ test("Proca weight and required mass match Python", () => {
       1e-9,
     );
   }
+});
+
+test("traditions add no mode; only a Proca mass does", () => {
+  const massless = convergenceModes({ massEV: 0 });
+  assert.deepEqual(
+    [massless.transverse, massless.longitudinal, massless.total],
+    [2, 0, 2],
+  );
+  assert.equal(massless.fraction, 0);
+  const massive = convergenceModes({ massEV: 1e-7 });
+  assert.deepEqual(
+    [massive.transverse, massive.longitudinal, massive.total],
+    [2, 1, 3],
+  );
+  assert.ok(massive.fraction > 0);
 });
 
 test("Tesla resonator model matches Python", () => {

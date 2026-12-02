@@ -191,6 +191,35 @@ entries:
     scope: Standard massless Maxwell algebra.
     kill_conditions:
       - A massless mode whose equation changes under the gauge shift.
+  - id: em-longitudinal-gauge
+    claim_id: longitudinal-vacuum
+    model: standard-maxwell
+    proof_grade: F
+    audit_status: audited
+    theorem: ScalarPhysics.Convergence.LongitudinalGauge.longitudinal_part_is_gauge
+    lean_module: ScalarPhysics/Convergence/LongitudinalGauge.lean
+    axiom_footprint: [Classical.choice, Quot.sound, propext]
+    assumptions:
+      - Plane-wave mode.
+      - Real field components.
+      - Nonzero wavevector for the transverse statement.
+    assumption_review:
+      exhaustive: true
+      reviewer: standard electromagnetism
+      reviewed_at: '2026-12-02'
+    python_certificate: proofs/em_symbolic.py::longitudinal_gauge
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#longitudinal-vacuum
+    physical_bridge: NOT_APPLICABLE
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      Splitting a plane-wave potential into a transverse part and a piece along
+      k, the removed piece is a gauge shift; E and B are unchanged and the
+      transverse part satisfies k · A_perp = 0.
+    scope: Mode algebra; the continuum Helmholtz decomposition is the pointwise extension.
+    kill_conditions:
+      - A plane-wave gauge shift that changes E or B.
   - id: em-transverse-dimension
     claim_id: whittaker-decomposition
     model: standard-maxwell

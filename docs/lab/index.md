@@ -1,4 +1,4 @@
-# Interactive lab: nine windows into the argument
+# Interactive lab: ten windows into the argument
 
 The lab turns the derivation chain and the case files into browser models. Each
 page isolates one idea, exposes a few parameters, and says what the static
@@ -15,7 +15,7 @@ transverse modes, not a third force. The lab keeps that distinction visible.
 For why the same equations support several regimes, see
 [the framework page](../maxwell/00-maxwell-as-a-framework.md).
 
-## The nine demonstrations
+## The ten demonstrations
 
 | Demo | What it shows |
 |---|---|
@@ -28,6 +28,7 @@ For why the same equations support several regimes, see
 | [Schumann cavity](schumann-cavity.md) | Earth-ionosphere standing modes; the ideal 10.6 Hz and observed 7.8 Hz fundamental. |
 | [Detection SNR](detection-snr.md) | Matched-filter sensitivity, threshold, and the \(1/\sqrt{T}\) improvement. |
 | [Kozyrev consistency](kozyrev-consistency.md) | The \(c_2\) arithmetic, the 1 AU delay, the \(1/r\) versus \(1/r^2\) conflict, and frame dragging. |
+| [The convergence](convergence.md) | Four warrants feeding one claimed channel; toggling them changes the warrant count, never the mode count. |
 
 ## How to read a demo
 

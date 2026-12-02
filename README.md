@@ -60,7 +60,8 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | Path | Contents |
 |---|---|
 | `docs/maxwell/` | Maxwell 1865 → Heaviside/Hertz → gauge → Whittaker → Proca; framework versus application; the Tesla thread and the scalar-potential lineage |
-| `docs/lab/` | Nine browser-only interactive toy models; illustrations, not measurements |
+| `docs/convergence.md` | The four-tradition synthesis: Kozyrev, Whittaker, Tesla, and Stargate |
+| `docs/lab/` | Ten browser-only interactive toy models; illustrations, not measurements |
 | `docs/assets/js/lib/physics.mjs` | Pure browser formulas used by the lab; parity-tested against `sims/` |
 | `docs/assets/vendor/mathjax/` | Self-hosted MathJax 3.2.2 SVG bundle (Apache-2.0) and its license |
 | `editorial/` | Contributor-only editorial stance, review checklist, math-formatting rules, and evidence tiers; not published |
@@ -80,7 +81,7 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | `sources/catalog/` | Source metadata, licenses, hashes, and relevance notes |
 | `sources/analysis/` | Generated Stargate corpus concordance and provenance triage |
 | `scripts/` | Fetch, validate, checksum, patent-index, and corpus-analysis tools |
-| `sims/` | Nine reproducible physics simulations (including the Kozyrev arithmetic/no-go checks) |
+| `sims/` | Ten reproducible physics simulations (including the Kozyrev arithmetic/no-go checks and the convergence summary) |
 
 ## Quickstart
 
@@ -195,9 +196,12 @@ Milestone 2 (evidence hardening):
 - claim/source validator, experiment protocols, and evidence map;
 - a Maxwell-to-scalar foundations section with gauge-invariance and TE/TM
   decomposition checks;
-- an embedded interactive lab with nine Canvas 2D toy models (including Tesla,
-  Schumann, detection-SNR, and Kozyrev consistency), Python-generated parity
-  fixtures, a wavelength-domain regression test, and a light/dark theme;
+- an embedded interactive lab with ten Canvas 2D toy models (including Tesla,
+  Schumann, detection-SNR, Kozyrev consistency, and the convergence ledger),
+  Python-generated parity fixtures, a wavelength-domain regression test, and a
+  light/dark theme;
+- a convergence synthesis page and figure comparing the Whittaker, Tesla,
+  Kozyrev, and Stargate records without adding a claim;
 - a typed claim ledger, a frozen status baseline, and a per-claim QLF physics
   crosswalk that grades formal results without changing empirical status;
 - a host Lean 4 + Mathlib proof layer with an exact `#print axioms` audit, a

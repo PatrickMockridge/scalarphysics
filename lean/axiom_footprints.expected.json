@@ -1,4 +1,9 @@
 {
+  "ScalarPhysics.Convergence.LongitudinalGauge.longitudinal_part_is_gauge": [
+    "Classical.choice",
+    "Quot.sound",
+    "propext"
+  ],
   "ScalarPhysics.EM.Gauge.gauge_invariance": [
     "Classical.choice",
     "Quot.sound",

@@ -2,6 +2,7 @@ import ScalarPhysics.EM.Gauge
 import ScalarPhysics.EM.Polarization
 import ScalarPhysics.EM.Proca
 import ScalarPhysics.EM.Whittaker
+import ScalarPhysics.Convergence.LongitudinalGauge
 import ScalarPhysics.Kozyrev.Arithmetic
 import ScalarPhysics.Kozyrev.Force
 import ScalarPhysics.Kozyrev.PseudoScalar

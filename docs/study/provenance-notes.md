@@ -102,6 +102,9 @@ report was collected for Stargate.
   Tesla-heavy 1992 memo has zero scalar mentions.
 - Bearden's paper is a third-party document included in the file, not a program
   result.
+- No Kozyrev occurrence appears in the Stargate corpus. The C10 ledger records
+  Kozyrev as `independent_of` Stargate, with no documentary or formal link in
+  the primary texts.
 - The "SG" notation noted by the uploader has not been independently decoded.
 - The local-only `CIA-RDP96-00789R002700140003-5` is image-only and absent from
   the IA item; it is cataloged but not yet text-analyzed.

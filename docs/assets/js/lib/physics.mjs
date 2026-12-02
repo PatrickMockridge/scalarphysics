@@ -176,6 +176,17 @@ export function requiredMassForFrequency(frequencyHz) {
 }
 
 /**
+ * Independent mode count for the convergence lab. The two transverse modes are
+ * Maxwell's; toggling a tradition adds none. A nonzero Proca mass adds one.
+ */
+export function convergenceModes({ massEV = 0, k = wavenumber(1e8) } = {}) {
+  if (!(massEV >= 0)) throw new Error("mass must be nonnegative");
+  const fraction = procaLongitudinalFraction(k, massEV);
+  const longitudinal = massEV > 0 && fraction > 0 ? 1 : 0;
+  return { transverse: 2, longitudinal, total: 2 + longitudinal, fraction };
+}
+
+/**
  * Normalized real dipole fields in the x-z plane. With u = k r, c = 1, and
  * unit source amplitude, this is the real part of the phasor fields in
  * sims/near_far_field.py.

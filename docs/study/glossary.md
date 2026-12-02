@@ -20,6 +20,12 @@ field and are constrained by experiment.
 effects. Whittaker's history traces mechanical and field-theoretic versions; the
 modern field concept does not require a material aether.
 
+**Convergence.** The later secondary-literature assembly of Whittaker's
+representation, Tesla's engineering, Kozyrev's time model, and the Stargate
+documents into one claimed non-transverse channel. It is a reception pattern,
+not a citation chain, a shared field equation, or a measurement. See
+[the convergence](../convergence.md).
+
 **Gauge transformation.** A change of potentials that leaves the physical fields
 unchanged: \(A_\mu \to A_\mu+\partial_\mu\Lambda\). Gauge choices are not new
 physics. See [Potentials and gauge](../maxwell/03-potentials-and-gauge.md).
