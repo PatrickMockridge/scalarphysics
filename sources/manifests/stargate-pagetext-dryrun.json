@@ -1,0 +1,171 @@
+{
+  "generated_at": "2026-12-02T10:53:37+00:00",
+  "profile": "page-text",
+  "dry_run": true,
+  "allow_large": false,
+  "items": [
+    {
+      "source_id": "ia-project-stargate-scalar-waves",
+      "ia_identifier": "Project-Stargate-Scalar-Waves",
+      "file": "CIA-RDP82-00850R000200090047-9_text.pdf",
+      "size_bytes": 9025430,
+      "md5": "2d43feed1d6fc190aad18d65c1338bf9",
+      "sha1": "dab219036adbf315f89c6fe8b0e2a65868a89f04",
+      "format": "Additional Text PDF",
+      "url": "https://archive.org/download/Project-Stargate-Scalar-Waves/CIA-RDP82-00850R000200090047-9_text.pdf",
+      "local_path": "data/raw/Project-Stargate-Scalar-Waves/CIA-RDP82-00850R000200090047-9_text.pdf",
+      "action": "would_download"
+    },
+    {
+      "source_id": "ia-project-stargate-scalar-waves",
+      "ia_identifier": "Project-Stargate-Scalar-Waves",
+      "file": "CIA-RDP96-00788R001900680014-4_text.pdf",
+      "size_bytes": 3604343,
+      "md5": "54eddabab7b2e70a0e8f081a233bac01",
+      "sha1": "71956c1b3269f9436ae7f6a8325e4f4da933ca8d",
+      "format": "Additional Text PDF",
+      "url": "https://archive.org/download/Project-Stargate-Scalar-Waves/CIA-RDP96-00788R001900680014-4_text.pdf",
+      "local_path": "data/raw/Project-Stargate-Scalar-Waves/CIA-RDP96-00788R001900680014-4_text.pdf",
+      "action": "would_download"
+    },
+    {
+      "source_id": "ia-project-stargate-scalar-waves",
+      "ia_identifier": "Project-Stargate-Scalar-Waves",
+      "file": "CIA-RDP96-00789R002200320001-2_text.pdf",
+      "size_bytes": 2304834,
+      "md5": "ba676d2f315f94434af4040c0cdf780b",
+      "sha1": "041134ef03811fb8c7f652df65e51b78dc1403c2",
+      "format": "Additional Text PDF",
+      "url": "https://archive.org/download/Project-Stargate-Scalar-Waves/CIA-RDP96-00789R002200320001-2_text.pdf",
+      "local_path": "data/raw/Project-Stargate-Scalar-Waves/CIA-RDP96-00789R002200320001-2_text.pdf",
+      "action": "would_download"
+    },
+    {
+      "source_id": "ia-project-stargate-scalar-waves",
+      "ia_identifier": "Project-Stargate-Scalar-Waves",
+      "file": "CIA-RDP96-00789R002600160005-2_text.pdf",
+      "size_bytes": 577668,
+      "md5": "e8a80bbe29cc121c2101b9d2abf2b478",
+      "sha1": "a79f007d27d947235934741118c7991efd9abfa9",
+      "format": "Additional Text PDF",
+      "url": "https://archive.org/download/Project-Stargate-Scalar-Waves/CIA-RDP96-00789R002600160005-2_text.pdf",
+      "local_path": "data/raw/Project-Stargate-Scalar-Waves/CIA-RDP96-00789R002600160005-2_text.pdf",
+      "action": "would_download"
+    },
+    {
+      "source_id": "ia-project-stargate-scalar-waves",
+      "ia_identifier": "Project-Stargate-Scalar-Waves",
+      "file": "CIA-RDP96-00789R002700020001-0_text.pdf",
+      "size_bytes": 6955171,
+      "md5": "65e39f62799f5defc02c1986d5302be3",
+      "sha1": "38bb4ca44276af0a381be6aec5e3a39544c432ac",
+      "format": "Additional Text PDF",
+      "url": "https://archive.org/download/Project-Stargate-Scalar-Waves/CIA-RDP96-00789R002700020001-0_text.pdf",
+      "local_path": "data/raw/Project-Stargate-Scalar-Waves/CIA-RDP96-00789R002700020001-0_text.pdf",
+      "action": "would_download"
+    },
+    {
+      "source_id": "ia-project-stargate-scalar-waves",
+      "ia_identifier": "Project-Stargate-Scalar-Waves",
+      "file": "CIA-RDP96-00789R002900420001-4_text.pdf",
+      "size_bytes": 1594676,
+      "md5": "cdb6b0037013ee570ce5d042224ab71d",
+      "sha1": "fea305dfcde1fc6af12ebb08e1ef3baabb224f98",
+      "format": "Additional Text PDF",
+      "url": "https://archive.org/download/Project-Stargate-Scalar-Waves/CIA-RDP96-00789R002900420001-4_text.pdf",
+      "local_path": "data/raw/Project-Stargate-Scalar-Waves/CIA-RDP96-00789R002900420001-4_text.pdf",
+      "action": "would_download"
+    },
+    {
+      "source_id": "ia-project-stargate-scalar-waves",
+      "ia_identifier": "Project-Stargate-Scalar-Waves",
+      "file": "CIA-RDP96-00789R002900420002-3_text.pdf",
+      "size_bytes": 119297,
+      "md5": "2a2b9cd2cafac781a0c02632eb97415a",
+      "sha1": "858f2839572c8b4c95486b4b33948a6d6dcba977",
+      "format": "Additional Text PDF",
+      "url": "https://archive.org/download/Project-Stargate-Scalar-Waves/CIA-RDP96-00789R002900420002-3_text.pdf",
+      "local_path": "data/raw/Project-Stargate-Scalar-Waves/CIA-RDP96-00789R002900420002-3_text.pdf",
+      "action": "would_download"
+    },
+    {
+      "source_id": "ia-project-stargate-scalar-waves",
+      "ia_identifier": "Project-Stargate-Scalar-Waves",
+      "file": "CIA-RDP96-00789R003100060001-1_text.pdf",
+      "size_bytes": 1945087,
+      "md5": "a8f749e3de8aefb3e3f4d8c4decf6d76",
+      "sha1": "4a66899adcc5d53b38b2f86c91769280c801a10e",
+      "format": "Additional Text PDF",
+      "url": "https://archive.org/download/Project-Stargate-Scalar-Waves/CIA-RDP96-00789R003100060001-1_text.pdf",
+      "local_path": "data/raw/Project-Stargate-Scalar-Waves/CIA-RDP96-00789R003100060001-1_text.pdf",
+      "action": "would_download"
+    },
+    {
+      "source_id": "ia-project-stargate-scalar-waves",
+      "ia_identifier": "Project-Stargate-Scalar-Waves",
+      "file": "CIA-RDP96-00789R003100080001-9_text.pdf",
+      "size_bytes": 4378171,
+      "md5": "8b4bac886f6cb14e5ca926d6bf6221ae",
+      "sha1": "5a894b351e23e2b1e7ce75479e85902d687939d8",
+      "format": "Additional Text PDF",
+      "url": "https://archive.org/download/Project-Stargate-Scalar-Waves/CIA-RDP96-00789R003100080001-9_text.pdf",
+      "local_path": "data/raw/Project-Stargate-Scalar-Waves/CIA-RDP96-00789R003100080001-9_text.pdf",
+      "action": "would_download"
+    },
+    {
+      "source_id": "ia-project-stargate-scalar-waves",
+      "ia_identifier": "Project-Stargate-Scalar-Waves",
+      "file": "CIA-RDP96-00791R000200060001-0_text.pdf",
+      "size_bytes": 932474,
+      "md5": "69d422a10b9db2ad4f4e2e48870fcd21",
+      "sha1": "f40adc0c12494ca2d9117dab776fca3a3d41c558",
+      "format": "Additional Text PDF",
+      "url": "https://archive.org/download/Project-Stargate-Scalar-Waves/CIA-RDP96-00791R000200060001-0_text.pdf",
+      "local_path": "data/raw/Project-Stargate-Scalar-Waves/CIA-RDP96-00791R000200060001-0_text.pdf",
+      "action": "would_download"
+    },
+    {
+      "source_id": "ia-project-stargate-scalar-waves",
+      "ia_identifier": "Project-Stargate-Scalar-Waves",
+      "file": "CIA-RDP96-00791R000200190072-8_text.pdf",
+      "size_bytes": 536523,
+      "md5": "11e711e348dba93ec2c55651059f06d0",
+      "sha1": "30584e4261aef08b7f7e5c43e5c2cdda1caa8475",
+      "format": "Additional Text PDF",
+      "url": "https://archive.org/download/Project-Stargate-Scalar-Waves/CIA-RDP96-00791R000200190072-8_text.pdf",
+      "local_path": "data/raw/Project-Stargate-Scalar-Waves/CIA-RDP96-00791R000200190072-8_text.pdf",
+      "action": "would_download"
+    },
+    {
+      "source_id": "ia-project-stargate-scalar-waves",
+      "ia_identifier": "Project-Stargate-Scalar-Waves",
+      "file": "CIA-RDP96-00791R000200190075-5_text.pdf",
+      "size_bytes": 772430,
+      "md5": "d3d4b0631586c4f8aff475f83f6bec09",
+      "sha1": "2a706375b5e2e566fb0fbbbb81cc8ec94fd2e3cd",
+      "format": "Additional Text PDF",
+      "url": "https://archive.org/download/Project-Stargate-Scalar-Waves/CIA-RDP96-00791R000200190075-5_text.pdf",
+      "local_path": "data/raw/Project-Stargate-Scalar-Waves/CIA-RDP96-00791R000200190075-5_text.pdf",
+      "action": "would_download"
+    },
+    {
+      "source_id": "ia-project-stargate-scalar-waves",
+      "ia_identifier": "Project-Stargate-Scalar-Waves",
+      "file": "CIA-RDP96-00792R000500240001-6_text.pdf",
+      "size_bytes": 312366,
+      "md5": "6a4581a17965ef42d3cb2a14acb2491e",
+      "sha1": "da6bd75b0eb664c753557e9572cbb8ba85f661cd",
+      "format": "Additional Text PDF",
+      "url": "https://archive.org/download/Project-Stargate-Scalar-Waves/CIA-RDP96-00792R000500240001-6_text.pdf",
+      "local_path": "data/raw/Project-Stargate-Scalar-Waves/CIA-RDP96-00792R000500240001-6_text.pdf",
+      "action": "would_download"
+    }
+  ],
+  "totals": {
+    "file_count": 13,
+    "size_bytes": 33058470,
+    "downloaded_bytes": 0,
+    "would_download": 13,
+    "forbidden": 0
+  }
+}

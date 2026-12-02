@@ -22,11 +22,22 @@ sources:
     download_policy: allowed
     item_file_count: 1115
     item_pdf_count: 111
+    uploader_match: likely_project_owner
+    item_type: uploader_curated_collection
     scope_note: >-
       The identifier us-613809 is an uploader item ID, not patent 613809. The
       item is a 111-PDF Tesla patent collection; its date 1928-01-03 is the
       latest grant in the set. US334823 (commutator) and US613809 (remote
-      control) are distinct documents.
+      control) are distinct documents. The item is an uploader-curated
+      collection, not an official Tesla or government file series.
+    provenance:
+      metadata_source: internet_archive_metadata_api
+      retrieved_at: "2026-12-02"
+      uploader_field_present: true
+      uploader_email_committed: false
+      note: >-
+        The IA uploader account matches the project owner's name/email pattern;
+        the email is deliberately not published in this repository.
     relevance:
       summary: "Bulk Tesla patent source; local copies match the 111 PDF filenames."
       claim_ids: [tesla-non-hertzian]
@@ -56,13 +67,29 @@ sources:
     item_file_count: 148
     item_pdf_count: 26
     item_total_size_bytes: 436913144
+    uploader_match: likely_project_owner
+    item_type: uploader_curated_collection
+    institutional_link: not_established
     scope_note: >-
-      Mixed uploader collection: 13 primary PDFs plus 13 _text.pdf derivatives
-      and OCR/JP2 files. The scalar/thought framing is in the uploader's item
-      description (including a claim attributed to Harald Kautz), not
-      established by the documents. The 206-page CIA-RDP82-00850R000200090047-9
-      is a 1980 JPRS cybernetics/computers/automation report whose OCR contains
+      Uploader-curated research collection: 13 primary PDFs plus 13 _text.pdf
+      derivatives and OCR/JP2 files. It is not an official CIA file series.
+      The scalar/thought framing is in the uploader's item description
+      (including a claim attributed to Harald Kautz), not established by the
+      documents. The 206-page CIA-RDP82-00850R000200090047-9 is a separate
+      1980 JPRS cybernetics/computers/automation report whose OCR contains
       zero occurrences of "scalar".
+    provenance:
+      metadata_source: internet_archive_metadata_api
+      retrieved_at: "2026-12-02"
+      uploader_field_present: true
+      uploader_email_committed: false
+      item_origin: personal_research_collection
+      note: >-
+        The IA uploader account matches the project owner's name/email pattern.
+        The email is deliberately not published. Co-location in this item does
+        not establish that a document belonged to an official Stargate file
+        series; the two program plans do independently mention vector/scalar
+        potentials as candidate mechanisms.
     editorial_claims:
       - claim: "Thoughts themselves are scalar waves."
         attributed_to: Harald Kautz (per uploader description)

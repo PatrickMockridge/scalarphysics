@@ -33,7 +33,17 @@ def check_file(markdown: Path, repo_root: Path) -> list[str]:
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--paths", nargs="+", default=["README.md", "docs"])
+    parser.add_argument(
+        "--paths",
+        nargs="+",
+        default=[
+            "README.md",
+            "NOTICE.md",
+            "docs",
+            "sources/analysis",
+            "sources/manifests",
+        ],
+    )
     parser.add_argument("--root", type=Path, default=Path.cwd())
     parser.add_argument("--external", action="store_true", help="Accepted; external links are not fetched.")
     args = parser.parse_args()

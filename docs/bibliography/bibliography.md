@@ -43,6 +43,11 @@ entries:
   transmitter claims.
 - **US1061206, Turbine** (1913). Breadth beyond electromagnetism.
 
+Titles and grant dates for the full set are cross-checked against the Wikipedia
+list [*List of Nikola Tesla patents*](https://en.wikipedia.org/wiki/List_of_Nikola_Tesla_patents)
+(CC BY-SA 4.0; secondary source) and, where available, Google Patents pages.
+The generated catalog records the confidence and `needs_review` status.
+
 ## Physics constraints
 
 - **Proca 1936.** Massive spin-1 field; three polarizations including the
@@ -53,6 +58,12 @@ entries:
   [PDF](https://pdg.lbl.gov/2025/listings/rpp2025-list-photon.pdf). Link-only.
 - **Schumann 1952.** Earth-ionosphere cavity resonances; the physical core of
   Tesla's earth-resonance intuition.
+- **Casimir 1948; Lamb & Retherford 1947.** The Casimir force and the Lamb shift
+  are measured vacuum effects.
+- **Ford & Roman 1995.** Quantum inequalities constrain sustained negative
+  energy density; relevant to zero-point extraction claims.
+- **Bahder & Fazi 2003, *Force on an Asymmetric Capacitor*.** Army Research
+  Laboratory analysis; ion-wind interpretation of Biefeld-Brown thrust.
 
 ## Stargate and psi literature
 
@@ -62,6 +73,9 @@ entries:
   statistical case often cited by defenders. Link-only.
 - **Bearden 1984, *STAR WARS Now!*** A third-party scalar-weapon paper included
   in the file; a claim, not a program result.
+- **CIA-RDP82-00850R000200090047-9 / JPRS L/9161.** The official CREST record
+  for the 1980 cybernetics report; not scalar material. See
+  [the provenance notes](../study/provenance-notes.md).
 
 ## Primary document collections
 

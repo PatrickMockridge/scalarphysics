@@ -33,9 +33,10 @@ Summary:
 
 | Finding | Count |
 |---|---:|
-| Primary documents scanned | 13 |
+| Primary documents scanned | 13 IA-matched + 1 local-only |
+| Documents with text | 13 |
 | Documents with at least one "scalar" occurrence | 4 |
-| Total "scalar" occurrences | 112 |
+| Total "scalar" occurrences (page-aware) | 111 |
 | Stargate program/evaluation/adjacent documents with "scalar" | 2 |
 | JPRS cybernetics report "scalar" occurrences | 0 |
 
@@ -43,17 +44,17 @@ The four documents with scalar mentions:
 
 - **CIA-RDP96-00788R001900680014-4** — T. E. Bearden, *STAR WARS Now! The
   Bohm-Aharonov Effect, Scalar Interferometry and Soviet Weaponization* (1984),
-  91 occurrences. This is a third-party paper included in the file, not a
-  Stargate result.
+  90 occurrences scattered across pp. 2–41. This is a third-party paper included
+  in the file, not a Stargate result.
 - **CIA-RDP96-00792R000500240001-6** — "Scalar Waves — Summary Statement,"
-  15 occurrences. A program-adjacent memo summarizing scalar-wave claims and a
-  "Tesla connection"; it is a claim summary, not a measurement.
+  15 occurrences on pp. 1–3. A program-adjacent memo summarizing scalar-wave
+  claims and a "Tesla connection"; it is a claim summary, not a measurement.
 - **CIA-RDP96-00789R002700020001-0** — *Project STAR GATE Research and Peer
-  Review Plan* (1994), 4 occurrences. It mentions vector/scalar potentials as a
-  theoretical topic.
+  Review Plan* (1994), 4 occurrences on pp. 9, 14, and 19. It discusses
+  vector/scalar potentials as a theoretical topic and a candidate detector.
 - **CIA-RDP96-00789R003100080001-9** — *A Comprehensive Research Plan for
-  Anomalous Mental Phenomena*, 2 occurrences. It explicitly lists vector and
-  scalar potentials as candidate transmission mechanisms.
+  Anomalous Mental Phenomena*, 2 occurrences on pp. 17 and 41. It explicitly
+  lists vector and scalar potentials as candidate transmission mechanisms.
 
 The 206-page document linked in the brief,
 **CIA-RDP82-00850R000200090047-9**, is a 1980 JPRS report, *USSR Report:
@@ -77,6 +78,57 @@ A text search found no passage in the 13 OCR texts that puts "thought" and
 "scalar" in the same immediate context, and no document states the Kautz thesis.
 That is a negative result about *this item*, not a proof that no such document
 exists elsewhere.
+
+## Page-cited evidence
+
+Page text comes from `pdftotext` on the Internet Archive `_text.pdf`
+derivatives. The OCR is imperfect; quotations below preserve the OCR wording,
+mark `[sic]` where needed, and must be checked against the page image before
+being treated as authoritative.
+
+### 1994 research plan (CIA-RDP96-00789R002700020001-0)
+
+- **p. 14:** "These equations indicate that forms of 'wave propagation' could
+  also exist that do not have the conventional electric or magnetic field
+  components (i.e., vector and scalar waves). These waves would not be blocked
+  by matter and therefore could be leading candidates for AC propagation…"
+- **p. 19:** "Perhaps the most promising device is one that involves detection of
+  an unusual non-electromagnetic wave (A vector/scalar wave)."
+- **p. 9:** a research-topics diagram contains the label "Vector/Scalar Potential
+  Propagation."
+
+### Comprehensive research plan (CIA-RDP96-00789R003100080001-9)
+
+- **p. 17:** "The other theoretical calculations involve the vector and scalar
+  potentials of standard electromagnetic theory. If they exist as propagating
+  waves, they might provide a transmission mechanisms [sic]."
+- **p. 41:** "It is still an open question whether or not propagating waves
+  constructed exclusively of these potentials exist; however there is enough
+  evidence of their innate existence to warrant their investigation as potential
+  mechanisms."
+
+### "Scalar Waves" memo (CIA-RDP96-00792R000500240001-6)
+
+- **p. 1:** "These are unconventional waves that are not necessarily a
+  contradiction to Maxwell's equations … but might represent an extension to
+  Maxwell's understanding at the time. If realizable, the scalar wave could
+  represent a new form of wave propagation that could penetrate sea water…"
+- **p. 2:** the memo's equations are OCR-damaged, but the labels "Scalar
+  Potential Waves" and "Vector Potential Waves" are legible, along with
+  "B=0 and the Poynting theorem indicates no EM power flow."
+- **p. 3:** "They appear to have some properties of soliton waves: they may not
+  attenuate like EM waves do. Their existence is not proven…"
+
+### Bearden paper (CIA-RDP96-00788R001900680014-4)
+
+- **p. 2:** the acknowledgement thanks colleagues for "basic information on
+  building a precision scalar wave detector."
+- **pp. 3+:** headings include "Scalar Electromagnetics," "Some Characteristics
+  of a Scalar Wave Beam," and "Scalar Interferometry and Weaponization."
+
+This is a third-party paper included in the file, not a program result. Its
+presence shows that scalar-weapon claims circulated in the same file, not that
+the program validated them.
 
 ## Steelmanning the chain
 
@@ -141,17 +193,22 @@ document that cites cybernetics as the control layer for a scalar channel.
 - **Statistical:** the remote-viewing evidence has not replicated under tight
   blinding; protocol flaws and selection effects are documented in the critical
   literature.
-- **Provenance:** the JPRS report is a 1980 translation with no scalar content;
-  its inclusion is uploader curation unless proven otherwise.
+- **Provenance:** the JPRS report is a 1980 FBIS/JPRS translation with no scalar
+  content; its inclusion is uploader curation, and no file-series link to
+  Stargate has been found. See [the provenance notes](../study/provenance-notes.md).
 
 ## Tests
 
-1. **Corpus concordance (done).** All 13 primary texts are scanned for scalar,
-   Tesla, remote-viewing, psi, cybernetics, and related terms. The result is in
-   the generated concordance.
-2. **Provenance research.** Check CIA CREST record series, JPRS bibliographic
-   records, and any Stargate file indexes for the JPRS report and the scalar
-   memos. Record whether they were program files or later curation.
+1. **Corpus concordance (done).** All 13 IA-matched texts are scanned for
+   scalar, Tesla, remote-viewing, psi, cybernetics, and related terms, using
+   page-level `_text.pdf` extraction. The local-only image-only document is
+   cataloged but not text-analyzed. See
+   [`stargate_pages.md`](../../sources/analysis/stargate_pages.md).
+2. **Provenance research (partly done).** CIA CREST, JPRS, and IA metadata were
+   checked: the JPRS report is an official CREST document, but the IA item is
+   uploader-curated and no file-series link to Stargate was found. See
+   [the provenance notes](../study/provenance-notes.md). The institutional-link
+   question remains open.
 3. **Blinded RV replication.** A pre-registered, adequately powered, blinded
    protocol with field monitoring at the receiver. The claim predicts a
    correlation between field and performance; the null predicts chance.
@@ -166,7 +223,8 @@ The hypothesis is **partially documented and physically unsubstantiated**:
 
 - The program documents show genuine interest in vector/scalar potentials as
   candidate transmission mechanisms.
-- No document in the item states that thoughts are scalar waves.
+- No text-analyzed document in the item states that thoughts are scalar waves;
+  the local-only image-only document remains unanalyzed.
 - The JPRS cybernetics report is not scalar material; the cybernetics extension
   is an inference.
 - The physics constraints on a new scalar/longitudinal channel are severe.

@@ -1,0 +1,78 @@
+# Evidence map: what is documented, what is constrained, what would decide
+
+This is the synthesis page. It does not introduce new claims; it maps each claim
+to its strongest document, its strongest constraint, the next test, and the
+condition that would change its status.
+
+Full dossiers: [claim taxonomy](../claims/taxonomy.md). Protocols:
+[experiments](../experiments/pre-registration-template.md). Corpus:
+[page-aware hits](../../sources/analysis/stargate_pages.md).
+
+## Matrix
+
+| Claim | Status | Strongest document | Strongest constraint | Next test |
+|---|---|---|---|---|
+| `whittaker-decomposition` | `established` mathematics | Whittaker 1903/1904 | It is a representation; two scalars = two transverse polarizations | Numerical/ symbolic reconstruction (done) |
+| `light-scalar-field` | No detection; constrained | Dark-sector theory literature | CAST/ADMX/torsion-balance/Casimir bounds | Pre-registered cavity/force experiment |
+| `longitudinal-vacuum` | No evidence; strongly constrained | Proca 1936 | \(m_\gamma<10^{-18}\) eV/\(c^2\); 100 MHz mode needs \(\sim4.1\times10^{-7}\) eV/\(c^2\) | Cavity/antenna null test |
+| `tesla-non-hertzian` | Engineering core `supported`; scalar reading `unsupported` | US613809; US787412; Schumann 1952 | Near-field coupling, finite cavity \(Q\), no over-unity | Two-coil efficiency vs distance |
+| `stargate-scalar-thought` | Documented candidate mechanism; `unsubstantiated` as physics | 1994 research plan pp. 14, 19; comprehensive plan pp. 17, 41 | JPRS report has 0 "scalar"; no document states Kautz thesis; physics bounds | Page-cited corpus + blinded RV/field test |
+| `stargate-rv` | `contested`; no reliable evidence under controls | Program reports and Utts | AIR 1995; leakage/selection effects | Pre-registered blinded replication |
+| `kautz-thoughts` | `unsubstantiated` (T6) | Uploader description | No primary document; no mechanism | Blinded field-thought correlation |
+| `zero-point-extraction` | Vacuum energy `established`; extraction `unsupported` | Casimir 1948; Lamb 1947 | Thermodynamics; quantum inequalities | Calorimetric null test |
+| `electrogravitics` | Ion wind; no antigravity | Bahder & Fazi 2003 | Vacuum thrust-balance tests | Vacuum thrust balance |
+
+## The Stargate chain, itemized
+
+The documented chain is weaker than the popular version but stronger than
+"nothing":
+
+1. **Scalar/vector potentials as candidate transmission mechanisms.** Two
+   program plans list them; the 1994 plan calls vector/scalar waves candidates
+   for AC propagation (p. 14) and proposes a detector (p. 19); the comprehensive
+   plan calls the existence of propagating potential-only waves an open question
+   (p. 41).
+2. **Scalar waves as a program-adjacent topic.** The "Scalar Waves" memo
+   summarizes the claim, including the statement that the proposed wave has
+   \(B=0\) and no EM power flow in its treatment (p. 2), and says its existence
+   is not proven (p. 3).
+3. **Thought as scalar.** This is the Kautz/uploader claim. No document in the
+   item states it. The corpus has no immediate "thought + scalar" passage.
+4. **Cybernetics as extension.** The JPRS cybernetics report has zero scalar
+   occurrences. Its inclusion is uploader curation; the institutional link to
+   Stargate is not established.
+
+So the defensible statement is: *some Stargate-adjacent documents treated
+vector/scalar potentials as candidate mechanisms for anomalous cognition; no
+document in this item states the full thought-scalar-cybernetics theory, and the
+physics is unsubstantiated.*
+
+## What would count
+
+- A primary document that states the mechanism and describes the coupling.
+- A replicated, blinded RV effect with a measured field correlate.
+- A detected longitudinal vacuum mode above the current mass bound.
+- A replicated calorimetric net-energy gain with conventional sources excluded.
+- A reproducible vacuum thrust not explained by ion wind.
+
+## What would not count
+
+- An uploader description, a single anecdote, or a document that merely repeats
+  a claim.
+- A research plan that lists a mechanism as a topic.
+- A patent claim without a demonstration.
+- A simulation, however accurate, presented as a measurement.
+- A result that cannot be reproduced with the analysis code and raw data.
+- A "both sides" framing that treats an untested claim as equal to a constrained
+  one.
+
+## How to use this map
+
+- For a claim's full steelman and formalization, open its dossier in
+  [the taxonomy](../claims/taxonomy.md).
+- For the source text and page cites, open the relevant essay and the
+  [page-aware concordance](../../sources/analysis/stargate_pages.md).
+- For a test design, open the relevant protocol under
+  [experiments](../experiments/pre-registration-template.md).
+- If a new result appears, update the status and the upgrade condition, not just
+  the prose.

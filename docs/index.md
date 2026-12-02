@@ -15,6 +15,8 @@ documents say, what the mathematics implies, and what a test would look like.
 
 - [The Stargate scalar-thought hypothesis](essays/0003-stargate-scalar-thought.md)
 - [Corpus concordance](../sources/analysis/stargate_concordance.md) (generated)
+- [Page-aware corpus hits](../sources/analysis/stargate_pages.md) (generated)
+- [Provenance notes](study/provenance-notes.md)
 - [Claim dossier: `stargate-scalar-thought`](claims/taxonomy.md#stargate-scalar-thought)
 
 ### 2. Whittaker and the two-scalar representation
@@ -22,16 +24,20 @@ documents say, what the mathematics implies, and what a test would look like.
 - [Whittaker's two potentials](essays/0001-whittaker-two-potentials.md)
 - [Volume 1 reading plan](study/whittaker-vol1-reading-plan.md)
 - [Volume 2: link-only note](study/whittaker-vol2-link-only.md)
+- [Glossary](study/glossary.md)
 
 ### 3. Tesla's engineering
 
 - [Tesla patent index](tesla/patent-index.md)
+- [Tesla patent families](tesla/patent-families.md)
 - [Tesla, wireless power, and earth resonance](essays/0002-tesla-wireless-power.md)
 - [Full patent catalog](../sources/catalog/tesla-patents.yml)
 
 ### 4. Claims and tests
 
 - [Claim taxonomy](claims/taxonomy.md)
+- [Evidence map](essays/0004-evidence-map.md)
+- [Experiment protocols](experiments/pre-registration-template.md)
 - [Timeline](study/timeline.md)
 - [12-week study guide](study/study-guide.md)
 - [Annotated bibliography](bibliography/bibliography.md)

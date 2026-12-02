@@ -1,0 +1,59 @@
+site_name: Scalar Physics
+site_description: Source-grounded notes on scalar potentials, aether history, Tesla, and the scalar-wave question
+docs_dir: docs
+# The docs link to repository files outside docs/ (sims, sources, tests).
+# GitHub Markdown remains the source-of-truth renderer; MkDocs does not validate
+# those repository-relative links.
+validation:
+  links:
+    not_found: ignore
+    absolute_links: ignore
+    unrecognized_links: ignore
+    anchors: ignore
+theme:
+  name: material
+  features:
+    - navigation.sections
+    - navigation.top
+    - content.code.copy
+markdown_extensions:
+  - attr_list
+  - footnotes
+  - md_in_html
+  - pymdownx.arithmatex:
+      generic: true
+  - pymdownx.superfences
+  - toc:
+      permalink: true
+extra_javascript:
+  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+nav:
+  - Home: index.md
+  - Methodology:
+      - Editorial stance: methodology/editorial-stance.md
+      - Evidence tiers: methodology/evidence-tiers.md
+      - Review checklist: methodology/review-checklist.md
+  - Essays:
+      - Whittaker's two potentials: essays/0001-whittaker-two-potentials.md
+      - Tesla wireless power: essays/0002-tesla-wireless-power.md
+      - Stargate scalar thought: essays/0003-stargate-scalar-thought.md
+      - Evidence map: essays/0004-evidence-map.md
+  - Claims: claims/taxonomy.md
+  - Study:
+      - Whittaker vol. 1 plan: study/whittaker-vol1-reading-plan.md
+      - Whittaker vol. 2 link-only: study/whittaker-vol2-link-only.md
+      - Glossary: study/glossary.md
+      - Timeline: study/timeline.md
+      - 12-week guide: study/study-guide.md
+      - Provenance notes: study/provenance-notes.md
+  - Experiments:
+      - Pre-registration template: experiments/pre-registration-template.md
+      - Longitudinal-mode null test: experiments/longitudinal-mode-null-test.md
+      - Blinded RV replication: experiments/blinded-rv-protocol.md
+      - Tesla coil efficiency: experiments/tesla-coil-efficiency.md
+      - Schumann observation: experiments/schumann-observation.md
+  - Tesla:
+      - Patent index: tesla/patent-index.md
+      - Patent families: tesla/patent-families.md
+  - Bibliography: bibliography/bibliography.md
+  - Figures: figures/README.md

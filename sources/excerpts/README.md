@@ -23,3 +23,17 @@ Rules:
   quotation as authoritative.
 - Keep excerpts under 300 words.
 - Prefer paraphrase plus citation when the exact wording is not needed.
+- Do not excerpt third-party copyrighted material. The Bearden paper in
+  `CIA-RDP96-00788R001900680014-4` is third-party and asserts copyright; the
+  essay quotes only a short phrase for identification and criticism.
+
+## Current excerpts
+
+- `cia/` — six short quotations from the 1994 research plan, the comprehensive
+  research plan, and the "Scalar Waves" memo. All are US government documents;
+  page text is OCR and is marked `ocr_uncertain: true`.
+- `tesla/` — claim 1 from US613809, US787412, and US1119732, extracted from the
+  local patent PDFs with `pdftotext`; page-image verification is still pending,
+  so the headers say `ocr_uncertain: true`.
+- `whittaker/` — empty; short quotations from the public-domain 1910 volume may
+  be added with page numbers.

@@ -1,6 +1,6 @@
 schema_version: 1
 collection: tesla-patents
-generated_at: '2026-12-02T10:42:01+00:00'
+generated_at: '2026-12-02T11:07:21+00:00'
 count: 111
 total_pages: 493
 sources:
@@ -37,16 +37,19 @@ sources:
     size_bytes: 181628
     sha256_local: 8037d03a2a85bc7bb404713ae84ad6304a5965a07f11cddda02cb2b57b015c9d
     local_path_hint: ~/Downloads/Tesla Patents/US334823.pdf
+  technology: Dynamo / regulator / commutator
+  patent_family: dynamo
   relevance:
     summary: Early dynamo engineering; disambiguates the cited us-613809 archive item.
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:56+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
+    retrieved_at: '2026-12-02T11:07:16+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
     metadata_confidence: curated
     verified: true
+    needs_review: false
   tags:
   - commutator
   - dynamo
@@ -55,14 +58,14 @@ sources:
   - tesla
 - id: tesla-us335786
   type: patent
-  title: Electric Arc Lamp
-  title_ocr: Electric Arc Lamp
+  title: Electric Arc lamp
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
-    filed: ''
+    filed: '1885-03-30'
     granted: '1886-02-09'
     retrieved: '2026-12-02'
   identifiers:
@@ -86,29 +89,33 @@ sources:
     size_bytes: 423173
     sha256_local: c0d3c9e9dc0ad7c213c2766118272b32139534d23ff2543249800d76c49e4dbe
     local_path_hint: ~/Downloads/Tesla Patents/US335786.pdf
+  technology: Lighting / high-frequency supply
+  patent_family: lighting
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Lighting / high-frequency supply patent: Electric Arc lamp.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:56+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:16+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - lighting
   - patent
   - tesla
 - id: tesla-us335787
   type: patent
-  title: Electricar Clamp
-  title_ocr: Electricar Clamp
+  title: Electric arc lamp
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
-    filed: ''
+    filed: '1885-07-13'
     granted: '1886-02-09'
     retrieved: '2026-12-02'
   identifiers:
@@ -132,23 +139,27 @@ sources:
     size_bytes: 549082
     sha256_local: 5706b77574d4129dbd81aad3a591b75b41933657fb5c8b904d6145c9a65cab80
     local_path_hint: ~/Downloads/Tesla Patents/US335787.pdf
+  technology: Lighting / high-frequency supply
+  patent_family: lighting
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Lighting / high-frequency supply patent: Electric arc lamp.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:56+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:16+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - lighting
   - patent
   - tesla
 - id: tesla-us336961
   type: patent
-  title: Regulator For Dynam0 Electric Machines
-  title_ocr: Regulator For Dynam0 Electric Machines
+  title: Regulator for dynamo electric machines
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -178,23 +189,27 @@ sources:
     size_bytes: 318778
     sha256_local: 43d81e6f5d1c983494bbb3541a97376503ca8005179d37ac88b34afcb3766352
     local_path_hint: ~/Downloads/Tesla Patents/US336961.pdf
+  technology: Dynamo / regulator / commutator
+  patent_family: dynamo
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Dynamo / regulator / commutator patent: Regulator for dynamo electric machines.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:56+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:16+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - dynamo
   - patent
   - tesla
 - id: tesla-us336962
   type: patent
-  title: Regulator For Dynamo Electric Machines
-  title_ocr: Regulator For Dynamo Electric Machines
+  title: Regulator for Dynamo Electric Machines
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -224,23 +239,27 @@ sources:
     size_bytes: 250753
     sha256_local: ed1638e14f6c5be827088d3d1a593fa0f026c66130ee14b06669c2e23c674f6c
     local_path_hint: ~/Downloads/Tesla Patents/US336962.pdf
+  technology: Dynamo / regulator / commutator
+  patent_family: dynamo
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Dynamo / regulator / commutator patent: Regulator for Dynamo Electric Machines.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:56+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - dynamo
   - patent
   - tesla
 - id: tesla-us350954
   type: patent
-  title: Regulator For Dynamo Electric Machines
-  title_ocr: Regulator For Dynamo Electric Machines
+  title: Regulator for Dynamo Electric Machines
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -270,29 +289,33 @@ sources:
     size_bytes: 282806
     sha256_local: 9b422ed4d9d78cde12b23371c933c1c32ce9e1ae433f8f36fad5f0446d374288
     local_path_hint: ~/Downloads/Tesla Patents/US350954A.pdf
+  technology: Dynamo / regulator / commutator
+  patent_family: dynamo
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Dynamo / regulator / commutator patent: Regulator for Dynamo Electric Machines.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:56+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - dynamo
   - patent
   - tesla
 - id: tesla-us359748
   type: patent
-  title: Dynamo Electric Machine
-  title_ocr: Dynamo Electric Machine
+  title: Dynamo electric machine
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
-    filed: ''
+    filed: '1886-01-14'
     granted: '1887-03-22'
     retrieved: '2026-12-02'
   identifiers:
@@ -316,17 +339,21 @@ sources:
     size_bytes: 432677
     sha256_local: 0bd375afca4604c1138868bcacf9a0c1b12d1f74ed25c45f3cc9089b338044ec
     local_path_hint: ~/Downloads/Tesla Patents/US359748.pdf
+  technology: Dynamo / regulator / commutator
+  patent_family: dynamo
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Dynamo / regulator / commutator patent: Dynamo electric machine.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:56+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - dynamo
   - patent
   - tesla
 - id: tesla-us381968
@@ -362,16 +389,19 @@ sources:
     size_bytes: 893447
     sha256_local: bb886d72d5a26058df0ce3a203dd114956f616702d561305dddf317d67d35eb6
     local_path_hint: ~/Downloads/Tesla Patents/US381968.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
     summary: AC induction motor using a rotating magnetic field.
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:56+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
     metadata_confidence: curated
     verified: true
+    needs_review: false
   tags:
   - ac-motor
   - patent
@@ -380,13 +410,13 @@ sources:
 - id: tesla-us381969
   type: patent
   title: Electro Magnetic Motor
-  title_ocr: Electro Magnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
-    filed: ''
+    filed: '1887-11-30'
     granted: '1888-05-01'
     retrieved: '2026-12-02'
   identifiers:
@@ -410,23 +440,27 @@ sources:
     size_bytes: 367475
     sha256_local: 65947ed38c77928d5d33c129d1e6544c240cf720464e3c5fe0c0d8dc6dc9dc23
     local_path_hint: ~/Downloads/Tesla Patents/US381969.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Electro Magnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:56+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us381970
   type: patent
-  title: System Of Electrical Distribution
-  title_ocr: System Of Electrical Distribution
+  title: System of Electrical Distribution
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -456,23 +490,27 @@ sources:
     size_bytes: 479461
     sha256_local: 6422e28c15cc4a211826b788044b1905c59da0cb2027b4e20d409695ac546eff
     local_path_hint: ~/Downloads/Tesla Patents/US381970.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: System of Electrical Distribution.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:56+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us382279
   type: patent
   title: Electro Magnetic Motor
-  title_ocr: Electro Magnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -502,17 +540,21 @@ sources:
     size_bytes: 588965
     sha256_local: 5e0528c598982e3633c9c826ce20d218ab74717ee74203334cdd817c95ab98fd
     local_path_hint: ~/Downloads/Tesla Patents/US382279.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Electro Magnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:56+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us382280
@@ -548,25 +590,29 @@ sources:
     size_bytes: 925095
     sha256_local: 2d53b241cd8e5c6b52393ef0b77b74115fc5912f118443aa7e96f0bc46d84436
     local_path_hint: ~/Downloads/Tesla Patents/US382280.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
     summary: Polyphase AC power transmission.
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:56+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
     metadata_confidence: curated
     verified: true
+    needs_review: false
   tags:
   - patent
   - polyphase
   - power-transmission
   - tesla
+  - wireless-power
 - id: tesla-us382281
   type: patent
-  title: Electrical Transmission Of Power
-  title_ocr: Electrical Transmission Of Power
+  title: Electrical Transmission of Power
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -596,23 +642,27 @@ sources:
     size_bytes: 399306
     sha256_local: 567c264bb60dde6030ca3cd4826a46d5de73837f712c09deb5cdca419b0dce8d
     local_path_hint: ~/Downloads/Tesla Patents/US382281.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: Electrical Transmission of Power.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:56+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us382282
   type: patent
-  title: Method Of Converting And Distributing Electric Currents
-  title_ocr: Method Of Converting And Distributing Electric Currents
+  title: Method of Converting and Distributing Electric Currents
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -642,23 +692,27 @@ sources:
     size_bytes: 476473
     sha256_local: c0475992d39644033af2b6e8d538cdac45c90839119b9f8dec720329c53268f7
     local_path_hint: ~/Downloads/Tesla Patents/US382282.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Method of Converting and Distributing Electric Currents.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:56+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us382845
   type: patent
-  title: Commutator For Dynamo Electric Machines
-  title_ocr: Commutator For Dynamo Electric Machines
+  title: Commutator for dynamo electric machines
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -688,23 +742,27 @@ sources:
     size_bytes: 466717
     sha256_local: 3ab8b470a3623095625b3fa7626269b0f23a9206b31b8c60beb5a4b0dcc4355a
     local_path_hint: ~/Downloads/Tesla Patents/US382845.pdf
+  technology: Dynamo / regulator / commutator
+  patent_family: dynamo
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Dynamo / regulator / commutator patent: Commutator for dynamo electric machines.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:56+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - dynamo
   - patent
   - tesla
 - id: tesla-us390413
   type: patent
-  title: System Of Electrical Distribution
-  title_ocr: System Of Electrical Distribution
+  title: System of electrical distribution
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -734,23 +792,27 @@ sources:
     size_bytes: 387517
     sha256_local: 99e88e424a53a192313ea63b47babe17558e04bddc3ec3e95f3df883d339a2ad
     local_path_hint: ~/Downloads/Tesla Patents/US390413.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: System of electrical distribution.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us390414
   type: patent
   title: Dynamo Electric Machine
-  title_ocr: Dynamo Electric Machine
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -780,23 +842,27 @@ sources:
     size_bytes: 389457
     sha256_local: c0fd9d40687cc795680a70869e1840dab17744fdf6623584fcfb52c83c9951ec
     local_path_hint: ~/Downloads/Tesla Patents/US390414.pdf
+  technology: Dynamo / regulator / commutator
+  patent_family: dynamo
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Dynamo / regulator / commutator patent: Dynamo Electric Machine.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - dynamo
   - patent
   - tesla
 - id: tesla-us390415
   type: patent
-  title: Dynamo Electric Machine Or Motor
-  title_ocr: Dynamo Electric Machine Or Motor
+  title: Dynamo Electric Machine or Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -826,23 +892,27 @@ sources:
     size_bytes: 211575
     sha256_local: b4e9200f9da2747a0f5efb8a76baf39a2372b5d149fc8cfa8c4f8ea6e3897987
     local_path_hint: ~/Downloads/Tesla Patents/US390415.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Dynamo Electric Machine or Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us390721
   type: patent
   title: Dynamo Electric Machine
-  title_ocr: Dynamo Electric Machine
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -872,30 +942,34 @@ sources:
     size_bytes: 394278
     sha256_local: 3ae3cad490c28442fd1f5250051ad03b180b1d1957440b5972fb8f196af77c3f
     local_path_hint: ~/Downloads/Tesla Patents/US390721.pdf
+  technology: Dynamo / regulator / commutator
+  patent_family: dynamo
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Dynamo / regulator / commutator patent: Dynamo Electric Machine.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - dynamo
   - patent
   - tesla
 - id: tesla-us390820
   type: patent
-  title: Regulator For Alternate Current Motors
-  title_ocr: Regulator For Alternate Current Motors
+  title: Regulator for Alternate Current Motors
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
     filed: ''
-    granted: ''
+    granted: '1888-10-09'
     retrieved: '2026-12-02'
   identifiers:
     patent_number: US390820
@@ -918,30 +992,34 @@ sources:
     size_bytes: 432598
     sha256_local: 1eb1d4a122d40df908bc8a73a8c1d01825dc5378bafb5fe4f9bd706110c52dc7
     local_path_hint: ~/Downloads/Tesla Patents/US390820.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Regulator for Alternate Current Motors.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us396121
   type: patent
   title: Thermo Magnetic Motor
-  title_ocr: Thermo Magnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
     filed: ''
-    granted: '1889-01-15'
+    granted: '1888-01-15'
     retrieved: '2026-12-02'
   identifiers:
     patent_number: US396121
@@ -964,23 +1042,27 @@ sources:
     size_bytes: 322907
     sha256_local: 9623794f9a7695fafb390330aee24b116bef945991bdbfde14b14f7094350920
     local_path_hint: ~/Downloads/Tesla Patents/US396121.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Thermo Magnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us401520
   type: patent
-  title: Method Of Operating Electro Magnetic Motors
-  title_ocr: Method Of Operating Electro Magnetic Motors
+  title: Method of Operating Electro Magnetic Motors
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1010,23 +1092,27 @@ sources:
     size_bytes: 478649
     sha256_local: 65f16885f1b1af464dd3c3178d3ba3e95fed878fe5ebb88d31d167456a30732e
     local_path_hint: ~/Downloads/Tesla Patents/US401520.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Method of Operating Electro Magnetic Motors.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us405858
   type: patent
   title: Electro Magnetic Motor
-  title_ocr: Electro Magnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1056,23 +1142,27 @@ sources:
     size_bytes: 349025
     sha256_local: d95429ea7f006f20463210e6e0165a8c493c54b3687d0155e084ffaf583e74c7
     local_path_hint: ~/Downloads/Tesla Patents/US405858.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Electro Magnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us405859
   type: patent
-  title: Method Of Electrical Power Transmission
-  title_ocr: Method Of Electrical Power Transmission
+  title: Method of Electrical Power Transmission
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1102,23 +1192,27 @@ sources:
     size_bytes: 207353
     sha256_local: a07c7174fe715f9ca5fb497ee65a159f6780e1f58e759e688ce2d6f5c80310e2
     local_path_hint: ~/Downloads/Tesla Patents/US405859.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Method of Electrical Power Transmission.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us406968
   type: patent
   title: Dynamo Electric Machine
-  title_ocr: Dynamo Electric Machine
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1148,30 +1242,34 @@ sources:
     size_bytes: 287868
     sha256_local: 4e61a828dcaa539452e62203c494dd267a84219b9cc54e206e2c49295de8ce47
     local_path_hint: ~/Downloads/Tesla Patents/US406968.pdf
+  technology: Dynamo / regulator / commutator
+  patent_family: dynamo
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Dynamo / regulator / commutator patent: Dynamo Electric Machine.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - dynamo
   - patent
   - tesla
 - id: tesla-us413353
   type: patent
-  title: METHOD OF OBTAINING DIRECT FROM ALTERNATING CURRENTs
-  title_ocr: METHOD OF OBTAINING DIRECT FROM ALTERNATING CURRENTs
+  title: Method of Obtaining Direct current from Alternating Currents
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
     filed: ''
-    granted: ''
+    granted: '1889-10-22'
     retrieved: '2026-12-02'
   identifiers:
     patent_number: US413353
@@ -1194,23 +1292,27 @@ sources:
     size_bytes: 669799
     sha256_local: 65d17d965cd538894201e2aa600216d42cfa371b753ff5055383ffac1c1b7edb
     local_path_hint: ~/Downloads/Tesla Patents/US413353.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Method of Obtaining Direct current from Alternating Currents.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us416191
   type: patent
-  title: Electro Magnetic Motor
-  title_ocr: Electro Magnetic Motor
+  title: Electro-Magnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1240,23 +1342,27 @@ sources:
     size_bytes: 281922
     sha256_local: f9c2b3f544f82e43071073d613e2e23151fb872175e973ba1355194236fe1e93
     local_path_hint: ~/Downloads/Tesla Patents/US416191.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Electro-Magnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:17+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us416192
   type: patent
-  title: Method Of Operatingelectro Magnetic Motors
-  title_ocr: Method Of Operatingelectro Magnetic Motors
+  title: Method of Operating Electro-Magnetic Motors
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1286,23 +1392,27 @@ sources:
     size_bytes: 360473
     sha256_local: b9b7e6388d78af59a4a72af9e3dc11556607b24e68c02e240a94dad5f4ae9884
     local_path_hint: ~/Downloads/Tesla Patents/US416192.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Method of Operating Electro-Magnetic Motors.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us416193
   type: patent
-  title: Company, Of Same Place
-  title_ocr: Company, Of Same Place
+  title: Electro-Magnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1332,23 +1442,27 @@ sources:
     size_bytes: 220767
     sha256_local: ed249265676d300f66b0e7974ff09692c41ac1674b2cec94a8d18dff3e71a4d7
     local_path_hint: ~/Downloads/Tesla Patents/US416193.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Electro-Magnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us416194
   type: patent
   title: Electric Motor
-  title_ocr: Electric Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1378,23 +1492,27 @@ sources:
     size_bytes: 185602
     sha256_local: b2d9280cad1787fb5fd8e9e33a2669bb6aabb178e25de2aac7ca764449df9e2a
     local_path_hint: ~/Downloads/Tesla Patents/US416194.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Electric Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us416195
   type: patent
-  title: Electro Magnetic Motor
-  title_ocr: Electro Magnetic Motor
+  title: Electro-Magnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1424,23 +1542,27 @@ sources:
     size_bytes: 456387
     sha256_local: caceac8dbc916a8fb0a097339d6fbf17f71e8c3e96a5978da3eecd0d86179ebf
     local_path_hint: ~/Downloads/Tesla Patents/US416195.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Electro-Magnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us417794
   type: patent
-  title: Armature For Electric Machines
-  title_ocr: Armature For Electric Machines
+  title: Armature for Electric Machines
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1470,23 +1592,27 @@ sources:
     size_bytes: 312198
     sha256_local: c8c26b226c0554f1a17df88f8304d0f2e716dcacc280bde211821c47f9b8a6b7
     local_path_hint: ~/Downloads/Tesla Patents/US417794.pdf
+  technology: Dynamo / regulator / commutator
+  patent_family: dynamo
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Dynamo / regulator / commutator patent: Armature for Electric Machines.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - dynamo
   - patent
   - tesla
 - id: tesla-us418248
   type: patent
-  title: Electro Magnetic Motor
-  title_ocr: Electro Magnetic Motor
+  title: Electro-Magnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1516,23 +1642,27 @@ sources:
     size_bytes: 197865
     sha256_local: cfa8a74cddc49bd26f9a8951eb0057c5667efab331f5ec7cff1e2edd0903aa1e
     local_path_hint: ~/Downloads/Tesla Patents/US418248.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Electro-Magnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us424036
   type: patent
-  title: Electro Magnetic Motor
-  title_ocr: Electro Magnetic Motor
+  title: Electro-Magnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1562,23 +1692,27 @@ sources:
     size_bytes: 378750
     sha256_local: 32d9a8bb50d503845b64e5b92af8e994e6e16f0f3b9e56f187a89210039a5700
     local_path_hint: ~/Downloads/Tesla Patents/US424036.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Electro-Magnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us428057
   type: patent
   title: Pyromagneto Electric Generator
-  title_ocr: Pyromagneto Electric Generator
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1608,23 +1742,27 @@ sources:
     size_bytes: 249438
     sha256_local: acfc4d9cb9b3bb99cfff39e2bc075a86e5ecc157e39cf60687f79072e3c829d9
     local_path_hint: ~/Downloads/Tesla Patents/US428057.pdf
+  technology: Dynamo / regulator / commutator
+  patent_family: dynamo
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Dynamo / regulator / commutator patent: Pyromagneto Electric Generator.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - dynamo
   - patent
   - tesla
 - id: tesla-us433700
   type: patent
-  title: Alternating Current Electro Magnetic Motor, |
-  title_ocr: Alternating Current Electro Magnetic Motor, |
+  title: Alternating-Current Electro-Magnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1654,23 +1792,27 @@ sources:
     size_bytes: 279815
     sha256_local: 272b2fc18c549f87cf3a67081896fc19f03292d2ed4df86b320a979286ee7b21
     local_path_hint: ~/Downloads/Tesla Patents/US433700.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Alternating-Current Electro-Magnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us433701
   type: patent
-  title: Alternating Current Motor
-  title_ocr: Alternating Current Motor
+  title: Alternating-Current Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1700,23 +1842,27 @@ sources:
     size_bytes: 267471
     sha256_local: b344bc0c2ffaaf5e7c24ca4d09b393a69435cf0d18593acf2669cf2b1f795ee0
     local_path_hint: ~/Downloads/Tesla Patents/US433701.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Alternating-Current Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us433702
   type: patent
-  title: Company, Of Same Place. - Electrical Tran Sform Er Or In Du Ction Devce
-  title_ocr: Company, Of Same Place. - Electrical Tran Sform Er Or In Du Ction Devce
+  title: Electrical Transformer Or Induction Device
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1746,23 +1892,27 @@ sources:
     size_bytes: 291041
     sha256_local: 2f6f59cdc15e26f1de83c507d62c0371b4fe017c14d3666c0c5895119d3e3e8c
     local_path_hint: ~/Downloads/Tesla Patents/US433702.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: Electrical Transformer Or Induction Device.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:57+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us433703
   type: patent
-  title: Electro Magnetic Motor
-  title_ocr: Electro Magnetic Motor
+  title: Electro-Magnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1792,23 +1942,27 @@ sources:
     size_bytes: 324357
     sha256_local: 5c5545d6b6c9adbd853faa35d1582bde7d4893a3d2c62c2df098c43dd2d3c92b
     local_path_hint: ~/Downloads/Tesla Patents/US433703.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Electro-Magnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us445207
   type: patent
-  title: Electro Magnetic Motor
-  title_ocr: Electro Magnetic Motor
+  title: Electro-Magnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1838,23 +1992,27 @@ sources:
     size_bytes: 316126
     sha256_local: bb0b5b7e367f097897e1e78dbca93217d7aa5404e040f6e46a21181443679529
     local_path_hint: ~/Downloads/Tesla Patents/US445207.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Electro-Magnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us447920
   type: patent
-  title: Method Of Operating Arc Lamps
-  title_ocr: Method Of Operating Arc Lamps
+  title: Method of Operating Arc-Lamps
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1884,23 +2042,27 @@ sources:
     size_bytes: 247047
     sha256_local: 762f47af716e129739753c790a979ae445856192620caa25388d8e78cfa87bd7
     local_path_hint: ~/Downloads/Tesla Patents/US447920.pdf
+  technology: Lighting / high-frequency supply
+  patent_family: lighting
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Lighting / high-frequency supply patent: Method of Operating Arc-Lamps.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - lighting
   - patent
   - tesla
 - id: tesla-us447921
   type: patent
   title: Alternating Electric Current Generator
-  title_ocr: Alternating Electric Current Generator
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -1930,17 +2092,21 @@ sources:
     size_bytes: 516876
     sha256_local: 4b171342c7ae7b0d34fd339d7562e5a6a8f191eea3a2fcb29c8b70f56c8386a0
     local_path_hint: ~/Downloads/Tesla Patents/US447921.pdf
+  technology: Dynamo / regulator / commutator
+  patent_family: dynamo
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Dynamo / regulator / commutator patent: Alternating Electric Current Generator.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - dynamo
   - patent
   - tesla
 - id: tesla-us454622
@@ -1976,16 +2142,19 @@ sources:
     size_bytes: 578271
     sha256_local: e783956c9840a06fedb7a230618f70b05f71d6c5cb6c9b2f01b87c3486f95fe0
     local_path_hint: ~/Downloads/Tesla Patents/US454622.pdf
+  technology: Lighting / high-frequency supply
+  patent_family: lighting
   relevance:
     summary: High-frequency, high-potential lighting supply; resonant/disruptive discharge context.
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
     metadata_confidence: curated
     verified: true
+    needs_review: false
   tags:
   - high-frequency
   - lighting
@@ -1994,8 +2163,8 @@ sources:
   - tesla
 - id: tesla-us455067
   type: patent
-  title: Electro Magnetic Motor
-  title_ocr: Electro Magnetic Motor
+  title: Electro-Magnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2025,23 +2194,27 @@ sources:
     size_bytes: 389714
     sha256_local: 98269441d7ba2c6719aa4f7f83c86151884a9e4d9f3d7454d0f374058c6f12f9
     local_path_hint: ~/Downloads/Tesla Patents/US455067.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Electro-Magnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us455068
   type: patent
   title: Electrical Meter
-  title_ocr: Electrical Meter
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2071,23 +2244,27 @@ sources:
     size_bytes: 308693
     sha256_local: 0bbc1c10b107dcfa0a0eeafebf1bb8353eccf39e8cc7b6d8189330a79cc3ed21
     local_path_hint: ~/Downloads/Tesla Patents/US455068.pdf
+  technology: Sensor / measurement
+  patent_family: sensor-measurement
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Sensor / measurement patent: Electrical Meter.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
+  - sensor-measurement
   - tesla
 - id: tesla-us455069
   type: patent
   title: Electric Incandescent Lamp
-  title_ocr: Electric Incandescent Lamp
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2117,23 +2294,27 @@ sources:
     size_bytes: 338527
     sha256_local: 7d2fe4880fb275e227d38bd1ef6a9e7eedddc13638fcddbd7da32243bc2507a5
     local_path_hint: ~/Downloads/Tesla Patents/US455069.pdf
+  technology: Lighting / high-frequency supply
+  patent_family: lighting
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Lighting / high-frequency supply patent: Electric Incandescent Lamp.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - lighting
   - patent
   - tesla
 - id: tesla-us459772
   type: patent
-  title: Electro Magnetic Motor
-  title_ocr: Electro Magnetic Motor
+  title: Electro-Magnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2163,23 +2344,27 @@ sources:
     size_bytes: 443907
     sha256_local: 9f57726b65043a50a2016ad3b668807c29ba6e0957f4061f2d6446564cc2bf8b
     local_path_hint: ~/Downloads/Tesla Patents/US459772.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Electro-Magnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us462418
   type: patent
-  title: Distribution
-  title_ocr: Distribution
+  title: Method of and Apparatus for Electrical Conversion and Distribution
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2209,23 +2394,27 @@ sources:
     size_bytes: 373814
     sha256_local: 9bcf08709555465c4f39c55aea35e765aa0d765510ec3a30f2f34002924c7ee0
     local_path_hint: ~/Downloads/Tesla Patents/US462418.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: Method of and Apparatus for Electrical Conversion and Distribution.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us464666
   type: patent
-  title: Electro Magnetic Motor
-  title_ocr: Electro Magnetic Motor
+  title: Electro-Magnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2255,23 +2444,27 @@ sources:
     size_bytes: 209843
     sha256_local: 3b5c3d14229198e3b43a463f35c05f4f4ae2ecda51cfa2ae769be92c15c4eabc
     local_path_hint: ~/Downloads/Tesla Patents/US464666.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Electro-Magnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:18+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us464667
   type: patent
   title: Electrical Condenser
-  title_ocr: Electrical Condenser
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2301,23 +2494,27 @@ sources:
     size_bytes: 132481
     sha256_local: f0d87220f37323e2063759c91d5e5ba3cb79a92fcd34122c2a71edb3232a17b4
     local_path_hint: ~/Downloads/Tesla Patents/US464667.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: Electrical Condenser.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us487796
   type: patent
-  title: System Of Electrical Transmission Of Power
-  title_ocr: System Of Electrical Transmission Of Power
+  title: System of Electrical Transmission of Power
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2347,23 +2544,27 @@ sources:
     size_bytes: 597370
     sha256_local: e8a3c05497240de870009ca569115d851bad5db8ab68ed2a584241cc5192880b
     local_path_hint: ~/Downloads/Tesla Patents/US487796.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: System of Electrical Transmission of Power.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us511559
   type: patent
-  title: Company, Of Samie Place
-  title_ocr: Company, Of Samie Place
+  title: Electrical Transmission of Power
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2393,23 +2594,27 @@ sources:
     size_bytes: 273394
     sha256_local: d47d56b31ef647be3650ca162910b95e4d336b2d2fbb382adb16d84af0ae2233
     local_path_hint: ~/Downloads/Tesla Patents/US511559.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: Electrical Transmission of Power.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us511915
   type: patent
-  title: ELECTRICAL TRANSMISSION OF Pow
-  title_ocr: ELECTRICAL TRANSMISSION OF Pow
+  title: Electrical Transmission of Power
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2439,23 +2644,27 @@ sources:
     size_bytes: 330787
     sha256_local: ebffb3685e93577f644ea59be3d848f5918046c828a35c6a4cf0a1df4d8992a7
     local_path_hint: ~/Downloads/Tesla Patents/US511915.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: Electrical Transmission of Power.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us511916
   type: patent
   title: Electric Generator
-  title_ocr: Electric Generator
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2485,23 +2694,27 @@ sources:
     size_bytes: 769744
     sha256_local: a106a5069b1f77a78430d6d3f84ad4c3482c53744bdb5ea1886b36969f204674
     local_path_hint: ~/Downloads/Tesla Patents/US511916.pdf
+  technology: Dynamo / regulator / commutator
+  patent_family: dynamo
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Dynamo / regulator / commutator patent: Electric Generator.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - dynamo
   - patent
   - tesla
 - id: tesla-us512340
   type: patent
-  title: G0Ii, For Electro Magnets
-  title_ocr: G0Ii, For Electro Magnets
+  title: Coil for Electro-Magnets
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2531,23 +2744,27 @@ sources:
     size_bytes: 260919
     sha256_local: 571ce0e4efee13e09d24f42801c031a5eb3e35ea77da5b34ee677ffb94da69ad
     local_path_hint: ~/Downloads/Tesla Patents/US512340.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: Coil for Electro-Magnets.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us514167
   type: patent
   title: Electrical Conductor
-  title_ocr: Electrical Conductor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2577,23 +2794,27 @@ sources:
     size_bytes: 223075
     sha256_local: 4d68070203a90769ccf080434b760552df6dd3b7811b7b714b950c8aa3796edc
     local_path_hint: ~/Downloads/Tesla Patents/US514167.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Electrical Conductor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us514168
   type: patent
-  title: Means For Generating Electric Currents
-  title_ocr: Means For Generating Electric Currents
+  title: Means for Generating Electric Currents
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2623,23 +2844,27 @@ sources:
     size_bytes: 300832
     sha256_local: 3d8a3fbf23263556601a7b046814fae96e53afb63ce0ba0a3d39296772a01df7
     local_path_hint: ~/Downloads/Tesla Patents/US514168.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Means for Generating Electric Currents.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us514169
   type: patent
-  title: Reoiprooating Engine
-  title_ocr: Reoiprooating Engine
+  title: Reciprocating Engine
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2669,23 +2894,27 @@ sources:
     size_bytes: 549836
     sha256_local: 385e0e9c1d156430b956cfe45a3eca4ba3f3339c1259e8f7d14bba8b66758458
     local_path_hint: ~/Downloads/Tesla Patents/US514169.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Reciprocating Engine.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us514170
   type: patent
   title: Incandescent Electric Light
-  title_ocr: Incandescent Electric Light
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2715,23 +2944,27 @@ sources:
     size_bytes: 177272
     sha256_local: 0ead709b39d3ed7acf71b990cd912b7353cb3078a79a401f658f62c6b751ef16
     local_path_hint: ~/Downloads/Tesla Patents/US514170.pdf
+  technology: Lighting / high-frequency supply
+  patent_family: lighting
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Lighting / high-frequency supply patent: Incandescent Electric Light.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - lighting
   - patent
   - tesla
 - id: tesla-us514972
   type: patent
   title: Electric Railway System
-  title_ocr: Electric Railway System
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2761,23 +2994,27 @@ sources:
     size_bytes: 283561
     sha256_local: 2aa24fa731b7f3537452b9ef0da5869f99270ab45d7e018f2957ba7214fe199f
     local_path_hint: ~/Downloads/Tesla Patents/US514972.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Electric Railway System.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:58+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us514973
   type: patent
   title: Electrical Meter
-  title_ocr: Electrical Meter
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2807,23 +3044,27 @@ sources:
     size_bytes: 288502
     sha256_local: 1880932bcb283620699676871a5265e4fadfa3655845fc562929a38cc4bd124b
     local_path_hint: ~/Downloads/Tesla Patents/US514973.pdf
+  technology: Sensor / measurement
+  patent_family: sensor-measurement
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Sensor / measurement patent: Electrical Meter.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
+  - sensor-measurement
   - tesla
 - id: tesla-us517900
   type: patent
-  title: 'Steam Engine. '
-  title_ocr: 'Steam Engine. '
+  title: Steam Engine
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2853,23 +3094,27 @@ sources:
     size_bytes: 505758
     sha256_local: bc095370cf84cfafa9323e3b813f26114fccad3c050ae1babe3c62a67df60c80
     local_path_hint: ~/Downloads/Tesla Patents/US517900.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Steam Engine.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us524426
   type: patent
   title: Electromagnetic Motor
-  title_ocr: Electromagnetic Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2899,23 +3144,27 @@ sources:
     size_bytes: 273979
     sha256_local: 70db1f727a8574ba96d37c913a672063ac2238c5c3f60fae62758be2cbc4ee3d
     local_path_hint: ~/Downloads/Tesla Patents/US524426.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Electromagnetic Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us555190
   type: patent
   title: Alternating Motor
-  title_ocr: Alternating Motor
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2945,23 +3194,27 @@ sources:
     size_bytes: 396329
     sha256_local: e56ec2b5877df32bee06ad3b129ec76ecd2492bb38df1994c207397a0339dfad
     local_path_hint: ~/Downloads/Tesla Patents/US555190.pdf
+  technology: AC motor / rotating field
+  patent_family: ac-motor
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'AC motor / rotating field patent: Alternating Motor.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - ac-motor
   - patent
   - tesla
 - id: tesla-us567818
   type: patent
-  title: Eectrical Conden Ser
-  title_ocr: Eectrical Conden Ser
+  title: Electrical Condenser
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -2991,23 +3244,27 @@ sources:
     size_bytes: 230421
     sha256_local: 079e16364e529c8a1d9ade63fbd9f5b010f155120b32c8c4acd6be021cbeb215
     local_path_hint: ~/Downloads/Tesla Patents/US567818.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: Electrical Condenser.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us568176
   type: patent
-  title: Apparatus For Producing Electric Currents Of High Frequency And Potential
-  title_ocr: Apparatus For Producing Electric Currents Of High Frequency And Potential
+  title: Apparatus for Producing Electrical Currents of High Frequency and Potential
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -3037,23 +3294,27 @@ sources:
     size_bytes: 349874
     sha256_local: e1075f8d71b28b82099cffd63dc0f6a3a850ed799b9f749e175b45d4fdc6ba4a
     local_path_hint: ~/Downloads/Tesla Patents/US568176.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Apparatus for Producing Electrical Currents of High Frequency and Potential.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us568177
   type: patent
-  title: Apparatus For Producing Ozone
-  title_ocr: Apparatus For Producing Ozone
+  title: Apparatus for Producing Ozone
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -3083,30 +3344,34 @@ sources:
     size_bytes: 313716
     sha256_local: 97e084f43640c9a1274b91181c3635044a7b921193c4032551d404306b40c8f4
     local_path_hint: ~/Downloads/Tesla Patents/US568177.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Apparatus for Producing Ozone.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us568178
   type: patent
-  title: METHOD OF REGULATING APPARATUS FOR PRODUCING CURRENTs OF HIGH FREQUENCY
-  title_ocr: METHOD OF REGULATING APPARATUS FOR PRODUCING CURRENTs OF HIGH FREQUENCY
+  title: Method of Regulating Apparatus for Producing Electric Currents of High Frequency
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
     filed: ''
-    granted: ''
+    granted: '1896-09-22'
     retrieved: '2026-12-02'
   identifiers:
     patent_number: US568178
@@ -3129,23 +3394,27 @@ sources:
     size_bytes: 462645
     sha256_local: 6faf8ef6e9e0eeb088fad91fd355c563333cfba6fb26f338b9346fe6dca58336
     local_path_hint: ~/Downloads/Tesla Patents/US568178.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Method of Regulating Apparatus for Producing Electric Currents of High Frequency.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us568179
   type: patent
-  title: Method Of And Apparatus For Producing Currents Of High Frequency
-  title_ocr: Method Of And Apparatus For Producing Currents Of High Frequency
+  title: Method of and Apparatus for Producing Currents of High Frequency
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -3175,23 +3444,27 @@ sources:
     size_bytes: 395164
     sha256_local: bc715ebb6f70a0ca435cf4dd9fecc72eb3e66bfec9d775ed160215f6347bb500
     local_path_hint: ~/Downloads/Tesla Patents/US568179.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Method of and Apparatus for Producing Currents of High Frequency.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us568180
   type: patent
-  title: APPARATUS FOR PRODUCING ELECTRICAL CURRENTs OF HIGH FREQUENCY
-  title_ocr: APPARATUS FOR PRODUCING ELECTRICAL CURRENTs OF HIGH FREQUENCY
+  title: Apparatus for Producing Electrical Currents of High Frequency
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -3221,23 +3494,27 @@ sources:
     size_bytes: 401066
     sha256_local: 665edac7b58d61b06e141a0021b1b012e9814b9ae8e678fe302c3536eebf49e7
     local_path_hint: ~/Downloads/Tesla Patents/US568180.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Apparatus for Producing Electrical Currents of High Frequency.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us577670
   type: patent
-  title: Apparatus For Producing Electrio Currents Of High Frequency
-  title_ocr: Apparatus For Producing Electrio Currents Of High Frequency
+  title: Apparatus for Producing Electric Currents of High Frequency
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -3267,23 +3544,27 @@ sources:
     size_bytes: 335825
     sha256_local: c78e52635776968965ab4a4708494f107553cfebef9dc001dafd253e760842ab
     local_path_hint: ~/Downloads/Tesla Patents/US577670.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Apparatus for Producing Electric Currents of High Frequency.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us577671
   type: patent
-  title: Manufacture Of Electrical Condensers, 00Ils, & C
-  title_ocr: Manufacture Of Electrical Condensers, 00Ils, & C
+  title: Manufacture of Electrical Condensers, Coils and Similar Devices
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -3313,23 +3594,27 @@ sources:
     size_bytes: 257550
     sha256_local: 339f040c639b279a1872070845e863a5e3cf77dd37a3e02b1b228e6a5c1226b2
     local_path_hint: ~/Downloads/Tesla Patents/US577671.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: Manufacture of Electrical Condensers, Coils and Similar Devices.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us583953
   type: patent
-  title: APPARATUS FOR PRODUCING CURRENTs OF HIGH FREQUENCY
-  title_ocr: APPARATUS FOR PRODUCING CURRENTs OF HIGH FREQUENCY
+  title: Apparatus for Producing Currents of High Frequency
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -3359,23 +3644,27 @@ sources:
     size_bytes: 326799
     sha256_local: 0f3449b5f3485d9ce92dafd0f1e425b08c670ee5a117873b2100d1e4c9aa006a
     local_path_hint: ~/Downloads/Tesla Patents/US583953.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Apparatus for Producing Currents of High Frequency.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:19+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us593138
   type: patent
   title: Electrical Transformer
-  title_ocr: Electrical Transformer
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -3405,30 +3694,34 @@ sources:
     size_bytes: 419371
     sha256_local: 3b534b7d7328666c71ffc6380cf16d890ddbadb502835e52d614cd1fd4b87dee
     local_path_hint: ~/Downloads/Tesla Patents/US593138.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: Electrical Transformer.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: true
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us609245
   type: patent
-  title: Electrical Crcuit Controller
-  title_ocr: Electrical Crcuit Controller
+  title: Electrical Circuit Controller
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
     filed: '1897-12-02'
-    granted: '1898-08-06'
+    granted: '1898-08-16'
     retrieved: '2026-12-02'
   identifiers:
     patent_number: US609245
@@ -3451,30 +3744,34 @@ sources:
     size_bytes: 617880
     sha256_local: af51cedb8cc91f6e18f2b768287163c9109ce17f76bf7c21361f07cee18e8c01
     local_path_hint: ~/Downloads/Tesla Patents/US609245.pdf
+  technology: Control / signaling
+  patent_family: control-signaling
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Control / signaling patent: Electrical Circuit Controller.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - control-signaling
   - patent
   - tesla
 - id: tesla-us609246
   type: patent
-  title: Electrc Circuit Controller
-  title_ocr: Electrc Circuit Controller
+  title: Electric Circuit Controller
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
     filed: '1898-02-28'
-    granted: '1898-08-06'
+    granted: '1898-08-16'
     retrieved: '2026-12-02'
   identifiers:
     patent_number: US609246
@@ -3497,22 +3794,26 @@ sources:
     size_bytes: 436299
     sha256_local: 44af9ac2b49db3f3b442fbe56344eb30fbb8d9f0cc6d48d24fa9a0966653dd3f
     local_path_hint: ~/Downloads/Tesla Patents/US609246.pdf
+  technology: Control / signaling
+  patent_family: control-signaling
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Control / signaling patent: Electric Circuit Controller.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - control-signaling
   - patent
   - tesla
 - id: tesla-us609247
   type: patent
-  title: US609247 (OCR title unverified)
+  title: Electric Circuit Controller
   title_ocr: null
   creators:
   - family: Tesla
@@ -3543,23 +3844,27 @@ sources:
     size_bytes: 367993
     sha256_local: 44a54195ac8306b95a3ced7eddf3681c339ad50e665a762b2bca4b6203e4ec2b
     local_path_hint: ~/Downloads/Tesla Patents/US609247.pdf
+  technology: Control / signaling
+  patent_family: control-signaling
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Control / signaling patent: Electric Circuit Controller.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - control-signaling
   - patent
   - tesla
 - id: tesla-us609248
   type: patent
   title: Electric Circuit Controller
-  title_ocr: Electric Circuit Controller
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -3589,23 +3894,27 @@ sources:
     size_bytes: 379121
     sha256_local: 5e9c4261693ab1004fe190b46bd0ea45ca26a142a5982bde246486c0b09116d7
     local_path_hint: ~/Downloads/Tesla Patents/US609248.pdf
+  technology: Control / signaling
+  patent_family: control-signaling
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Control / signaling patent: Electric Circuit Controller.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - control-signaling
   - patent
   - tesla
 - id: tesla-us609249
   type: patent
-  title: Electric Crcuit Controller
-  title_ocr: Electric Crcuit Controller
+  title: Electric Circuit Controller
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -3635,23 +3944,27 @@ sources:
     size_bytes: 385937
     sha256_local: c57bf65b9d9d6baf8966e5e45285f9bfeffcfeb94e03ea0ad4121664a182640a
     local_path_hint: ~/Downloads/Tesla Patents/US609249.pdf
+  technology: Control / signaling
+  patent_family: control-signaling
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Control / signaling patent: Electric Circuit Controller.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - control-signaling
   - patent
   - tesla
 - id: tesla-us609250
   type: patent
-  title: Electrical Ignter For Gas Engines
-  title_ocr: Electrical Ignter For Gas Engines
+  title: Electrical Igniter for Gas Engines
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -3681,22 +3994,26 @@ sources:
     size_bytes: 358282
     sha256_local: 8d7701e309160f439aaa6791afdaa9a7c91de8e1a0f605a5d612dfdea336dde9
     local_path_hint: ~/Downloads/Tesla Patents/US609250.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Electrical Igniter for Gas Engines.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us609251
   type: patent
-  title: US609251 (OCR title unverified)
+  title: Electric Circuit Controller
   title_ocr: null
   creators:
   - family: Tesla
@@ -3704,7 +4021,7 @@ sources:
     role: inventor
   dates:
     filed: '1897-06-03'
-    granted: ''
+    granted: '1898-08-16'
     retrieved: '2026-12-02'
   identifiers:
     patent_number: US609251
@@ -3727,23 +4044,27 @@ sources:
     size_bytes: 645855
     sha256_local: 7747e1e43819f5d88065adc797959ae9537d7d7dee2e80eaa80d920e47e682d9
     local_path_hint: ~/Downloads/Tesla Patents/US609251.pdf
+  technology: Control / signaling
+  patent_family: control-signaling
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Control / signaling patent: Electric Circuit Controller.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - control-signaling
   - patent
   - tesla
 - id: tesla-us611719
   type: patent
-  title: Electrical Crcut Controller
-  title_ocr: Electrical Crcut Controller
+  title: Electrical Circuit Controller
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -3773,23 +4094,27 @@ sources:
     size_bytes: 582842
     sha256_local: 283d8513347be4a3cced81ad067d8d60a14f7e8ee75c2cb2a6b1614fe12d02c8
     local_path_hint: ~/Downloads/Tesla Patents/US611719.pdf
+  technology: Control / signaling
+  patent_family: control-signaling
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Control / signaling patent: Electrical Circuit Controller.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - control-signaling
   - patent
   - tesla
 - id: tesla-us613735
   type: patent
   title: Electric Circuit Controller
-  title_ocr: Electric Circuit Controller
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -3819,17 +4144,21 @@ sources:
     size_bytes: 566897
     sha256_local: 407f8de64ac0f74b4598fb734edb9054e367c237c5007688692121fc4f1ce557
     local_path_hint: ~/Downloads/Tesla Patents/US613735.pdf
+  technology: Control / signaling
+  patent_family: control-signaling
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Control / signaling patent: Electric Circuit Controller.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:41:59+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - control-signaling
   - patent
   - tesla
 - id: tesla-us613809
@@ -3865,17 +4194,21 @@ sources:
     size_bytes: 1581013
     sha256_local: b92da6bad46cca996f7ecc99a16a87bdd38d12b3e04a0fce11cc5f033aed849b
     local_path_hint: ~/Downloads/Tesla Patents/US613809.pdf
+  technology: Control / signaling
+  patent_family: control-signaling
   relevance:
     summary: Radio remote control; the actual 'wireless' patent often cited, not US334823.
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
     metadata_confidence: curated
     verified: true
+    needs_review: false
   tags:
+  - control-signaling
   - patent
   - radio
   - remote-control
@@ -3914,16 +4247,19 @@ sources:
     size_bytes: 975507
     sha256_local: e383f51a5278b4a0e7c365030df569a723b8c9de59ae29828ccbba2c03d400a8
     local_path_hint: ~/Downloads/Tesla Patents/US645576.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
     summary: Tesla coil / resonant wireless-power system.
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
     metadata_confidence: curated
     verified: true
+    needs_review: false
   tags:
   - patent
   - resonance
@@ -3963,16 +4299,19 @@ sources:
     size_bytes: 440698
     sha256_local: 6400ac4d94d703ae4852566265502b638eaaf633d7a19d29e3a6877a5cb99202
     local_path_hint: ~/Downloads/Tesla Patents/US649621.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
     summary: Apparatus counterpart to the Tesla coil transmission system.
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
     metadata_confidence: curated
     verified: true
+    needs_review: false
   tags:
   - apparatus
   - patent
@@ -3981,15 +4320,15 @@ sources:
   - wireless-power
 - id: tesla-us655838
   type: patent
-  title: Method Of Insulating Electric Conductors
-  title_ocr: Method Of Insulating Electric Conductors
+  title: Method of Insulating Electric Conductors
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
     filed: '1900-06-15'
-    granted: '1900-08-14'
+    granted: '1900-10-23'
     retrieved: '2026-12-02'
   identifiers:
     patent_number: US655838
@@ -4012,22 +4351,26 @@ sources:
     size_bytes: 797490
     sha256_local: 93cc5158864fbf1af525eb330e596b2d28d28e2205003e4cbee5401f4a9a8c71
     local_path_hint: ~/Downloads/Tesla Patents/US655838.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Method of Insulating Electric Conductors.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us685012
   type: patent
-  title: US685012 (OCR title unverified)
+  title: Means for Increasing the Intensity of Electrical Oscillations
   title_ocr: null
   creators:
   - family: Tesla
@@ -4035,7 +4378,7 @@ sources:
     role: inventor
   dates:
     filed: '1900-03-21'
-    granted: '1901-10-22'
+    granted: '1900-03-21'
     retrieved: '2026-12-02'
   identifiers:
     patent_number: US685012
@@ -4058,23 +4401,27 @@ sources:
     size_bytes: 384839
     sha256_local: 7a8289213253157aba64fa32baf0310fcdf8052529aa3514456a6da6bb95c84d
     local_path_hint: ~/Downloads/Tesla Patents/US685012.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Means for Increasing the Intensity of Electrical Oscillations.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us685953
   type: patent
-  title: Method Of Intensfying And Utilizing Effects Transmitted Through Natural Meda
-  title_ocr: Method Of Intensfying And Utilizing Effects Transmitted Through Natural Meda
+  title: Apparatus for Utilizing Effects Transmitted from a Distance to a Receiving Device through Natural Media
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -4104,23 +4451,27 @@ sources:
     size_bytes: 809535
     sha256_local: ee982ea8faa17910a2f6955c7030e9a5ed240c83c1300b752fba01dd312e6ef9
     local_path_hint: ~/Downloads/Tesla Patents/US685953.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: Apparatus for Utilizing Effects Transmitted from a Distance to a Receiving Device through Natural Media.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us685954
   type: patent
-  title: METHOD OF UTILIZING EFFECTS TRANs MITTED THROUGH NATURAL MEDIA
-  title_ocr: METHOD OF UTILIZING EFFECTS TRANs MITTED THROUGH NATURAL MEDIA
+  title: Method of Utilizing Effects Transmitted through Natural Media
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -4150,23 +4501,27 @@ sources:
     size_bytes: 1186061
     sha256_local: 01da0545e192df779bbdc03483b78bc328781c6f7d2a952e63a5ed93dbe823cf
     local_path_hint: ~/Downloads/Tesla Patents/US685954.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: Method of Utilizing Effects Transmitted through Natural Media.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us685955
   type: patent
-  title: Apparatus For Utilizing Effects Transmitted From A Dstance To A Receiving Device Through Natural Media
-  title_ocr: Apparatus For Utilizing Effects Transmitted From A Dstance To A Receiving Device Through Natural Media
+  title: Apparatus for Utilizing Effects Transmitted From A Distance To A Receiving Device Through Natural Media
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -4196,23 +4551,27 @@ sources:
     size_bytes: 1015322
     sha256_local: 049ed1c879e3a53fecc3afe5674691e7aeda7757dfca99ae770439c6cabd07b9
     local_path_hint: ~/Downloads/Tesla Patents/US685955.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: Apparatus for Utilizing Effects Transmitted From A Distance To A Receiving Device Through Natural Media.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us685956
   type: patent
-  title: Apparatus For Utilizing Effects Transmitted Through Natural Media
-  title_ocr: Apparatus For Utilizing Effects Transmitted Through Natural Media
+  title: Apparatus for Utilizing Effects Transmitted through Natural Media
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -4242,19 +4601,23 @@ sources:
     size_bytes: 1186011
     sha256_local: f4391e4721e9d92fdde706e9f2a75c7e683d79c6a079e0b061f318825cb9019e
     local_path_hint: ~/Downloads/Tesla Patents/US685956.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Wireless power / resonance patent: Apparatus for Utilizing Effects Transmitted through Natural Media.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
   - tesla
+  - wireless-power
 - id: tesla-us685957
   type: patent
   title: Apparatus for the Utilization of Radiant Energy
@@ -4288,16 +4651,19 @@ sources:
     size_bytes: 576108
     sha256_local: 9b638578b50cdc40d728229fac02e1a4b0bb820688a95c28b040f310ae267cda
     local_path_hint: ~/Downloads/Tesla Patents/US685957.pdf
+  technology: Radiant energy
+  patent_family: radiant-energy
   relevance:
     summary: Radiant-energy patent claims; distinguish patent language from demonstrated conversion.
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
     metadata_confidence: curated
     verified: true
+    needs_review: false
   tags:
   - patent
   - patent-claim
@@ -4336,16 +4702,19 @@ sources:
     size_bytes: 523581
     sha256_local: 79978e40906ceb9eeab8b52a3bd667d5dc0c907ab10b42209c69d197b84b88eb
     local_path_hint: ~/Downloads/Tesla Patents/US685958.pdf
+  technology: Radiant energy
+  patent_family: radiant-energy
   relevance:
     summary: Method counterpart to the radiant-energy patents.
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
     metadata_confidence: curated
     verified: true
+    needs_review: false
   tags:
   - patent
   - patent-claim
@@ -4353,14 +4722,14 @@ sources:
   - tesla
 - id: tesla-us723188
   type: patent
-  title: Original application filed July 16, 1900, Serial No, 23,847, Divided and this application filed June l4, 1901, Serial
-  title_ocr: Original application filed July 16, 1900, Serial No, 23,847, Divided and this application filed June l4, 1901, Serial
+  title: Method of Signaling
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
-    filed: ''
+    filed: '1901-06-14'
     granted: '1903-03-17'
     retrieved: '2026-12-02'
   identifiers:
@@ -4384,23 +4753,27 @@ sources:
     size_bytes: 649465
     sha256_local: 05f6f3f11cd636c8e220e3d9401092cfc66d3fd769f677c2aa3f5c847cabfc7d
     local_path_hint: ~/Downloads/Tesla Patents/US723188.pdf
+  technology: Control / signaling
+  patent_family: control-signaling
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Control / signaling patent: Method of Signaling.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - control-signaling
   - patent
   - tesla
 - id: tesla-us725605
   type: patent
-  title: System Of Signaling
-  title_ocr: System Of Signaling
+  title: System of Signaling
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
@@ -4430,17 +4803,21 @@ sources:
     size_bytes: 861112
     sha256_local: 0b3b691bc14911afe519904e80a95ccc41f9020caac5f1f63aff788d43bbd4ea
     local_path_hint: ~/Downloads/Tesla Patents/US725605.pdf
+  technology: Control / signaling
+  patent_family: control-signaling
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Control / signaling patent: System of Signaling.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:20+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - control-signaling
   - patent
   - tesla
 - id: tesla-us787412
@@ -4476,16 +4853,19 @@ sources:
     size_bytes: 695252
     sha256_local: a07f0bbcdebeec61fa9e5bd8cf2ddfbd16c1f019bc83ab621de5f52e394a105a
     local_path_hint: ~/Downloads/Tesla Patents/US787412.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
     summary: Earth-resonance / natural-medium transmission claim; compare with ELF cavity physics.
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
+    retrieved_at: '2026-12-02T11:07:21+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
     metadata_confidence: curated
     verified: true
+    needs_review: false
   tags:
   - earth-resonance
   - elf
@@ -4494,15 +4874,15 @@ sources:
   - wireless-power
 - id: tesla-us1061142
   type: patent
-  title: Fluid Propuision
-  title_ocr: Fluid Propuision
+  title: Fluid Propulsion
+  title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
     filed: '1909-10-21'
-    granted: '1913-05-06'
+    granted: '1909-10-21'
     retrieved: '2026-12-02'
   identifiers:
     patent_number: US1061142
@@ -4525,19 +4905,23 @@ sources:
     size_bytes: 414731
     sha256_local: 725943a72401f6dd32f5a9008f223d22443107927339f9b368f5268add6fbfd8
     local_path_hint: ~/Downloads/Tesla Patents/US1061142.pdf
+  technology: Turbine / fluid machinery
+  patent_family: turbine
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Turbine / fluid machinery patent: Fluid Propulsion.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:21+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
   - tesla
+  - turbine
 - id: tesla-us1061206
   type: patent
   title: Turbine
@@ -4571,16 +4955,19 @@ sources:
     size_bytes: 714560
     sha256_local: 160e47d498ef6a9d747a28248d0342a86cafe0e73ce8cd3adf8f7ae62d0407b3
     local_path_hint: ~/Downloads/Tesla Patents/US1061206.pdf
+  technology: Turbine / fluid machinery
+  patent_family: turbine
   relevance:
     summary: Bladeless turbine; shows the breadth of Tesla's engineering beyond electromagnetism.
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
+    retrieved_at: '2026-12-02T11:07:21+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
     metadata_confidence: curated
     verified: true
+    needs_review: false
   tags:
   - mechanical
   - patent
@@ -4588,15 +4975,15 @@ sources:
   - turbine
 - id: tesla-us1113716
   type: patent
-  title: US1113716 (OCR title unverified)
+  title: Fountain
   title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
-    filed: ''
-    granted: '1914-10-03'
+    filed: '1913-10-28'
+    granted: '1914-10-13'
     retrieved: '2026-12-02'
   identifiers:
     patent_number: US1113716
@@ -4619,17 +5006,21 @@ sources:
     size_bytes: 407259
     sha256_local: b549021361b54c26d58fcfcc30c00443eeccf32b5ffd0d86ee46a6ec87e32ece
     local_path_hint: ~/Downloads/Tesla Patents/US1113716.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Fountain.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:21+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us1119732
@@ -4665,16 +5056,19 @@ sources:
     size_bytes: 453283
     sha256_local: d023514bda634afaf2258e7b4f4a1a68da5661fc6d61877a8748fbdba98f6074
     local_path_hint: ~/Downloads/Tesla Patents/US1119732.pdf
+  technology: Wireless power / resonance
+  patent_family: wireless-power
   relevance:
     summary: Magnifying transmitter; high-Q resonant power context.
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
+    retrieved_at: '2026-12-02T11:07:21+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
     metadata_confidence: curated
     verified: true
+    needs_review: false
   tags:
   - magnifying-transmitter
   - patent
@@ -4683,15 +5077,15 @@ sources:
   - wireless-power
 - id: tesla-us1209359
   type: patent
-  title: US1209359 (OCR title unverified)
+  title: Speed-Indicator
   title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
-    filed: ''
-    granted: ''
+    filed: '1914-05-29'
+    granted: '1916-12-19'
     retrieved: '2026-12-02'
   identifiers:
     patent_number: US1209359
@@ -4714,22 +5108,26 @@ sources:
     size_bytes: 1150789
     sha256_local: f37120e999e1ac39d56125925d4d06d617540f00126cda1dc042f4a99f0b6a23
     local_path_hint: ~/Downloads/Tesla Patents/US1209359.pdf
+  technology: Sensor / measurement
+  patent_family: sensor-measurement
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Sensor / measurement patent: Speed-Indicator.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:21+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
+  - sensor-measurement
   - tesla
 - id: tesla-us1266175
   type: patent
-  title: US1266175 (OCR title unverified)
+  title: Lightning-Protector
   title_ocr: null
   creators:
   - family: Tesla
@@ -4760,29 +5158,33 @@ sources:
     size_bytes: 709172
     sha256_local: dacbc994f89cbe20867a7958aae780e6f81eddd052bac92c9cb985fef9414a58
     local_path_hint: ~/Downloads/Tesla Patents/US1266175.pdf
+  technology: Lighting / high-frequency supply
+  patent_family: lighting
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Lighting / high-frequency supply patent: Lightning-Protector.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:21+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - lighting
   - patent
   - tesla
 - id: tesla-us1274816
   type: patent
-  title: US1274816 (OCR title unverified)
+  title: Speed Indicator
   title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
-    filed: '1918-12-18'
+    filed: '1916-12-18'
     granted: '1918-08-06'
     retrieved: '2026-12-02'
   identifiers:
@@ -4806,22 +5208,26 @@ sources:
     size_bytes: 723953
     sha256_local: 985ac1522e4028efa0c457cbcfb6eb61eebdbc04c4fdbff95bdcaf9603f87e2f
     local_path_hint: ~/Downloads/Tesla Patents/US1274816.pdf
+  technology: Sensor / measurement
+  patent_family: sensor-measurement
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Sensor / measurement patent: Speed Indicator.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:21+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
+  - sensor-measurement
   - tesla
 - id: tesla-us1314718
   type: patent
-  title: US1314718 (OCR title unverified)
+  title: Ship's Log
   title_ocr: null
   creators:
   - family: Tesla
@@ -4852,22 +5258,26 @@ sources:
     size_bytes: 314333
     sha256_local: 26ce77ce1506dd796eec35b31c8448cf81ea9f7d5c20d6a8c6b9f0191296a554
     local_path_hint: ~/Downloads/Tesla Patents/US1314718.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Ship''s Log.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:00+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:21+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us1329559
   type: patent
-  title: US1329559 (OCR title unverified)
+  title: Valvular Conduit
   title_ocr: null
   creators:
   - family: Tesla
@@ -4898,22 +5308,26 @@ sources:
     size_bytes: 747894
     sha256_local: c169635802df6b7320db350eaf8cc32b89a5ab0897babdff9182eb098299d93b
     local_path_hint: ~/Downloads/Tesla Patents/US1329559.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Valvular Conduit.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:01+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:21+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
+  - other
   - patent
   - tesla
 - id: tesla-us1365547
   type: patent
-  title: US1365547 (OCR title unverified)
+  title: Flow-Meter
   title_ocr: null
   creators:
   - family: Tesla
@@ -4944,22 +5358,26 @@ sources:
     size_bytes: 330424
     sha256_local: afcdff09941b09ccb920f089661874101a861df27ce762eda9224bc239a06b8e
     local_path_hint: ~/Downloads/Tesla Patents/US1365547.pdf
+  technology: Sensor / measurement
+  patent_family: sensor-measurement
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Sensor / measurement patent: Flow-Meter.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:01+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:21+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
+  - sensor-measurement
   - tesla
 - id: tesla-us1402025
   type: patent
-  title: US1402025 (OCR title unverified)
+  title: Frequency-Meter
   title_ocr: null
   creators:
   - family: Tesla
@@ -4990,18 +5408,22 @@ sources:
     size_bytes: 487403
     sha256_local: 4ea6606916919839a3e9dcf1b39d969734f571b89020e05813f3dabeb8ffe53c
     local_path_hint: ~/Downloads/Tesla Patents/US1402025.pdf
+  technology: Sensor / measurement
+  patent_family: sensor-measurement
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Sensor / measurement patent: Frequency-Meter.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:01+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:21+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: wikipedia_list
+    verified: true
+    needs_review: false
   tags:
   - patent
+  - sensor-measurement
   - tesla
 - id: tesla-us1655113
   type: patent
@@ -5036,16 +5458,19 @@ sources:
     size_bytes: 756989
     sha256_local: 2cf5f4acbf50285b37b919ceb8c21c78be1a90ae907fdb9ee836b9419403b716
     local_path_hint: ~/Downloads/Tesla Patents/US1655113.pdf
+  technology: Aviation
+  patent_family: aviation
   relevance:
     summary: VTOL/aircraft patent; often misread as an antigravity claim.
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:01+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
+    retrieved_at: '2026-12-02T11:07:21+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
     metadata_confidence: curated
     verified: true
+    needs_review: false
   tags:
   - aviation
   - patent
@@ -5084,16 +5509,19 @@ sources:
     size_bytes: 836662
     sha256_local: 3abcb8f3cd04a57b1f877e3d76cf35f8ac25ca49f144f20ffc93ca00bfbcb0f7
     local_path_hint: ~/Downloads/Tesla Patents/US1655114.pdf
+  technology: Aviation
+  patent_family: aviation
   relevance:
     summary: Apparatus counterpart to the aerial-transportation patent.
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:01+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
+    retrieved_at: '2026-12-02T11:07:21+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
     metadata_confidence: curated
     verified: true
+    needs_review: false
   tags:
   - aviation
   - patent
@@ -5101,14 +5529,14 @@ sources:
   - vtol
 - id: tesla-usre11865
   type: patent
-  title: USRE11865 (OCR title unverified)
+  title: Method Of Insulating Electric Conductors
   title_ocr: null
   creators:
   - family: Tesla
     given: Nikola
     role: inventor
   dates:
-    filed: ''
+    filed: '1900-09-21'
     granted: '1900-10-23'
     retrieved: '2026-12-02'
   identifiers:
@@ -5132,16 +5560,20 @@ sources:
     size_bytes: 802035
     sha256_local: 90710b4920f13cd09707fa7a01d7f6575e91e12177d877594d9843a438607f87
     local_path_hint: ~/Downloads/Tesla Patents/USRE11865.pdf
+  technology: Other
+  patent_family: other
   relevance:
-    summary: Tesla patent; title unverified; add a curated override.
+    summary: 'Other patent: Method Of Insulating Electric Conductors.'
     claim_ids:
     - tesla-non-hertzian
     evidence_tier: T0
   provenance:
-    retrieved_at: '2026-12-02T10:42:01+00:00'
-    metadata_method: local_pdf_ocr_plus_curated_overrides
-    metadata_confidence: ocr
-    verified: false
+    retrieved_at: '2026-12-02T11:07:21+00:00'
+    metadata_method: local_pdf_ocr_plus_overrides
+    metadata_confidence: google_patents
+    verified: true
+    needs_review: false
   tags:
+  - other
   - patent
   - tesla

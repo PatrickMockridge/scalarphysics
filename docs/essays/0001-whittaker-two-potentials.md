@@ -94,6 +94,13 @@ and \(\partial_t\to-i\omega\), so
 \qquad k=\omega/c.
 \]
 
+The corresponding magnetic field, in units \(c=1\), is
+
+\[
+\mathbf B = -i\omega\nabla\times(\hat{\mathbf z}F)
+          + \nabla(\partial_z G) + k^2\hat{\mathbf z}G.
+\]
+
 The \(F\) term is the electric (TM) sector; the \(G\) term is the magnetic (TE)
 sector. Together they encode the two transverse polarizations.
 
@@ -192,20 +199,28 @@ radiation channel.
 ## 6. Numerical verification
 
 [`sims/whittaker_dipole.py`](../../sims/whittaker_dipole.py) reconstructs the
-dipole field from the Hertz construction in two independent ways:
+field from the Hertz construction in two independent ways:
 
-- Cartesian derivatives of \(F\);
-- spherical \(E_r,E_\theta\) formulas converted to Cartesian components.
+- Cartesian derivatives of the full \(F,G\) construction;
+- spherical \(E_r,E_\theta,E_\phi,B_r,B_\theta,B_\phi\) formulas converted to
+  Cartesian components.
 
-The reconstruction error is at machine precision, \(\nabla\cdot\mathbf E\)
-vanishes away from the source, and \(F\) satisfies \(\Box F=0\). Run:
+It checks F-only, G-only, and the F+G superposition. The reconstruction error is
+at machine precision, \(\nabla\cdot\mathbf E\) vanishes away from the source,
+and both \(F\) and \(G\) satisfy \(\Box F=\Box G=0\). Run:
 
 ```bash
 uv run python -m sims.whittaker_dipole --check --quick --no-plot
 ```
 
-The test suite asserts the same properties in
-[`tests/test_sims_whittaker.py`](../../tests/test_sims_whittaker.py).
+The test suite asserts the same properties, plus cross-polarization structure and
+linearity, in [`tests/test_sims_whittaker.py`](../../tests/test_sims_whittaker.py).
+
+**What this checks:** the representation algebra and the source-free field
+identities.
+
+**What this does not check:** whether a new physical scalar/longitudinal channel
+exists. That requires an experiment; the simulation cannot detect one.
 
 ![Whittaker/Hertz dipole near and far field](../figures/whittaker_dipole.png)
 

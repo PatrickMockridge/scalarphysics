@@ -1,0 +1,913 @@
+{
+  "generated_at": "2026-12-02T10:55:28+00:00",
+  "item": "Project-Stargate-Scalar-Waves",
+  "text_dir": "data/raw/Project-Stargate-Scalar-Waves",
+  "pages_dir": "data/pages/Project-Stargate-Scalar-Waves",
+  "documents": [
+    {
+      "record_number": "CIA-RDP82-00850R000200090047-9",
+      "file": "CIA-RDP82-00850R000200090047-9_text.pdf",
+      "character_count": 846034,
+      "title": "USSR Report: Cybernetics, Computers and Automation Technology (JPRS L/9161)",
+      "date": "1980-06-25",
+      "classification": "jprs_cybernetics",
+      "note": "No scalar occurrences in OCR; not evidence of a scalar mechanism.",
+      "text_status": "text",
+      "text_source": "page_text",
+      "page_count": 206,
+      "term_counts": {
+        "scalar": 0,
+        "scalar_wave": 0,
+        "tesla": 1,
+        "remote_viewing": 0,
+        "psi": 0,
+        "psychotronics": 0,
+        "consciousness": 0,
+        "thought": 1,
+        "cybernetics": 16,
+        "automation": 48,
+        "stargate": 0
+      },
+      "page_hits_available": true,
+      "page_hits": {
+        "scalar": [],
+        "scalar_wave": [],
+        "tesla": [
+          35
+        ],
+        "remote_viewing": [],
+        "psi": [],
+        "psychotronics": [],
+        "consciousness": [],
+        "thought": [
+          80
+        ],
+        "cybernetics": [
+          2,
+          4,
+          69,
+          94,
+          95,
+          106,
+          125,
+          160,
+          182,
+          187,
+          188,
+          192
+        ],
+        "automation": [
+          1,
+          2,
+          4,
+          6,
+          10,
+          22,
+          23,
+          24,
+          36,
+          37,
+          39,
+          70,
+          73,
+          86,
+          90,
+          91,
+          98,
+          103,
+          104,
+          124,
+          130,
+          133,
+          135,
+          136,
+          153,
+          154,
+          155,
+          156,
+          161,
+          162,
+          170,
+          178,
+          185,
+          188,
+          192,
+          195,
+          197,
+          200
+        ],
+        "stargate": []
+      },
+      "scalar_contexts": []
+    },
+    {
+      "record_number": "CIA-RDP96-00792R000500240001-6",
+      "file": "CIA-RDP96-00792R000500240001-6_text.pdf",
+      "character_count": 9772,
+      "title": "Scalar Waves -- Summary Statement",
+      "date": "unknown",
+      "classification": "scalar_memo",
+      "note": "Program-adjacent memo summarizing scalar-wave claims and Tesla lore.",
+      "text_status": "text",
+      "text_source": "page_text",
+      "page_count": 3,
+      "term_counts": {
+        "scalar": 15,
+        "scalar_wave": 9,
+        "tesla": 4,
+        "remote_viewing": 0,
+        "psi": 0,
+        "psychotronics": 0,
+        "consciousness": 0,
+        "thought": 0,
+        "cybernetics": 0,
+        "automation": 0,
+        "stargate": 0
+      },
+      "page_hits_available": true,
+      "page_hits": {
+        "scalar": [
+          1,
+          2,
+          3
+        ],
+        "scalar_wave": [
+          1,
+          2,
+          3
+        ],
+        "tesla": [
+          1,
+          2
+        ],
+        "remote_viewing": [],
+        "psi": [],
+        "psychotronics": [],
+        "consciousness": [],
+        "thought": [],
+        "cybernetics": [],
+        "automation": [],
+        "stargate": []
+      },
+      "scalar_contexts": [
+        {
+          "page": 1,
+          "text": "792R000500240001-6 M7 SG1J CONFIDENTIAL /NOFORN From: DT-ACO a To: DT (Dr. Vorona Subject: Scalar Waves Request for Summary Statement on Scalar Waves Ref: Verbal de a summary below of his 1. (C"
+        },
+        {
+          "page": 1,
+          "text": "J CONFIDENTIAL /NOFORN From: DT-ACO a To: DT (Dr. Vorona Subject: Scalar Waves Request for Summary Statement on Scalar Waves Ref: Verbal de a summary below of his 1. (C) Per reference, the writer will provi"
+        }
+      ]
+    },
+    {
+      "record_number": "CIA-RDP96-00789R002900420002-3",
+      "file": "CIA-RDP96-00789R002900420002-3_text.pdf",
+      "character_count": 3166,
+      "title": "Quantum Information Specialists, Inc. -- Information Gathering and Analysis Division",
+      "date": "unknown",
+      "classification": "stargate_adjacent",
+      "note": "Contractor/adjacent material.",
+      "text_status": "text",
+      "text_source": "page_text",
+      "page_count": 1,
+      "term_counts": {
+        "scalar": 0,
+        "scalar_wave": 0,
+        "tesla": 1,
+        "remote_viewing": 0,
+        "psi": 0,
+        "psychotronics": 0,
+        "consciousness": 0,
+        "thought": 0,
+        "cybernetics": 0,
+        "automation": 0,
+        "stargate": 0
+      },
+      "page_hits_available": true,
+      "page_hits": {
+        "scalar": [],
+        "scalar_wave": [],
+        "tesla": [
+          1
+        ],
+        "remote_viewing": [],
+        "psi": [],
+        "psychotronics": [],
+        "consciousness": [],
+        "thought": [],
+        "cybernetics": [],
+        "automation": [],
+        "stargate": []
+      },
+      "scalar_contexts": []
+    },
+    {
+      "record_number": "CIA-RDP96-00791R000200190072-8",
+      "file": "CIA-RDP96-00791R000200190072-8_text.pdf",
+      "character_count": 14772,
+      "title": "Cognitive Sciences Laboratory memorandum",
+      "date": "unknown",
+      "classification": "stargate_adjacent",
+      "note": "Laboratory correspondence.",
+      "text_status": "text",
+      "text_source": "page_text",
+      "page_count": 4,
+      "term_counts": {
+        "scalar": 0,
+        "scalar_wave": 0,
+        "tesla": 0,
+        "remote_viewing": 0,
+        "psi": 0,
+        "psychotronics": 0,
+        "consciousness": 0,
+        "thought": 0,
+        "cybernetics": 0,
+        "automation": 0,
+        "stargate": 0
+      },
+      "page_hits_available": true,
+      "page_hits": {
+        "scalar": [],
+        "scalar_wave": [],
+        "tesla": [],
+        "remote_viewing": [],
+        "psi": [],
+        "psychotronics": [],
+        "consciousness": [],
+        "thought": [],
+        "cybernetics": [],
+        "automation": [],
+        "stargate": []
+      },
+      "scalar_contexts": []
+    },
+    {
+      "record_number": "CIA-RDP96-00791R000200190075-5",
+      "file": "CIA-RDP96-00791R000200190075-5_text.pdf",
+      "character_count": 19540,
+      "title": "Cognitive Sciences Laboratory memorandum",
+      "date": "unknown",
+      "classification": "stargate_adjacent",
+      "note": "Laboratory correspondence.",
+      "text_status": "text",
+      "text_source": "page_text",
+      "page_count": 7,
+      "term_counts": {
+        "scalar": 0,
+        "scalar_wave": 0,
+        "tesla": 0,
+        "remote_viewing": 6,
+        "psi": 0,
+        "psychotronics": 0,
+        "consciousness": 0,
+        "thought": 0,
+        "cybernetics": 0,
+        "automation": 0,
+        "stargate": 0
+      },
+      "page_hits_available": true,
+      "page_hits": {
+        "scalar": [],
+        "scalar_wave": [],
+        "tesla": [],
+        "remote_viewing": [
+          1,
+          3,
+          4,
+          5
+        ],
+        "psi": [],
+        "psychotronics": [],
+        "consciousness": [],
+        "thought": [],
+        "cybernetics": [],
+        "automation": [],
+        "stargate": []
+      },
+      "scalar_contexts": []
+    },
+    {
+      "record_number": "CIA-RDP96-00791R000200060001-0",
+      "file": "CIA-RDP96-00791R000200060001-0_text.pdf",
+      "character_count": 40243,
+      "title": "Preliminary Evaluation of SRI/SAIC Anomalous Mental Phenomena Program (Ray Hyman)",
+      "date": "1995-08",
+      "classification": "stargate_evaluation",
+      "note": "Critical evaluation.",
+      "text_status": "text",
+      "text_source": "page_text",
+      "page_count": 6,
+      "term_counts": {
+        "scalar": 0,
+        "scalar_wave": 0,
+        "tesla": 0,
+        "remote_viewing": 5,
+        "psi": 3,
+        "psychotronics": 0,
+        "consciousness": 0,
+        "thought": 1,
+        "cybernetics": 0,
+        "automation": 0,
+        "stargate": 0
+      },
+      "page_hits_available": true,
+      "page_hits": {
+        "scalar": [],
+        "scalar_wave": [],
+        "tesla": [],
+        "remote_viewing": [
+          2,
+          3,
+          4,
+          5
+        ],
+        "psi": [
+          5
+        ],
+        "psychotronics": [],
+        "consciousness": [],
+        "thought": [
+          3
+        ],
+        "cybernetics": [],
+        "automation": [],
+        "stargate": []
+      },
+      "scalar_contexts": []
+    },
+    {
+      "record_number": "CIA-RDP96-00789R002200320001-2",
+      "file": "CIA-RDP96-00789R002200320001-2_text.pdf",
+      "character_count": 91874,
+      "title": "Final Report -- Objective D, Task 1 (Neurophysiological Correlates)",
+      "date": "1988-12",
+      "classification": "stargate_program",
+      "note": "Program research report.",
+      "text_status": "text",
+      "text_source": "page_text",
+      "page_count": 42,
+      "term_counts": {
+        "scalar": 0,
+        "scalar_wave": 0,
+        "tesla": 3,
+        "remote_viewing": 3,
+        "psi": 27,
+        "psychotronics": 0,
+        "consciousness": 1,
+        "thought": 0,
+        "cybernetics": 0,
+        "automation": 0,
+        "stargate": 0
+      },
+      "page_hits_available": true,
+      "page_hits": {
+        "scalar": [],
+        "scalar_wave": [],
+        "tesla": [
+          6
+        ],
+        "remote_viewing": [
+          1,
+          5,
+          16
+        ],
+        "psi": [
+          2,
+          4,
+          9,
+          10,
+          12,
+          19,
+          21,
+          22,
+          28,
+          31,
+          36,
+          40,
+          41,
+          42
+        ],
+        "psychotronics": [],
+        "consciousness": [
+          42
+        ],
+        "thought": [],
+        "cybernetics": [],
+        "automation": [],
+        "stargate": []
+      },
+      "scalar_contexts": []
+    },
+    {
+      "record_number": "CIA-RDP96-00789R002600160005-2",
+      "file": "CIA-RDP96-00789R002600160005-2_text.pdf",
+      "character_count": 16967,
+      "title": "Protection of Human Subjects in Research (DIA staff summary)",
+      "date": "unknown",
+      "classification": "stargate_program",
+      "note": "Administrative/regulatory document.",
+      "text_status": "text",
+      "text_source": "page_text",
+      "page_count": 5,
+      "term_counts": {
+        "scalar": 0,
+        "scalar_wave": 0,
+        "tesla": 0,
+        "remote_viewing": 0,
+        "psi": 0,
+        "psychotronics": 0,
+        "consciousness": 0,
+        "thought": 0,
+        "cybernetics": 0,
+        "automation": 0,
+        "stargate": 1
+      },
+      "page_hits_available": true,
+      "page_hits": {
+        "scalar": [],
+        "scalar_wave": [],
+        "tesla": [],
+        "remote_viewing": [],
+        "psi": [],
+        "psychotronics": [],
+        "consciousness": [],
+        "thought": [],
+        "cybernetics": [],
+        "automation": [],
+        "stargate": [
+          1
+        ]
+      },
+      "scalar_contexts": []
+    },
+    {
+      "record_number": "CIA-RDP96-00789R002700020001-0",
+      "file": "CIA-RDP96-00789R002700020001-0_text.pdf",
+      "character_count": 356477,
+      "title": "Project STAR GATE Research and Peer Review Plan",
+      "date": "1994-05",
+      "classification": "stargate_program",
+      "note": "Mentions vector/scalar potentials as a theoretical topic.",
+      "text_status": "text",
+      "text_source": "page_text",
+      "page_count": 79,
+      "term_counts": {
+        "scalar": 4,
+        "scalar_wave": 2,
+        "tesla": 0,
+        "remote_viewing": 7,
+        "psi": 64,
+        "psychotronics": 0,
+        "consciousness": 5,
+        "thought": 5,
+        "cybernetics": 0,
+        "automation": 0,
+        "stargate": 62
+      },
+      "page_hits_available": true,
+      "page_hits": {
+        "scalar": [
+          9,
+          14,
+          19
+        ],
+        "scalar_wave": [
+          14,
+          19
+        ],
+        "tesla": [],
+        "remote_viewing": [
+          32,
+          68,
+          73,
+          74,
+          76
+        ],
+        "psi": [
+          37,
+          42,
+          43,
+          44,
+          46,
+          47,
+          48,
+          49,
+          50,
+          53,
+          54,
+          55,
+          57,
+          60,
+          61,
+          62,
+          67,
+          68,
+          69,
+          70
+        ],
+        "psychotronics": [],
+        "consciousness": [
+          6,
+          16,
+          32,
+          36,
+          37
+        ],
+        "thought": [
+          52,
+          54,
+          66,
+          69
+        ],
+        "cybernetics": [],
+        "automation": [],
+        "stargate": [
+          1,
+          2,
+          4,
+          5,
+          6,
+          7,
+          8,
+          10,
+          14,
+          15,
+          16,
+          17,
+          19,
+          20,
+          22,
+          23,
+          24,
+          25,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          36,
+          37,
+          38,
+          39,
+          40,
+          41,
+          71,
+          76,
+          77,
+          78,
+          79
+        ]
+      },
+      "scalar_contexts": [
+        {
+          "page": 9,
+          "text": "Other Thermodynamlo Restle Strain Gauge i NeuroNet Models Voector/Scalar Potenwal Motal (Bending) Aulonomlo Responses Pendulums (Unear/Tors"
+        },
+        {
+          "page": 9,
+          "text": "Random Number Generators (Electronic/Nuctoar) Worm Holes (4=Diienstons) LAbixed Vector/Scalar Potential Propagation Magnetlo Domains Internal Noise Source Stochastic Causality Training (Macroscople/Operant)"
+        }
+      ]
+    },
+    {
+      "record_number": "CIA-RDP96-00789R002700140003-5",
+      "file": "CIA-RDP96-00789R002700140003-5.pdf",
+      "character_count": 73,
+      "title": "STAR GATE PROJECT 94-230-0",
+      "date": "unknown",
+      "classification": "stargate_program",
+      "note": "Local-only, image-only PDF; absent from the IA item; not text-analyzed.",
+      "text_status": "image_only",
+      "text_source": "page_text",
+      "page_count": 19,
+      "term_counts": {
+        "scalar": 0,
+        "scalar_wave": 0,
+        "tesla": 0,
+        "remote_viewing": 0,
+        "psi": 0,
+        "psychotronics": 0,
+        "consciousness": 0,
+        "thought": 0,
+        "cybernetics": 0,
+        "automation": 0,
+        "stargate": 0
+      },
+      "page_hits_available": true,
+      "page_hits": {
+        "scalar": [],
+        "scalar_wave": [],
+        "tesla": [],
+        "remote_viewing": [],
+        "psi": [],
+        "psychotronics": [],
+        "consciousness": [],
+        "thought": [],
+        "cybernetics": [],
+        "automation": [],
+        "stargate": []
+      },
+      "scalar_contexts": []
+    },
+    {
+      "record_number": "CIA-RDP96-00789R002900420001-4",
+      "file": "CIA-RDP96-00789R002900420001-4_text.pdf",
+      "character_count": 56616,
+      "title": "Memorandum, 2 March 1992 (SG1J)",
+      "date": "1992-03-02",
+      "classification": "stargate_program",
+      "note": "Program correspondence.",
+      "text_status": "text",
+      "text_source": "page_text",
+      "page_count": 16,
+      "term_counts": {
+        "scalar": 0,
+        "scalar_wave": 0,
+        "tesla": 17,
+        "remote_viewing": 0,
+        "psi": 0,
+        "psychotronics": 0,
+        "consciousness": 0,
+        "thought": 1,
+        "cybernetics": 0,
+        "automation": 0,
+        "stargate": 0
+      },
+      "page_hits_available": true,
+      "page_hits": {
+        "scalar": [],
+        "scalar_wave": [],
+        "tesla": [
+          4,
+          7,
+          8,
+          9,
+          11,
+          12,
+          13,
+          14,
+          15
+        ],
+        "remote_viewing": [],
+        "psi": [],
+        "psychotronics": [],
+        "consciousness": [],
+        "thought": [
+          4
+        ],
+        "cybernetics": [],
+        "automation": [],
+        "stargate": []
+      },
+      "scalar_contexts": []
+    },
+    {
+      "record_number": "CIA-RDP96-00789R003100060001-1",
+      "file": "CIA-RDP96-00789R003100060001-1_text.pdf",
+      "character_count": 92122,
+      "title": "A Long-Term, Integrated Research Plan (draft)",
+      "date": "unknown",
+      "classification": "stargate_program",
+      "note": "Program planning document.",
+      "text_status": "text",
+      "text_source": "page_text",
+      "page_count": 23,
+      "term_counts": {
+        "scalar": 0,
+        "scalar_wave": 0,
+        "tesla": 0,
+        "remote_viewing": 0,
+        "psi": 0,
+        "psychotronics": 0,
+        "consciousness": 3,
+        "thought": 0,
+        "cybernetics": 0,
+        "automation": 0,
+        "stargate": 0
+      },
+      "page_hits_available": true,
+      "page_hits": {
+        "scalar": [],
+        "scalar_wave": [],
+        "tesla": [],
+        "remote_viewing": [],
+        "psi": [],
+        "psychotronics": [],
+        "consciousness": [
+          12,
+          13
+        ],
+        "thought": [],
+        "cybernetics": [],
+        "automation": [],
+        "stargate": []
+      },
+      "scalar_contexts": []
+    },
+    {
+      "record_number": "CIA-RDP96-00789R003100080001-9",
+      "file": "CIA-RDP96-00789R003100080001-9_text.pdf",
+      "character_count": 191134,
+      "title": "A Comprehensive Research Plan for Anomalous Mental Phenomena",
+      "date": "unknown",
+      "classification": "stargate_program",
+      "note": "Explicitly lists vector and scalar potentials as candidate transmission mechanisms.",
+      "text_status": "text",
+      "text_source": "page_text",
+      "page_count": 59,
+      "term_counts": {
+        "scalar": 2,
+        "scalar_wave": 0,
+        "tesla": 0,
+        "remote_viewing": 5,
+        "psi": 20,
+        "psychotronics": 1,
+        "consciousness": 10,
+        "thought": 5,
+        "cybernetics": 0,
+        "automation": 0,
+        "stargate": 0
+      },
+      "page_hits_available": true,
+      "page_hits": {
+        "scalar": [
+          17,
+          41
+        ],
+        "scalar_wave": [],
+        "tesla": [],
+        "remote_viewing": [
+          52,
+          54,
+          56,
+          58
+        ],
+        "psi": [
+          51,
+          53,
+          54,
+          55,
+          56
+        ],
+        "psychotronics": [
+          55
+        ],
+        "consciousness": [
+          43,
+          45,
+          46,
+          53,
+          54,
+          57
+        ],
+        "thought": [
+          11,
+          44,
+          53,
+          57
+        ],
+        "cybernetics": [],
+        "automation": [],
+        "stargate": []
+      },
+      "scalar_contexts": [
+        {
+          "page": 17,
+          "text": "calculation task, definitive results should be available by the end of FY 1993. Results include testable hypotheses that will be incorporated in other areas of applied research. (U) The other theoretical calculations involve the vector and scalar potentials of standard electromag- netic theory. If they exist as propagating waves, they might provide a transmission mechanisms. Given Xv A Comprehensive Research. Plan for Anomalous Mental Phenomena (U)"
+        },
+        {
+          "page": 41,
+          "text": "ssible and AC experiments when necessary. In particu- lar, what 4\u2014D volume must be considered so that the average direction for causality is forward? (U) A second possibility for a possible transmission mechanism is the vector and scalar potentials from standard electricity and magnetism theory. It is still an open question whether or not propagating waves constructed exclusively of these potentials exist; however there is enough evidence of their innate exis-"
+        }
+      ]
+    },
+    {
+      "record_number": "CIA-RDP96-00788R001900680014-4",
+      "file": "CIA-RDP96-00788R001900680014-4_text.pdf",
+      "character_count": 136302,
+      "title": "STAR WARS Now! The Bohm-Aharonov Effect, Scalar Interferometry and Soviet Weaponization",
+      "date": "1984-04-24",
+      "classification": "third_party_scalar",
+      "note": "T. E. Bearden paper included in the file; a third-party claim, not a program result.",
+      "text_status": "text",
+      "text_source": "page_text",
+      "page_count": 43,
+      "term_counts": {
+        "scalar": 90,
+        "scalar_wave": 23,
+        "tesla": 28,
+        "remote_viewing": 0,
+        "psi": 0,
+        "psychotronics": 1,
+        "consciousness": 0,
+        "thought": 0,
+        "cybernetics": 0,
+        "automation": 0,
+        "stargate": 0
+      },
+      "page_hits_available": true,
+      "page_hits": {
+        "scalar": [
+          2,
+          3,
+          4,
+          5,
+          6,
+          8,
+          9,
+          10,
+          11,
+          12,
+          13,
+          14,
+          16,
+          19,
+          20,
+          22,
+          24,
+          25,
+          28,
+          30,
+          31,
+          41
+        ],
+        "scalar_wave": [
+          2,
+          3,
+          8,
+          9,
+          11,
+          12,
+          13,
+          22
+        ],
+        "tesla": [
+          9,
+          27,
+          28,
+          29,
+          30,
+          31,
+          32,
+          33,
+          34,
+          35,
+          38,
+          39,
+          43
+        ],
+        "remote_viewing": [],
+        "psi": [],
+        "psychotronics": [
+          29
+        ],
+        "consciousness": [],
+        "thought": [],
+        "cybernetics": [],
+        "automation": [],
+        "stargate": []
+      },
+      "scalar_contexts": [
+        {
+          "page": 2,
+          "text": "ACKNOWLEDGEMENT. I wish to thank Drs. Harold Faretto and Jack Dea for invaluable assistance, and basic information on building a precision scalar wave detector. In addition, I am most grateful to Mr. Hal Crawford for his marvelous special drawings and his kinc permission to include them. And I owe a very special debt to Mr. John Bedini for his fundamental labor"
+        },
+        {
+          "page": 3,
+          "text": "as CAE Ge ree eM ee 240 5. RHSCRACE 65544404 4d Sasa a tovesseaeeeee awake 2 Oi, The Bohm-Aharonov Effect csvccesvccccs eseeseese Ll 7% Scalar Electromagnetics sciscisvscvsncnesescns<: 2 8. Wireless Transmission of Energy at a Distance . 4 3. Some Characteristics of a Scalar Wave Beam ...."
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "scalar": 111,
+    "scalar_wave": 34,
+    "tesla": 54,
+    "remote_viewing": 26,
+    "psi": 114,
+    "psychotronics": 2,
+    "consciousness": 19,
+    "thought": 13,
+    "cybernetics": 16,
+    "automation": 48,
+    "stargate": 63
+  },
+  "findings": {
+    "document_count": 14,
+    "documents_with_text": 13,
+    "documents_image_only": 1,
+    "documents_with_scalar": 4,
+    "total_scalar_mentions": 111,
+    "stargate_documents_with_scalar": 2,
+    "jprs_cybernetics_scalar_mentions": 0,
+    "page_aware": true,
+    "documents_with_scalar_page_hits": 4,
+    "uploader_claims_are_not_document_findings": true,
+    "page_hits_limitation": "Page text comes from pdftotext on _text.pdf derivatives; quotations must be checked against the page image."
+  }
+}

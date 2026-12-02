@@ -14,6 +14,10 @@ uv run python scripts/fetch_sources.py --profile primary \
   --ids ia-stargate-scalar-waves --dry-run \
   --manifest sources/manifests/stargate-primary-dryrun.json
 
+uv run python scripts/fetch_sources.py --profile page-text \
+  --ids ia-stargate-scalar-waves --dry-run \
+  --manifest sources/manifests/stargate-pagetext-dryrun.json
+
 uv run python scripts/fetch_sources.py --profile text \
   --collection tesla-patents --dry-run \
   --manifest sources/manifests/tesla-text-dryrun.json

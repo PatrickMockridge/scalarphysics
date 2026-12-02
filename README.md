@@ -64,6 +64,7 @@ uv sync
 uv run pytest -q
 uv run python scripts/validate_catalog.py
 uv run python scripts/fetch_sources.py --list
+uv run mkdocs serve        # optional local site
 ```
 
 Dry-run is the default for every source operation. Nothing is downloaded
@@ -74,9 +75,12 @@ Useful commands:
 ```bash
 make test
 make catalog
+make claims
 make patents
 make stargate
 make sims
+make figures
+make checksums
 make verify
 ```
 
@@ -90,6 +94,9 @@ make verify
 - Whittaker vol. 2 (1951/53) is link-only. No text or excerpt is included.
 - Internet Archive Public Domain Marks are uploader assertions, not legal
   determinations.
+- The Wikipedia list of Tesla patents is used as a secondary metadata source
+  (CC BY-SA 4.0, attributed in `NOTICE.md`); the underlying patent facts are
+  public domain.
 
 See `NOTICE.md` for the full provenance table.
 
@@ -106,9 +113,11 @@ Two source corrections are built into the catalog:
   mention vector/scalar potentials as candidate transmission mechanisms, and a
   separate program-adjacent memo summarizes scalar-wave claims. The
   scalar/thought framing also appears in the uploader's item description,
-  including a claim attributed to Harald Kautz. The repository treats the
-  proposed scalar-thought-cybernetics chain as a hypothesis with partial
-  documentary support, not as an established finding.
+  including a claim attributed to Harald Kautz. The IA item is uploader-curated,
+  not an official CIA file series; see
+  [`docs/study/provenance-notes.md`](docs/study/provenance-notes.md). The
+  repository treats the proposed scalar-thought-cybernetics chain as a
+  hypothesis with partial documentary support, not as an established finding.
 
 ## Licensing
 
@@ -118,6 +127,16 @@ own status; see `NOTICE.md`.
 
 ## Status
 
-Milestone 1: catalog, source pipeline, Tesla index, Whittaker math track, claim
-taxonomy, and six simulations. MkDocs Material is deferred to milestone 2; the
-Markdown structure is already site-ready.
+Milestone 2 (evidence hardening):
+
+- page-aware Stargate concordance and provenance notes;
+- committed CIA/Tesla excerpts with page cites;
+- all 111 Tesla titles resolved through curated, Wikipedia-list, or Google
+  Patents metadata; dates are filled where available and `needs_review` flags
+  mark the 35 records with a missing filing or grant date;
+- full F+G Whittaker reconstruction and superposition tests;
+- claim/source validator, experiment protocols, and evidence map;
+- figure, checksum, and CI automation.
+
+MkDocs Material remains the final presentation step; the Markdown structure is
+already site-ready.

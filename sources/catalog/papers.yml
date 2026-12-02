@@ -138,3 +138,118 @@ sources:
       claim_ids: [stargate-rv]
       evidence_tier: T2
     tags: [stargate, remote-viewing, statistics, link-only]
+
+  - id: casimir-1948
+    type: paper
+    title: "On the attraction between two perfectly conducting plates"
+    creators:
+      - {family: Casimir, given: Hendrik B. G., role: author}
+    dates:
+      published: "1948"
+    identifiers:
+      canonical_url: https://doi.org/10.1016/S0031-8914(48)90064-5
+    license:
+      name: Publisher copyright; link-only
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "Casimir force between grounded conducting plates; a real quantum-vacuum effect."
+      claim_ids: [zero-point-extraction]
+      evidence_tier: T1
+    tags: [casimir, vacuum-energy, link-only]
+
+  - id: lamb-retherford-1947
+    type: paper
+    title: "Fine structure of the hydrogen atom by a microwave method"
+    creators:
+      - {family: Lamb, given: Willis E., role: author}
+      - {family: Retherford, given: Robert C., role: author}
+    dates:
+      published: "1947"
+    identifiers:
+      doi: 10.1103/PhysRev.72.241
+      canonical_url: https://doi.org/10.1103/PhysRev.72.241
+    license:
+      name: Publisher copyright; link-only
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "Lamb shift; evidence for quantum vacuum fluctuations."
+      claim_ids: [zero-point-extraction]
+      evidence_tier: T1
+    tags: [lamb-shift, qed, link-only]
+
+  - id: ford-roman-1995
+    type: paper
+    title: "Quantum field theory constrains traversable wormhole geometries"
+    creators:
+      - {family: Ford, given: Lawrence H., role: author}
+      - {family: Roman, given: Thomas A., role: author}
+    dates:
+      published: "1995"
+    identifiers:
+      doi: 10.1103/PhysRevD.51.4277
+      canonical_url: https://doi.org/10.1103/PhysRevD.51.4277
+    license:
+      name: Publisher copyright; link-only
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "Quantum inequalities constrain sustained negative energy density; relevant to extraction claims."
+      claim_ids: [zero-point-extraction]
+      evidence_tier: T1
+    tags: [quantum-inequalities, negative-energy, link-only]
+
+  - id: wikipedia-tesla-patents
+    type: document
+    title: "List of Nikola Tesla patents"
+    creators:
+      - {family: Wikipedia contributors, given: "", role: authors}
+    dates:
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: https://en.wikipedia.org/wiki/List_of_Nikola_Tesla_patents
+    license:
+      name: Creative Commons Attribution-ShareAlike 4.0
+      spdx: CC-BY-SA-4.0
+      basis: cc_license
+    copyright_status: cc_by_sa_4.0
+    access: open
+    download_policy: allowed
+    relevance:
+      summary: "Secondary list used to verify Tesla patent titles and grant dates; facts are not copyrightable, but the list is attributed."
+      claim_ids: [tesla-non-hertzian]
+      evidence_tier: T5
+    tags: [tesla, patents, wikipedia, secondary-source]
+
+  - id: bahder-fazi-2003
+    type: report
+    title: "Force on an Asymmetric Capacitor"
+    creators:
+      - {family: Bahder, given: Thomas B., role: author}
+      - {family: Fazi, given: Christian, role: author}
+    dates:
+      published: "2003"
+    identifiers:
+      canonical_url: https://apps.dtic.mil/sti/citations/ADA420100
+    license:
+      name: US government report; link-only
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: public_domain
+    access: open
+    download_policy: allowed
+    relevance:
+      summary: "Army Research Laboratory analysis of asymmetric-capacitor thrust; ion-wind interpretation."
+      claim_ids: [electrogravitics]
+      evidence_tier: T1
+    tags: [biefeld-brown, ion-wind, electrogravitics, link-only]

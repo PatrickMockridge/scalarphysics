@@ -1,8 +1,10 @@
 #!/usr/bin/env python3
-"""Verify key Tesla patent titles/dates against Google Patents pages.
+"""Verify Tesla patent titles/dates against Google Patents pages.
 
 Network access is optional. Cached pages under data/cache/google-patents/ are
-used in --offline mode.
+used in --offline mode. With --write-overrides, the fetched metadata is merged
+into the curated overrides file, preserving existing hand-written titles,
+relevance notes, and tags.
 """
 
 from __future__ import annotations
@@ -14,7 +16,7 @@ import time
 from pathlib import Path
 
 import requests
-from _common import load_yaml, utc_now_iso
+from _common import load_yaml, utc_now_iso, write_yaml
 
 KEY_PATENTS = {
     "US334823",
@@ -51,15 +53,40 @@ def fetch_page(url: str, cache: Path, offline: bool) -> str:
     return response.text
 
 
-def parse_google_patents(html: str) -> tuple[str | None, list[str]]:
+def parse_google_patents(html: str) -> tuple[str | None, str | None, str | None]:
     title_match = re.search(
-        r'<meta\s+name="DC\.title"\s+content="([^"]*)"', html, re.IGNORECASE
+        r'<meta\s+name="DC\.title"\s+content="([^"]*)"', html, re.IGNORECASE | re.DOTALL
     )
-    title = title_match.group(1) if title_match else None
-    dates = re.findall(
-        r'<meta\s+name="DC\.date"\s+content="([^"]*)"', html, re.IGNORECASE
+    title = " ".join(title_match.group(1).split()) if title_match else None
+    filed_match = re.search(
+        r'<meta\s+name="DC\.date"\s+content="([^"]*)"\s+scheme="dateSubmitted"',
+        html,
+        re.IGNORECASE,
     )
-    return title, dates
+    issue_match = re.search(
+        r'<meta\s+name="DC\.date"\s+content="([^"]*)"\s+scheme="issue"',
+        html,
+        re.IGNORECASE,
+    )
+    filed = filed_match.group(1)[:10] if filed_match else None
+    granted = issue_match.group(1)[:10] if issue_match else None
+    return title, filed, granted
+
+
+def merge_overrides(
+    existing: dict[str, dict],
+    fetched: dict[str, dict],
+) -> dict[str, dict]:
+    merged = {number: dict(values) for number, values in existing.items()}
+    for number, values in fetched.items():
+        already_curated = number in existing
+        current = merged.setdefault(number, {})
+        for key in ("title", "filed", "granted"):
+            if not current.get(key) and values.get(key):
+                current[key] = values[key]
+        current.setdefault("confidence", "curated" if already_curated else "google_patents")
+        current.setdefault("source", "curated" if already_curated else "google_patents")
+    return merged
 
 
 def main() -> int:
@@ -70,11 +97,25 @@ def main() -> int:
     parser.add_argument("--all", action="store_true", help="Verify all records (slow).")
     parser.add_argument("--offline", action="store_true")
     parser.add_argument("--rate-limit", type=float, default=1.0)
+    parser.add_argument(
+        "--overrides",
+        type=Path,
+        default=Path("sources/catalog/tesla-patents.overrides.yml"),
+    )
+    parser.add_argument(
+        "--write-overrides",
+        type=Path,
+        default=None,
+        help="Merge fetched metadata into this overrides file.",
+    )
+    parser.add_argument("--strict", action="store_true", help="Exit nonzero on title/date mismatches.")
     args = parser.parse_args()
 
     data = load_yaml(args.catalog)
     records = data.get("sources", [])
     errors: list[str] = []
+    warnings: list[str] = []
+    fetched: dict[str, dict] = {}
     checked = 0
     for record in records:
         number = record.get("identifiers", {}).get("patent_number", "")
@@ -88,21 +129,33 @@ def main() -> int:
         except Exception as exc:  # noqa: BLE001
             errors.append(f"{number}: {exc}")
             continue
-        title, dates = parse_google_patents(html)
+        title, filed, granted = parse_google_patents(html)
         checked += 1
+        fetched[number] = {"title": title, "filed": filed, "granted": granted}
         if title and normalize(title) != normalize(record.get("title", "")):
-            errors.append(
-                f"{number}: title mismatch: catalog={record.get('title')!r} google={title!r}"
-            )
-        granted = record.get("dates", {}).get("granted")
-        if granted and dates and not any(granted == item[:10] for item in dates):
-            errors.append(f"{number}: granted date {granted} not in Google dates {dates}")
+            message = f"{number}: title differs: catalog={record.get('title')!r} google={title!r}"
+            (warnings if args.write_overrides else errors).append(message)
+        catalog_granted = record.get("dates", {}).get("granted")
+        if catalog_granted and granted and catalog_granted != granted:
+            message = f"{number}: granted date differs: catalog={catalog_granted} google={granted}"
+            (warnings if args.write_overrides else errors).append(message)
         time.sleep(args.rate_limit)
 
-    print(f"Checked {checked} patent pages; {len(errors)} mismatches/errors.")
+    if args.write_overrides:
+        existing_data = load_yaml(args.overrides) if args.overrides.exists() else {}
+        existing = existing_data.get("overrides", {}) if isinstance(existing_data, dict) else {}
+        merged = merge_overrides(existing, fetched)
+        write_yaml(args.write_overrides, {"overrides": dict(sorted(merged.items()))})
+        print(f"Wrote {len(merged)} overrides to {args.write_overrides}")
+
+    print(f"Checked {checked} patent pages; {len(warnings)} warnings; {len(errors)} errors.")
+    for warning in warnings:
+        print(f"  warning: {warning}", file=sys.stderr)
     if errors:
         for error in errors:
             print(f"  - {error}", file=sys.stderr)
+        return 1
+    if args.strict and warnings:
         return 1
     print(f"Verified at {utc_now_iso()}")
     return 0

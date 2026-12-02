@@ -3,6 +3,8 @@
 Each claim is steelmanned, formalized, and assigned an evidence tier and status.
 The tiers are defined in [the evidence-tier note](../methodology/evidence-tiers.md);
 the protocol is in [the editorial stance](../methodology/editorial-stance.md).
+For the cross-claim synthesis, see [the evidence map](../essays/0004-evidence-map.md).
+For test designs, see [the experiment protocols](../experiments/pre-registration-template.md).
 
 ## Matrix
 
@@ -32,6 +34,8 @@ the protocol is in [the editorial stance](../methodology/editorial-stance.md).
 - **Test:** numerical reconstruction and \(\nabla\cdot\mathbf E=0\); see
   [`sims/whittaker_dipole.py`](../../sims/whittaker_dipole.py).
 - **Status:** `established` mathematics.
+- **Upgrade condition:** not applicable to the representation theorem; a detected
+  longitudinal vacuum mode would upgrade `longitudinal-vacuum`, not this claim.
 - **Sources:** `whittaker-1903-pde`, `whittaker-1904-two-scalars`.
 
 ## light-scalar-field
@@ -47,6 +51,8 @@ the protocol is in [the editorial stance](../methodology/editorial-stance.md).
 - **Test:** a pre-registered precision cavity/optics or short-range-force
   experiment over a stated coupling range.
 - **Status:** no detection; parameter space tightly constrained.
+- **Upgrade condition:** a replicated detection of a light scalar coupling with a
+  specified mass and coupling strength, inconsistent with background.
 - **Sources:** `goldhaber-nieto-2010`, `pdg-2025-photon`.
 
 ## longitudinal-vacuum
@@ -64,6 +70,9 @@ the protocol is in [the editorial stance](../methodology/editorial-stance.md).
 - **Test:** cavity/antenna null test; dispersion measurement; see
   [`sims/proca_dispersion.py`](../../sims/proca_dispersion.py).
 - **Status:** no evidence; strongly constrained.
+- **Upgrade condition:** a cavity/beam detection of a longitudinal vacuum mode at
+  a frequency implying a photon mass above the current bound, independently
+  replicated with systematics excluded.
 - **Sources:** `pdg-2025-photon`, `goldhaber-nieto-2010`, `proca-1936`.
 
 ## tesla-non-hertzian
@@ -84,6 +93,9 @@ the protocol is in [the editorial stance](../methodology/editorial-stance.md).
   [`sims/earth_ionosphere.py`](../../sims/earth_ionosphere.py).
 - **Status:** engineering core `supported`; "scalar" interpretation
   `unsupported`.
+- **Upgrade condition:** a replicated long-distance transfer whose distance or
+  shielding dependence cannot be fit by near-field, ground-return, or cavity
+  models.
 - **Sources:** Tesla patents; `schumann-1952`.
 
 ## stargate-scalar-thought
@@ -99,10 +111,11 @@ the protocol is in [the editorial stance](../methodology/editorial-stance.md).
   a measured field quantity; distance/shielding dependence; replication across
   laboratories; a documented programmatic statement of the mechanism.
 - **Constraints:** no passage in the 13-item OCR corpus puts "thought" and
-  "scalar" in the same immediate context; no document states the Kautz thesis;
-  the 206-page JPRS report contains zero "scalar" occurrences; two program
-  documents list vector/scalar potentials as candidate transmission mechanisms,
-  which is interest, not demonstration; the AIR 1995 evaluation concluded that
+  "scalar" in the same immediate context; no text-analyzed document states the
+  Kautz thesis (the local-only image-only document is unanalyzed); the 206-page
+  JPRS report contains zero "scalar" occurrences; two program documents list
+  vector/scalar potentials as candidate transmission mechanisms, which is
+  interest, not demonstration; the AIR 1995 evaluation concluded that
   operational utility and reliable replicability had not been demonstrated; the
   physics constraints in `longitudinal-vacuum` apply.
 - **Test:** corpus concordance and provenance research (done/ongoing); a
@@ -111,6 +124,9 @@ the protocol is in [the editorial stance](../methodology/editorial-stance.md).
 - **Status:** `unsubstantiated` as a physical theory; partially documented as a
   candidate mechanism in program-adjacent documents; the cybernetics extension
   is `inferential`.
+- **Upgrade condition:** a primary Stargate document that states the coupling, or
+  a replicated blinded RV effect with a measured field correlate, or a detected
+  longitudinal vacuum mode above the current mass bound.
 - **Sources:** `ia-project-stargate-scalar-waves`, `cia-rdp82-00850r000200090047-9`,
   `mumford-rose-goslin-1995`, `utts-1995`.
 
@@ -130,6 +146,8 @@ the protocol is in [the editorial stance](../methodology/editorial-stance.md).
 - **Test:** a pre-registered, blinded, adequately powered replication; the
   sensitivity design can use [`sims/detection_snr.py`](../../sims/detection_snr.py).
 - **Status:** `contested`; no reliable evidence under controls.
+- **Upgrade condition:** a pre-registered, blinded replication with a stable
+  effect size across laboratories and no evidence of sensory leakage.
 - **Sources:** `mumford-rose-goslin-1995`, `utts-1995`.
 
 ## kautz-thoughts
@@ -145,6 +163,8 @@ the protocol is in [the editorial stance](../methodology/editorial-stance.md).
   in a scalar field.
 - **Test:** blinded EEG/behavior experiment with a pre-registered field model.
 - **Status:** `unsubstantiated` (T6).
+- **Upgrade condition:** a primary document that states the mechanism, or a
+  replicated blinded correlation between a defined field and thought content.
 - **Sources:** item description; `ia-project-stargate-scalar-waves` editorial claims.
 
 ## zero-point-extraction
@@ -159,7 +179,9 @@ the protocol is in [the editorial stance](../methodology/editorial-stance.md).
 - **Test:** calorimetric null test; a null-energy-conversion search with a
   pre-registered protocol.
 - **Status:** vacuum energy `established`; extraction `unsupported`.
-- **Sources:** standard QED literature; see bibliography.
+- **Upgrade condition:** a replicated calorimetric net-energy gain that excludes
+  conventional sources and respects the relevant quantum inequalities.
+- **Sources:** `casimir-1948`, `lamb-retherford-1947`, `ford-roman-1995`.
 
 ## electrogravitics
 
@@ -172,7 +194,9 @@ the protocol is in [the editorial stance](../methodology/editorial-stance.md).
   effect.
 - **Test:** vacuum chamber thrust balance with current/voltage diagnostics.
 - **Status:** conventional ion wind; no antigravity.
-- **Sources:** T1/T5 experimental literature; link-only.
+- **Upgrade condition:** a reproducible vacuum thrust that cannot be explained by
+  ion wind, outgassing, or electromagnetic interaction with the chamber.
+- **Sources:** `bahder-fazi-2003`.
 
 ## Cross-cutting note
 

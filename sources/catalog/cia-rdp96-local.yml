@@ -78,11 +78,16 @@ sources:
     copyright_status: public_domain
     match_status: local_only
     page_count: 19
+    text_status: image_only
     identifiers:
       ia_identifier: ""
     local_copies:
       - {path: "~/Pictures/CIA-RDP96-00789R002700140003-5.pdf", duplicate: false}
     provenance_status: local_only_not_in_ia_item
+    note: >-
+      The local PDF has no usable text layer (pdftotext returns 19 characters
+      across 19 pages). It is absent from the IA item; OCR would require a
+      page-image pipeline, which is out of scope for this milestone.
     relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
     tags: [stargate, cia, local, local-only]
 

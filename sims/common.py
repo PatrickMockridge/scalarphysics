@@ -12,11 +12,10 @@ matplotlib.use("Agg")
 import matplotlib.pyplot as plt  # noqa: E402
 
 C = 299_792_458.0
-MU0 = 4e-7 * 3.141592653589793
+MU0 = 1.25663706212e-6
 EPS0 = 1.0 / (MU0 * C * C)
 EV_J = 1.602176634e-19
 HBAR_J_S = 1.054571817e-34
-E_CHARGE = EV_J
 
 
 def save_json(path: str | Path, data: dict[str, Any]) -> None:

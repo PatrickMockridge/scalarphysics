@@ -27,6 +27,12 @@ a reading, a note, and a check.
 - A short note on what the Stargate item actually contains, distinguishing
   documents from uploader framing.
 
+## Reference
+
+- [Glossary](glossary.md)
+- [Claim taxonomy](../claims/taxonomy.md)
+- [Evidence tiers](../methodology/evidence-tiers.md)
+
 ## Rules
 
 - Do not quote OCR without checking the page image.

@@ -152,6 +152,15 @@ def select_files(
         if not selected:
             selected = [item for item in named if item["name"].endswith("_text.pdf")]
         return sorted(selected, key=lambda item: item["name"])
+    if profile == "page-text":
+        return sorted(
+            [
+                item
+                for item in named
+                if item["name"].lower().endswith("_text.pdf")
+            ],
+            key=lambda item: item["name"],
+        )
     if profile == "primary":
         return sorted(
             [
@@ -305,7 +314,7 @@ def main() -> int:
     parser.add_argument("--catalog-dir", type=Path, default=CATALOG_DIR)
     parser.add_argument(
         "--profile",
-        choices=["metadata", "text", "primary", "all", "local-verify"],
+        choices=["metadata", "text", "page-text", "primary", "all", "local-verify"],
         default="metadata",
     )
     parser.add_argument("--ids", nargs="+", help="Source IDs, IA identifiers, or aliases.")

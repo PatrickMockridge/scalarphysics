@@ -28,6 +28,16 @@ def test_select_primary_excludes_text_pdf() -> None:
     assert [item["name"] for item in selected] == ["A.pdf"]
 
 
+def test_select_page_text_pdfs() -> None:
+    files = [
+        {"name": "A.pdf"},
+        {"name": "A_text.pdf"},
+        {"name": "B_text.pdf"},
+    ]
+    selected = fetch_sources.select_files(files, "page-text")
+    assert [item["name"] for item in selected] == ["A_text.pdf", "B_text.pdf"]
+
+
 def test_all_requires_allow_large() -> None:
     files = [{"name": "A.pdf"}]
     with pytest.raises(ValueError):

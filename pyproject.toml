@@ -17,6 +17,12 @@ dev = [
     "pytest>=9.2.0",
     "ruff>=0.17.6",
 ]
+docs = [
+    "mkdocs-material>=9.8.2",
+]
+
+[tool.uv]
+default-groups = ["dev", "docs"]
 
 [tool.pytest.ini_options]
 pythonpath = ["."]

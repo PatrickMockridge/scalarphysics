@@ -16,6 +16,7 @@ below records the rights basis for each class of material.
 | Whittaker, vol. 2 | E. T. Whittaker, 1951/53 | In copyright | Link-only; no file, OCR, or excerpt | US and EU restrictions apply |
 | Whittaker 1903/1904 papers | E. T. Whittaker, 1903/1904 | Published before 1929; US public domain | DOI links; short quotations only | EU life+70 through 2026-12-31 |
 | Harald Kautz claim in the Stargate item description | Uploader / third party | A claim, not a document | Quoted briefly and labelled as a claim | No third-party text is redistributed |
+| Wikipedia, *List of Nikola Tesla patents* | Wikipedia contributors, retrieved 2026 | CC BY-SA 4.0 | Secondary metadata for titles/grant dates; attributed | Attribution and share-alike apply to the list text |
 
 ## Internet Archive Public Domain Mark
 

@@ -17,6 +17,9 @@ artifacts/
 *.sqlite
 *.torrent
 
+# MkDocs build output
+site/
+
 # OS/editor noise
 .DS_Store
 *.swp

@@ -1,4 +1,4 @@
-.PHONY: sync test lint catalog patents stargate sims figures verify clean
+.PHONY: sync test lint catalog claims patents stargate sims figures checksums docs verify clean
 
 TESLA_DIR ?= $(HOME)/Downloads/Tesla Patents
 
@@ -13,6 +13,9 @@ lint:
 
 catalog:
 	uv run python scripts/validate_catalog.py
+
+claims:
+	uv run python scripts/validate_claims.py
 
 patents:
 	uv run python scripts/build_patent_index.py \
@@ -30,10 +33,28 @@ sims:
 		uv run python -m "sims.$$m" --quick || exit 1; \
 	done
 
+figures:
+	$(MAKE) sims
+	cp artifacts/whittaker_dipole/whittaker_dipole.png docs/figures/
+	cp artifacts/near_far_field/near_far_field.png docs/figures/
+	cp artifacts/tesla_resonator/tesla_resonator.png docs/figures/
+	cp artifacts/proca_dispersion/proca_dispersion.png docs/figures/
+	cp artifacts/earth_ionosphere/earth_ionosphere.png docs/figures/
+	cp artifacts/detection_snr/detection_snr.png docs/figures/
+
+checksums:
+	uv run python scripts/verify_checksums.py --strict --allow-missing
+
+docs:
+	uv run mkdocs build --strict
+
 verify:
 	uv run python scripts/validate_catalog.py
+	uv run python scripts/validate_claims.py
 	uv run pytest -q
-	uv run python scripts/check_links.py --paths README.md docs
+	uv run python scripts/check_links.py --paths README.md NOTICE.md docs sources/analysis sources/manifests
+	uv run python scripts/verify_checksums.py --strict --allow-missing
+	uv run mkdocs build --strict
 	git ls-files | grep -Ei '\.(pdf|epub|zip|gz|jp2|sqlite)$$' || echo "no large binaries tracked"
 
 clean:

@@ -194,6 +194,63 @@ def local_hint(pdf: Path) -> str:
         return str(pdf)
 
 
+FAMILY_RULES: list[tuple[str, str, tuple[str, ...]]] = [
+    ("aviation", "Aviation", ("aerial", "air ship", "flying", "helicopter")),
+    ("turbine", "Turbine / fluid machinery", ("turbine", "fluid propulsion", "rotor")),
+    ("radiant-energy", "Radiant energy", ("radiant", "solar")),
+    (
+        "wireless-power",
+        "Wireless power / resonance",
+        (
+            "transmission of electrical energy",
+            "transmitting electrical energy",
+            "electrical energy",
+            "transmission of power",
+            "distribution",
+            "natural medium",
+            "natural media",
+            "resonance",
+            "oscillator",
+            "condenser",
+            "coil",
+            "transformer",
+            "magnifying",
+            "earth",
+            "wireless",
+        ),
+    ),
+    ("lighting", "Lighting / high-frequency supply", ("lamp", "lighting", "light")),
+    (
+        "ac-motor",
+        "AC motor / rotating field",
+        ("motor", "electro-magnetic", "electromagnetic", "rotating magnetic"),
+    ),
+    (
+        "dynamo",
+        "Dynamo / regulator / commutator",
+        ("dynamo", "commutator", "armature", "regulator", "generator", "magneto"),
+    ),
+    (
+        "control-signaling",
+        "Control / signaling",
+        ("signaling", "signal", "control", "remote", "teleautomaton", "circuit controller"),
+    ),
+    (
+        "sensor-measurement",
+        "Sensor / measurement",
+        ("meter", "measure", "indicator", "speed", "thermo", "pyromagnetic"),
+    ),
+]
+
+
+def classify_patent(title: str) -> tuple[str, str]:
+    lowered = title.lower()
+    for family, technology, keywords in FAMILY_RULES:
+        if any(keyword in lowered for keyword in keywords):
+            return family, technology
+    return "other", "Other"
+
+
 def build_record(pdf: Path, overrides: dict[str, Any]) -> dict[str, Any]:
     patent_number = normalize_patent_number(pdf.name)
     override = overrides.get(patent_number, {})
@@ -211,9 +268,10 @@ def build_record(pdf: Path, overrides: dict[str, Any]) -> dict[str, Any]:
         title_ocr = None
     filed = override.get("filed") or ocr_filed
     granted = override.get("granted") or ocr_granted
-    confidence = "curated" if override else "ocr"
-    relevance = override.get("relevance") or "Tesla patent; title unverified; add a curated override."
-    tags = ["tesla", "patent", *override.get("tags", [])]
+    confidence = override.get("confidence", "curated" if override else "ocr")
+    family, technology = classify_patent(title)
+    relevance = override.get("relevance") or f"{technology} patent: {title}."
+    tags = ["tesla", "patent", *override.get("tags", []), family]
     pages = pdf_pages(pdf)
     record: dict[str, Any] = {
         "id": f"tesla-{patent_number.lower()}",
@@ -252,6 +310,8 @@ def build_record(pdf: Path, overrides: dict[str, Any]) -> dict[str, Any]:
                 "local_path_hint": local_hint(pdf),
             }
         ],
+        "technology": technology,
+        "patent_family": family,
         "relevance": {
             "summary": relevance,
             "claim_ids": ["tesla-non-hertzian"],
@@ -259,9 +319,10 @@ def build_record(pdf: Path, overrides: dict[str, Any]) -> dict[str, Any]:
         },
         "provenance": {
             "retrieved_at": utc_now_iso(),
-            "metadata_method": "local_pdf_ocr_plus_curated_overrides",
+            "metadata_method": "local_pdf_ocr_plus_overrides",
             "metadata_confidence": confidence,
-            "verified": confidence == "curated",
+            "verified": confidence in {"curated", "google_patents", "wikipedia_list"},
+            "needs_review": confidence == "ocr" or not filed or not granted,
         },
         "tags": sorted(set(tags)),
     }
@@ -269,40 +330,67 @@ def build_record(pdf: Path, overrides: dict[str, Any]) -> dict[str, Any]:
 
 
 def render_markdown(records: list[dict[str, Any]], total_pages: int) -> str:
+    confidence_counts: dict[str, int] = {}
+    family_counts: dict[str, int] = {}
+    for record in records:
+        confidence = record["provenance"]["metadata_confidence"]
+        confidence_counts[confidence] = confidence_counts.get(confidence, 0) + 1
+        family = record.get("patent_family", "other")
+        family_counts[family] = family_counts.get(family, 0) + 1
     lines = [
         "# Tesla Patent Index",
         "",
         "Generated from the 111 PDFs in `~/Downloads/Tesla Patents/`.",
-        "Titles and dates use curated overrides where present; otherwise they are",
-        "OCR-derived and marked `metadata_confidence: ocr` in the YAML catalog.",
+        "Titles and dates use curated, Google Patents, or Wikipedia-list overrides",
+        "where present; OCR-derived metadata is marked `metadata_confidence: ocr`.",
         "",
         f"- Patents: **{len(records)}**",
         f"- Total pages: **{total_pages}**",
-        f"- Curated titles: **{sum(1 for record in records if record['provenance']['metadata_confidence'] == 'curated')}**",
-        f"- OCR-derived metadata: **{sum(1 for record in records if record['provenance']['metadata_confidence'] == 'ocr')}**",
         "- Source archive item: [`us-613809`](https://archive.org/details/us-613809)",
         "",
-        "Curated titles are verified. OCR titles are extracted from the first page and",
-        "may contain OCR errors; the confidence column marks them. The raw extracted",
-        "title is also retained as `title_ocr` in the YAML catalog.",
+        "| Confidence | Count |",
+        "|---|---:|",
+    ]
+    for confidence, count in sorted(confidence_counts.items()):
+        lines.append(f"| {confidence} | {count} |")
+    lines += [
         "",
-        "| Patent | Title | Filed | Granted | Pages | Confidence | Tags |",
-        "|---|---|---|---|---:|---|---|",
+        "| Family | Count |",
+        "|---|---:|",
+    ]
+    for family, count in sorted(family_counts.items()):
+        lines.append(f"| {family} | {count} |")
+    lines += [
+        "",
+        "Curated, Wikipedia-list, and Google Patents titles are verified against a",
+        "canonical source. OCR titles are extracted from the first page and may",
+        "contain errors; the confidence column marks them. The raw extracted title",
+        "is also retained as `title_ocr` in the YAML catalog. Missing dates are",
+        "flagged `needs_review` in the YAML provenance block.",
+        "",
+        "| Patent | Title | Filed | Granted | Pages | Family | Confidence | Tags |",
+        "|---|---|---|---|---:|---|---|---|",
     ]
     for record in records:
         dates = record.get("dates", {})
         tags = (
-            ", ".join(tag for tag in record.get("tags", []) if tag not in {"tesla", "patent"}) or "-"
+            ", ".join(
+                tag
+                for tag in record.get("tags", [])
+                if tag not in {"tesla", "patent", record.get("patent_family")}
+            )
+            or "-"
         )
         title = str(record.get("title", "")).replace("|", "\\|")
         confidence = record["provenance"]["metadata_confidence"]
         lines.append(
-            "| {number} | {title} | {filed} | {granted} | {pages} | {confidence} | {tags} |".format(
+            "| {number} | {title} | {filed} | {granted} | {pages} | {family} | {confidence} | {tags} |".format(
                 number=record["identifiers"]["patent_number"],
                 title=title,
                 filed=dates.get("filed") or "?",
                 granted=dates.get("granted") or "?",
                 pages=record.get("page_count") or "?",
+                family=record.get("patent_family", "other"),
                 confidence=confidence,
                 tags=tags,
             )

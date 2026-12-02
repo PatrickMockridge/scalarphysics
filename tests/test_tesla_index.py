@@ -39,3 +39,18 @@ def test_build_index_counts_and_key_metadata() -> None:
     assert by_number["US613809"]["dates"]["granted"] == "1898-11-08"
     assert by_number["US334823"]["title"].startswith("Commutator")
     assert by_number["US334823"]["dates"]["granted"] == "1886-01-26"
+
+
+@pytest.mark.skipif(not TESLA_DIR.is_dir(), reason="local Tesla patent directory not present")
+def test_all_titles_are_non_placeholder() -> None:
+    records, _total_pages = builder.build_index(TESLA_DIR, OVERRIDES, markdown_path=None)
+    assert all(record["title"].strip() for record in records)
+    assert all("OCR title unverified" not in record["title"] for record in records)
+    assert any(
+        record["provenance"]["metadata_confidence"] == "wikipedia_list"
+        for record in records
+    )
+    assert all(
+        record["provenance"]["verified"] or record["provenance"]["needs_review"]
+        for record in records
+    )

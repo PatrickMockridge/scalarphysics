@@ -39,12 +39,13 @@ def expected_hashes(source: dict) -> tuple[set[str], set[str]]:
     return sha256, md5
 
 
-def verify_source(source: dict, sample: int | None) -> list[str]:
+def verify_source(source: dict, sample: int | None, allow_missing: bool = False) -> list[str]:
     errors: list[str] = []
     paths = [path for path in local_paths(source) if path.exists()]
     missing = [path for path in local_paths(source) if not path.exists()]
-    for path in missing:
-        errors.append(f"{source['id']}: missing local file {path}")
+    if not allow_missing:
+        for path in missing:
+            errors.append(f"{source['id']}: missing local file {path}")
     if sample is not None:
         paths = paths[:sample]
     if not paths:
@@ -77,7 +78,16 @@ def main() -> int:
     parser.add_argument("--id", action="append", dest="ids", help="Verify only this source id.")
     parser.add_argument("--local", action="store_true", help="Accepted; only local files are used.")
     parser.add_argument("--sample", type=int, default=None, help="Verify at most N files per source.")
-    parser.add_argument("--strict", action="store_true", help="Treat missing local files as errors.")
+    parser.add_argument(
+        "--strict",
+        action="store_true",
+        help="Accepted for compatibility; missing local files are errors by default.",
+    )
+    parser.add_argument(
+        "--allow-missing",
+        action="store_true",
+        help="Do not fail when local files are absent (useful in CI).",
+    )
     args = parser.parse_args()
 
     wanted = set(args.ids or [])
@@ -89,16 +99,17 @@ def main() -> int:
         if not local_paths(source):
             continue
         checked += 1
-        errors.extend(verify_source(source, args.sample))
+        errors.extend(verify_source(source, args.sample, allow_missing=args.allow_missing))
     if checked == 0:
+        if args.allow_missing:
+            print("No sources with local file paths matched; allowed.")
+            return 0
         print("No sources with local file paths matched.", file=sys.stderr)
         return 1
-    if errors and (args.strict or any("MISMATCH" in error for error in errors)):
+    if errors:
         print("\nErrors:", file=sys.stderr)
         for error in errors:
             print(f"  - {error}", file=sys.stderr)
-        return 1
-    if args.strict and errors:
         return 1
     print("OK")
     return 0

@@ -44,8 +44,7 @@ def test_stargate_scope_note_records_scalar_framing() -> None:
 
 def test_tesla_catalog_has_expected_count() -> None:
     sources = {source["id"]: source for _collection, source, _path in iter_sources()}
-    if "tesla-us613809" not in sources:
-        return
+    assert "tesla-us613809" in sources
     patents = [source for source in sources.values() if source["id"].startswith("tesla-us")]
     assert len(patents) == 111
     assert sum(source.get("page_count") or 0 for source in patents) == 493

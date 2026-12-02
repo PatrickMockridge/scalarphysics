@@ -25,6 +25,8 @@ US613809 is the wireless remote-control patent. US334823 is an early dynamo
 patent that happens to be inside the same bundle. The full generated index is
 [`docs/tesla/patent-index.md`](../tesla/patent-index.md); the machine-readable
 catalog is [`sources/catalog/tesla-patents.yml`](../../sources/catalog/tesla-patents.yml).
+A first-pass grouping by technology is in
+[`docs/tesla/patent-families.md`](../tesla/patent-families.md).
 
 ## What Tesla actually built
 
