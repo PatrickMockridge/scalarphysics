@@ -1,0 +1,42 @@
+schema_version: 1
+collection: cia-rdp82
+sources:
+  - id: cia-rdp82-00850r000200090047-9
+    type: report
+    title: "USSR Report: Cybernetics, Computers and Automation Technology (JPRS L/9161)"
+    creators:
+      - {family: Foreign Broadcast Information Service, given: "", role: publisher}
+    dates:
+      published: "1980-06-25"
+      retrieved: "2026-12-02"
+    identifiers:
+      cia_record_number: CIA-RDP82-00850R000200090047-9
+      ia_identifier: Project-Stargate-Scalar-Waves
+      ia_file: CIA-RDP82-00850R000200090047-9.pdf
+      item_url: https://archive.org/details/Project-Stargate-Scalar-Waves
+    canonical_url: https://archive.org/details/Project-Stargate-Scalar-Waves
+    license:
+      name: US government work / Public Domain Mark as uploaded
+      spdx: CC-PDDC
+      basis: us_government_work_and_uploader_mark
+    copyright_status: public_domain
+    access: open
+    download_policy: allowed
+    page_count: 206
+    scalar_mentions: 0
+    provenance_status: unresolved
+    scope_note: >-
+      The linked 206-page document is a JPRS report on Soviet cybernetics,
+      computers, and automation. Its OCR contains zero occurrences of "scalar".
+      It is treated as a candidate "extension" document in the user's
+      scalar-thought-cybernetics hypothesis, not as evidence for that
+      hypothesis. Whether it was institutionally part of Stargate or curated
+      into this uploader collection is an open provenance question.
+    text:
+      source: ia_djvu
+      quality: fair
+    relevance:
+      summary: "Central provenance test: a cybernetics report in a scalar-wave/Stargate uploader collection."
+      claim_ids: [stargate-scalar-thought, stargate-rv]
+      evidence_tier: T0
+    tags: [stargate, cia, jprs, cybernetics, provenance]

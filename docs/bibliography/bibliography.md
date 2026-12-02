@@ -1,0 +1,73 @@
+# Annotated bibliography
+
+Access status is recorded for each item. "Link-only" means the repo stores
+metadata but not the text. Full machine-readable entries are in
+[`references.bib`](references.bib) and the catalogs under
+[`sources/catalog/`](../../sources/catalog/).
+
+## Whittaker
+
+- **Whittaker 1903, "On the Partial Differential Equations of Mathematical
+  Physics."** *Mathematische Annalen* 57, 333–355.
+  [doi:10.1007/BF01444290](https://doi.org/10.1007/BF01444290). Link-only; US
+  public domain. The analytical machinery for the two-scalar representation.
+- **Whittaker 1904, "On an Expression of the Electromagnetic Field Due to
+  Electrons by Means of Two Scalar Potential Functions."** *Proceedings of the
+  London Mathematical Society* s2-1, 367–372.
+  [doi:10.1112/plms/s2-1.1.367](https://doi.org/10.1112/plms/s2-1.1.367).
+  Link-only; US public domain.
+- **Whittaker 1910, *A History of the Theories of Aether and Electricity*,
+  vol. 1.** [Internet Archive](https://archive.org/details/a-history-of-the-theories-of-aether-et-whittaker).
+  Public Domain Mark as uploaded; US public domain. Text derivative available;
+  short excerpts only.
+- **Whittaker 1951/53, vol. 2.** Link-only; in copyright. No text or excerpt in
+  this repository. See [the link-only note](../study/whittaker-vol2-link-only.md).
+
+## Tesla patents
+
+The full generated index is [here](../tesla/patent-index.md). Representative
+entries:
+
+- **US334823, Commutator for Dynamo-Electric Machines** (1886). The "other"
+  patent in the cited archive item.
+- **US381968, Electro-Magnetic Motor** (1888) and **US382280, Electrical
+  Transmission of Power** (1888). Polyphase AC.
+- **US454622, System of Electric Lighting** (1891). High-frequency/resonant
+  supply.
+- **US613809, Method and Apparatus for Controlling Mechanism of Moving Vessels
+  or Vehicles** (1898). Radio remote control.
+- **US645576 / US649621** (1900). Tesla-coil transmission system and apparatus.
+- **US685957 / US685958** (1901). Radiant-energy patents; claims vs.
+  demonstrated conversion.
+- **US787412** (1905) and **US1119732** (1914). Earth-resonance and magnifying
+  transmitter claims.
+- **US1061206, Turbine** (1913). Breadth beyond electromagnetism.
+
+## Physics constraints
+
+- **Proca 1936.** Massive spin-1 field; three polarizations including the
+  longitudinal mode.
+- **Goldhaber & Nieto 2010.** Review of photon and graviton mass limits.
+  [arXiv:0809.1003](https://arxiv.org/abs/0809.1003).
+- **PDG 2025 photon listing.** Benchmark \(m_\gamma<10^{-18}\) eV/\(c^2\).
+  [PDF](https://pdg.lbl.gov/2025/listings/rpp2025-list-photon.pdf). Link-only.
+- **Schumann 1952.** Earth-ionosphere cavity resonances; the physical core of
+  Tesla's earth-resonance intuition.
+
+## Stargate and psi literature
+
+- **Mumford, Rose & Goslin 1995, *An Evaluation of Remote Viewing*.** The AIR
+  evaluation; critical reference. US government work.
+- **Utts 1995, "An Assessment of the Evidence for Psychic Functioning."** The
+  statistical case often cited by defenders. Link-only.
+- **Bearden 1984, *STAR WARS Now!*** A third-party scalar-weapon paper included
+  in the file; a claim, not a program result.
+
+## Primary document collections
+
+- [`Project-Stargate-Scalar-Waves`](https://archive.org/details/Project-Stargate-Scalar-Waves)
+  — 148 files, 13 primary PDFs. Public Domain Mark as uploaded.
+- [`us-613809`](https://archive.org/details/us-613809) — 111 Tesla patent PDFs;
+  not a single patent.
+- [`a-history-of-the-theories-of-aether-et-whittaker`](https://archive.org/details/a-history-of-the-theories-of-aether-et-whittaker)
+  — Whittaker vol. 1.

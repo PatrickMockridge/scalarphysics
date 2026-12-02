@@ -1,0 +1,38 @@
+# Third-party provenance and rights
+
+This repository is an independent research notebook. It is not affiliated with
+the CIA, the former Project Stargate program, the Tesla estate, or any claimant
+discussed here.
+
+The repository does **not** redistribute large scans. It stores metadata,
+checksums, links, and (where permitted) short public-domain excerpts. The table
+below records the rights basis for each class of material.
+
+| Material | Creator / date | Rights basis | Repo treatment | Jurisdiction note |
+|---|---|---|---|---|
+| Tesla patents | Nikola Tesla, 1885–1928 | Expired patents; US government publication | Metadata, hashes, short excerpts | Public domain in the US; patent terms expired worldwide |
+| CIA RDP82 / RDP96 records | CIA / JPRS, 1980–1995 | US government work, 17 U.S.C. §105; Internet Archive Public Domain Mark as uploaded | Metadata, hashes, OCR text caches, short excerpts | US public domain; check local law |
+| Whittaker, *A History of the Theories of Aether and Electricity*, vol. 1 | E. T. Whittaker, 1910 | Published before 1929; US public domain | Metadata, link, short excerpts | EU life+70 runs through 2026-12-31 |
+| Whittaker, vol. 2 | E. T. Whittaker, 1951/53 | In copyright | Link-only; no file, OCR, or excerpt | US and EU restrictions apply |
+| Whittaker 1903/1904 papers | E. T. Whittaker, 1903/1904 | Published before 1929; US public domain | DOI links; short quotations only | EU life+70 through 2026-12-31 |
+| Harald Kautz claim in the Stargate item description | Uploader / third party | A claim, not a document | Quoted briefly and labelled as a claim | No third-party text is redistributed |
+
+## Internet Archive Public Domain Mark
+
+Several Internet Archive items carry the Public Domain Mark 1.0. That mark is
+an uploader assertion, not a legal determination by the Internet Archive. The
+catalog records `license.basis: uploader_mark` where applicable and keeps the
+jurisdiction caveat visible.
+
+## Excerpt policy
+
+Short excerpts are permitted only when the underlying work is public domain in
+the relevant jurisdiction. Excerpts are under 300 words, carry a source ID,
+canonical URL, page numbers, retrieval date, and an editor note. No excerpt is
+taken from Whittaker vol. 2.
+
+## Catalog metadata
+
+Catalog metadata and generated manifests are released under CC0 1.0 to the
+extent permitted by law. The underlying source documents retain their own
+status.

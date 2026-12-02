@@ -1,0 +1,218 @@
+schema_version: 1
+collection: cia-rdp96-local
+sources:
+  - id: cia-rdp96-00788r001900680014-4
+    type: document
+    title: "CIA-RDP96-00788R001900680014-4"
+    cia_record_number: CIA-RDP96-00788R001900680014-4
+    access: open
+    download_policy: allowed
+    copyright_status: public_domain
+    match_status: matched_ia
+    identifiers:
+      ia_identifier: Project-Stargate-Scalar-Waves
+      ia_file: CIA-RDP96-00788R001900680014-4.pdf
+    local_copies:
+      - {path: "~/Pictures/CIA-RDP96-00788R001900680014-4.pdf", duplicate: false}
+      - {path: "~/Pictures/CIA-RDP96-00788R001900680014-4 (1).pdf", duplicate: true}
+    relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
+    tags: [stargate, cia, local]
+
+  - id: cia-rdp96-00789r002200320001-2
+    type: document
+    title: "CIA-RDP96-00789R002200320001-2"
+    cia_record_number: CIA-RDP96-00789R002200320001-2
+    access: open
+    download_policy: allowed
+    copyright_status: public_domain
+    match_status: matched_ia
+    identifiers:
+      ia_identifier: Project-Stargate-Scalar-Waves
+      ia_file: CIA-RDP96-00789R002200320001-2.pdf
+    local_copies:
+      - {path: "~/Pictures/CIA-RDP96-00789R002200320001-2.pdf", duplicate: false}
+      - {path: "~/Pictures/CIA-RDP96-00789R002200320001-2 (1).pdf", duplicate: true}
+    relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
+    tags: [stargate, cia, local]
+
+  - id: cia-rdp96-00789r002600160005-2
+    type: document
+    title: "CIA-RDP96-00789R002600160005-2"
+    cia_record_number: CIA-RDP96-00789R002600160005-2
+    access: open
+    download_policy: allowed
+    copyright_status: public_domain
+    match_status: matched_ia
+    identifiers:
+      ia_identifier: Project-Stargate-Scalar-Waves
+      ia_file: CIA-RDP96-00789R002600160005-2.pdf
+    local_copies:
+      - {path: "~/Pictures/CIA-RDP96-00789R002600160005-2.pdf", duplicate: false}
+      - {path: "~/Pictures/CIA-RDP96-00789R002600160005-2 (1).pdf", duplicate: true}
+    relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
+    tags: [stargate, cia, local]
+
+  - id: cia-rdp96-00789r002700020001-0
+    type: document
+    title: "CIA-RDP96-00789R002700020001-0"
+    cia_record_number: CIA-RDP96-00789R002700020001-0
+    access: open
+    download_policy: allowed
+    copyright_status: public_domain
+    match_status: matched_ia
+    identifiers:
+      ia_identifier: Project-Stargate-Scalar-Waves
+      ia_file: CIA-RDP96-00789R002700020001-0.pdf
+    local_copies:
+      - {path: "~/Pictures/CIA-RDP96-00789R002700020001-0.pdf", duplicate: false}
+      - {path: "~/Pictures/CIA-RDP96-00789R002700020001-0 (1).pdf", duplicate: true}
+    relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
+    tags: [stargate, cia, local]
+
+  - id: cia-rdp96-00789r002700140003-5
+    type: document
+    title: "STAR GATE PROJECT 94-230-0"
+    cia_record_number: CIA-RDP96-00789R002700140003-5
+    access: open
+    download_policy: allowed
+    copyright_status: public_domain
+    match_status: local_only
+    page_count: 19
+    identifiers:
+      ia_identifier: ""
+    local_copies:
+      - {path: "~/Pictures/CIA-RDP96-00789R002700140003-5.pdf", duplicate: false}
+    provenance_status: local_only_not_in_ia_item
+    relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
+    tags: [stargate, cia, local, local-only]
+
+  - id: cia-rdp96-00789r002900420001-4
+    type: document
+    title: "CIA-RDP96-00789R002900420001-4"
+    cia_record_number: CIA-RDP96-00789R002900420001-4
+    access: open
+    download_policy: allowed
+    copyright_status: public_domain
+    match_status: matched_ia
+    identifiers:
+      ia_identifier: Project-Stargate-Scalar-Waves
+      ia_file: CIA-RDP96-00789R002900420001-4.pdf
+    local_copies:
+      - {path: "~/Pictures/CIA-RDP96-00789R002900420001-4.pdf", duplicate: false}
+      - {path: "~/Pictures/CIA-RDP96-00789R002900420001-4 (1).pdf", duplicate: true}
+    relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
+    tags: [stargate, cia, local]
+
+  - id: cia-rdp96-00789r002900420002-3
+    type: document
+    title: "CIA-RDP96-00789R002900420002-3"
+    cia_record_number: CIA-RDP96-00789R002900420002-3
+    access: open
+    download_policy: allowed
+    copyright_status: public_domain
+    match_status: matched_ia
+    identifiers:
+      ia_identifier: Project-Stargate-Scalar-Waves
+      ia_file: CIA-RDP96-00789R002900420002-3.pdf
+    local_copies:
+      - {path: "~/Pictures/CIA-RDP96-00789R002900420002-3.pdf", duplicate: false}
+    relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
+    tags: [stargate, cia, local]
+
+  - id: cia-rdp96-00789r003100060001-1
+    type: document
+    title: "CIA-RDP96-00789R003100060001-1"
+    cia_record_number: CIA-RDP96-00789R003100060001-1
+    access: open
+    download_policy: allowed
+    copyright_status: public_domain
+    match_status: matched_ia
+    identifiers:
+      ia_identifier: Project-Stargate-Scalar-Waves
+      ia_file: CIA-RDP96-00789R003100060001-1.pdf
+    local_copies:
+      - {path: "~/Pictures/CIA-RDP96-00789R003100060001-1.pdf", duplicate: false}
+    relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
+    tags: [stargate, cia, local]
+
+  - id: cia-rdp96-00789r003100080001-9
+    type: document
+    title: "CIA-RDP96-00789R003100080001-9"
+    cia_record_number: CIA-RDP96-00789R003100080001-9
+    access: open
+    download_policy: allowed
+    copyright_status: public_domain
+    match_status: matched_ia
+    identifiers:
+      ia_identifier: Project-Stargate-Scalar-Waves
+      ia_file: CIA-RDP96-00789R003100080001-9.pdf
+    local_copies:
+      - {path: "~/Pictures/CIA-RDP96-00789R003100080001-9.pdf", duplicate: false}
+    relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
+    tags: [stargate, cia, local]
+
+  - id: cia-rdp96-00791r000200060001-0
+    type: document
+    title: "CIA-RDP96-00791R000200060001-0"
+    cia_record_number: CIA-RDP96-00791R000200060001-0
+    access: open
+    download_policy: allowed
+    copyright_status: public_domain
+    match_status: matched_ia
+    identifiers:
+      ia_identifier: Project-Stargate-Scalar-Waves
+      ia_file: CIA-RDP96-00791R000200060001-0.pdf
+    local_copies:
+      - {path: "~/Pictures/CIA-RDP96-00791R000200060001-0.pdf", duplicate: false}
+    relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
+    tags: [stargate, cia, local]
+
+  - id: cia-rdp96-00791r000200190072-8
+    type: document
+    title: "CIA-RDP96-00791R000200190072-8"
+    cia_record_number: CIA-RDP96-00791R000200190072-8
+    access: open
+    download_policy: allowed
+    copyright_status: public_domain
+    match_status: matched_ia
+    identifiers:
+      ia_identifier: Project-Stargate-Scalar-Waves
+      ia_file: CIA-RDP96-00791R000200190072-8.pdf
+    local_copies:
+      - {path: "~/Pictures/CIA-RDP96-00791R000200190072-8.pdf", duplicate: false}
+    relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
+    tags: [stargate, cia, local]
+
+  - id: cia-rdp96-00791r000200190075-5
+    type: document
+    title: "CIA-RDP96-00791R000200190075-5"
+    cia_record_number: CIA-RDP96-00791R000200190075-5
+    access: open
+    download_policy: allowed
+    copyright_status: public_domain
+    match_status: matched_ia
+    identifiers:
+      ia_identifier: Project-Stargate-Scalar-Waves
+      ia_file: CIA-RDP96-00791R000200190075-5.pdf
+    local_copies:
+      - {path: "~/Pictures/CIA-RDP96-00791R000200190075-5.pdf", duplicate: false}
+    relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
+    tags: [stargate, cia, local]
+
+  - id: cia-rdp96-00792r000500240001-6
+    type: document
+    title: "CIA-RDP96-00792R000500240001-6"
+    cia_record_number: CIA-RDP96-00792R000500240001-6
+    access: open
+    download_policy: allowed
+    copyright_status: public_domain
+    match_status: matched_ia
+    identifiers:
+      ia_identifier: Project-Stargate-Scalar-Waves
+      ia_file: CIA-RDP96-00792R000500240001-6.pdf
+    local_copies:
+      - {path: "~/Pictures/CIA-RDP96-00792R000500240001-6.pdf", duplicate: false}
+      - {path: "~/Pictures/CIA-RDP96-00792R000500240001-6 (1).pdf", duplicate: true}
+      - {path: "~/Pictures/CIA-RDP96-00792R000500240001-6 (2).pdf", duplicate: true}
+    relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
+    tags: [stargate, cia, local]

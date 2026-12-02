@@ -1,0 +1,50 @@
+schema_version: 1
+collection: whittaker
+sources:
+  - id: whittaker-1903-pde
+    type: paper
+    title: "On the Partial Differential Equations of Mathematical Physics"
+    creators:
+      - {family: Whittaker, given: Edmund Taylor, role: author}
+    dates:
+      published: "1903"
+    identifiers:
+      doi: 10.1007/BF01444290
+      canonical_url: https://doi.org/10.1007/BF01444290
+    license:
+      name: Public domain in the US; EU life+70 through 2026
+      spdx: NOASSERTION
+      basis: published_before_1929
+    copyright_status: public_domain_us
+    access: link_only
+    download_policy: forbidden
+    jurisdiction_note: "Published before 1929; US public domain. EU status follows life+70 through 2026-12-31."
+    relevance:
+      summary: "Analytical machinery for the two-scalar representation of wave equations."
+      claim_ids: [whittaker-decomposition]
+      evidence_tier: T1
+    tags: [whittaker, scalar-potentials, paper, link-only]
+
+  - id: whittaker-1904-two-scalars
+    type: paper
+    title: "On an Expression of the Electromagnetic Field Due to Electrons by Means of Two Scalar Potential Functions"
+    creators:
+      - {family: Whittaker, given: Edmund Taylor, role: author}
+    dates:
+      published: "1904"
+    identifiers:
+      doi: 10.1112/plms/s2-1.1.367
+      canonical_url: https://doi.org/10.1112/plms/s2-1.1.367
+    license:
+      name: Public domain in the US; EU life+70 through 2026
+      spdx: NOASSERTION
+      basis: published_before_1929
+    copyright_status: public_domain_us
+    access: link_only
+    download_policy: forbidden
+    jurisdiction_note: "Published before 1929; US public domain. EU status follows life+70 through 2026-12-31."
+    relevance:
+      summary: "The two-scalar-potential representation often cited in scalar-wave literature."
+      claim_ids: [whittaker-decomposition, longitudinal-vacuum]
+      evidence_tier: T1
+    tags: [whittaker, scalar-potentials, paper, link-only]

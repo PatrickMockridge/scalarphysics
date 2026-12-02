@@ -1,0 +1,87 @@
+# Curated metadata for representative Tesla patents.
+# The build_patent_index.py script merges these entries over OCR-derived values.
+overrides:
+  US334823:
+    title: "Commutator for Dynamo-Electric Machines"
+    filed: "1885-05-06"
+    granted: "1886-01-26"
+    relevance: "Early dynamo engineering; disambiguates the cited us-613809 archive item."
+    tags: [dynamo, commutator, early]
+  US381968:
+    title: "Electro-Magnetic Motor"
+    filed: "1888-03-20"
+    granted: "1888-05-01"
+    relevance: "AC induction motor using a rotating magnetic field."
+    tags: [ac-motor, polyphase]
+  US382280:
+    title: "Electrical Transmission of Power"
+    filed: "1888-03-20"
+    granted: "1888-05-01"
+    relevance: "Polyphase AC power transmission."
+    tags: [polyphase, power-transmission]
+  US454622:
+    title: "System of Electric Lighting"
+    filed: "1891-04-25"
+    granted: "1891-06-23"
+    relevance: "High-frequency, high-potential lighting supply; resonant/disruptive discharge context."
+    tags: [high-frequency, lighting, resonance]
+  US613809:
+    title: "Method of and Apparatus for Controlling Mechanism of Moving Vessels or Vehicles"
+    filed: "1898-07-01"
+    granted: "1898-11-08"
+    relevance: "Radio remote control; the actual 'wireless' patent often cited, not US334823."
+    tags: [remote-control, radio, teleautomaton]
+  US645576:
+    title: "System of Transmission of Electrical Energy"
+    filed: "1897-09-02"
+    granted: "1900-03-20"
+    relevance: "Tesla coil / resonant wireless-power system."
+    tags: [tesla-coil, wireless-power, resonance]
+  US649621:
+    title: "Apparatus for Transmission of Electrical Energy"
+    filed: "1897-09-02"
+    granted: "1900-05-15"
+    relevance: "Apparatus counterpart to the Tesla coil transmission system."
+    tags: [tesla-coil, wireless-power, apparatus]
+  US685957:
+    title: "Apparatus for the Utilization of Radiant Energy"
+    filed: "1901-03-21"
+    granted: "1901-11-05"
+    relevance: "Radiant-energy patent claims; distinguish patent language from demonstrated conversion."
+    tags: [radiant-energy, patent-claim]
+  US685958:
+    title: "Method of Utilizing Radiant Energy"
+    filed: "1901-03-21"
+    granted: "1901-11-05"
+    relevance: "Method counterpart to the radiant-energy patents."
+    tags: [radiant-energy, patent-claim]
+  US787412:
+    title: "Art of Transmitting Electrical Energy Through the Natural Mediums"
+    filed: "1900-05-16"
+    granted: "1905-04-18"
+    relevance: "Earth-resonance / natural-medium transmission claim; compare with ELF cavity physics."
+    tags: [earth-resonance, wireless-power, elf]
+  US1119732:
+    title: "Apparatus for Transmitting Electrical Energy"
+    filed: "1902-01-18"
+    granted: "1914-12-01"
+    relevance: "Magnifying transmitter; high-Q resonant power context."
+    tags: [magnifying-transmitter, wireless-power, resonance]
+  US1061206:
+    title: "Turbine"
+    filed: "1911-01-17"
+    granted: "1913-05-06"
+    relevance: "Bladeless turbine; shows the breadth of Tesla's engineering beyond electromagnetism."
+    tags: [turbine, mechanical]
+  US1655113:
+    title: "Method of Aerial Transportation"
+    filed: "1921-09-09"
+    granted: "1928-01-03"
+    relevance: "VTOL/aircraft patent; often misread as an antigravity claim."
+    tags: [aviation, vtol]
+  US1655114:
+    title: "Apparatus for Aerial Transportation"
+    filed: "1927-10-04"
+    granted: "1928-01-03"
+    relevance: "Apparatus counterpart to the aerial-transportation patent."
+    tags: [aviation, vtol]

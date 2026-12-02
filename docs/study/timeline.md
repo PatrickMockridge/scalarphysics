@@ -1,0 +1,27 @@
+# Timeline
+
+A selective timeline for orientation. Dates are historical; "claim" labels
+indicate where a document records a claim rather than an established result.
+
+| Date | Event | Relevance |
+|---|---|---|
+| 1670s–1700s | Aether theories of Descartes, Newton, Huygens | Whittaker vol. 1 background |
+| 1785–1800 | Coulomb, Volta, Galvani | Electrostatics and galvanism |
+| 1820–1831 | Ørsted, Ampère, Faraday | Electromagnetism and induction |
+| 1864–1865 | Maxwell's field equations | The field replaces mechanical aether models |
+| 1887 | Hertz's electromagnetic-wave experiments | Transverse radiation confirmed |
+| 1888 | Tesla's AC induction motor patents | Polyphase engineering |
+| 1898 | Tesla's wireless remote-control patent (US613809) | Demonstrated radio control |
+| 1900–1905 | Tesla's resonant transmission and earth-resonance patents | Wireless-power claims |
+| 1903 | Whittaker, "On the Partial Differential Equations of Mathematical Physics" | Two-scalar representation |
+| 1904 | Whittaker, "On an Expression of the Electromagnetic Field…" | Two scalar potentials |
+| 1936 | Proca's massive spin-1 equation | Longitudinal mode as a mass effect |
+| 1952 | Schumann's cavity-resonance paper | Earth-ionosphere resonances |
+| 1972–1995 | US remote-viewing program (later "Stargate") | Documents and evaluations |
+| 1980 | JPRS report on Soviet cybernetics (CIA-RDP82-00850R000200090047-9) | In the Stargate uploader item; no scalar content |
+| 1984 | Bearden, *STAR WARS Now!* | Third-party scalar-weapon claim in the file |
+| 1995 | AIR evaluation of remote viewing | Critical assessment |
+| 1995 | Stargate declassification | Primary corpus becomes public |
+| 2007 | Ryutov solar-wind photon-mass analysis | PDG benchmark \(10^{-18}\) eV/\(c^2\) |
+| 2010 | Goldhaber & Nieto review | Photon/graviton mass limits |
+| 2026 | This repository, milestone 1 | Catalog, simulations, claim taxonomy |

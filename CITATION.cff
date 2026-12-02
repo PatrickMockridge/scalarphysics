@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use this repository, cite it as below."
+title: "Scalar Physics: A Source-Grounded Exploration"
+abstract: >-
+  A source-grounded research repository on scalar potentials, the history of
+  aether theories, Tesla's patents, and claims about scalar waves, with a
+  sympathetic but evidence-tiered treatment of Project Stargate material.
+authors:
+  - family-names: Mockridge
+    given-names: Patrick
+    email: patrickmockridge@gmail.com
+date-released: 2026-12-02
+license: CC-BY-4.0
+version: 0.1.0
+type: software
+keywords:
+  - scalar fields
+  - electromagnetic theory
+  - history of physics
+  - Nikola Tesla
+  - Project Stargate
+  - aether

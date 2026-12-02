@@ -1,0 +1,188 @@
+# The Stargate scalar-thought hypothesis: what the documents support
+
+**Claim ID:** `stargate-scalar-thought`
+
+**Evidence tier:** T4 for the program documents; T6 for the uploader/Kautz claim; T1 for the physics constraints
+
+**Status:** documented as a *candidate mechanism* in some program-adjacent documents; `unsubstantiated` as a physical theory; the cybernetics extension is `inferential`.
+
+## The hypothesis
+
+The working hypothesis is a chain:
+
+1. Project Stargate frames thoughts themselves as scalar phenomena.
+2. Remote viewing is possible because minds couple through that scalar field.
+3. Cybernetics is an engineering/control extension of the same principle, which
+   is why a 1980 JPRS cybernetics report sits in a "Stargate scalar waves" item.
+
+This is a stronger and more interesting claim than "the uploader used the word
+scalar." The repository treats it as a hypothesis to test against the documents.
+
+## What the corpus contains
+
+The Internet Archive item
+[`Project-Stargate-Scalar-Waves`](https://archive.org/details/Project-Stargate-Scalar-Waves)
+has 148 files: 13 primary PDFs, 13 `_text.pdf` derivatives, and OCR/JP2
+derivatives. The repository downloads only the 13 `_djvu.txt` derivatives
+(1,116,012 bytes) for analysis.
+
+The generated concordance is
+[`sources/analysis/stargate_concordance.md`](../../sources/analysis/stargate_concordance.md)
+(JSON: [`stargate_concordance.json`](../../sources/analysis/stargate_concordance.json)).
+Summary:
+
+| Finding | Count |
+|---|---:|
+| Primary documents scanned | 13 |
+| Documents with at least one "scalar" occurrence | 4 |
+| Total "scalar" occurrences | 112 |
+| Stargate program/evaluation/adjacent documents with "scalar" | 2 |
+| JPRS cybernetics report "scalar" occurrences | 0 |
+
+The four documents with scalar mentions:
+
+- **CIA-RDP96-00788R001900680014-4** — T. E. Bearden, *STAR WARS Now! The
+  Bohm-Aharonov Effect, Scalar Interferometry and Soviet Weaponization* (1984),
+  91 occurrences. This is a third-party paper included in the file, not a
+  Stargate result.
+- **CIA-RDP96-00792R000500240001-6** — "Scalar Waves — Summary Statement,"
+  15 occurrences. A program-adjacent memo summarizing scalar-wave claims and a
+  "Tesla connection"; it is a claim summary, not a measurement.
+- **CIA-RDP96-00789R002700020001-0** — *Project STAR GATE Research and Peer
+  Review Plan* (1994), 4 occurrences. It mentions vector/scalar potentials as a
+  theoretical topic.
+- **CIA-RDP96-00789R003100080001-9** — *A Comprehensive Research Plan for
+  Anomalous Mental Phenomena*, 2 occurrences. It explicitly lists vector and
+  scalar potentials as candidate transmission mechanisms.
+
+The 206-page document linked in the brief,
+**CIA-RDP82-00850R000200090047-9**, is a 1980 JPRS report, *USSR Report:
+Cybernetics, Computers and Automation Technology* (JPRS L/9161, 25 June 1980).
+Its OCR contains **zero** occurrences of "scalar" and 16 of "cybernetics." It is
+not scalar material. Whether it was institutionally part of Stargate, collected
+for Soviet science-and-technology intelligence, or added by the uploader as a
+conceptual extension is `provenance_status: unresolved`.
+
+## Source versus assessment
+
+| The document says | The editor assesses |
+|---|---|
+| "The vector and scalar potentials… might provide a transmission mechanism" (1993 research plan). | A candidate hypothesis in a research plan; not a measured effect. |
+| "Scalar waves… might represent an extension to Maxwell's understanding" (program-adjacent memo). | A claim summary; the physics constraints are in [the Whittaker essay](0001-whittaker-two-potentials.md). |
+| Bearden's paper discusses scalar interferometry and weaponization. | A third-party advocacy paper in the file; not a program result. |
+| The JPRS report discusses Soviet cybernetics, computers, and automation. | No scalar content; the cybernetics-to-scalar link is inferential. |
+| The uploader description says "thoughts themselves are scalar waves," citing Harald Kautz. | An uploader/third-party claim (T6), not a document finding. |
+
+A text search found no passage in the 13 OCR texts that puts "thought" and
+"scalar" in the same immediate context, and no document states the Kautz thesis.
+That is a negative result about *this item*, not a proof that no such document
+exists elsewhere.
+
+## Steelmanning the chain
+
+### Link 1: thought as a scalar phenomenon
+
+The strongest version is not "thoughts are literal sound-like waves." It is:
+consciousness or intent has a field-like aspect, and a scalar field is a
+candidate carrier because it is not blocked by ordinary matter in the way
+transverse electromagnetic fields can be. This is a metaphysical/mechanistic
+hypothesis, not a consequence of Maxwell's equations.
+
+Formalization: introduce a scalar field \(\phi(x,t)\) coupled to neural activity
+\(J(x,t)\),
+
+\[
+\Box\phi + m^2\phi = gJ,
+\]
+
+with a receiver coupling \(g'\). The claim needs values or bounds for \(m\),
+\(g\), \(g'\), and a noise model. Without them, it is not testable.
+
+### Link 2: remote viewing as coupling
+
+The steelman is that a sender's neural activity modulates \(\phi\), and a
+receiver's neural activity is correlated with \(\phi\). Predicted signatures:
+
+- above-chance blinded remote-viewing performance;
+- correlation with a measured field quantity at the receiver;
+- distance or shielding dependence that distinguishes the channel from
+  sensory leakage and conventional signals;
+- replication across laboratories with pre-registered protocols.
+
+The Stargate research plans list vector/scalar potentials as a candidate
+transmission mechanism. That is documentary support for *interest in the
+hypothesis*, not evidence that the channel exists. The 1995 AIR evaluation
+concluded that remote viewing had not been shown to be operationally useful or
+reliably replicable; its statistical case remains contested (Utts vs. Hyman).
+See [the claim dossier](../claims/taxonomy.md#stargate-rv).
+
+### Link 3: cybernetics as extension
+
+The steelman is that if thought is a scalar signal, then the engineering
+discipline that studies control and communication — cybernetics — is the natural
+place to build receivers, filters, and feedback systems. A Soviet cybernetics
+report would then be relevant background.
+
+The evidential gap is that the JPRS report contains no scalar content and no
+remote-viewing content. The link is a conceptual inference from the uploader's
+framing, not a statement in the document. Establishing it would require
+provenance evidence (was the report in a Stargate file series?) or a program
+document that cites cybernetics as the control layer for a scalar channel.
+
+## Constraints
+
+- **Documentary:** no primary document in this item states the Kautz thesis;
+  the strongest documentary claim is that vector/scalar potentials were
+  considered as candidate transmission mechanisms.
+- **Physical:** a longitudinal vacuum mode requires a photon mass or a medium;
+  the photon-mass bound is \(10^{-18}\) eV/\(c^2\) (see the Whittaker essay).
+  A scalar field coupled to matter is a legitimate dark-sector hypothesis, but
+  it is tightly constrained and has not been detected.
+- **Statistical:** the remote-viewing evidence has not replicated under tight
+  blinding; protocol flaws and selection effects are documented in the critical
+  literature.
+- **Provenance:** the JPRS report is a 1980 translation with no scalar content;
+  its inclusion is uploader curation unless proven otherwise.
+
+## Tests
+
+1. **Corpus concordance (done).** All 13 primary texts are scanned for scalar,
+   Tesla, remote-viewing, psi, cybernetics, and related terms. The result is in
+   the generated concordance.
+2. **Provenance research.** Check CIA CREST record series, JPRS bibliographic
+   records, and any Stargate file indexes for the JPRS report and the scalar
+   memos. Record whether they were program files or later curation.
+3. **Blinded RV replication.** A pre-registered, adequately powered, blinded
+   protocol with field monitoring at the receiver. The claim predicts a
+   correlation between field and performance; the null predicts chance.
+4. **Longitudinal-mode null test.** A cavity or beam experiment searching for a
+   longitudinal vacuum mode, with the Proca dispersion as the target. A null
+   result sets a mass/coupling limit; a detection would be extraordinary and
+   require independent replication.
+
+## Assessment and upgrade condition
+
+The hypothesis is **partially documented and physically unsubstantiated**:
+
+- The program documents show genuine interest in vector/scalar potentials as
+  candidate transmission mechanisms.
+- No document in the item states that thoughts are scalar waves.
+- The JPRS cybernetics report is not scalar material; the cybernetics extension
+  is an inference.
+- The physics constraints on a new scalar/longitudinal channel are severe.
+
+**Upgrade condition:** a primary Stargate document that states the mechanism and
+describes the coupling, or a replicated blinded RV effect with a measured field
+correlate, or a detected longitudinal vacuum mode above the current mass bound.
+Absent one of these, the status stays as above.
+
+## References
+
+- [`sources/analysis/stargate_concordance.md`](../../sources/analysis/stargate_concordance.md)
+- [`sources/catalog/cia-rdp82.yml`](../../sources/catalog/cia-rdp82.yml)
+- [`sources/catalog/archive-items.yml`](../../sources/catalog/archive-items.yml)
+- M. D. Mumford, A. M. Rose, and D. A. Goslin, *An Evaluation of Remote Viewing:
+  Research and Applications* (AIR, 1995).
+- J. Utts, "An Assessment of the Evidence for Psychic Functioning" (1995).
+- [Whittaker's two potentials](0001-whittaker-two-potentials.md)
+- [Claim taxonomy](../claims/taxonomy.md)

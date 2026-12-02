@@ -1,0 +1,43 @@
+# Scalar Physics: reading paths
+
+This repository is a source-grounded notebook, not a manifesto. It asks what the
+documents say, what the mathematics implies, and what a test would look like.
+
+## Start here
+
+- [Editorial stance](methodology/editorial-stance.md) — how "sympathetic exploration" is operationalized.
+- [Evidence tiers](methodology/evidence-tiers.md) — T0–T6 and the status vocabulary.
+- [Review checklist](methodology/review-checklist.md) — the gate every claim passes through.
+
+## Four reading paths
+
+### 1. Source criticism: what is actually in the Stargate item?
+
+- [The Stargate scalar-thought hypothesis](essays/0003-stargate-scalar-thought.md)
+- [Corpus concordance](../sources/analysis/stargate_concordance.md) (generated)
+- [Claim dossier: `stargate-scalar-thought`](claims/taxonomy.md#stargate-scalar-thought)
+
+### 2. Whittaker and the two-scalar representation
+
+- [Whittaker's two potentials](essays/0001-whittaker-two-potentials.md)
+- [Volume 1 reading plan](study/whittaker-vol1-reading-plan.md)
+- [Volume 2: link-only note](study/whittaker-vol2-link-only.md)
+
+### 3. Tesla's engineering
+
+- [Tesla patent index](tesla/patent-index.md)
+- [Tesla, wireless power, and earth resonance](essays/0002-tesla-wireless-power.md)
+- [Full patent catalog](../sources/catalog/tesla-patents.yml)
+
+### 4. Claims and tests
+
+- [Claim taxonomy](claims/taxonomy.md)
+- [Timeline](study/timeline.md)
+- [12-week study guide](study/study-guide.md)
+- [Annotated bibliography](bibliography/bibliography.md)
+
+## What the repository will not do
+
+It will not claim a detection, free energy, antigravity, or successful remote
+viewing. It will not treat an uploader's description as a document finding. It
+will not redistribute large scans or Whittaker vol. 2. See [NOTICE.md](../NOTICE.md).

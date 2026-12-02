@@ -1,0 +1,123 @@
+# Scalar Physics
+
+**Scalar potentials, aether history, Tesla, and the scalar-wave question.**
+
+This is a source-grounded research repository. It explores three bodies of
+material:
+
+1. the CIA "Project Stargate" document collection and the claim that Stargate
+   framed thoughts as scalar phenomena, making remote viewing possible and
+   cybernetics an extension of the same principle;
+2. E. T. Whittaker's *A History of the Theories of Aether and Electricity* and
+   his 1903/1904 papers on representing the electromagnetic field with two
+   scalar potentials; and
+3. Nikola Tesla's patents and inventions, especially resonant wireless power.
+
+The editorial stance is **sympathetic exploration**. Each claim is steelmanned,
+formalized, and turned into a predicted signature before the known constraints
+and a feasible test are recorded. "The source says X" is kept distinct from
+"the editor assesses X." No claim is accepted because it is interesting, and
+none is rejected because it is unconventional.
+
+## What this repository is not
+
+It is not a claim of a scalar-wave detection, free energy, antigravity, or
+successful remote viewing. It is not affiliated with the CIA, the former
+Project Stargate program, the Tesla estate, or any claimant. It does not
+redistribute large scans or Whittaker vol. 2.
+
+## Evidence legend
+
+| Tier | Meaning |
+|---|---|
+| T0 | Primary artifact: patent, paper, CIA record. Establishes what the source says, not whether it is true. |
+| T1 | Established or replicated physics. |
+| T2 | Peer-reviewed single result. |
+| T3 | Preprint or conference result. |
+| T4 | Government or gray literature. |
+| T5 | Secondary or advocacy source. |
+| T6 | Anecdote or unsourced claim. |
+
+Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
+`unsubstantiated`, `no reliable evidence`.
+
+## Map
+
+| Path | Contents |
+|---|---|
+| `docs/essays/0001-whittaker-two-potentials.md` | The two-scalar representation and why it is not scalar radiation |
+| `docs/essays/0002-tesla-wireless-power.md` | Tesla's patents, near-field power, earth resonance, and the archive-item correction |
+| `docs/essays/0003-stargate-scalar-thought.md` | The Stargate scalar-thought hypothesis, corpus triage, and provenance |
+| `docs/claims/taxonomy.md` | Claim matrix and dossiers with evidence tiers and tests |
+| `docs/methodology/` | Editorial stance, evidence tiers, review checklist |
+| `docs/study/` | Whittaker reading plan, timeline, 12-week study guide |
+| `docs/tesla/patent-index.md` | Generated index of the 111 local Tesla patents |
+| `sources/catalog/` | Source metadata, licenses, hashes, and relevance notes |
+| `sources/analysis/` | Generated Stargate corpus concordance and provenance triage |
+| `scripts/` | Fetch, validate, checksum, patent-index, and corpus-analysis tools |
+| `sims/` | Six reproducible physics simulations |
+
+## Quickstart
+
+```bash
+uv sync
+uv run pytest -q
+uv run python scripts/validate_catalog.py
+uv run python scripts/fetch_sources.py --list
+```
+
+Dry-run is the default for every source operation. Nothing is downloaded
+without `--download`. Text derivatives, not scans, are the default profile.
+
+Useful commands:
+
+```bash
+make test
+make catalog
+make patents
+make stargate
+make sims
+make verify
+```
+
+## Source policy
+
+- Links, metadata, checksums, and short public-domain excerpts only.
+- No PDFs or large OCR dumps in git.
+- Tesla patents and US government documents are public domain in the US; the
+  catalog records provenance and jurisdiction caveats.
+- Whittaker vol. 1 (1910) is US public domain; short excerpts only.
+- Whittaker vol. 2 (1951/53) is link-only. No text or excerpt is included.
+- Internet Archive Public Domain Marks are uploader assertions, not legal
+  determinations.
+
+See `NOTICE.md` for the full provenance table.
+
+## A note on the cited archive items
+
+Two source corrections are built into the catalog:
+
+- The Internet Archive item `us-613809` is **not** a single patent. It is a
+  111-PDF Tesla patent bundle; `US334823` (a commutator patent) and `US613809`
+  (wireless remote control) are distinct documents.
+- The 206-page `CIA-RDP82-00850R000200090047-9` in the Stargate item is a 1980
+  JPRS report on Soviet cybernetics, computers, and automation. Its OCR contains
+  zero occurrences of "scalar." Several other Stargate-adjacent documents do
+  mention vector/scalar potentials as candidate transmission mechanisms, and a
+  separate program-adjacent memo summarizes scalar-wave claims. The
+  scalar/thought framing also appears in the uploader's item description,
+  including a claim attributed to Harald Kautz. The repository treats the
+  proposed scalar-thought-cybernetics chain as a hypothesis with partial
+  documentary support, not as an established finding.
+
+## Licensing
+
+Original prose and figures: CC BY 4.0 (`LICENSE`). Code and simulations: MIT
+(`LICENSE-CODE`). Catalog metadata: CC0 1.0. Third-party material retains its
+own status; see `NOTICE.md`.
+
+## Status
+
+Milestone 1: catalog, source pipeline, Tesla index, Whittaker math track, claim
+taxonomy, and six simulations. MkDocs Material is deferred to milestone 2; the
+Markdown structure is already site-ready.

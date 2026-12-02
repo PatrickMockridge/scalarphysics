@@ -1,0 +1,182 @@
+# Scalar-wave claim taxonomy
+
+Each claim is steelmanned, formalized, and assigned an evidence tier and status.
+The tiers are defined in [the evidence-tier note](../methodology/evidence-tiers.md);
+the protocol is in [the editorial stance](../methodology/editorial-stance.md).
+
+## Matrix
+
+| ID | Claim | Strongest steelman | Tier | Status |
+|---|---|---|---|---|
+| `whittaker-decomposition` | A source-free EM field can be expressed by two scalar potentials. | Exact TE/TM representation; a powerful calculational decomposition. | T1 | `established` mathematics |
+| `light-scalar-field` | A new light scalar couples to EM or matter. | Well-motivated dark-sector physics (axion-like couplings). | T1 constraints | No detection; tightly constrained |
+| `longitudinal-vacuum` | Vacuum supports longitudinal/scalar EM waves. | A Proca mass or Lorentz violation gives a longitudinal mode. | T1 constraints | No evidence; \(m_\gamma<10^{-18}\) eV/\(c^2\) |
+| `tesla-non-hertzian` | Tesla used non-Hertzian earth/resonant transmission. | Near-field resonant coupling and the Earth-ionosphere cavity are real. | T2/T4 | Engineering core `supported`; scalar interpretation `unsupported` |
+| `stargate-scalar-thought` | Stargate frames thought as scalar, enabling remote viewing; cybernetics extends it. | A coherent programmatic theory would connect psi, scalar fields, and control. | T4/T6 | `unsubstantiated` as physics; partially documented as a candidate mechanism |
+| `stargate-rv` | Stargate demonstrated anomalous cognition. | A funded program reported statistical anomalies. | T4 | `contested` / no reliable evidence under controls |
+| `kautz-thoughts` | Thoughts themselves are scalar waves. | Neural activity has electromagnetic correlates. | T6 | `unsubstantiated` |
+| `zero-point-extraction` | Vacuum energy can be extracted as net work. | Casimir and Lamb effects are real. | T1/T5 | Vacuum energy `established`; extraction `unsupported` |
+| `electrogravitics` | Asymmetric capacitors produce gravity-like thrust. | Ion wind produces real thrust. | T1/T5 | Conventional ion wind; no antigravity |
+
+## whittaker-decomposition
+
+- **Steelman:** every source-free electromagnetic field admits an exact
+  two-scalar (Hertz) representation. This is a useful TE/TM decomposition and a
+  legitimate calculational tool.
+- **Formalization:** two scalars \(F,G\) with \(\Box F=\Box G=0\); fields
+  constructed from \(\hat{\mathbf z}F\) and \(\hat{\mathbf z}G\).
+- **Signature:** none beyond standard EM. The representation must reproduce
+  Maxwell exactly.
+- **Constraints:** it is an identity. Two scalars encode two transverse
+  polarizations; there is no third propagating mode in vacuum.
+- **Test:** numerical reconstruction and \(\nabla\cdot\mathbf E=0\); see
+  [`sims/whittaker_dipole.py`](../../sims/whittaker_dipole.py).
+- **Status:** `established` mathematics.
+- **Sources:** `whittaker-1903-pde`, `whittaker-1904-two-scalars`.
+
+## light-scalar-field
+
+- **Steelman:** a light scalar coupled to \(F_{\mu\nu}\tilde F^{\mu\nu}\) or to
+  matter is a legitimate dark-sector hypothesis, not automatically pseudoscience.
+- **Formalization:** \(\mathcal L\supset \frac12(\partial\phi)^2-\frac12m_\phi^2\phi^2+\frac{g}{4}\phi F\tilde F\)
+  or a dilaton coupling.
+- **Signature:** polarization rotation, fifth forces, Casimir-force deviations,
+  cavity frequency shifts.
+- **Constraints:** CAST, ADMX, torsion-balance, and Casimir experiments; no
+  detection to date.
+- **Test:** a pre-registered precision cavity/optics or short-range-force
+  experiment over a stated coupling range.
+- **Status:** no detection; parameter space tightly constrained.
+- **Sources:** `goldhaber-nieto-2010`, `pdg-2025-photon`.
+
+## longitudinal-vacuum
+
+- **Steelman:** if the photon has a small mass, the Proca field has three
+  polarizations; the longitudinal mode is a real physical possibility.
+- **Formalization:** \(\partial_\mu F^{\mu\nu}+(m_\gamma c/\hbar)^2A^\nu=0\);
+  \(\omega^2=c^2k^2+(m_\gamma c^2/\hbar)^2\).
+- **Signature:** \(\mathbf E\parallel\mathbf k\); a cutoff
+  \(\omega_0=m_\gamma c^2/\hbar\); anomalous Coulomb law; frequency-dependent
+  propagation.
+- **Constraints:** PDG benchmark \(m_\gamma<10^{-18}\) eV/\(c^2\). A 100 MHz
+  longitudinal mode would require \(m_\gamma\approx4.1\times10^{-7}\) eV/\(c^2\),
+  excluded by many orders of magnitude.
+- **Test:** cavity/antenna null test; dispersion measurement; see
+  [`sims/proca_dispersion.py`](../../sims/proca_dispersion.py).
+- **Status:** no evidence; strongly constrained.
+- **Sources:** `pdg-2025-photon`, `goldhaber-nieto-2010`, `proca-1936`.
+
+## tesla-non-hertzian
+
+- **Steelman:** Tesla's high-Q resonant coupling, near-field power transfer, and
+  Earth-ionosphere cavity ideas are physically meaningful. Modern wireless power
+  and Schumann resonances are real descendants.
+- **Formalization:** coupled LC resonators, mutual inductance \(k\), cavity modes,
+  \(1/r^3\) quasi-static coupling.
+- **Signature:** resonance at cavity eigenfrequencies (observed fundamental near
+  7.8 Hz), high \(Q\), strong near-field enhancement, efficiency falling with
+  distance.
+- **Constraints:** finite cavity \(Q\); near-field coupling is not over-unity; no
+  demonstrated superluminal or free-energy transmission; the patents describe
+  conventional electromagnetic apparatus.
+- **Test:** calibrated two-coil efficiency vs distance; Schumann observation;
+  see [`sims/tesla_resonator.py`](../../sims/tesla_resonator.py) and
+  [`sims/earth_ionosphere.py`](../../sims/earth_ionosphere.py).
+- **Status:** engineering core `supported`; "scalar" interpretation
+  `unsupported`.
+- **Sources:** Tesla patents; `schumann-1952`.
+
+## stargate-scalar-thought
+
+- **Steelman:** Stargate's operational theory treats consciousness/thought as a
+  scalar-field phenomenon; remote viewing is a coupling between minds through
+  that field; cybernetics is the engineering/control extension, which is why a
+  Soviet cybernetics report belongs in the corpus.
+- **Formalization:** a scalar field \(\phi(x,t)\) coupled to neural activity;
+  an information-transfer channel; a receiver model. Distinguish "thoughts are
+  scalar waves" (ontological) from "scalar fields mediate psi" (mechanistic).
+- **Signature:** above-chance, blinded remote-viewing performance correlated with
+  a measured field quantity; distance/shielding dependence; replication across
+  laboratories; a documented programmatic statement of the mechanism.
+- **Constraints:** no passage in the 13-item OCR corpus puts "thought" and
+  "scalar" in the same immediate context; no document states the Kautz thesis;
+  the 206-page JPRS report contains zero "scalar" occurrences; two program
+  documents list vector/scalar potentials as candidate transmission mechanisms,
+  which is interest, not demonstration; the AIR 1995 evaluation concluded that
+  operational utility and reliable replicability had not been demonstrated; the
+  physics constraints in `longitudinal-vacuum` apply.
+- **Test:** corpus concordance and provenance research (done/ongoing); a
+  pre-registered blinded RV experiment with field monitoring; a
+  longitudinal-mode null test.
+- **Status:** `unsubstantiated` as a physical theory; partially documented as a
+  candidate mechanism in program-adjacent documents; the cybernetics extension
+  is `inferential`.
+- **Sources:** `ia-project-stargate-scalar-waves`, `cia-rdp82-00850r000200090047-9`,
+  `mumford-rose-goslin-1995`, `utts-1995`.
+
+## stargate-rv
+
+- **Steelman:** the program was real, funded, and reported some statistically
+  interesting results; the documents deserve historical study.
+- **Formalization:** forced-choice/free-response protocols, hit rate \(p\),
+  effect size, blinding, pre-registration.
+- **Signature:** above-chance hit rate under blinded conditions, replicable
+  across laboratories.
+- **Constraints:** protocol flaws, sensory leakage, publication/selection bias,
+  and failure of independent replication under tight controls; the 1995 AIR
+  evaluation concluded that operational utility and reliable replicability had
+  not been demonstrated, while the statistical dispute (Utts vs. Hyman)
+  continues.
+- **Test:** a pre-registered, blinded, adequately powered replication; the
+  sensitivity design can use [`sims/detection_snr.py`](../../sims/detection_snr.py).
+- **Status:** `contested`; no reliable evidence under controls.
+- **Sources:** `mumford-rose-goslin-1995`, `utts-1995`.
+
+## kautz-thoughts
+
+- **Steelman:** neural activity has electromagnetic correlates, and
+  bioelectromagnetics is a real field.
+- **Formalization:** specify a field equation, coupling to neural tissue, and an
+  encoding/decoding mechanism.
+- **Signature:** a reproducible, blinded correlation between a defined scalar
+  field and thought content.
+- **Constraints:** no primary evidence in the item; the claim appears in the
+  uploader description, not a CIA document; no mechanism for encoding thoughts
+  in a scalar field.
+- **Test:** blinded EEG/behavior experiment with a pre-registered field model.
+- **Status:** `unsubstantiated` (T6).
+- **Sources:** item description; `ia-project-stargate-scalar-waves` editorial claims.
+
+## zero-point-extraction
+
+- **Steelman:** quantum vacuum energy is real; Casimir and Lamb effects are
+  measured.
+- **Formalization:** QED vacuum energy, Casimir force, energy conditions.
+- **Signature:** Casimir force; no net extractable work from an equilibrium
+  vacuum.
+- **Constraints:** thermodynamics and quantum inequalities; no validated
+  over-unity device; calorimetry is difficult but the burden is on the claimant.
+- **Test:** calorimetric null test; a null-energy-conversion search with a
+  pre-registered protocol.
+- **Status:** vacuum energy `established`; extraction `unsupported`.
+- **Sources:** standard QED literature; see bibliography.
+
+## electrogravitics
+
+- **Steelman:** asymmetric capacitors produce thrust (Biefeld-Brown), and
+  high-voltage phenomena are real.
+- **Formalization:** electrohydrodynamic ion wind and momentum flux.
+- **Signature:** thrust scales with ion current and voltage; it disappears in
+  vacuum if ion wind is the cause.
+- **Constraints:** vacuum thrust-balance tests; no reproducible gravity-like
+  effect.
+- **Test:** vacuum chamber thrust balance with current/voltage diagnostics.
+- **Status:** conventional ion wind; no antigravity.
+- **Sources:** T1/T5 experimental literature; link-only.
+
+## Cross-cutting note
+
+A mathematical representation (`whittaker-decomposition`) can be true while a
+physical channel claim (`longitudinal-vacuum`) is false or unobserved. Keep the
+two separate. A document can show that a program considered a mechanism
+(`stargate-scalar-thought`) without showing that the mechanism works.

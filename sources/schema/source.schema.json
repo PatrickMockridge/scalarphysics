@@ -1,0 +1,148 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$id": "https://example.invalid/scalar-physics/source.schema.json",
+  "title": "Scalar Physics source catalog",
+  "type": "object",
+  "required": ["schema_version", "collection", "sources"],
+  "properties": {
+    "schema_version": {"const": 1},
+    "collection": {"type": "string", "minLength": 1},
+    "generated_at": {"type": "string"},
+    "count": {"type": "integer", "minimum": 0},
+    "total_pages": {"type": "integer", "minimum": 0},
+    "sources": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"$ref": "#/$defs/source"}
+    }
+  },
+  "additionalProperties": true,
+  "$defs": {
+    "source": {
+      "type": "object",
+      "required": ["id", "type", "title", "access", "download_policy", "copyright_status"],
+      "properties": {
+        "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+        "type": {
+          "enum": ["patent", "book", "paper", "report", "archive_item", "document"]
+        },
+        "title": {"type": "string", "minLength": 1},
+        "creators": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "family": {"type": "string"},
+              "given": {"type": "string"},
+              "role": {"type": "string"}
+            },
+            "additionalProperties": true
+          }
+        },
+        "dates": {
+          "type": "object",
+          "properties": {
+            "filed": {"type": "string"},
+            "granted": {"type": "string"},
+            "published": {"type": "string"},
+            "retrieved": {"type": "string"}
+          },
+          "additionalProperties": true
+        },
+        "identifiers": {
+          "type": "object",
+          "properties": {
+            "patent_number": {"type": "string"},
+            "google_patents_slug": {"type": "string"},
+            "ia_identifier": {"type": "string"},
+            "ia_file": {"type": "string"},
+            "doi": {"type": "string"},
+            "canonical_url": {"type": "string"},
+            "item_url": {"type": "string"},
+            "metadata_url": {"type": "string"},
+            "cia_record_number": {"type": "string"}
+          },
+          "additionalProperties": true
+        },
+        "license": {
+          "type": "object",
+          "properties": {
+            "name": {"type": "string"},
+            "spdx": {"type": "string"},
+            "basis": {"type": "string"}
+          },
+          "additionalProperties": true
+        },
+        "copyright_status": {"type": "string"},
+        "access": {"enum": ["open", "link_only"]},
+        "download_policy": {"enum": ["allowed", "forbidden"]},
+        "page_count": {"type": ["integer", "null"], "minimum": 0},
+        "files": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "required": ["name"],
+            "properties": {
+              "name": {"type": "string"},
+              "role": {"type": "string"},
+              "format": {"type": "string"},
+              "size_bytes": {"type": ["integer", "null"], "minimum": 0},
+              "md5": {"type": "string"},
+              "sha1": {"type": "string"},
+              "sha256_local": {"type": "string"},
+              "local_path_hint": {"type": "string"}
+            },
+            "additionalProperties": true
+          }
+        },
+        "text": {
+          "type": "object",
+          "properties": {
+            "source": {"type": "string"},
+            "quality": {"type": "string"},
+            "char_count": {"type": ["integer", "null"]}
+          },
+          "additionalProperties": true
+        },
+        "relevance": {
+          "type": "object",
+          "properties": {
+            "summary": {"type": "string"},
+            "claim_ids": {"type": "array", "items": {"type": "string"}},
+            "evidence_tier": {"type": "string"}
+          },
+          "additionalProperties": true
+        },
+        "provenance": {
+          "type": "object",
+          "additionalProperties": true
+        },
+        "tags": {"type": "array", "items": {"type": "string"}},
+        "scope_note": {"type": "string"},
+        "rights_note": {"type": "string"},
+        "jurisdiction_note": {"type": "string"},
+        "provenance_status": {"type": "string"},
+        "scalar_mentions": {"type": ["integer", "null"], "minimum": 0},
+        "match_status": {"type": "string"},
+        "local_copies": {
+          "type": "array",
+          "items": {
+            "type": "object",
+            "properties": {
+              "path": {"type": "string"},
+              "duplicate": {"type": "boolean"},
+              "sha256": {"type": "string"},
+              "md5": {"type": "string"}
+            },
+            "additionalProperties": true
+          }
+        },
+        "editorial_claims": {
+          "type": "array",
+          "items": {"type": "object", "additionalProperties": true}
+        }
+      },
+      "additionalProperties": true
+    }
+  }
+}

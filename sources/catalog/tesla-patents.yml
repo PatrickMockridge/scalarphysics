@@ -1,0 +1,5147 @@
+schema_version: 1
+collection: tesla-patents
+generated_at: '2026-12-02T10:42:01+00:00'
+count: 111
+total_pages: 493
+sources:
+- id: tesla-us334823
+  type: patent
+  title: Commutator for Dynamo-Electric Machines
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1885-05-06'
+    granted: '1886-01-26'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US334823
+    google_patents_slug: US334823A
+    ia_identifier: us-613809
+    ia_file: US334823.pdf
+    canonical_url: https://patents.google.com/patent/US334823A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 2
+  files:
+  - name: US334823.pdf
+    role: primary
+    format: PDF
+    size_bytes: 181628
+    sha256_local: 8037d03a2a85bc7bb404713ae84ad6304a5965a07f11cddda02cb2b57b015c9d
+    local_path_hint: ~/Downloads/Tesla Patents/US334823.pdf
+  relevance:
+    summary: Early dynamo engineering; disambiguates the cited us-613809 archive item.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:56+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: curated
+    verified: true
+  tags:
+  - commutator
+  - dynamo
+  - early
+  - patent
+  - tesla
+- id: tesla-us335786
+  type: patent
+  title: Electric Arc Lamp
+  title_ocr: Electric Arc Lamp
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1886-02-09'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US335786
+    google_patents_slug: US335786A
+    ia_identifier: us-613809
+    ia_file: US335786.pdf
+    canonical_url: https://patents.google.com/patent/US335786A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US335786.pdf
+    role: primary
+    format: PDF
+    size_bytes: 423173
+    sha256_local: c0d3c9e9dc0ad7c213c2766118272b32139534d23ff2543249800d76c49e4dbe
+    local_path_hint: ~/Downloads/Tesla Patents/US335786.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:56+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us335787
+  type: patent
+  title: Electricar Clamp
+  title_ocr: Electricar Clamp
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1886-02-09'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US335787
+    google_patents_slug: US335787A
+    ia_identifier: us-613809
+    ia_file: US335787.pdf
+    canonical_url: https://patents.google.com/patent/US335787A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US335787.pdf
+    role: primary
+    format: PDF
+    size_bytes: 549082
+    sha256_local: 5706b77574d4129dbd81aad3a591b75b41933657fb5c8b904d6145c9a65cab80
+    local_path_hint: ~/Downloads/Tesla Patents/US335787.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:56+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us336961
+  type: patent
+  title: Regulator For Dynam0 Electric Machines
+  title_ocr: Regulator For Dynam0 Electric Machines
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1886-03-02'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US336961
+    google_patents_slug: US336961A
+    ia_identifier: us-613809
+    ia_file: US336961.pdf
+    canonical_url: https://patents.google.com/patent/US336961A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US336961.pdf
+    role: primary
+    format: PDF
+    size_bytes: 318778
+    sha256_local: 43d81e6f5d1c983494bbb3541a97376503ca8005179d37ac88b34afcb3766352
+    local_path_hint: ~/Downloads/Tesla Patents/US336961.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:56+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us336962
+  type: patent
+  title: Regulator For Dynamo Electric Machines
+  title_ocr: Regulator For Dynamo Electric Machines
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1886-03-02'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US336962
+    google_patents_slug: US336962A
+    ia_identifier: us-613809
+    ia_file: US336962.pdf
+    canonical_url: https://patents.google.com/patent/US336962A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US336962.pdf
+    role: primary
+    format: PDF
+    size_bytes: 250753
+    sha256_local: ed1638e14f6c5be827088d3d1a593fa0f026c66130ee14b06669c2e23c674f6c
+    local_path_hint: ~/Downloads/Tesla Patents/US336962.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:56+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us350954
+  type: patent
+  title: Regulator For Dynamo Electric Machines
+  title_ocr: Regulator For Dynamo Electric Machines
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1886-10-19'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US350954
+    google_patents_slug: US350954A
+    ia_identifier: us-613809
+    ia_file: US350954A.pdf
+    canonical_url: https://patents.google.com/patent/US350954A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US350954A.pdf
+    role: primary
+    format: PDF
+    size_bytes: 282806
+    sha256_local: 9b422ed4d9d78cde12b23371c933c1c32ce9e1ae433f8f36fad5f0446d374288
+    local_path_hint: ~/Downloads/Tesla Patents/US350954A.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:56+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us359748
+  type: patent
+  title: Dynamo Electric Machine
+  title_ocr: Dynamo Electric Machine
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1887-03-22'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US359748
+    google_patents_slug: US359748A
+    ia_identifier: us-613809
+    ia_file: US359748.pdf
+    canonical_url: https://patents.google.com/patent/US359748A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US359748.pdf
+    role: primary
+    format: PDF
+    size_bytes: 432677
+    sha256_local: 0bd375afca4604c1138868bcacf9a0c1b12d1f74ed25c45f3cc9089b338044ec
+    local_path_hint: ~/Downloads/Tesla Patents/US359748.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:56+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us381968
+  type: patent
+  title: Electro-Magnetic Motor
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1888-03-20'
+    granted: '1888-05-01'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US381968
+    google_patents_slug: US381968A
+    ia_identifier: us-613809
+    ia_file: US381968.pdf
+    canonical_url: https://patents.google.com/patent/US381968A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 9
+  files:
+  - name: US381968.pdf
+    role: primary
+    format: PDF
+    size_bytes: 893447
+    sha256_local: bb886d72d5a26058df0ce3a203dd114956f616702d561305dddf317d67d35eb6
+    local_path_hint: ~/Downloads/Tesla Patents/US381968.pdf
+  relevance:
+    summary: AC induction motor using a rotating magnetic field.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:56+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: curated
+    verified: true
+  tags:
+  - ac-motor
+  - patent
+  - polyphase
+  - tesla
+- id: tesla-us381969
+  type: patent
+  title: Electro Magnetic Motor
+  title_ocr: Electro Magnetic Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1888-05-01'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US381969
+    google_patents_slug: US381969A
+    ia_identifier: us-613809
+    ia_file: US381969.pdf
+    canonical_url: https://patents.google.com/patent/US381969A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US381969.pdf
+    role: primary
+    format: PDF
+    size_bytes: 367475
+    sha256_local: 65947ed38c77928d5d33c129d1e6544c240cf720464e3c5fe0c0d8dc6dc9dc23
+    local_path_hint: ~/Downloads/Tesla Patents/US381969.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:56+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us381970
+  type: patent
+  title: System Of Electrical Distribution
+  title_ocr: System Of Electrical Distribution
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1888-05-01'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US381970
+    google_patents_slug: US381970A
+    ia_identifier: us-613809
+    ia_file: US381970.pdf
+    canonical_url: https://patents.google.com/patent/US381970A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US381970.pdf
+    role: primary
+    format: PDF
+    size_bytes: 479461
+    sha256_local: 6422e28c15cc4a211826b788044b1905c59da0cb2027b4e20d409695ac546eff
+    local_path_hint: ~/Downloads/Tesla Patents/US381970.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:56+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us382279
+  type: patent
+  title: Electro Magnetic Motor
+  title_ocr: Electro Magnetic Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1888-05-01'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US382279
+    google_patents_slug: US382279A
+    ia_identifier: us-613809
+    ia_file: US382279.pdf
+    canonical_url: https://patents.google.com/patent/US382279A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US382279.pdf
+    role: primary
+    format: PDF
+    size_bytes: 588965
+    sha256_local: 5e0528c598982e3633c9c826ce20d218ab74717ee74203334cdd817c95ab98fd
+    local_path_hint: ~/Downloads/Tesla Patents/US382279.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:56+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us382280
+  type: patent
+  title: Electrical Transmission of Power
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1888-03-20'
+    granted: '1888-05-01'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US382280
+    google_patents_slug: US382280A
+    ia_identifier: us-613809
+    ia_file: US382280.pdf
+    canonical_url: https://patents.google.com/patent/US382280A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 9
+  files:
+  - name: US382280.pdf
+    role: primary
+    format: PDF
+    size_bytes: 925095
+    sha256_local: 2d53b241cd8e5c6b52393ef0b77b74115fc5912f118443aa7e96f0bc46d84436
+    local_path_hint: ~/Downloads/Tesla Patents/US382280.pdf
+  relevance:
+    summary: Polyphase AC power transmission.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:56+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: curated
+    verified: true
+  tags:
+  - patent
+  - polyphase
+  - power-transmission
+  - tesla
+- id: tesla-us382281
+  type: patent
+  title: Electrical Transmission Of Power
+  title_ocr: Electrical Transmission Of Power
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1888-05-01'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US382281
+    google_patents_slug: US382281A
+    ia_identifier: us-613809
+    ia_file: US382281.pdf
+    canonical_url: https://patents.google.com/patent/US382281A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US382281.pdf
+    role: primary
+    format: PDF
+    size_bytes: 399306
+    sha256_local: 567c264bb60dde6030ca3cd4826a46d5de73837f712c09deb5cdca419b0dce8d
+    local_path_hint: ~/Downloads/Tesla Patents/US382281.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:56+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us382282
+  type: patent
+  title: Method Of Converting And Distributing Electric Currents
+  title_ocr: Method Of Converting And Distributing Electric Currents
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1888-05-01'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US382282
+    google_patents_slug: US382282A
+    ia_identifier: us-613809
+    ia_file: US382282.pdf
+    canonical_url: https://patents.google.com/patent/US382282A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US382282.pdf
+    role: primary
+    format: PDF
+    size_bytes: 476473
+    sha256_local: c0475992d39644033af2b6e8d538cdac45c90839119b9f8dec720329c53268f7
+    local_path_hint: ~/Downloads/Tesla Patents/US382282.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:56+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us382845
+  type: patent
+  title: Commutator For Dynamo Electric Machines
+  title_ocr: Commutator For Dynamo Electric Machines
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1888-05-15'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US382845
+    google_patents_slug: US382845A
+    ia_identifier: us-613809
+    ia_file: US382845.pdf
+    canonical_url: https://patents.google.com/patent/US382845A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US382845.pdf
+    role: primary
+    format: PDF
+    size_bytes: 466717
+    sha256_local: 3ab8b470a3623095625b3fa7626269b0f23a9206b31b8c60beb5a4b0dcc4355a
+    local_path_hint: ~/Downloads/Tesla Patents/US382845.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:56+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us390413
+  type: patent
+  title: System Of Electrical Distribution
+  title_ocr: System Of Electrical Distribution
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1888-10-02'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US390413
+    google_patents_slug: US390413A
+    ia_identifier: us-613809
+    ia_file: US390413.pdf
+    canonical_url: https://patents.google.com/patent/US390413A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US390413.pdf
+    role: primary
+    format: PDF
+    size_bytes: 387517
+    sha256_local: 99e88e424a53a192313ea63b47babe17558e04bddc3ec3e95f3df883d339a2ad
+    local_path_hint: ~/Downloads/Tesla Patents/US390413.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us390414
+  type: patent
+  title: Dynamo Electric Machine
+  title_ocr: Dynamo Electric Machine
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1888-10-02'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US390414
+    google_patents_slug: US390414A
+    ia_identifier: us-613809
+    ia_file: US390414.pdf
+    canonical_url: https://patents.google.com/patent/US390414A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US390414.pdf
+    role: primary
+    format: PDF
+    size_bytes: 389457
+    sha256_local: c0fd9d40687cc795680a70869e1840dab17744fdf6623584fcfb52c83c9951ec
+    local_path_hint: ~/Downloads/Tesla Patents/US390414.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us390415
+  type: patent
+  title: Dynamo Electric Machine Or Motor
+  title_ocr: Dynamo Electric Machine Or Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1888-10-02'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US390415
+    google_patents_slug: US390415A
+    ia_identifier: us-613809
+    ia_file: US390415.pdf
+    canonical_url: https://patents.google.com/patent/US390415A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 2
+  files:
+  - name: US390415.pdf
+    role: primary
+    format: PDF
+    size_bytes: 211575
+    sha256_local: b4e9200f9da2747a0f5efb8a76baf39a2372b5d149fc8cfa8c4f8ea6e3897987
+    local_path_hint: ~/Downloads/Tesla Patents/US390415.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us390721
+  type: patent
+  title: Dynamo Electric Machine
+  title_ocr: Dynamo Electric Machine
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1888-10-09'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US390721
+    google_patents_slug: US390721A
+    ia_identifier: us-613809
+    ia_file: US390721.pdf
+    canonical_url: https://patents.google.com/patent/US390721A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US390721.pdf
+    role: primary
+    format: PDF
+    size_bytes: 394278
+    sha256_local: 3ae3cad490c28442fd1f5250051ad03b180b1d1957440b5972fb8f196af77c3f
+    local_path_hint: ~/Downloads/Tesla Patents/US390721.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us390820
+  type: patent
+  title: Regulator For Alternate Current Motors
+  title_ocr: Regulator For Alternate Current Motors
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: ''
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US390820
+    google_patents_slug: US390820A
+    ia_identifier: us-613809
+    ia_file: US390820.pdf
+    canonical_url: https://patents.google.com/patent/US390820A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US390820.pdf
+    role: primary
+    format: PDF
+    size_bytes: 432598
+    sha256_local: 1eb1d4a122d40df908bc8a73a8c1d01825dc5378bafb5fe4f9bd706110c52dc7
+    local_path_hint: ~/Downloads/Tesla Patents/US390820.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us396121
+  type: patent
+  title: Thermo Magnetic Motor
+  title_ocr: Thermo Magnetic Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1889-01-15'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US396121
+    google_patents_slug: US396121A
+    ia_identifier: us-613809
+    ia_file: US396121.pdf
+    canonical_url: https://patents.google.com/patent/US396121A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US396121.pdf
+    role: primary
+    format: PDF
+    size_bytes: 322907
+    sha256_local: 9623794f9a7695fafb390330aee24b116bef945991bdbfde14b14f7094350920
+    local_path_hint: ~/Downloads/Tesla Patents/US396121.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us401520
+  type: patent
+  title: Method Of Operating Electro Magnetic Motors
+  title_ocr: Method Of Operating Electro Magnetic Motors
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1889-02-18'
+    granted: '1889-04-16'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US401520
+    google_patents_slug: US401520A
+    ia_identifier: us-613809
+    ia_file: US401520.pdf
+    canonical_url: https://patents.google.com/patent/US401520A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US401520.pdf
+    role: primary
+    format: PDF
+    size_bytes: 478649
+    sha256_local: 65f16885f1b1af464dd3c3178d3ba3e95fed878fe5ebb88d31d167456a30732e
+    local_path_hint: ~/Downloads/Tesla Patents/US401520.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us405858
+  type: patent
+  title: Electro Magnetic Motor
+  title_ocr: Electro Magnetic Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1889-01-08'
+    granted: '1889-06-25'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US405858
+    google_patents_slug: US405858A
+    ia_identifier: us-613809
+    ia_file: US405858.pdf
+    canonical_url: https://patents.google.com/patent/US405858A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US405858.pdf
+    role: primary
+    format: PDF
+    size_bytes: 349025
+    sha256_local: d95429ea7f006f20463210e6e0165a8c493c54b3687d0155e084ffaf583e74c7
+    local_path_hint: ~/Downloads/Tesla Patents/US405858.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us405859
+  type: patent
+  title: Method Of Electrical Power Transmission
+  title_ocr: Method Of Electrical Power Transmission
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1889-03-14'
+    granted: '1889-06-25'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US405859
+    google_patents_slug: US405859A
+    ia_identifier: us-613809
+    ia_file: US405859.pdf
+    canonical_url: https://patents.google.com/patent/US405859A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US405859.pdf
+    role: primary
+    format: PDF
+    size_bytes: 207353
+    sha256_local: a07c7174fe715f9ca5fb497ee65a159f6780e1f58e759e688ce2d6f5c80310e2
+    local_path_hint: ~/Downloads/Tesla Patents/US405859.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us406968
+  type: patent
+  title: Dynamo Electric Machine
+  title_ocr: Dynamo Electric Machine
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1889-03-23'
+    granted: '1889-07-16'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US406968
+    google_patents_slug: US406968A
+    ia_identifier: us-613809
+    ia_file: US406968.pdf
+    canonical_url: https://patents.google.com/patent/US406968A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US406968.pdf
+    role: primary
+    format: PDF
+    size_bytes: 287868
+    sha256_local: 4e61a828dcaa539452e62203c494dd267a84219b9cc54e206e2c49295de8ce47
+    local_path_hint: ~/Downloads/Tesla Patents/US406968.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us413353
+  type: patent
+  title: METHOD OF OBTAINING DIRECT FROM ALTERNATING CURRENTs
+  title_ocr: METHOD OF OBTAINING DIRECT FROM ALTERNATING CURRENTs
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: ''
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US413353
+    google_patents_slug: US413353A
+    ia_identifier: us-613809
+    ia_file: US413353.pdf
+    canonical_url: https://patents.google.com/patent/US413353A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 7
+  files:
+  - name: US413353.pdf
+    role: primary
+    format: PDF
+    size_bytes: 669799
+    sha256_local: 65d17d965cd538894201e2aa600216d42cfa371b753ff5055383ffac1c1b7edb
+    local_path_hint: ~/Downloads/Tesla Patents/US413353.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us416191
+  type: patent
+  title: Electro Magnetic Motor
+  title_ocr: Electro Magnetic Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1889-12-03'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US416191
+    google_patents_slug: US416191A
+    ia_identifier: us-613809
+    ia_file: US416191.pdf
+    canonical_url: https://patents.google.com/patent/US416191A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US416191.pdf
+    role: primary
+    format: PDF
+    size_bytes: 281922
+    sha256_local: f9c2b3f544f82e43071073d613e2e23151fb872175e973ba1355194236fe1e93
+    local_path_hint: ~/Downloads/Tesla Patents/US416191.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us416192
+  type: patent
+  title: Method Of Operatingelectro Magnetic Motors
+  title_ocr: Method Of Operatingelectro Magnetic Motors
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1889-12-03'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US416192
+    google_patents_slug: US416192A
+    ia_identifier: us-613809
+    ia_file: US416192.pdf
+    canonical_url: https://patents.google.com/patent/US416192A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US416192.pdf
+    role: primary
+    format: PDF
+    size_bytes: 360473
+    sha256_local: b9b7e6388d78af59a4a72af9e3dc11556607b24e68c02e240a94dad5f4ae9884
+    local_path_hint: ~/Downloads/Tesla Patents/US416192.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us416193
+  type: patent
+  title: Company, Of Same Place
+  title_ocr: Company, Of Same Place
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1889-05-20'
+    granted: '1889-12-03'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US416193
+    google_patents_slug: US416193A
+    ia_identifier: us-613809
+    ia_file: US416193.pdf
+    canonical_url: https://patents.google.com/patent/US416193A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US416193.pdf
+    role: primary
+    format: PDF
+    size_bytes: 220767
+    sha256_local: ed249265676d300f66b0e7974ff09692c41ac1674b2cec94a8d18dff3e71a4d7
+    local_path_hint: ~/Downloads/Tesla Patents/US416193.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us416194
+  type: patent
+  title: Electric Motor
+  title_ocr: Electric Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1889-05-20'
+    granted: '1889-12-03'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US416194
+    google_patents_slug: US416194A
+    ia_identifier: us-613809
+    ia_file: US416194.pdf
+    canonical_url: https://patents.google.com/patent/US416194A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US416194.pdf
+    role: primary
+    format: PDF
+    size_bytes: 185602
+    sha256_local: b2d9280cad1787fb5fd8e9e33a2669bb6aabb178e25de2aac7ca764449df9e2a
+    local_path_hint: ~/Downloads/Tesla Patents/US416194.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us416195
+  type: patent
+  title: Electro Magnetic Motor
+  title_ocr: Electro Magnetic Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1889-12-03'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US416195
+    google_patents_slug: US416195A
+    ia_identifier: us-613809
+    ia_file: US416195.pdf
+    canonical_url: https://patents.google.com/patent/US416195A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 6
+  files:
+  - name: US416195.pdf
+    role: primary
+    format: PDF
+    size_bytes: 456387
+    sha256_local: caceac8dbc916a8fb0a097339d6fbf17f71e8c3e96a5978da3eecd0d86179ebf
+    local_path_hint: ~/Downloads/Tesla Patents/US416195.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us417794
+  type: patent
+  title: Armature For Electric Machines
+  title_ocr: Armature For Electric Machines
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1889-12-24'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US417794
+    google_patents_slug: US417794A
+    ia_identifier: us-613809
+    ia_file: US417794.pdf
+    canonical_url: https://patents.google.com/patent/US417794A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US417794.pdf
+    role: primary
+    format: PDF
+    size_bytes: 312198
+    sha256_local: c8c26b226c0554f1a17df88f8304d0f2e716dcacc280bde211821c47f9b8a6b7
+    local_path_hint: ~/Downloads/Tesla Patents/US417794.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us418248
+  type: patent
+  title: Electro Magnetic Motor
+  title_ocr: Electro Magnetic Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1889-12-31'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US418248
+    google_patents_slug: US418248A
+    ia_identifier: us-613809
+    ia_file: US418248.pdf
+    canonical_url: https://patents.google.com/patent/US418248A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US418248.pdf
+    role: primary
+    format: PDF
+    size_bytes: 197865
+    sha256_local: cfa8a74cddc49bd26f9a8951eb0057c5667efab331f5ec7cff1e2edd0903aa1e
+    local_path_hint: ~/Downloads/Tesla Patents/US418248.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us424036
+  type: patent
+  title: Electro Magnetic Motor
+  title_ocr: Electro Magnetic Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1890-03-25'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US424036
+    google_patents_slug: US424036A
+    ia_identifier: us-613809
+    ia_file: US424036.pdf
+    canonical_url: https://patents.google.com/patent/US424036A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US424036.pdf
+    role: primary
+    format: PDF
+    size_bytes: 378750
+    sha256_local: 32d9a8bb50d503845b64e5b92af8e994e6e16f0f3b9e56f187a89210039a5700
+    local_path_hint: ~/Downloads/Tesla Patents/US424036.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us428057
+  type: patent
+  title: Pyromagneto Electric Generator
+  title_ocr: Pyromagneto Electric Generator
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1890-05-13'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US428057
+    google_patents_slug: US428057A
+    ia_identifier: us-613809
+    ia_file: US428057.pdf
+    canonical_url: https://patents.google.com/patent/US428057A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US428057.pdf
+    role: primary
+    format: PDF
+    size_bytes: 249438
+    sha256_local: acfc4d9cb9b3bb99cfff39e2bc075a86e5ecc157e39cf60687f79072e3c829d9
+    local_path_hint: ~/Downloads/Tesla Patents/US428057.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us433700
+  type: patent
+  title: Alternating Current Electro Magnetic Motor, |
+  title_ocr: Alternating Current Electro Magnetic Motor, |
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1890-03-26'
+    granted: '1890-08-05'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US433700
+    google_patents_slug: US433700A
+    ia_identifier: us-613809
+    ia_file: US433700.pdf
+    canonical_url: https://patents.google.com/patent/US433700A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US433700.pdf
+    role: primary
+    format: PDF
+    size_bytes: 279815
+    sha256_local: 272b2fc18c549f87cf3a67081896fc19f03292d2ed4df86b320a979286ee7b21
+    local_path_hint: ~/Downloads/Tesla Patents/US433700.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us433701
+  type: patent
+  title: Alternating Current Motor
+  title_ocr: Alternating Current Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1890-03-26'
+    granted: '1890-08-05'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US433701
+    google_patents_slug: US433701A
+    ia_identifier: us-613809
+    ia_file: US433701.pdf
+    canonical_url: https://patents.google.com/patent/US433701A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US433701.pdf
+    role: primary
+    format: PDF
+    size_bytes: 267471
+    sha256_local: b344bc0c2ffaaf5e7c24ca4d09b393a69435cf0d18593acf2669cf2b1f795ee0
+    local_path_hint: ~/Downloads/Tesla Patents/US433701.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us433702
+  type: patent
+  title: Company, Of Same Place. - Electrical Tran Sform Er Or In Du Ction Devce
+  title_ocr: Company, Of Same Place. - Electrical Tran Sform Er Or In Du Ction Devce
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1890-03-26'
+    granted: '1890-08-05'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US433702
+    google_patents_slug: US433702A
+    ia_identifier: us-613809
+    ia_file: US433702.pdf
+    canonical_url: https://patents.google.com/patent/US433702A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US433702.pdf
+    role: primary
+    format: PDF
+    size_bytes: 291041
+    sha256_local: 2f6f59cdc15e26f1de83c507d62c0371b4fe017c14d3666c0c5895119d3e3e8c
+    local_path_hint: ~/Downloads/Tesla Patents/US433702.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:57+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us433703
+  type: patent
+  title: Electro Magnetic Motor
+  title_ocr: Electro Magnetic Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1890-04-04'
+    granted: '1890-08-05'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US433703
+    google_patents_slug: US433703A
+    ia_identifier: us-613809
+    ia_file: US433703.pdf
+    canonical_url: https://patents.google.com/patent/US433703A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US433703.pdf
+    role: primary
+    format: PDF
+    size_bytes: 324357
+    sha256_local: 5c5545d6b6c9adbd853faa35d1582bde7d4893a3d2c62c2df098c43dd2d3c92b
+    local_path_hint: ~/Downloads/Tesla Patents/US433703.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us445207
+  type: patent
+  title: Electro Magnetic Motor
+  title_ocr: Electro Magnetic Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1889-05-20'
+    granted: '1891-01-27'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US445207
+    google_patents_slug: US445207A
+    ia_identifier: us-613809
+    ia_file: US445207.pdf
+    canonical_url: https://patents.google.com/patent/US445207A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US445207.pdf
+    role: primary
+    format: PDF
+    size_bytes: 316126
+    sha256_local: bb0b5b7e367f097897e1e78dbca93217d7aa5404e040f6e46a21181443679529
+    local_path_hint: ~/Downloads/Tesla Patents/US445207.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us447920
+  type: patent
+  title: Method Of Operating Arc Lamps
+  title_ocr: Method Of Operating Arc Lamps
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1890-10-01'
+    granted: '1891-03-10'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US447920
+    google_patents_slug: US447920A
+    ia_identifier: us-613809
+    ia_file: US447920.pdf
+    canonical_url: https://patents.google.com/patent/US447920A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US447920.pdf
+    role: primary
+    format: PDF
+    size_bytes: 247047
+    sha256_local: 762f47af716e129739753c790a979ae445856192620caa25388d8e78cfa87bd7
+    local_path_hint: ~/Downloads/Tesla Patents/US447920.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us447921
+  type: patent
+  title: Alternating Electric Current Generator
+  title_ocr: Alternating Electric Current Generator
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1891-03-10'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US447921
+    google_patents_slug: US447921A
+    ia_identifier: us-613809
+    ia_file: US447921.pdf
+    canonical_url: https://patents.google.com/patent/US447921A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US447921.pdf
+    role: primary
+    format: PDF
+    size_bytes: 516876
+    sha256_local: 4b171342c7ae7b0d34fd339d7562e5a6a8f191eea3a2fcb29c8b70f56c8386a0
+    local_path_hint: ~/Downloads/Tesla Patents/US447921.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us454622
+  type: patent
+  title: System of Electric Lighting
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1891-04-25'
+    granted: '1891-06-23'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US454622
+    google_patents_slug: US454622A
+    ia_identifier: us-613809
+    ia_file: US454622.pdf
+    canonical_url: https://patents.google.com/patent/US454622A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US454622.pdf
+    role: primary
+    format: PDF
+    size_bytes: 578271
+    sha256_local: e783956c9840a06fedb7a230618f70b05f71d6c5cb6c9b2f01b87c3486f95fe0
+    local_path_hint: ~/Downloads/Tesla Patents/US454622.pdf
+  relevance:
+    summary: High-frequency, high-potential lighting supply; resonant/disruptive discharge context.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: curated
+    verified: true
+  tags:
+  - high-frequency
+  - lighting
+  - patent
+  - resonance
+  - tesla
+- id: tesla-us455067
+  type: patent
+  title: Electro Magnetic Motor
+  title_ocr: Electro Magnetic Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1891-01-27'
+    granted: '1891-06-30'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US455067
+    google_patents_slug: US455067A
+    ia_identifier: us-613809
+    ia_file: US455067.pdf
+    canonical_url: https://patents.google.com/patent/US455067A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US455067.pdf
+    role: primary
+    format: PDF
+    size_bytes: 389714
+    sha256_local: 98269441d7ba2c6719aa4f7f83c86151884a9e4d9f3d7454d0f374058c6f12f9
+    local_path_hint: ~/Downloads/Tesla Patents/US455067.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us455068
+  type: patent
+  title: Electrical Meter
+  title_ocr: Electrical Meter
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1891-03-27'
+    granted: '1891-06-30'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US455068
+    google_patents_slug: US455068A
+    ia_identifier: us-613809
+    ia_file: US455068.pdf
+    canonical_url: https://patents.google.com/patent/US455068A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US455068.pdf
+    role: primary
+    format: PDF
+    size_bytes: 308693
+    sha256_local: 0bbc1c10b107dcfa0a0eeafebf1bb8353eccf39e8cc7b6d8189330a79cc3ed21
+    local_path_hint: ~/Downloads/Tesla Patents/US455068.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us455069
+  type: patent
+  title: Electric Incandescent Lamp
+  title_ocr: Electric Incandescent Lamp
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1891-05-14'
+    granted: '1891-06-30'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US455069
+    google_patents_slug: US455069A
+    ia_identifier: us-613809
+    ia_file: US455069.pdf
+    canonical_url: https://patents.google.com/patent/US455069A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US455069.pdf
+    role: primary
+    format: PDF
+    size_bytes: 338527
+    sha256_local: 7d2fe4880fb275e227d38bd1ef6a9e7eedddc13638fcddbd7da32243bc2507a5
+    local_path_hint: ~/Downloads/Tesla Patents/US455069.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us459772
+  type: patent
+  title: Electro Magnetic Motor
+  title_ocr: Electro Magnetic Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1891-09-22'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US459772
+    google_patents_slug: US459772A
+    ia_identifier: us-613809
+    ia_file: US459772.pdf
+    canonical_url: https://patents.google.com/patent/US459772A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US459772.pdf
+    role: primary
+    format: PDF
+    size_bytes: 443907
+    sha256_local: 9f57726b65043a50a2016ad3b668807c29ba6e0957f4061f2d6446564cc2bf8b
+    local_path_hint: ~/Downloads/Tesla Patents/US459772.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us462418
+  type: patent
+  title: Distribution
+  title_ocr: Distribution
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1891-02-04'
+    granted: '1891-11-03'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US462418
+    google_patents_slug: US462418A
+    ia_identifier: us-613809
+    ia_file: US462418.pdf
+    canonical_url: https://patents.google.com/patent/US462418A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US462418.pdf
+    role: primary
+    format: PDF
+    size_bytes: 373814
+    sha256_local: 9bcf08709555465c4f39c55aea35e765aa0d765510ec3a30f2f34002924c7ee0
+    local_path_hint: ~/Downloads/Tesla Patents/US462418.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us464666
+  type: patent
+  title: Electro Magnetic Motor
+  title_ocr: Electro Magnetic Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1891-07-13'
+    granted: '1891-12-08'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US464666
+    google_patents_slug: US464666A
+    ia_identifier: us-613809
+    ia_file: US464666.pdf
+    canonical_url: https://patents.google.com/patent/US464666A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US464666.pdf
+    role: primary
+    format: PDF
+    size_bytes: 209843
+    sha256_local: 3b5c3d14229198e3b43a463f35c05f4f4ae2ecda51cfa2ae769be92c15c4eabc
+    local_path_hint: ~/Downloads/Tesla Patents/US464666.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us464667
+  type: patent
+  title: Electrical Condenser
+  title_ocr: Electrical Condenser
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1891-08-01'
+    granted: '1891-12-08'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US464667
+    google_patents_slug: US464667A
+    ia_identifier: us-613809
+    ia_file: US464667.pdf
+    canonical_url: https://patents.google.com/patent/US464667A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 2
+  files:
+  - name: US464667.pdf
+    role: primary
+    format: PDF
+    size_bytes: 132481
+    sha256_local: f0d87220f37323e2063759c91d5e5ba3cb79a92fcd34122c2a71edb3232a17b4
+    local_path_hint: ~/Downloads/Tesla Patents/US464667.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us487796
+  type: patent
+  title: System Of Electrical Transmission Of Power
+  title_ocr: System Of Electrical Transmission Of Power
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1892-12-13'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US487796
+    google_patents_slug: US487796A
+    ia_identifier: us-613809
+    ia_file: US487796.pdf
+    canonical_url: https://patents.google.com/patent/US487796A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 6
+  files:
+  - name: US487796.pdf
+    role: primary
+    format: PDF
+    size_bytes: 597370
+    sha256_local: e8a3c05497240de870009ca569115d851bad5db8ab68ed2a584241cc5192880b
+    local_path_hint: ~/Downloads/Tesla Patents/US487796.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us511559
+  type: patent
+  title: Company, Of Samie Place
+  title_ocr: Company, Of Samie Place
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1888-12-08'
+    granted: '1893-12-26'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US511559
+    google_patents_slug: US511559A
+    ia_identifier: us-613809
+    ia_file: US511559.pdf
+    canonical_url: https://patents.google.com/patent/US511559A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US511559.pdf
+    role: primary
+    format: PDF
+    size_bytes: 273394
+    sha256_local: d47d56b31ef647be3650ca162910b95e4d336b2d2fbb382adb16d84af0ae2233
+    local_path_hint: ~/Downloads/Tesla Patents/US511559.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us511915
+  type: patent
+  title: ELECTRICAL TRANSMISSION OF Pow
+  title_ocr: ELECTRICAL TRANSMISSION OF Pow
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1894-01-02'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US511915
+    google_patents_slug: US511915A
+    ia_identifier: us-613809
+    ia_file: US511915.pdf
+    canonical_url: https://patents.google.com/patent/US511915A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US511915.pdf
+    role: primary
+    format: PDF
+    size_bytes: 330787
+    sha256_local: ebffb3685e93577f644ea59be3d848f5918046c828a35c6a4cf0a1df4d8992a7
+    local_path_hint: ~/Downloads/Tesla Patents/US511915.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us511916
+  type: patent
+  title: Electric Generator
+  title_ocr: Electric Generator
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1894-01-02'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US511916
+    google_patents_slug: US511916A
+    ia_identifier: us-613809
+    ia_file: US511916.pdf
+    canonical_url: https://patents.google.com/patent/US511916A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 6
+  files:
+  - name: US511916.pdf
+    role: primary
+    format: PDF
+    size_bytes: 769744
+    sha256_local: a106a5069b1f77a78430d6d3f84ad4c3482c53744bdb5ea1886b36969f204674
+    local_path_hint: ~/Downloads/Tesla Patents/US511916.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us512340
+  type: patent
+  title: G0Ii, For Electro Magnets
+  title_ocr: G0Ii, For Electro Magnets
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1893-07-07'
+    granted: '1894-01-09'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US512340
+    google_patents_slug: US512340A
+    ia_identifier: us-613809
+    ia_file: US512340.pdf
+    canonical_url: https://patents.google.com/patent/US512340A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US512340.pdf
+    role: primary
+    format: PDF
+    size_bytes: 260919
+    sha256_local: 571ce0e4efee13e09d24f42801c031a5eb3e35ea77da5b34ee677ffb94da69ad
+    local_path_hint: ~/Downloads/Tesla Patents/US512340.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us514167
+  type: patent
+  title: Electrical Conductor
+  title_ocr: Electrical Conductor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1892-01-02'
+    granted: '1894-02-06'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US514167
+    google_patents_slug: US514167A
+    ia_identifier: us-613809
+    ia_file: US514167.pdf
+    canonical_url: https://patents.google.com/patent/US514167A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US514167.pdf
+    role: primary
+    format: PDF
+    size_bytes: 223075
+    sha256_local: 4d68070203a90769ccf080434b760552df6dd3b7811b7b714b950c8aa3796edc
+    local_path_hint: ~/Downloads/Tesla Patents/US514167.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us514168
+  type: patent
+  title: Means For Generating Electric Currents
+  title_ocr: Means For Generating Electric Currents
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1893-08-02'
+    granted: '1894-02-06'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US514168
+    google_patents_slug: US514168A
+    ia_identifier: us-613809
+    ia_file: US514168.pdf
+    canonical_url: https://patents.google.com/patent/US514168A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US514168.pdf
+    role: primary
+    format: PDF
+    size_bytes: 300832
+    sha256_local: 3d8a3fbf23263556601a7b046814fae96e53afb63ce0ba0a3d39296772a01df7
+    local_path_hint: ~/Downloads/Tesla Patents/US514168.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us514169
+  type: patent
+  title: Reoiprooating Engine
+  title_ocr: Reoiprooating Engine
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1893-08-19'
+    granted: '1894-02-06'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US514169
+    google_patents_slug: US514169A
+    ia_identifier: us-613809
+    ia_file: US514169.pdf
+    canonical_url: https://patents.google.com/patent/US514169A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US514169.pdf
+    role: primary
+    format: PDF
+    size_bytes: 549836
+    sha256_local: 385e0e9c1d156430b956cfe45a3eca4ba3f3339c1259e8f7d14bba8b66758458
+    local_path_hint: ~/Downloads/Tesla Patents/US514169.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us514170
+  type: patent
+  title: Incandescent Electric Light
+  title_ocr: Incandescent Electric Light
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1892-01-02'
+    granted: '1894-02-06'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US514170
+    google_patents_slug: US514170A
+    ia_identifier: us-613809
+    ia_file: US514170.pdf
+    canonical_url: https://patents.google.com/patent/US514170A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US514170.pdf
+    role: primary
+    format: PDF
+    size_bytes: 177272
+    sha256_local: 0ead709b39d3ed7acf71b990cd912b7353cb3078a79a401f658f62c6b751ef16
+    local_path_hint: ~/Downloads/Tesla Patents/US514170.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us514972
+  type: patent
+  title: Electric Railway System
+  title_ocr: Electric Railway System
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1892-01-02'
+    granted: '1894-02-20'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US514972
+    google_patents_slug: US514972A
+    ia_identifier: us-613809
+    ia_file: US514972.pdf
+    canonical_url: https://patents.google.com/patent/US514972A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US514972.pdf
+    role: primary
+    format: PDF
+    size_bytes: 283561
+    sha256_local: 2aa24fa731b7f3537452b9ef0da5869f99270ab45d7e018f2957ba7214fe199f
+    local_path_hint: ~/Downloads/Tesla Patents/US514972.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:58+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us514973
+  type: patent
+  title: Electrical Meter
+  title_ocr: Electrical Meter
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1893-12-15'
+    granted: '1894-02-20'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US514973
+    google_patents_slug: US514973A
+    ia_identifier: us-613809
+    ia_file: US514973.pdf
+    canonical_url: https://patents.google.com/patent/US514973A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US514973.pdf
+    role: primary
+    format: PDF
+    size_bytes: 288502
+    sha256_local: 1880932bcb283620699676871a5265e4fadfa3655845fc562929a38cc4bd124b
+    local_path_hint: ~/Downloads/Tesla Patents/US514973.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us517900
+  type: patent
+  title: 'Steam Engine. '
+  title_ocr: 'Steam Engine. '
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1894-04-10'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US517900
+    google_patents_slug: US517900A
+    ia_identifier: us-613809
+    ia_file: US517900.pdf
+    canonical_url: https://patents.google.com/patent/US517900A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US517900.pdf
+    role: primary
+    format: PDF
+    size_bytes: 505758
+    sha256_local: bc095370cf84cfafa9323e3b813f26114fccad3c050ae1babe3c62a67df60c80
+    local_path_hint: ~/Downloads/Tesla Patents/US517900.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us524426
+  type: patent
+  title: Electromagnetic Motor
+  title_ocr: Electromagnetic Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1888-10-20'
+    granted: '1894-08-14'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US524426
+    google_patents_slug: US524426A
+    ia_identifier: us-613809
+    ia_file: US524426.pdf
+    canonical_url: https://patents.google.com/patent/US524426A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US524426.pdf
+    role: primary
+    format: PDF
+    size_bytes: 273979
+    sha256_local: 70db1f727a8574ba96d37c913a672063ac2238c5c3f60fae62758be2cbc4ee3d
+    local_path_hint: ~/Downloads/Tesla Patents/US524426.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us555190
+  type: patent
+  title: Alternating Motor
+  title_ocr: Alternating Motor
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1888-05-15'
+    granted: '1896-02-25'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US555190
+    google_patents_slug: US555190A
+    ia_identifier: us-613809
+    ia_file: US555190.pdf
+    canonical_url: https://patents.google.com/patent/US555190A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US555190.pdf
+    role: primary
+    format: PDF
+    size_bytes: 396329
+    sha256_local: e56ec2b5877df32bee06ad3b129ec76ecd2492bb38df1994c207397a0339dfad
+    local_path_hint: ~/Downloads/Tesla Patents/US555190.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us567818
+  type: patent
+  title: Eectrical Conden Ser
+  title_ocr: Eectrical Conden Ser
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1896-06-17'
+    granted: '1896-09-15'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US567818
+    google_patents_slug: US567818A
+    ia_identifier: us-613809
+    ia_file: US567818.pdf
+    canonical_url: https://patents.google.com/patent/US567818A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US567818.pdf
+    role: primary
+    format: PDF
+    size_bytes: 230421
+    sha256_local: 079e16364e529c8a1d9ade63fbd9f5b010f155120b32c8c4acd6be021cbeb215
+    local_path_hint: ~/Downloads/Tesla Patents/US567818.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us568176
+  type: patent
+  title: Apparatus For Producing Electric Currents Of High Frequency And Potential
+  title_ocr: Apparatus For Producing Electric Currents Of High Frequency And Potential
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1896-09-22'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US568176
+    google_patents_slug: US568176A
+    ia_identifier: us-613809
+    ia_file: US568176.pdf
+    canonical_url: https://patents.google.com/patent/US568176A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US568176.pdf
+    role: primary
+    format: PDF
+    size_bytes: 349874
+    sha256_local: e1075f8d71b28b82099cffd63dc0f6a3a850ed799b9f749e175b45d4fdc6ba4a
+    local_path_hint: ~/Downloads/Tesla Patents/US568176.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us568177
+  type: patent
+  title: Apparatus For Producing Ozone
+  title_ocr: Apparatus For Producing Ozone
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1896-09-22'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US568177
+    google_patents_slug: US568177A
+    ia_identifier: us-613809
+    ia_file: US568177.pdf
+    canonical_url: https://patents.google.com/patent/US568177A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US568177.pdf
+    role: primary
+    format: PDF
+    size_bytes: 313716
+    sha256_local: 97e084f43640c9a1274b91181c3635044a7b921193c4032551d404306b40c8f4
+    local_path_hint: ~/Downloads/Tesla Patents/US568177.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us568178
+  type: patent
+  title: METHOD OF REGULATING APPARATUS FOR PRODUCING CURRENTs OF HIGH FREQUENCY
+  title_ocr: METHOD OF REGULATING APPARATUS FOR PRODUCING CURRENTs OF HIGH FREQUENCY
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: ''
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US568178
+    google_patents_slug: US568178A
+    ia_identifier: us-613809
+    ia_file: US568178.pdf
+    canonical_url: https://patents.google.com/patent/US568178A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US568178.pdf
+    role: primary
+    format: PDF
+    size_bytes: 462645
+    sha256_local: 6faf8ef6e9e0eeb088fad91fd355c563333cfba6fb26f338b9346fe6dca58336
+    local_path_hint: ~/Downloads/Tesla Patents/US568178.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us568179
+  type: patent
+  title: Method Of And Apparatus For Producing Currents Of High Frequency
+  title_ocr: Method Of And Apparatus For Producing Currents Of High Frequency
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1896-09-22'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US568179
+    google_patents_slug: US568179A
+    ia_identifier: us-613809
+    ia_file: US568179.pdf
+    canonical_url: https://patents.google.com/patent/US568179A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US568179.pdf
+    role: primary
+    format: PDF
+    size_bytes: 395164
+    sha256_local: bc715ebb6f70a0ca435cf4dd9fecc72eb3e66bfec9d775ed160215f6347bb500
+    local_path_hint: ~/Downloads/Tesla Patents/US568179.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us568180
+  type: patent
+  title: APPARATUS FOR PRODUCING ELECTRICAL CURRENTs OF HIGH FREQUENCY
+  title_ocr: APPARATUS FOR PRODUCING ELECTRICAL CURRENTs OF HIGH FREQUENCY
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1896-09-22'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US568180
+    google_patents_slug: US568180A
+    ia_identifier: us-613809
+    ia_file: US568180.pdf
+    canonical_url: https://patents.google.com/patent/US568180A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US568180.pdf
+    role: primary
+    format: PDF
+    size_bytes: 401066
+    sha256_local: 665edac7b58d61b06e141a0021b1b012e9814b9ae8e678fe302c3536eebf49e7
+    local_path_hint: ~/Downloads/Tesla Patents/US568180.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us577670
+  type: patent
+  title: Apparatus For Producing Electrio Currents Of High Frequency
+  title_ocr: Apparatus For Producing Electrio Currents Of High Frequency
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1897-02-23'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US577670
+    google_patents_slug: US577670A
+    ia_identifier: us-613809
+    ia_file: US577670.pdf
+    canonical_url: https://patents.google.com/patent/US577670A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US577670.pdf
+    role: primary
+    format: PDF
+    size_bytes: 335825
+    sha256_local: c78e52635776968965ab4a4708494f107553cfebef9dc001dafd253e760842ab
+    local_path_hint: ~/Downloads/Tesla Patents/US577670.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us577671
+  type: patent
+  title: Manufacture Of Electrical Condensers, 00Ils, & C
+  title_ocr: Manufacture Of Electrical Condensers, 00Ils, & C
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1896-11-05'
+    granted: '1897-02-23'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US577671
+    google_patents_slug: US577671A
+    ia_identifier: us-613809
+    ia_file: US577671.pdf
+    canonical_url: https://patents.google.com/patent/US577671A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US577671.pdf
+    role: primary
+    format: PDF
+    size_bytes: 257550
+    sha256_local: 339f040c639b279a1872070845e863a5e3cf77dd37a3e02b1b228e6a5c1226b2
+    local_path_hint: ~/Downloads/Tesla Patents/US577671.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us583953
+  type: patent
+  title: APPARATUS FOR PRODUCING CURRENTs OF HIGH FREQUENCY
+  title_ocr: APPARATUS FOR PRODUCING CURRENTs OF HIGH FREQUENCY
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1896-10-19'
+    granted: '1897-06-08'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US583953
+    google_patents_slug: US583953A
+    ia_identifier: us-613809
+    ia_file: US583953.pdf
+    canonical_url: https://patents.google.com/patent/US583953A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US583953.pdf
+    role: primary
+    format: PDF
+    size_bytes: 326799
+    sha256_local: 0f3449b5f3485d9ce92dafd0f1e425b08c670ee5a117873b2100d1e4c9aa006a
+    local_path_hint: ~/Downloads/Tesla Patents/US583953.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us593138
+  type: patent
+  title: Electrical Transformer
+  title_ocr: Electrical Transformer
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1897-11-02'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US593138
+    google_patents_slug: US593138A
+    ia_identifier: us-613809
+    ia_file: US593138.pdf
+    canonical_url: https://patents.google.com/patent/US593138A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US593138.pdf
+    role: primary
+    format: PDF
+    size_bytes: 419371
+    sha256_local: 3b534b7d7328666c71ffc6380cf16d890ddbadb502835e52d614cd1fd4b87dee
+    local_path_hint: ~/Downloads/Tesla Patents/US593138.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us609245
+  type: patent
+  title: Electrical Crcuit Controller
+  title_ocr: Electrical Crcuit Controller
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1897-12-02'
+    granted: '1898-08-06'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US609245
+    google_patents_slug: US609245A
+    ia_identifier: us-613809
+    ia_file: US609245.pdf
+    canonical_url: https://patents.google.com/patent/US609245A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US609245.pdf
+    role: primary
+    format: PDF
+    size_bytes: 617880
+    sha256_local: af51cedb8cc91f6e18f2b768287163c9109ce17f76bf7c21361f07cee18e8c01
+    local_path_hint: ~/Downloads/Tesla Patents/US609245.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us609246
+  type: patent
+  title: Electrc Circuit Controller
+  title_ocr: Electrc Circuit Controller
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1898-02-28'
+    granted: '1898-08-06'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US609246
+    google_patents_slug: US609246A
+    ia_identifier: us-613809
+    ia_file: US609246.pdf
+    canonical_url: https://patents.google.com/patent/US609246A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US609246.pdf
+    role: primary
+    format: PDF
+    size_bytes: 436299
+    sha256_local: 44af9ac2b49db3f3b442fbe56344eb30fbb8d9f0cc6d48d24fa9a0966653dd3f
+    local_path_hint: ~/Downloads/Tesla Patents/US609246.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us609247
+  type: patent
+  title: US609247 (OCR title unverified)
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1898-03-12'
+    granted: '1898-08-16'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US609247
+    google_patents_slug: US609247A
+    ia_identifier: us-613809
+    ia_file: US609247.pdf
+    canonical_url: https://patents.google.com/patent/US609247A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US609247.pdf
+    role: primary
+    format: PDF
+    size_bytes: 367993
+    sha256_local: 44a54195ac8306b95a3ced7eddf3681c339ad50e665a762b2bca4b6203e4ec2b
+    local_path_hint: ~/Downloads/Tesla Patents/US609247.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us609248
+  type: patent
+  title: Electric Circuit Controller
+  title_ocr: Electric Circuit Controller
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1898-03-12'
+    granted: '1898-08-16'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US609248
+    google_patents_slug: US609248A
+    ia_identifier: us-613809
+    ia_file: US609248.pdf
+    canonical_url: https://patents.google.com/patent/US609248A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US609248.pdf
+    role: primary
+    format: PDF
+    size_bytes: 379121
+    sha256_local: 5e9c4261693ab1004fe190b46bd0ea45ca26a142a5982bde246486c0b09116d7
+    local_path_hint: ~/Downloads/Tesla Patents/US609248.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us609249
+  type: patent
+  title: Electric Crcuit Controller
+  title_ocr: Electric Crcuit Controller
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1898-03-12'
+    granted: '1898-08-16'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US609249
+    google_patents_slug: US609249A
+    ia_identifier: us-613809
+    ia_file: US609249.pdf
+    canonical_url: https://patents.google.com/patent/US609249A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US609249.pdf
+    role: primary
+    format: PDF
+    size_bytes: 385937
+    sha256_local: c57bf65b9d9d6baf8966e5e45285f9bfeffcfeb94e03ea0ad4121664a182640a
+    local_path_hint: ~/Downloads/Tesla Patents/US609249.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us609250
+  type: patent
+  title: Electrical Ignter For Gas Engines
+  title_ocr: Electrical Ignter For Gas Engines
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1897-02-17'
+    granted: '1898-08-16'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US609250
+    google_patents_slug: US609250A
+    ia_identifier: us-613809
+    ia_file: US609250.pdf
+    canonical_url: https://patents.google.com/patent/US609250A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US609250.pdf
+    role: primary
+    format: PDF
+    size_bytes: 358282
+    sha256_local: 8d7701e309160f439aaa6791afdaa9a7c91de8e1a0f605a5d612dfdea336dde9
+    local_path_hint: ~/Downloads/Tesla Patents/US609250.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us609251
+  type: patent
+  title: US609251 (OCR title unverified)
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1897-06-03'
+    granted: ''
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US609251
+    google_patents_slug: US609251A
+    ia_identifier: us-613809
+    ia_file: US609251.pdf
+    canonical_url: https://patents.google.com/patent/US609251A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 6
+  files:
+  - name: US609251.pdf
+    role: primary
+    format: PDF
+    size_bytes: 645855
+    sha256_local: 7747e1e43819f5d88065adc797959ae9537d7d7dee2e80eaa80d920e47e682d9
+    local_path_hint: ~/Downloads/Tesla Patents/US609251.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us611719
+  type: patent
+  title: Electrical Crcut Controller
+  title_ocr: Electrical Crcut Controller
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1897-12-10'
+    granted: '1898-10-04'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US611719
+    google_patents_slug: US611719A
+    ia_identifier: us-613809
+    ia_file: US611719.pdf
+    canonical_url: https://patents.google.com/patent/US611719A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US611719.pdf
+    role: primary
+    format: PDF
+    size_bytes: 582842
+    sha256_local: 283d8513347be4a3cced81ad067d8d60a14f7e8ee75c2cb2a6b1614fe12d02c8
+    local_path_hint: ~/Downloads/Tesla Patents/US611719.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us613735
+  type: patent
+  title: Electric Circuit Controller
+  title_ocr: Electric Circuit Controller
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1898-04-19'
+    granted: '1898-11-08'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US613735
+    google_patents_slug: US613735A
+    ia_identifier: us-613809
+    ia_file: US613735.pdf
+    canonical_url: https://patents.google.com/patent/US613735A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US613735.pdf
+    role: primary
+    format: PDF
+    size_bytes: 566897
+    sha256_local: 407f8de64ac0f74b4598fb734edb9054e367c237c5007688692121fc4f1ce557
+    local_path_hint: ~/Downloads/Tesla Patents/US613735.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:41:59+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us613809
+  type: patent
+  title: Method of and Apparatus for Controlling Mechanism of Moving Vessels or Vehicles
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1898-07-01'
+    granted: '1898-11-08'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US613809
+    google_patents_slug: US613809A
+    ia_identifier: us-613809
+    ia_file: US613809.pdf
+    canonical_url: https://patents.google.com/patent/US613809A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 13
+  files:
+  - name: US613809.pdf
+    role: primary
+    format: PDF
+    size_bytes: 1581013
+    sha256_local: b92da6bad46cca996f7ecc99a16a87bdd38d12b3e04a0fce11cc5f033aed849b
+    local_path_hint: ~/Downloads/Tesla Patents/US613809.pdf
+  relevance:
+    summary: Radio remote control; the actual 'wireless' patent often cited, not US334823.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: curated
+    verified: true
+  tags:
+  - patent
+  - radio
+  - remote-control
+  - teleautomaton
+  - tesla
+- id: tesla-us645576
+  type: patent
+  title: System of Transmission of Electrical Energy
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1897-09-02'
+    granted: '1900-03-20'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US645576
+    google_patents_slug: US645576A
+    ia_identifier: us-613809
+    ia_file: US645576.pdf
+    canonical_url: https://patents.google.com/patent/US645576A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 7
+  files:
+  - name: US645576.pdf
+    role: primary
+    format: PDF
+    size_bytes: 975507
+    sha256_local: e383f51a5278b4a0e7c365030df569a723b8c9de59ae29828ccbba2c03d400a8
+    local_path_hint: ~/Downloads/Tesla Patents/US645576.pdf
+  relevance:
+    summary: Tesla coil / resonant wireless-power system.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: curated
+    verified: true
+  tags:
+  - patent
+  - resonance
+  - tesla
+  - tesla-coil
+  - wireless-power
+- id: tesla-us649621
+  type: patent
+  title: Apparatus for Transmission of Electrical Energy
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1897-09-02'
+    granted: '1900-05-15'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US649621
+    google_patents_slug: US649621A
+    ia_identifier: us-613809
+    ia_file: US649621.pdf
+    canonical_url: https://patents.google.com/patent/US649621A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US649621.pdf
+    role: primary
+    format: PDF
+    size_bytes: 440698
+    sha256_local: 6400ac4d94d703ae4852566265502b638eaaf633d7a19d29e3a6877a5cb99202
+    local_path_hint: ~/Downloads/Tesla Patents/US649621.pdf
+  relevance:
+    summary: Apparatus counterpart to the Tesla coil transmission system.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: curated
+    verified: true
+  tags:
+  - apparatus
+  - patent
+  - tesla
+  - tesla-coil
+  - wireless-power
+- id: tesla-us655838
+  type: patent
+  title: Method Of Insulating Electric Conductors
+  title_ocr: Method Of Insulating Electric Conductors
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1900-06-15'
+    granted: '1900-08-14'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US655838
+    google_patents_slug: US655838A
+    ia_identifier: us-613809
+    ia_file: US655838.pdf
+    canonical_url: https://patents.google.com/patent/US655838A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 6
+  files:
+  - name: US655838.pdf
+    role: primary
+    format: PDF
+    size_bytes: 797490
+    sha256_local: 93cc5158864fbf1af525eb330e596b2d28d28e2205003e4cbee5401f4a9a8c71
+    local_path_hint: ~/Downloads/Tesla Patents/US655838.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us685012
+  type: patent
+  title: US685012 (OCR title unverified)
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1900-03-21'
+    granted: '1901-10-22'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US685012
+    google_patents_slug: US685012A
+    ia_identifier: us-613809
+    ia_file: US685012.pdf
+    canonical_url: https://patents.google.com/patent/US685012A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US685012.pdf
+    role: primary
+    format: PDF
+    size_bytes: 384839
+    sha256_local: 7a8289213253157aba64fa32baf0310fcdf8052529aa3514456a6da6bb95c84d
+    local_path_hint: ~/Downloads/Tesla Patents/US685012.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us685953
+  type: patent
+  title: Method Of Intensfying And Utilizing Effects Transmitted Through Natural Meda
+  title_ocr: Method Of Intensfying And Utilizing Effects Transmitted Through Natural Meda
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1899-06-24'
+    granted: '1901-11-05'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US685953
+    google_patents_slug: US685953A
+    ia_identifier: us-613809
+    ia_file: US685953.pdf
+    canonical_url: https://patents.google.com/patent/US685953A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 6
+  files:
+  - name: US685953.pdf
+    role: primary
+    format: PDF
+    size_bytes: 809535
+    sha256_local: ee982ea8faa17910a2f6955c7030e9a5ed240c83c1300b752fba01dd312e6ef9
+    local_path_hint: ~/Downloads/Tesla Patents/US685953.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us685954
+  type: patent
+  title: METHOD OF UTILIZING EFFECTS TRANs MITTED THROUGH NATURAL MEDIA
+  title_ocr: METHOD OF UTILIZING EFFECTS TRANs MITTED THROUGH NATURAL MEDIA
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1899-08-01'
+    granted: '1901-11-05'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US685954
+    google_patents_slug: US685954A
+    ia_identifier: us-613809
+    ia_file: US685954.pdf
+    canonical_url: https://patents.google.com/patent/US685954A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 9
+  files:
+  - name: US685954.pdf
+    role: primary
+    format: PDF
+    size_bytes: 1186061
+    sha256_local: 01da0545e192df779bbdc03483b78bc328781c6f7d2a952e63a5ed93dbe823cf
+    local_path_hint: ~/Downloads/Tesla Patents/US685954.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us685955
+  type: patent
+  title: Apparatus For Utilizing Effects Transmitted From A Dstance To A Receiving Device Through Natural Media
+  title_ocr: Apparatus For Utilizing Effects Transmitted From A Dstance To A Receiving Device Through Natural Media
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1899-09-08'
+    granted: '1901-11-05'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US685955
+    google_patents_slug: US685955A
+    ia_identifier: us-613809
+    ia_file: US685955.pdf
+    canonical_url: https://patents.google.com/patent/US685955A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 7
+  files:
+  - name: US685955.pdf
+    role: primary
+    format: PDF
+    size_bytes: 1015322
+    sha256_local: 049ed1c879e3a53fecc3afe5674691e7aeda7757dfca99ae770439c6cabd07b9
+    local_path_hint: ~/Downloads/Tesla Patents/US685955.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us685956
+  type: patent
+  title: Apparatus For Utilizing Effects Transmitted Through Natural Media
+  title_ocr: Apparatus For Utilizing Effects Transmitted Through Natural Media
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1899-11-02'
+    granted: '1901-11-05'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US685956
+    google_patents_slug: US685956A
+    ia_identifier: us-613809
+    ia_file: US685956.pdf
+    canonical_url: https://patents.google.com/patent/US685956A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 8
+  files:
+  - name: US685956.pdf
+    role: primary
+    format: PDF
+    size_bytes: 1186011
+    sha256_local: f4391e4721e9d92fdde706e9f2a75c7e683d79c6a079e0b061f318825cb9019e
+    local_path_hint: ~/Downloads/Tesla Patents/US685956.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us685957
+  type: patent
+  title: Apparatus for the Utilization of Radiant Energy
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1901-03-21'
+    granted: '1901-11-05'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US685957
+    google_patents_slug: US685957A
+    ia_identifier: us-613809
+    ia_file: US685957.pdf
+    canonical_url: https://patents.google.com/patent/US685957A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US685957.pdf
+    role: primary
+    format: PDF
+    size_bytes: 576108
+    sha256_local: 9b638578b50cdc40d728229fac02e1a4b0bb820688a95c28b040f310ae267cda
+    local_path_hint: ~/Downloads/Tesla Patents/US685957.pdf
+  relevance:
+    summary: Radiant-energy patent claims; distinguish patent language from demonstrated conversion.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: curated
+    verified: true
+  tags:
+  - patent
+  - patent-claim
+  - radiant-energy
+  - tesla
+- id: tesla-us685958
+  type: patent
+  title: Method of Utilizing Radiant Energy
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1901-03-21'
+    granted: '1901-11-05'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US685958
+    google_patents_slug: US685958A
+    ia_identifier: us-613809
+    ia_file: US685958.pdf
+    canonical_url: https://patents.google.com/patent/US685958A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US685958.pdf
+    role: primary
+    format: PDF
+    size_bytes: 523581
+    sha256_local: 79978e40906ceb9eeab8b52a3bd667d5dc0c907ab10b42209c69d197b84b88eb
+    local_path_hint: ~/Downloads/Tesla Patents/US685958.pdf
+  relevance:
+    summary: Method counterpart to the radiant-energy patents.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: curated
+    verified: true
+  tags:
+  - patent
+  - patent-claim
+  - radiant-energy
+  - tesla
+- id: tesla-us723188
+  type: patent
+  title: Original application filed July 16, 1900, Serial No, 23,847, Divided and this application filed June l4, 1901, Serial
+  title_ocr: Original application filed July 16, 1900, Serial No, 23,847, Divided and this application filed June l4, 1901, Serial
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1903-03-17'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US723188
+    google_patents_slug: US723188A
+    ia_identifier: us-613809
+    ia_file: US723188.pdf
+    canonical_url: https://patents.google.com/patent/US723188A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US723188.pdf
+    role: primary
+    format: PDF
+    size_bytes: 649465
+    sha256_local: 05f6f3f11cd636c8e220e3d9401092cfc66d3fd769f677c2aa3f5c847cabfc7d
+    local_path_hint: ~/Downloads/Tesla Patents/US723188.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us725605
+  type: patent
+  title: System Of Signaling
+  title_ocr: System Of Signaling
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1900-07-16'
+    granted: '1903-04-14'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US725605
+    google_patents_slug: US725605A
+    ia_identifier: us-613809
+    ia_file: US725605.pdf
+    canonical_url: https://patents.google.com/patent/US725605A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 6
+  files:
+  - name: US725605.pdf
+    role: primary
+    format: PDF
+    size_bytes: 861112
+    sha256_local: 0b3b691bc14911afe519904e80a95ccc41f9020caac5f1f63aff788d43bbd4ea
+    local_path_hint: ~/Downloads/Tesla Patents/US725605.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us787412
+  type: patent
+  title: Art of Transmitting Electrical Energy Through the Natural Mediums
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1900-05-16'
+    granted: '1905-04-18'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US787412
+    google_patents_slug: US787412A
+    ia_identifier: us-613809
+    ia_file: US787412.pdf
+    canonical_url: https://patents.google.com/patent/US787412A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 6
+  files:
+  - name: US787412.pdf
+    role: primary
+    format: PDF
+    size_bytes: 695252
+    sha256_local: a07f0bbcdebeec61fa9e5bd8cf2ddfbd16c1f019bc83ab621de5f52e394a105a
+    local_path_hint: ~/Downloads/Tesla Patents/US787412.pdf
+  relevance:
+    summary: Earth-resonance / natural-medium transmission claim; compare with ELF cavity physics.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: curated
+    verified: true
+  tags:
+  - earth-resonance
+  - elf
+  - patent
+  - tesla
+  - wireless-power
+- id: tesla-us1061142
+  type: patent
+  title: Fluid Propuision
+  title_ocr: Fluid Propuision
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1909-10-21'
+    granted: '1913-05-06'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US1061142
+    google_patents_slug: US1061142A
+    ia_identifier: us-613809
+    ia_file: US1061142.pdf
+    canonical_url: https://patents.google.com/patent/US1061142A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US1061142.pdf
+    role: primary
+    format: PDF
+    size_bytes: 414731
+    sha256_local: 725943a72401f6dd32f5a9008f223d22443107927339f9b368f5268add6fbfd8
+    local_path_hint: ~/Downloads/Tesla Patents/US1061142.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us1061206
+  type: patent
+  title: Turbine
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1911-01-17'
+    granted: '1913-05-06'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US1061206
+    google_patents_slug: US1061206A
+    ia_identifier: us-613809
+    ia_file: US1061206.pdf
+    canonical_url: https://patents.google.com/patent/US1061206A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US1061206.pdf
+    role: primary
+    format: PDF
+    size_bytes: 714560
+    sha256_local: 160e47d498ef6a9d747a28248d0342a86cafe0e73ce8cd3adf8f7ae62d0407b3
+    local_path_hint: ~/Downloads/Tesla Patents/US1061206.pdf
+  relevance:
+    summary: Bladeless turbine; shows the breadth of Tesla's engineering beyond electromagnetism.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: curated
+    verified: true
+  tags:
+  - mechanical
+  - patent
+  - tesla
+  - turbine
+- id: tesla-us1113716
+  type: patent
+  title: US1113716 (OCR title unverified)
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1914-10-03'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US1113716
+    google_patents_slug: US1113716A
+    ia_identifier: us-613809
+    ia_file: US1113716.pdf
+    canonical_url: https://patents.google.com/patent/US1113716A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US1113716.pdf
+    role: primary
+    format: PDF
+    size_bytes: 407259
+    sha256_local: b549021361b54c26d58fcfcc30c00443eeccf32b5ffd0d86ee46a6ec87e32ece
+    local_path_hint: ~/Downloads/Tesla Patents/US1113716.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us1119732
+  type: patent
+  title: Apparatus for Transmitting Electrical Energy
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1902-01-18'
+    granted: '1914-12-01'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US1119732
+    google_patents_slug: US1119732A
+    ia_identifier: us-613809
+    ia_file: US1119732.pdf
+    canonical_url: https://patents.google.com/patent/US1119732A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US1119732.pdf
+    role: primary
+    format: PDF
+    size_bytes: 453283
+    sha256_local: d023514bda634afaf2258e7b4f4a1a68da5661fc6d61877a8748fbdba98f6074
+    local_path_hint: ~/Downloads/Tesla Patents/US1119732.pdf
+  relevance:
+    summary: Magnifying transmitter; high-Q resonant power context.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: curated
+    verified: true
+  tags:
+  - magnifying-transmitter
+  - patent
+  - resonance
+  - tesla
+  - wireless-power
+- id: tesla-us1209359
+  type: patent
+  title: US1209359 (OCR title unverified)
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: ''
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US1209359
+    google_patents_slug: US1209359A
+    ia_identifier: us-613809
+    ia_file: US1209359.pdf
+    canonical_url: https://patents.google.com/patent/US1209359A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 8
+  files:
+  - name: US1209359.pdf
+    role: primary
+    format: PDF
+    size_bytes: 1150789
+    sha256_local: f37120e999e1ac39d56125925d4d06d617540f00126cda1dc042f4a99f0b6a23
+    local_path_hint: ~/Downloads/Tesla Patents/US1209359.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us1266175
+  type: patent
+  title: US1266175 (OCR title unverified)
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1916-05-06'
+    granted: '1918-05-14'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US1266175
+    google_patents_slug: US1266175A
+    ia_identifier: us-613809
+    ia_file: US1266175.pdf
+    canonical_url: https://patents.google.com/patent/US1266175A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 6
+  files:
+  - name: US1266175.pdf
+    role: primary
+    format: PDF
+    size_bytes: 709172
+    sha256_local: dacbc994f89cbe20867a7958aae780e6f81eddd052bac92c9cb985fef9414a58
+    local_path_hint: ~/Downloads/Tesla Patents/US1266175.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us1274816
+  type: patent
+  title: US1274816 (OCR title unverified)
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1918-12-18'
+    granted: '1918-08-06'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US1274816
+    google_patents_slug: US1274816A
+    ia_identifier: us-613809
+    ia_file: US1274816.pdf
+    canonical_url: https://patents.google.com/patent/US1274816A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 5
+  files:
+  - name: US1274816.pdf
+    role: primary
+    format: PDF
+    size_bytes: 723953
+    sha256_local: 985ac1522e4028efa0c457cbcfb6eb61eebdbc04c4fdbff95bdcaf9603f87e2f
+    local_path_hint: ~/Downloads/Tesla Patents/US1274816.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us1314718
+  type: patent
+  title: US1314718 (OCR title unverified)
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1916-12-18'
+    granted: '1919-09-02'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US1314718
+    google_patents_slug: US1314718A
+    ia_identifier: us-613809
+    ia_file: US1314718.pdf
+    canonical_url: https://patents.google.com/patent/US1314718A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US1314718.pdf
+    role: primary
+    format: PDF
+    size_bytes: 314333
+    sha256_local: 26ce77ce1506dd796eec35b31c8448cf81ea9f7d5c20d6a8c6b9f0191296a554
+    local_path_hint: ~/Downloads/Tesla Patents/US1314718.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:00+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us1329559
+  type: patent
+  title: US1329559 (OCR title unverified)
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1916-02-21'
+    granted: '1920-02-03'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US1329559
+    google_patents_slug: US1329559A
+    ia_identifier: us-613809
+    ia_file: US1329559.pdf
+    canonical_url: https://patents.google.com/patent/US1329559A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 6
+  files:
+  - name: US1329559.pdf
+    role: primary
+    format: PDF
+    size_bytes: 747894
+    sha256_local: c169635802df6b7320db350eaf8cc32b89a5ab0897babdff9182eb098299d93b
+    local_path_hint: ~/Downloads/Tesla Patents/US1329559.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:01+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us1365547
+  type: patent
+  title: US1365547 (OCR title unverified)
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1916-12-18'
+    granted: '1921-01-11'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US1365547
+    google_patents_slug: US1365547A
+    ia_identifier: us-613809
+    ia_file: US1365547.pdf
+    canonical_url: https://patents.google.com/patent/US1365547A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 3
+  files:
+  - name: US1365547.pdf
+    role: primary
+    format: PDF
+    size_bytes: 330424
+    sha256_local: afcdff09941b09ccb920f089661874101a861df27ce762eda9224bc239a06b8e
+    local_path_hint: ~/Downloads/Tesla Patents/US1365547.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:01+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us1402025
+  type: patent
+  title: US1402025 (OCR title unverified)
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1916-12-18'
+    granted: '1922-01-03'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US1402025
+    google_patents_slug: US1402025A
+    ia_identifier: us-613809
+    ia_file: US1402025.pdf
+    canonical_url: https://patents.google.com/patent/US1402025A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 4
+  files:
+  - name: US1402025.pdf
+    role: primary
+    format: PDF
+    size_bytes: 487403
+    sha256_local: 4ea6606916919839a3e9dcf1b39d969734f571b89020e05813f3dabeb8ffe53c
+    local_path_hint: ~/Downloads/Tesla Patents/US1402025.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:01+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla
+- id: tesla-us1655113
+  type: patent
+  title: Method of Aerial Transportation
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1921-09-09'
+    granted: '1928-01-03'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US1655113
+    google_patents_slug: US1655113A
+    ia_identifier: us-613809
+    ia_file: US1655113.pdf
+    canonical_url: https://patents.google.com/patent/US1655113A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 6
+  files:
+  - name: US1655113.pdf
+    role: primary
+    format: PDF
+    size_bytes: 756989
+    sha256_local: 2cf5f4acbf50285b37b919ceb8c21c78be1a90ae907fdb9ee836b9419403b716
+    local_path_hint: ~/Downloads/Tesla Patents/US1655113.pdf
+  relevance:
+    summary: VTOL/aircraft patent; often misread as an antigravity claim.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:01+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: curated
+    verified: true
+  tags:
+  - aviation
+  - patent
+  - tesla
+  - vtol
+- id: tesla-us1655114
+  type: patent
+  title: Apparatus for Aerial Transportation
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: '1927-10-04'
+    granted: '1928-01-03'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: US1655114
+    google_patents_slug: US1655114A
+    ia_identifier: us-613809
+    ia_file: US1655114.pdf
+    canonical_url: https://patents.google.com/patent/US1655114A/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 8
+  files:
+  - name: US1655114.pdf
+    role: primary
+    format: PDF
+    size_bytes: 836662
+    sha256_local: 3abcb8f3cd04a57b1f877e3d76cf35f8ac25ca49f144f20ffc93ca00bfbcb0f7
+    local_path_hint: ~/Downloads/Tesla Patents/US1655114.pdf
+  relevance:
+    summary: Apparatus counterpart to the aerial-transportation patent.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:01+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: curated
+    verified: true
+  tags:
+  - aviation
+  - patent
+  - tesla
+  - vtol
+- id: tesla-usre11865
+  type: patent
+  title: USRE11865 (OCR title unverified)
+  title_ocr: null
+  creators:
+  - family: Tesla
+    given: Nikola
+    role: inventor
+  dates:
+    filed: ''
+    granted: '1900-10-23'
+    retrieved: '2026-12-02'
+  identifiers:
+    patent_number: USRE11865
+    google_patents_slug: USRE11865
+    ia_identifier: us-613809
+    ia_file: USRE11865.pdf
+    canonical_url: https://patents.google.com/patent/USRE11865/en
+  license:
+    name: Expired patent / public domain
+    spdx: CC-PDDC
+    basis: patent_expired
+  copyright_status: public_domain
+  access: open
+  download_policy: allowed
+  page_count: 6
+  files:
+  - name: USRE11865.pdf
+    role: primary
+    format: PDF
+    size_bytes: 802035
+    sha256_local: 90710b4920f13cd09707fa7a01d7f6575e91e12177d877594d9843a438607f87
+    local_path_hint: ~/Downloads/Tesla Patents/USRE11865.pdf
+  relevance:
+    summary: Tesla patent; title unverified; add a curated override.
+    claim_ids:
+    - tesla-non-hertzian
+    evidence_tier: T0
+  provenance:
+    retrieved_at: '2026-12-02T10:42:01+00:00'
+    metadata_method: local_pdf_ocr_plus_curated_overrides
+    metadata_confidence: ocr
+    verified: false
+  tags:
+  - patent
+  - tesla

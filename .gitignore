@@ -1,0 +1,22 @@
+# Python
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.ipynb_checkpoints/
+
+# Local research data: never commit PDFs, OCR dumps, or caches
+data/
+artifacts/
+*.pdf
+*.epub
+*.jp2.zip
+*.djvu.xml
+*.gz
+*.sqlite
+*.torrent
+
+# OS/editor noise
+.DS_Store
+*.swp

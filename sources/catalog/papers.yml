@@ -1,0 +1,140 @@
+schema_version: 1
+collection: papers
+sources:
+  - id: pdg-2025-photon
+    type: paper
+    title: "Review of Particle Physics 2025: Photon"
+    creators:
+      - {family: Particle Data Group, given: "", role: collaboration}
+    dates:
+      published: "2025"
+    identifiers:
+      canonical_url: https://pdg.lbl.gov/2025/listings/rpp2025-list-photon.pdf
+    license:
+      name: PDG review; link-only
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "Source for the photon-mass benchmark m_gamma < 1e-18 eV/c^2."
+      claim_ids: [longitudinal-vacuum, light-scalar-field]
+      evidence_tier: T1
+    tags: [pdg, photon-mass, reference, link-only]
+
+  - id: goldhaber-nieto-2010
+    type: paper
+    title: "Photon and Graviton Mass Limits"
+    creators:
+      - {family: Goldhaber, given: Alfred S., role: author}
+      - {family: Nieto, given: Michael Martin, role: author}
+    dates:
+      published: "2010"
+    identifiers:
+      doi: 10.1103/RevModPhys.82.939
+      canonical_url: https://doi.org/10.1103/RevModPhys.82.939
+    license:
+      name: Publisher copyright; link-only
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "Review of photon and graviton mass limits and their model dependence."
+      claim_ids: [longitudinal-vacuum, light-scalar-field]
+      evidence_tier: T1
+    tags: [photon-mass, review, link-only]
+
+  - id: proca-1936
+    type: paper
+    title: "Sur la theorie ondulatoire des electrons positifs et negatifs"
+    creators:
+      - {family: Proca, given: Alexandru, role: author}
+    dates:
+      published: "1936"
+    identifiers:
+      doi: 10.1051/jphysrad:0193600707034700
+      canonical_url: https://doi.org/10.1051/jphysrad:0193600707034700
+    license:
+      name: Public domain in the US; journal terms may apply
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: public_domain_us
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "Massive spin-1 field; three polarizations, including the longitudinal mode."
+      claim_ids: [longitudinal-vacuum]
+      evidence_tier: T1
+    tags: [proca, massive-photon, link-only]
+
+  - id: schumann-1952
+    type: paper
+    title: "Uber die strahlungslosen Eigenschwingungen einer leitenden Kugel, die von einer Luftschicht und einer Ionospharenhulle umgeben ist"
+    creators:
+      - {family: Schumann, given: W. O., role: author}
+    dates:
+      published: "1952"
+    identifiers:
+      doi: 10.1515/zna-1952-0202
+      canonical_url: https://doi.org/10.1515/zna-1952-0202
+    license:
+      name: Publisher copyright; link-only
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "Earth-ionosphere cavity resonances; the physical core of Tesla's earth-resonance intuition."
+      claim_ids: [tesla-non-hertzian]
+      evidence_tier: T1
+    tags: [schumann, earth-ionosphere, link-only]
+
+  - id: mumford-rose-goslin-1995
+    type: report
+    title: "An Evaluation of Remote Viewing: Research and Applications"
+    creators:
+      - {family: Mumford, given: Michael D., role: author}
+      - {family: Rose, given: Andrew M., role: author}
+      - {family: Goslin, given: David A., role: author}
+    dates:
+      published: "1995-09-29"
+    identifiers:
+      canonical_url: https://www.cia.gov/readingroom/document/0005865546
+    license:
+      name: US government work
+      spdx: CC-PDDC
+      basis: us_government_work
+    copyright_status: public_domain
+    access: open
+    download_policy: allowed
+    relevance:
+      summary: "The 1995 AIR evaluation of the Stargate remote-viewing program."
+      claim_ids: [stargate-rv, stargate-scalar-thought]
+      evidence_tier: T4
+    tags: [stargate, remote-viewing, evaluation]
+
+  - id: utts-1995
+    type: paper
+    title: "An Assessment of the Evidence for Psychic Functioning"
+    creators:
+      - {family: Utts, given: Jessica, role: author}
+    dates:
+      published: "1995"
+    identifiers:
+      canonical_url: https://doi.org/10.30891/jssr.1995.01.01
+    license:
+      name: Publisher copyright; link-only
+      spdx: NOASSERTION
+      basis: link_only
+    copyright_status: copyrighted
+    access: link_only
+    download_policy: forbidden
+    relevance:
+      summary: "The statistical case often cited by Stargate's defenders."
+      claim_ids: [stargate-rv]
+      evidence_tier: T2
+    tags: [stargate, remote-viewing, statistics, link-only]

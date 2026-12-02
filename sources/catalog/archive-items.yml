@@ -1,0 +1,149 @@
+schema_version: 1
+collection: archive-items
+sources:
+  - id: ia-us-613809-bundle
+    type: archive_item
+    title: "Nikola Tesla US Patents"
+    creators:
+      - {family: Tesla, given: Nikola, role: inventor}
+    dates:
+      retrieved: "2026-12-02"
+    identifiers:
+      ia_identifier: us-613809
+      item_url: https://archive.org/details/us-613809
+      metadata_url: https://archive.org/metadata/us-613809
+    canonical_url: https://archive.org/details/us-613809
+    license:
+      name: Public Domain Mark 1.0
+      spdx: CC-PDDC
+      basis: uploader_mark
+    copyright_status: public_domain
+    access: open
+    download_policy: allowed
+    item_file_count: 1115
+    item_pdf_count: 111
+    scope_note: >-
+      The identifier us-613809 is an uploader item ID, not patent 613809. The
+      item is a 111-PDF Tesla patent collection; its date 1928-01-03 is the
+      latest grant in the set. US334823 (commutator) and US613809 (remote
+      control) are distinct documents.
+    relevance:
+      summary: "Bulk Tesla patent source; local copies match the 111 PDF filenames."
+      claim_ids: [tesla-non-hertzian]
+      evidence_tier: T0
+    tags: [tesla, patents, archive-item]
+
+  - id: ia-project-stargate-scalar-waves
+    type: archive_item
+    title: "Project Stargate and Tesla Scalar Wave CIA Document Collection"
+    creators:
+      - {family: CIA, given: "", role: creator}
+    dates:
+      published: "1995-09-29"
+      retrieved: "2026-12-02"
+    identifiers:
+      ia_identifier: Project-Stargate-Scalar-Waves
+      item_url: https://archive.org/details/Project-Stargate-Scalar-Waves
+      metadata_url: https://archive.org/metadata/Project-Stargate-Scalar-Waves
+    canonical_url: https://archive.org/details/Project-Stargate-Scalar-Waves
+    license:
+      name: Public Domain Mark 1.0
+      spdx: CC-PDDC
+      basis: uploader_mark
+    copyright_status: public_domain
+    access: open
+    download_policy: allowed
+    item_file_count: 148
+    item_pdf_count: 26
+    item_total_size_bytes: 436913144
+    scope_note: >-
+      Mixed uploader collection: 13 primary PDFs plus 13 _text.pdf derivatives
+      and OCR/JP2 files. The scalar/thought framing is in the uploader's item
+      description (including a claim attributed to Harald Kautz), not
+      established by the documents. The 206-page CIA-RDP82-00850R000200090047-9
+      is a 1980 JPRS cybernetics/computers/automation report whose OCR contains
+      zero occurrences of "scalar".
+    editorial_claims:
+      - claim: "Thoughts themselves are scalar waves."
+        attributed_to: Harald Kautz (per uploader description)
+        evidence_tier: T6
+        status: unsubstantiated
+      - claim: "The Stargate corpus links scalar thought, remote viewing, and cybernetics."
+        attributed_to: uploader framing / user hypothesis
+        evidence_tier: T4
+        status: hypothesis under investigation
+    relevance:
+      summary: "Primary corpus for the Stargate scalar-thought claim and provenance analysis."
+      claim_ids: [stargate-scalar-thought, stargate-rv, kautz-thoughts]
+      evidence_tier: T4
+    tags: [stargate, cia, scalar-waves, remote-viewing]
+
+  - id: whittaker-aether-1910-v1
+    type: book
+    title: "A History of the Theories of Aether and Electricity: From the Age of Descartes to the Close of the Nineteenth Century"
+    creators:
+      - {family: Whittaker, given: Edmund Taylor, role: author}
+    dates:
+      published: "1910"
+      retrieved: "2026-12-02"
+    identifiers:
+      ia_identifier: a-history-of-the-theories-of-aether-et-whittaker
+      item_url: https://archive.org/details/a-history-of-the-theories-of-aether-et-whittaker
+      metadata_url: https://archive.org/metadata/a-history-of-the-theories-of-aether-et-whittaker
+    canonical_url: https://archive.org/details/a-history-of-the-theories-of-aether-et-whittaker
+    license:
+      name: Public Domain Mark 1.0
+      spdx: CC-PDDC
+      basis: uploader_mark
+    copyright_status: public_domain
+    access: open
+    download_policy: allowed
+    files:
+      - name: "a-history-of-the-theories-of-aether-et-whittaker.pdf"
+        role: primary
+        format: PDF
+        size_bytes: 32400000
+      - name: "a-history-of-the-theories-of-aether-et-whittaker_djvu.txt"
+        role: text
+        format: DjVuTXT
+        size_bytes: 993000
+    text:
+      source: ia_djvu
+      quality: good
+    relevance:
+      summary: "Volume 1 covers the aether from Descartes through the close of the nineteenth century."
+      claim_ids: [whittaker-decomposition]
+      evidence_tier: T0
+    tags: [whittaker, aether, history]
+
+  - id: whittaker-aether-vol2-1953
+    type: book
+    title: "A History of the Theories of Aether and Electricity, Vol. 2: The Modern Theories, 1900-1926"
+    creators:
+      - {family: Whittaker, given: Edmund Taylor, role: author}
+    dates:
+      published: "1953"
+      retrieved: "2026-12-02"
+    identifiers:
+      ia_identifier: e-t-whittaker-a-history-of-the-theories-of-aether-and-electricity-vol-2-london-n
+      item_url: https://archive.org/details/e-t-whittaker-a-history-of-the-theories-of-aether-and-electricity-vol-2-london-n
+      metadata_url: https://archive.org/metadata/e-t-whittaker-a-history-of-the-theories-of-aether-and-electricity-vol-2-london-n
+    canonical_url: https://archive.org/details/e-t-whittaker-a-history-of-the-theories-of-aether-and-electricity-vol-2-london-n
+    license:
+      name: Unknown / in copyright
+      spdx: NOASSERTION
+      basis: not_public_domain
+    copyright_status: in_copyright
+    access: link_only
+    download_policy: forbidden
+    rights_note: >-
+      Link-only. The US and EU copyright status is not cleared for redistribution.
+      No PDF, OCR text, or excerpt is stored in this repository.
+    jurisdiction_note: >-
+      Whittaker died in 1956; EU life+70 protection runs through 2026-12-31.
+      That date is not a US permission for the 1951/53 edition.
+    relevance:
+      summary: "Volume 2 is background reading only, link-only."
+      claim_ids: [whittaker-decomposition]
+      evidence_tier: T5
+    tags: [whittaker, aether, history, link-only]
