@@ -14,6 +14,7 @@ EXCLUDED = [
     "formal/proof-registry.md",
     "analysis/qlf/index.md",
     "analysis/qlf/crosswalk.md",
+    "analysis/qlf/universal-gaps.md",
     "experiments/pre-registration-template.md",
     "figures/README.md",
     "methodology/editorial-stance.md",

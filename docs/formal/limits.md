@@ -31,6 +31,10 @@ nature. The following are outside the formal layer:
 - **Quantum thermodynamics.** A two-level passive no-work lemma is in Lean
   (`F-CANDIDATE`); a general thermodynamic no-go for every zero-point scheme is
   not. The extraction claim remains `unsupported`.
+- **A universal theory.** No universal theory is claimed. The
+  [universal-closure gap map](https://github.com/PatrickMockridge/scalarphysics/blob/main/claims/universal-gap-map.yml)
+  records what such a theory would need and what the pinned QLF supplies. It
+  closes no physical gap and moves no status or tier.
 - **The truth of a model.** `F` means "kernel-checked under the listed
   assumptions," not "physically true."
 

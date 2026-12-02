@@ -39,6 +39,14 @@ and explicitly denies psychokinesis.
 A QLF theorem can clarify a formalization or add a scoped constraint. It cannot
 move `evidence.status` or `evidence.tier`.
 
+## Universal-closure gap map
+
+The [universal-closure gap map](universal-gaps.md) asks what a universal theory
+in this repository would need and what the pinned QLF supplies toward it. The
+result is a ledger, not a theory: no gap is closed, one comes close, one is
+shared, three are not closed, and five have no QLF content. No claim status,
+tier, qualifier, or component moves.
+
 ## How to read the grades
 
 Each crosswalk entry separates four things that are easy to conflate:

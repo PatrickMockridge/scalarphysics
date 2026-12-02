@@ -78,6 +78,7 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | `claims/` | Typed claim ledger, frozen status baseline, constants, and the pinned QLF crosswalk |
 | `lean/` | Host Lean 4 + Mathlib proof package, axiom audit, and pinned manifest |
 | `claims/proof-registry.yml` | Canonical theorem/certificate registry with model tags and grades |
+| `claims/universal-gap-map.yml` | Universal-closure gap ledger: necessary conditions, ten gaps, QLF verdicts, and non-claims |
 | `docs/formal/` | Machine-checked EM, scalar, Kozyrev, and limits |
 | `docs/kozyrev/` | Kozyrev overview, claims, sources, and reception |
 | `docs/study/` | Glossary, timeline, Whittaker reading plan, 12-week study guide |
@@ -108,6 +109,8 @@ make test
 make catalog
 make claims
 make claims-render
+make gaps
+make gaps-render
 make proofs-render
 make audit-math
 make lean-setup

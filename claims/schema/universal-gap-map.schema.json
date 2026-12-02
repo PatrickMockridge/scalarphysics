@@ -1,0 +1,260 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "$title": "Scalar-physics universal-closure gap map",
+  "type": "object",
+  "required": [
+    "schema_version",
+    "artifact",
+    "policy",
+    "qlf",
+    "theory_requirements",
+    "gaps",
+    "maximal_construction",
+    "non_claims"
+  ],
+  "additionalProperties": false,
+  "properties": {
+    "schema_version": {"const": 1},
+    "artifact": {"const": "universal-gap-map"},
+    "policy": {
+      "type": "object",
+      "required": [
+        "universal_theory_claimed",
+        "status_moves",
+        "empirical_status_effect",
+        "host_imports_qlf",
+        "crosswalk_array_length"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "universal_theory_claimed": {"const": false},
+        "status_moves": {"const": false},
+        "empirical_status_effect": {"const": "none"},
+        "host_imports_qlf": {"const": false},
+        "crosswalk_array_length": {"const": 10}
+      }
+    },
+    "qlf": {
+      "type": "object",
+      "required": [
+        "repository",
+        "canonical_repository",
+        "commit",
+        "license",
+        "submodule_path",
+        "contract",
+        "issue_url"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "repository": {"type": "string", "minLength": 1},
+        "canonical_repository": {"type": "string", "minLength": 1},
+        "commit": {"type": "string", "pattern": "^[0-9a-f]{40}$"},
+        "license": {"const": "MIT"},
+        "submodule_path": {"type": "string", "minLength": 1},
+        "contract": {"type": "string", "minLength": 1},
+        "issue_url": {"type": ["string", "null"]}
+      }
+    },
+    "theory_requirements": {
+      "type": "array",
+      "minItems": 8,
+      "maxItems": 8,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "kind",
+          "question",
+          "closure_condition",
+          "current_state",
+          "claim_refs"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"enum": ["R1", "R2", "R3", "R4", "R5", "R6", "R7", "R8"]},
+          "kind": {"type": "string", "minLength": 1},
+          "question": {"type": "string", "minLength": 1},
+          "closure_condition": {"type": "string", "minLength": 1},
+          "current_state": {"enum": ["satisfied", "partial", "open", "not_applicable"]},
+          "claim_refs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {"$ref": "#/$defs/claim_id"}
+          }
+        }
+      }
+    },
+    "gaps": {
+      "type": "array",
+      "minItems": 10,
+      "maxItems": 10,
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "slug",
+          "title",
+          "category",
+          "question",
+          "current_state",
+          "closure_condition",
+          "residual",
+          "verdict",
+          "claim_refs",
+          "source_refs",
+          "host_anchor_refs",
+          "qlf_entries"
+        ],
+        "additionalProperties": false,
+        "properties": {
+          "id": {"enum": ["G1", "G2", "G3", "G4", "G5", "G6", "G7", "G8", "G9", "G10"]},
+          "slug": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+          "title": {"type": "string", "minLength": 1},
+          "category": {"enum": ["formal", "empirical", "documentary", "consistency"]},
+          "question": {"type": "string", "minLength": 1},
+          "current_state": {"type": "string", "minLength": 1},
+          "closure_condition": {"type": "string", "minLength": 1},
+          "residual": {"type": "string", "minLength": 1},
+          "verdict": {
+            "enum": ["closed", "comes_close", "shared_gap", "not_closed", "no_qlf_content"]
+          },
+          "claim_refs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {"$ref": "#/$defs/claim_id"}
+          },
+          "source_refs": {
+            "type": "array",
+            "minItems": 1,
+            "items": {"type": "string", "minLength": 1}
+          },
+          "host_anchor_refs": {
+            "type": "array",
+            "items": {"type": "string", "minLength": 1}
+          },
+          "qlf_entries": {
+            "type": "array",
+            "minItems": 1,
+            "items": {
+              "type": "object",
+              "required": [
+                "id",
+                "relation",
+                "verdict",
+                "qlf_module",
+                "anchors",
+                "bridge_axioms",
+                "crosswalk_ref",
+                "physical_bridge",
+                "what_qlf_supplies",
+                "what_remains",
+                "empirical_status_effect"
+              ],
+              "additionalProperties": false,
+              "properties": {
+                "id": {"type": "string", "pattern": "^[a-z0-9][a-z0-9-]*$"},
+                "relation": {
+                  "enum": ["formalizes", "constrains", "analogizes", "tension", "no_result"]
+                },
+                "verdict": {
+                  "enum": ["closed", "comes_close", "shared_gap", "not_closed", "no_qlf_content"]
+                },
+                "qlf_module": {"type": ["string", "null"]},
+                "anchors": {
+                  "type": "array",
+                  "items": {"type": "string", "minLength": 1}
+                },
+                "bridge_axioms": {
+                  "type": "array",
+                  "items": {"type": "string", "minLength": 1}
+                },
+                "crosswalk_ref": {"type": ["string", "null"]},
+                "physical_bridge": {"enum": ["OPEN", "CLOSED", "NOT_APPLICABLE"]},
+                "what_qlf_supplies": {"type": "string", "minLength": 1},
+                "what_remains": {"type": "string", "minLength": 1},
+                "empirical_status_effect": {"const": "none"}
+              }
+            }
+          }
+        }
+      }
+    },
+    "maximal_construction": {
+      "type": "object",
+      "required": [
+        "id",
+        "title",
+        "construction_status",
+        "sectors",
+        "terms",
+        "what_it_adds",
+        "what_it_does_not_add",
+        "physical_bridge",
+        "host_anchor_refs",
+        "claim_refs",
+        "empirical_status_effect"
+      ],
+      "additionalProperties": false,
+      "properties": {
+        "id": {"type": "string", "minLength": 1},
+        "title": {"type": "string", "minLength": 1},
+        "construction_status": {"const": "maximal_supported_construction_not_universal_theory"},
+        "sectors": {
+          "type": "array",
+          "minItems": 3,
+          "maxItems": 3,
+          "items": {
+            "type": "object",
+            "required": ["id", "field", "description"],
+            "additionalProperties": false,
+            "properties": {
+              "id": {"type": "string", "minLength": 1},
+              "field": {"type": "string", "minLength": 1},
+              "description": {"type": "string", "minLength": 1}
+            }
+          }
+        },
+        "terms": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"type": "string", "minLength": 1}
+        },
+        "what_it_adds": {"type": "string", "minLength": 1},
+        "what_it_does_not_add": {"type": "string", "minLength": 1},
+        "physical_bridge": {"const": "OPEN"},
+        "host_anchor_refs": {
+          "type": "array",
+          "items": {"type": "string", "minLength": 1}
+        },
+        "claim_refs": {
+          "type": "array",
+          "minItems": 1,
+          "items": {"$ref": "#/$defs/claim_id"}
+        },
+        "empirical_status_effect": {"const": "none"}
+      }
+    },
+    "non_claims": {
+      "type": "array",
+      "minItems": 1,
+      "items": {"type": "string", "minLength": 1}
+    }
+  },
+  "$defs": {
+    "claim_id": {
+      "enum": [
+        "whittaker-decomposition",
+        "light-scalar-field",
+        "longitudinal-vacuum",
+        "tesla-non-hertzian",
+        "stargate-scalar-thought",
+        "stargate-rv",
+        "kautz-thoughts",
+        "zero-point-extraction",
+        "electrogravitics",
+        "kozyrev-causal-mechanics"
+      ]
+    }
+  }
+}

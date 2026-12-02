@@ -1,4 +1,4 @@
-.PHONY: sync test lint catalog claims claims-render proofs-render audit-math audit-site-links lean-setup lean-build lean-audit lean-verify qlf-init patents stargate sims figures lab-fixtures test-js checksums docs verify clean
+.PHONY: sync test lint catalog claims claims-render gaps gaps-render proofs-render audit-math audit-site-links lean-setup lean-build lean-audit lean-verify qlf-init patents stargate sims figures lab-fixtures test-js checksums docs verify clean
 
 LEAN_ENV ?= env -u LD_LIBRARY_PATH
 
@@ -26,6 +26,12 @@ claims:
 
 claims-render:
 	uv run python scripts/render_claim_matrix.py --write
+
+gaps:
+	uv run python scripts/validate_universal_gap_map.py --check
+
+gaps-render:
+	uv run python scripts/render_gap_map.py --write
 
 proofs-render:
 	uv run python scripts/render_proof_tables.py --write
@@ -95,6 +101,7 @@ verify:
 	uv run python scripts/qlf_adapter.py
 	uv run python scripts/validate_claim_ledger.py --check
 	uv run python scripts/validate_proof_registry.py --static
+	uv run python scripts/validate_universal_gap_map.py --check
 	uv run python scripts/render_claim_matrix.py --check
 	uv run python scripts/render_proof_tables.py --check
 	uv run pytest -q

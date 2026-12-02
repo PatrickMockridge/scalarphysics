@@ -1,0 +1,703 @@
+schema_version: 1
+artifact: universal-gap-map
+
+policy:
+  universal_theory_claimed: false
+  status_moves: false
+  empirical_status_effect: none
+  host_imports_qlf: false
+  crosswalk_array_length: 10
+
+qlf:
+  repository: https://github.com/jimscarver/quantum-logical-framework
+  canonical_repository: https://github.com/rhovision-org/quantum-logical-framework
+  commit: 69f6ae274b8ec8a26d46125e83c06e1de76756b1
+  license: MIT
+  submodule_path: vendor/quantum-logical-framework
+  contract: claims/qlf-contract.yml
+  issue_url: https://github.com/rhovision-org/quantum-logical-framework/issues/374
+
+theory_requirements:
+  - id: R1
+    kind: sector_content
+    question: Does a theory state one field per sector with an action?
+    closure_condition: One field per sector with a stated action and regime.
+    current_state: partial
+    claim_refs:
+      - whittaker-decomposition
+      - tesla-non-hertzian
+      - stargate-scalar-thought
+      - kozyrev-causal-mechanics
+  - id: R2
+    kind: coupling
+    question: Are the couplings explicit, with units and provenance?
+    closure_condition: Explicit g, theta, and lambda with units and provenance.
+    current_state: partial
+    claim_refs:
+      - whittaker-decomposition
+      - tesla-non-hertzian
+      - stargate-scalar-thought
+      - kozyrev-causal-mechanics
+  - id: R3
+    kind: dispersion_stability
+    question: Are the masses and stability conditions stated under the photon-mass bound?
+    closure_condition: A stable spectrum with no ghosts or tachyons, consistent with the empirical photon-mass bound.
+    current_state: partial
+    claim_refs:
+      - longitudinal-vacuum
+      - light-scalar-field
+  - id: R4
+    kind: continuum_bridge
+    question: Is the continuum boundary-value problem well posed and solved?
+    closure_condition: A formal continuum limit, a Whittaker existence theorem, and a solved boundary-value problem.
+    current_state: open
+    claim_refs:
+      - whittaker-decomposition
+      - tesla-non-hertzian
+  - id: R5
+    kind: empirical_comparator
+    question: Is there a measured coupling or field correlate with a decision rule?
+    closure_condition: A replicated measurement with uncertainty and a pre-registered decision rule.
+    current_state: open
+    claim_refs:
+      - longitudinal-vacuum
+      - stargate-scalar-thought
+      - stargate-rv
+      - kozyrev-causal-mechanics
+  - id: R6
+    kind: energy_closure
+    question: Is the energy budget conserved with no over-unity path?
+    closure_condition: A general energy and closure no-go, not only scoped toy results.
+    current_state: partial
+    claim_refs:
+      - tesla-non-hertzian
+      - zero-point-extraction
+      - electrogravitics
+  - id: R7
+    kind: correspondence
+    question: Is each tradition mapped to a sector or term with a relation type?
+    closure_condition: A relation map that states what is representation, application, reconstruction, or reading.
+    current_state: partial
+    claim_refs:
+      - whittaker-decomposition
+      - tesla-non-hertzian
+      - stargate-scalar-thought
+      - kozyrev-causal-mechanics
+  - id: R8
+    kind: status_discipline
+    question: Does formal analogy leave empirical status and tier untouched?
+    closure_condition: A frozen baseline and machine-checkable anti-inflation rules.
+    current_state: satisfied
+    claim_refs:
+      - whittaker-decomposition
+      - light-scalar-field
+      - longitudinal-vacuum
+      - tesla-non-hertzian
+      - stargate-scalar-thought
+      - stargate-rv
+      - kautz-thoughts
+      - zero-point-extraction
+      - electrogravitics
+      - kozyrev-causal-mechanics
+
+gaps:
+  - id: G1
+    slug: shared-field-equation
+    title: Shared field equation or coupling
+    category: formal
+    question: >-
+      Does one field equation or cross-sector coupling link Maxwell, the
+      parity-even scalar, and the parity-odd scalar?
+    current_state: >-
+      Partial. The three-sector ansatz states the sectors and terms, but the
+      cross-couplings are free and the scalar source is not a conserved
+      4-current.
+    closure_condition: >-
+      One coupled action with a cross-sector coupling, a stated regime, and a
+      measured or derived parameter.
+    residual: >-
+      No shared dynamics. QLF supplies a one-substrate gauge reading and a
+      discrete Maxwell core, not a coupled three-sector action.
+    verdict: not_closed
+    claim_refs:
+      - whittaker-decomposition
+      - tesla-non-hertzian
+      - stargate-scalar-thought
+      - kozyrev-causal-mechanics
+    source_refs:
+      - docs/convergence.md#the-positive-complement-one-ansatz-three-sectors
+      - docs/maxwell/00-maxwell-as-a-framework.md
+    host_anchor_refs:
+      - integration-sector-zero-coupling
+      - em-gauge-mode
+    qlf_entries:
+      - id: g1-gauge-unification
+        relation: analogizes
+        verdict: not_closed
+        qlf_module: lean/QLF_GaugeUnification.lean
+        anchors:
+          - QLF.GaugeUnification.em_gauge_abelian
+          - QLF.GaugeUnification.gauge_unification_signature
+        bridge_axioms: []
+        crosswalk_ref: longitudinal-vacuum#qlf-em-abelian
+        physical_bridge: OPEN
+        what_qlf_supplies: >-
+          A crisp abelian/non-abelian split on one substrate: EM is the
+          abelian projection; the weak and strong sectors are non-abelian
+          projections.
+        what_remains: >-
+          The gauge couplings, the W and Z masses, the RG running, and the
+          symmetry-breaking dynamics are explicitly open. Nothing couples the
+          scalar sectors to Maxwell.
+        empirical_status_effect: none
+      - id: g1-discrete-maxwell
+        relation: formalizes
+        verdict: not_closed
+        qlf_module: lean/QLF_MaxwellTime.lean
+        anchors:
+          - QLF.MaxwellTime.stationary_iff_update
+        bridge_axioms: []
+        crosswalk_ref: whittaker-decomposition#qlf-discrete-maxwell-update
+        physical_bridge: OPEN
+        what_qlf_supplies: >-
+          A discrete variational Maxwell update core.
+        what_remains: >-
+          A discrete Maxwell core is not a continuum three-sector action and
+          does not supply the scalar couplings.
+        empirical_status_effect: none
+
+  - id: G2
+    slug: measured-coupling
+    title: Measured coupling or field correlate
+    category: empirical
+    question: >-
+      Is there a measured coupling g or a measured field correlate for the
+      scalar channel?
+    current_state: >-
+      Open. The coupling g is named in the reconstruction but not measured, and
+      no Stargate document reports a field correlate.
+    closure_condition: >-
+      A replicated measurement with uncertainty, a null control, and a
+      decision rule.
+    residual: >-
+      No empirical comparator. QLF is not empirical evidence and supplies no
+      measurement.
+    verdict: no_qlf_content
+    claim_refs:
+      - stargate-scalar-thought
+      - kautz-thoughts
+    source_refs:
+      - docs/stargate/hypothesis.md#what-the-hypothesis-would-need
+      - docs/formal/limits.md
+    host_anchor_refs: []
+    qlf_entries:
+      - id: g2-no-comparator
+        relation: no_result
+        verdict: no_qlf_content
+        qlf_module: null
+        anchors: []
+        bridge_axioms: []
+        crosswalk_ref: null
+        physical_bridge: NOT_APPLICABLE
+        what_qlf_supplies: >-
+          Nothing empirical. QLF's own records are formal or computational.
+        what_remains: >-
+          A measurement of g or a field correlate, with a decision rule.
+        empirical_status_effect: none
+
+  - id: G3
+    slug: kozyrev-field-equation
+    title: Kozyrev field equation and c2 convention
+    category: formal
+    question: >-
+      Is there a field equation for the claimed time density, and is c2 a
+      consistent parameter rather than a fitted ratio?
+    current_state: >-
+      Missing. Kozyrev supplies no Lagrangian or field equation, c2 is fitted
+      to a force law, and the 700 km/s and 2200 km/s conventions are
+      incompatible.
+    closure_condition: >-
+      A field equation, units, a sign convention, and a consistent
+      normalization for c2.
+    residual: >-
+      No QLF content. QLF contains no Kozyrev model; the host has the finite
+      arithmetic checks only.
+    verdict: no_qlf_content
+    claim_refs:
+      - kozyrev-causal-mechanics
+    source_refs:
+      - docs/formal/kozyrev.md
+      - docs/claims/taxonomy.md#kozyrev-causal-mechanics
+    host_anchor_refs:
+      - kc-c2-alpha-lean
+      - kc-c2-alpha
+      - kc-c2-interval
+      - kc-gauss-no-inverse-r
+    qlf_entries:
+      - id: g3-no-kozyrev
+        relation: no_result
+        verdict: no_qlf_content
+        qlf_module: null
+        anchors: []
+        bridge_axioms: []
+        crosswalk_ref: kozyrev-causal-mechanics#qlf-no-kozyrev
+        physical_bridge: NOT_APPLICABLE
+        what_qlf_supplies: >-
+          Nothing. Tesla, Kozyrev, and Stargate terms are absent from QLF.
+        what_remains: >-
+          A field equation for time density and a consistent c2 convention.
+        empirical_status_effect: none
+
+  - id: G4
+    slug: causality-and-flux
+    title: Finite-c2 causality and 1/r versus 1/r-squared flux
+    category: consistency
+    question: >-
+      Can the claimed influence be finite-c2 and nonetheless match the 1/r
+      profile while three-dimensional flux constrains a static field to 1/r
+      squared?
+    current_state: >-
+      Contradictory. The host formalizes both the delay and the inverse-square
+      flux no-go; the primary model does not resolve them.
+    closure_condition: >-
+      A mechanism consistent with three-dimensional flux and causal
+      propagation, with the instantaneous reading removed.
+    residual: >-
+      The host has finite no-gos. QLF has no Kozyrev content, so it cannot
+      arbitrate the model.
+    verdict: no_qlf_content
+    claim_refs:
+      - kozyrev-causal-mechanics
+    source_refs:
+      - docs/convergence.md#four-traditions-four-objects
+      - docs/formal/kozyrev.md
+    host_anchor_refs:
+      - kc-delay-positive
+      - kc-delay-zero
+      - kc-delay-limit
+      - kc-ftl-causality-lean
+      - kc-gauss-no-inverse-r
+    qlf_entries:
+      - id: g4-no-kozyrev
+        relation: no_result
+        verdict: no_qlf_content
+        qlf_module: null
+        anchors: []
+        bridge_axioms: []
+        crosswalk_ref: kozyrev-causal-mechanics#qlf-no-kozyrev
+        physical_bridge: NOT_APPLICABLE
+        what_qlf_supplies: >-
+          Nothing specific to Kozyrev.
+        what_remains: >-
+          A causal mechanism that reproduces the claimed radial profile.
+        empirical_status_effect: none
+
+  - id: G5
+    slug: primary-mechanism-document
+    title: Primary document stating a mechanism
+    category: documentary
+    question: Does a primary source state the mechanism rather than list it as a topic?
+    current_state: >-
+      Missing. The program plans list vector and scalar potentials as candidate
+      mechanisms; they do not state a mechanism or report a field correlate.
+    closure_condition: >-
+      A primary text with an explicit mechanism, a receiver, and a testable
+      prediction.
+    residual: >-
+      Documentary gap outside QLF's formal scope.
+    verdict: no_qlf_content
+    claim_refs:
+      - stargate-scalar-thought
+      - kautz-thoughts
+    source_refs:
+      - docs/maxwell/07-tesla-stargate-scalar-lineage.md
+      - docs/stargate/hypothesis.md
+      - docs/study/provenance-notes.md
+    host_anchor_refs: []
+    qlf_entries:
+      - id: g5-no-psi-content
+        relation: no_result
+        verdict: no_qlf_content
+        qlf_module: null
+        anchors: []
+        bridge_axioms: []
+        crosswalk_ref: stargate-scalar-thought#qlf-no-psi-content
+        physical_bridge: NOT_APPLICABLE
+        what_qlf_supplies: >-
+          Nothing documentary. QLF has no Stargate or psi content.
+        what_remains: >-
+          A primary document that states the mechanism.
+        empirical_status_effect: none
+
+  - id: G6
+    slug: continuum-and-boundary-value
+    title: Continuum limit and boundary-value problem
+    category: formal
+    question: >-
+      Is the continuum boundary-value problem formalized, including Whittaker
+      existence, the conducting-earth problem, and near and far asymptotics?
+    current_state: >-
+      Open. The host has finite mode algebra and selected algebraic identities;
+      the full continuum and Wardenclyffe boundary-value problems are outside
+      the formal layer.
+    closure_condition: >-
+      A machine-checked continuum limit, a Whittaker existence theorem for
+      arbitrary fields, and a solved conducting-earth boundary-value problem.
+    residual: >-
+      Shared gap. QLF's own continuum results depend on named bridge axioms, so
+      QLF demonstrates the gap rather than closing it.
+    verdict: shared_gap
+    claim_refs:
+      - whittaker-decomposition
+      - tesla-non-hertzian
+    source_refs:
+      - docs/formal/limits.md
+      - docs/formal/electromagnetism.md
+      - docs/convergence.md#the-cross-tradition-theorems
+    host_anchor_refs:
+      - em-whittaker-basis
+      - em-whittaker-ef
+      - em-whittaker-eg
+      - em-whittaker-orthogonal
+      - tesla-ground-voltage-scaling
+    qlf_entries:
+      - id: g6-order-metric
+        relation: analogizes
+        verdict: shared_gap
+        qlf_module: lean/QLF_OrderMetric.lean
+        anchors:
+          - QLF.OrderMetric.conformal_structure_is_the_order
+        bridge_axioms:
+          - order_metric_continuum_limit
+        crosswalk_ref: null
+        physical_bridge: OPEN
+        what_qlf_supplies: >-
+          A formal order-to-metric construction whose continuum limit is an
+          explicit axiom.
+        what_remains: >-
+          The continuum limit itself is the axiom, not a theorem.
+        empirical_status_effect: none
+      - id: g6-census-curvature
+        relation: analogizes
+        verdict: shared_gap
+        qlf_module: lean/QLF_CensusCurvature.lean
+        anchors:
+          - QLF.census_nowhere_positively_curved
+        bridge_axioms:
+          - census_transport_curvature
+        crosswalk_ref: null
+        physical_bridge: OPEN
+        what_qlf_supplies: >-
+          A discrete curvature result with a named transport-curvature bridge
+          axiom.
+        what_remains: >-
+          Transporting the discrete curvature to a continuum statement is
+          assumed, not proved.
+        empirical_status_effect: none
+      - id: g6-causal-continuum
+        relation: analogizes
+        verdict: shared_gap
+        qlf_module: lean/QLF_CausalContinuum.lean
+        anchors:
+          - QLF.CausalContinuum.poissonOccupation_succ
+          - QLF.CausalContinuum.flat_curvature_zero_in_mean
+        bridge_axioms:
+          - benincasa_dowker_limit
+        crosswalk_ref: null
+        physical_bridge: OPEN
+        what_qlf_supplies: >-
+          A causal-set continuum programme with a named Benincasa-Dowker limit
+          axiom.
+        what_remains: >-
+          The continuum limit is an axiom; no Whittaker existence, TE/TM
+          decomposition, conducting-earth boundary value, or near and far
+          asymptotics is supplied.
+        empirical_status_effect: none
+
+  - id: G7
+    slug: photon-mass-bound
+    title: Photon-mass bound and Proca sector
+    category: formal
+    question: >-
+      Does the unification supply a Proca module or a mass mechanism consistent
+      with the empirical photon-mass bound?
+    current_state: >-
+      Partial. The host has Proca theorems and the empirical bound; the scalar
+      masses are free. QLF has no Proca module and a definitional mass reading.
+    closure_condition: >-
+      A Proca module or a measured photon mass below the bound, with the
+      longitudinal mode accounted for.
+    residual: >-
+      Not closed. QLF imports the two-polarization count and defines mass as a
+      gauge-fold delay.
+    verdict: not_closed
+    claim_refs:
+      - longitudinal-vacuum
+      - light-scalar-field
+    source_refs:
+      - docs/maxwell/05-longitudinal-proca-bounds.md
+      - docs/formal/electromagnetism.md
+      - docs/analysis/qlf/index.md
+    host_anchor_refs:
+      - em-proca-massless-gauge
+      - em-proca-contraction
+      - em-proca-mass-shell
+      - em-transverse-dimension
+    qlf_entries:
+      - id: g7-two-polarization
+        relation: analogizes
+        verdict: not_closed
+        qlf_module: lean/QLF_GravitationalWaves.lean
+        anchors:
+          - QLF.massless_two_polarizations
+        bridge_axioms: []
+        crosswalk_ref: longitudinal-vacuum#qlf-two-polarization-imported
+        physical_bridge: OPEN
+        what_qlf_supplies: >-
+          A definitional identification of the massless graviton count with the
+          photon count.
+        what_remains: >-
+          The two-polarization count is imported, not derived; no Proca module
+          or photon-mass parameter is supplied.
+        empirical_status_effect: none
+      - id: g7-mass-fold
+        relation: analogizes
+        verdict: not_closed
+        qlf_module: lean/QLF_HiggsMechanism.lean
+        anchors:
+          - QLF.HiggsMechanism.mass_is_gauge_fold_delay
+        bridge_axioms: []
+        crosswalk_ref: longitudinal-vacuum#qlf-mass-fold
+        physical_bridge: OPEN
+        what_qlf_supplies: >-
+          A definitional mass-from-depth reading in which mass equals one over the fold depth.
+        what_remains: >-
+          The identification is definitional; it does not supply a Proca field
+          or confront the empirical bound.
+        empirical_status_effect: none
+
+  - id: G8
+    slug: empirical-comparator
+    title: Empirical comparator
+    category: empirical
+    question: Is there a comparator that could move a claim's status or tier?
+    current_state: >-
+      Open. No scalar claim has an empirical comparator that could upgrade it;
+      QLF's own empirical status is not established for any claim.
+    closure_condition: >-
+      A replicated result with a pre-registered decision rule that can move the
+      frozen baseline.
+    residual: >-
+      No QLF content. QLF is not empirical evidence and supplies no comparator.
+    verdict: no_qlf_content
+    claim_refs:
+      - longitudinal-vacuum
+      - stargate-scalar-thought
+      - stargate-rv
+      - kozyrev-causal-mechanics
+    source_refs:
+      - docs/claims/how-we-grade.md
+      - docs/formal/limits.md
+    host_anchor_refs: []
+    qlf_entries:
+      - id: g8-no-comparator
+        relation: no_result
+        verdict: no_qlf_content
+        qlf_module: null
+        anchors: []
+        bridge_axioms: []
+        crosswalk_ref: null
+        physical_bridge: NOT_APPLICABLE
+        what_qlf_supplies: >-
+          Nothing comparative. QLF's physical bridges are open and its
+          empirical status is not established.
+        what_remains: >-
+          A comparator that can move a claim.
+        empirical_status_effect: none
+
+  - id: G9
+    slug: neural-coupling-ontology
+    title: Conserved neural current and ontology bridge
+    category: formal
+    question: >-
+      Can the neural coupling term be given a conserved 4-current and a bridge
+      between the scalar and closure ontologies?
+    current_state: >-
+      Missing. The coupling uses a scalar source, not a conserved 4-current.
+      QLF models thought as a closure, not a scalar field.
+    closure_condition: >-
+      A conserved neural 4-current, a microphysical model, and a stated
+      relation between the neural channel and the closure formalism.
+    residual: >-
+      Not closed. QLF raises the burden on scalar-thought but supplies no
+      conserved current.
+    verdict: not_closed
+    claim_refs:
+      - stargate-scalar-thought
+      - kautz-thoughts
+      - light-scalar-field
+    source_refs:
+      - docs/convergence.md#the-positive-complement-one-ansatz-three-sectors
+      - docs/stargate/hypothesis.md
+      - docs/analysis/qlf/index.md
+    host_anchor_refs:
+      - kautz-bayes-constant
+      - kautz-zero-coupling-posterior
+      - kautz-zero-coupling-decoder
+    qlf_entries:
+      - id: g9-no-observer-potency
+        relation: tension
+        verdict: not_closed
+        qlf_module: lean/QLF_MultiObserver.lean
+        anchors:
+          - QLF.MultiObserver.observers_agree
+        bridge_axioms: []
+        crosswalk_ref: stargate-scalar-thought#qlf-a06-no-observer-potency
+        physical_bridge: OPEN
+        what_qlf_supplies: >-
+          A formal result that observers agree and no observer potency is added.
+        what_remains: >-
+          The result is a tension with a channel that lets thought act on a
+          field; it supplies no neural current.
+        empirical_status_effect: none
+      - id: g9-thought-closure
+        relation: tension
+        verdict: not_closed
+        qlf_module: lean/QLF_ConsciousFacets.lean
+        anchors:
+          - QLF.ConsciousFacets.thought_closure_not_content_closure
+          - QLF.ConsciousFacets.closed_thought_invisible
+          - QLF.ConsciousFacets.thought_changes_continuations_iff_open
+        bridge_axioms: []
+        crosswalk_ref: stargate-scalar-thought#qlf-c31-thought-closure
+        physical_bridge: OPEN
+        what_qlf_supplies: >-
+          A thought-as-closure formalism: closed thought is invisible and only
+          open thought changes continuations.
+        what_remains: >-
+          A scalar-thought channel is not the closure model; the ontology bridge
+          and the conserved current are missing.
+        empirical_status_effect: none
+
+  - id: G10
+    slug: energy-and-over-unity
+    title: Energy closure and over-unity
+    category: consistency
+    question: >-
+      Is there a general energy and closure no-go covering Tesla efficiency and
+      zero-point extraction?
+    current_state: >-
+      Partial. The host has finite efficiency and passive no-work results; QLF
+      has scoped discrete energy conservation and closed-cycle zero net EMF. No
+      general no-go exists.
+    closure_condition: >-
+      A general energy and closure theorem for every claimed extraction or
+      transfer scheme, not only the toy models.
+    residual: >-
+      Comes close. The scoped results constrain cyclic schemes but do not cover
+      every extraction claim.
+    verdict: comes_close
+    claim_refs:
+      - tesla-non-hertzian
+      - zero-point-extraction
+      - electrogravitics
+    source_refs:
+      - docs/convergence.md#the-wardenclyffe-premise-and-the-scaled-tesla-anchor
+      - docs/formal/scalar-hypotheses.md
+      - docs/claims/taxonomy.md#zero-point-extraction
+    host_anchor_refs:
+      - zero-point-passive-lean
+      - tesla-two-mode-efficiency
+      - tesla-passive-fraction
+      - integration-sector-zero-coupling
+    qlf_entries:
+      - id: g10-field-energy
+        relation: constrains
+        verdict: comes_close
+        qlf_module: lean/QLF_FieldEnergy.lean
+        anchors:
+          - QLF.FieldEnergy.energy_conserved
+          - QLF.FieldEnergy.energy_balance
+          - QLF.FieldEnergy.free_stable
+        bridge_axioms: []
+        crosswalk_ref: zero-point-extraction#qlf-field-energy
+        physical_bridge: OPEN
+        what_qlf_supplies: >-
+          Exact discrete energy conservation and a stable free-evolution bound.
+        what_remains: >-
+          The result is scoped to the discrete model; it is not a general
+          thermodynamic no-go for every extraction scheme.
+        empirical_status_effect: none
+      - id: g10-faraday-closed-cycle
+        relation: constrains
+        verdict: comes_close
+        qlf_module: lean/QLF_MaxwellCurl.lean
+        anchors:
+          - QLF.MaxwellCurl.faraday_closed_cycle
+        bridge_axioms: []
+        crosswalk_ref: zero-point-extraction#qlf-faraday-closed-cycle
+        physical_bridge: OPEN
+        what_qlf_supplies: >-
+          Zero net electromotive force on a closed flux cycle.
+        what_remains: >-
+          The theorem constrains closed-cycle schemes; it does not exclude every
+          open-cycle or non-electromagnetic extraction claim.
+        empirical_status_effect: none
+
+maximal_construction:
+  id: three-sector-ansatz
+  title: The three-sector ansatz with a named-bridge gap ledger
+  construction_status: maximal_supported_construction_not_universal_theory
+  sectors:
+    - id: maxwell
+      field: A^mu
+      description: >-
+        Maxwell sector. Whittaker's representation and Tesla's boundary
+        application add no field.
+    - id: parity-even-scalar
+      field: phi
+      description: >-
+        Conditional Stargate reconstruction with coupling g to a scalar neural
+        source.
+    - id: parity-odd-scalar
+      field: chi
+      description: >-
+        Conditional Kozyrev reconstruction of the c2 role, with an axion-like
+        coupling to the dual field strength and a trace source.
+  terms:
+    - "-1/4 F_mu_nu F^mu_nu"
+    - "1/2 (d_mu phi)^2 - 1/2 m_phi^2 phi^2"
+    - "1/2 (d_mu chi)^2 - 1/2 m_chi^2 chi^2"
+    - "theta/4 chi F_mu_nu F-tilde^mu_nu"
+    - "g phi J_neural"
+    - "lambda chi T"
+  what_it_adds: >-
+    A single choice space in which four traditions are placed as
+    representation, application, and two conditional reconstructions.
+  what_it_does_not_add: >-
+    No shared measurement, no measured coupling, no field equation for Kozyrev's
+    time density, and no continuum proof. Every physical bridge remains open.
+  physical_bridge: OPEN
+  host_anchor_refs:
+    - integration-sector-zero-coupling
+    - em-longitudinal-gauge
+    - em-proca-massless-gauge
+    - tesla-two-mode-efficiency
+    - kc-gauss-no-inverse-r
+    - kautz-zero-coupling-decoder
+  claim_refs:
+    - whittaker-decomposition
+    - tesla-non-hertzian
+    - stargate-scalar-thought
+    - kozyrev-causal-mechanics
+  empirical_status_effect: none
+
+non_claims:
+  - No universal theory is claimed.
+  - No physical unification is claimed.
+  - No claim status, tier, qualifier, or component moves.
+  - No empirical status effect is recorded anywhere in this map.
+  - No QLF physical bridge is closed.
+  - The three-sector ansatz is a conditional reconstruction, not a measured mechanism.
+  - QLF is a T3 structural-elucidation source, not empirical evidence.
+  - A shared bridge axiom is not a solved bridge.

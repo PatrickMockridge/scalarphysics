@@ -27,6 +27,7 @@ A reader-facing explanation of tiers, statuses, and upgrade conditions is in
 uv run pytest -q
 uv run python scripts/validate_claims.py
 uv run python scripts/validate_claim_ledger.py --check
+uv run python scripts/validate_universal_gap_map.py --check
 uv run python scripts/render_claim_matrix.py --check
 uv run python scripts/render_proof_tables.py --check
 uv run mkdocs build --strict
@@ -34,6 +35,9 @@ uv run python scripts/audit_math.py --check
 uv run python scripts/audit_site_links.py --check
 node --test tests/js/*.test.mjs
 ```
+
+After editing `claims/universal-gap-map.yml`, run `make gaps-render` to
+regenerate the internal gap page, then `make gaps` to check it.
 
 `make verify` runs the Python/MkDocs gate; `make lean-verify` builds and audits
 the host Lean package.
