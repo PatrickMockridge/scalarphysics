@@ -1,4 +1,4 @@
-.PHONY: sync test lint catalog claims claims-render qlf-init patents stargate sims figures lab-fixtures test-js checksums docs verify clean
+.PHONY: sync test lint catalog claims claims-render audit-math qlf-init patents stargate sims figures lab-fixtures test-js checksums docs verify clean
 
 TESLA_DIR ?= $(HOME)/Downloads/Tesla Patents
 
@@ -23,6 +23,9 @@ claims:
 
 claims-render:
 	uv run python scripts/render_claim_matrix.py --write
+
+audit-math:
+	uv run python scripts/audit_math.py --check
 
 patents:
 	uv run python scripts/build_patent_index.py \
@@ -78,6 +81,7 @@ verify:
 	uv run python scripts/check_links.py --paths README.md NOTICE.md docs sources/analysis sources/manifests
 	uv run python scripts/verify_checksums.py --strict --allow-missing
 	uv run mkdocs build --strict
+	$(MAKE) audit-math
 	git ls-files | grep -Ei '\.(pdf|epub|zip|gz|jp2|sqlite)$$' || echo "no large binaries tracked"
 
 clean:

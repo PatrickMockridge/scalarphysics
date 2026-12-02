@@ -3,3 +3,4 @@
 *.jpg binary
 *.jpeg binary
 *.pdf binary
+docs/assets/vendor/mathjax/tex-svg-full.js -diff

@@ -4,6 +4,7 @@
 from __future__ import annotations
 
 import argparse
+import re
 import sys
 from pathlib import Path
 
@@ -56,6 +57,23 @@ def _replace_block(text: str, name: str, content: str) -> str:
     return text[:start] + "\n" + content.strip() + "\n" + text[finish:]
 
 
+MATH_SPAN_RE = re.compile(r"\\\((.*?)\\\)|\\\[(.*?)\\\]", re.S)
+
+
+def _assert_no_pipe_in_table_math(text: str) -> None:
+    """A raw pipe inside table math splits the Markdown cell."""
+    for line in text.splitlines():
+        if not line.lstrip().startswith("|"):
+            continue
+        for match in MATH_SPAN_RE.finditer(line):
+            body = match.group(1) if match.group(1) is not None else match.group(2)
+            if "|" in body:
+                raise ValueError(
+                    "pipe inside table math; use \\lvert/\\rvert or \\vert: "
+                    + line.strip()
+                )
+
+
 def taxonomy_matrix(ledgers: list[dict]) -> str:
     lines = [
         "| ID | Claim | Strongest steelman | Tier | Status |",
@@ -67,7 +85,9 @@ def taxonomy_matrix(ledgers: list[dict]) -> str:
             f"| `{ledger['claim_id']}` | {row['claim']} | {row['steelman']} | "
             f"{row['tier']} | {row['status']} |"
         )
-    return "\n".join(lines)
+    result = "\n".join(lines)
+    _assert_no_pipe_in_table_math(result)
+    return result
 
 
 def essay_matrix(ledgers: list[dict]) -> str:
@@ -82,7 +102,9 @@ def essay_matrix(ledgers: list[dict]) -> str:
             f"| `{ledger['claim_id']}` | {row['status']} | {essay['document']} | "
             f"{essay['constraint']} | {essay['test']} |"
         )
-    return "\n".join(lines)
+    result = "\n".join(lines)
+    _assert_no_pipe_in_table_math(result)
+    return result
 
 
 def maxwell_table(ledgers: list[dict]) -> str:
@@ -100,7 +122,9 @@ def maxwell_table(ledgers: list[dict]) -> str:
             f"| [`{claim_id}`](../claims/taxonomy.md#{claim_id}) | "
             f"{row['status']} | {maxwell['where']} |"
         )
-    return "\n".join(lines)
+    result = "\n".join(lines)
+    _assert_no_pipe_in_table_math(result)
+    return result
 
 
 def _qlf_link(path: str) -> str:
@@ -200,7 +224,9 @@ def crosswalk_page(crosswalk: dict) -> str:
                     f"- **What remains:** {entry['remains']}",
                 ]
             )
-    return "\n".join(lines) + "\n"
+    result = "\n".join(lines) + "\n"
+    _assert_no_pipe_in_table_math(result)
+    return result
 
 
 def generated() -> dict[Path, tuple[str, str, str]]:

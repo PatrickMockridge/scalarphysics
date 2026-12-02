@@ -14,7 +14,7 @@ changes a scalar claim's status or tier. The per-claim detail is on the
 
 QLF is most useful for the Maxwell/gauge/transversality cluster:
 
-- a discrete lattice `U(1)`/Maxwell formulation with an explicit open
+- a discrete lattice \(U(1)\)/Maxwell formulation with an explicit open
   continuum bridge;
 - an abelian/flat-holonomy picture of the massless EM sector;
 - a formal transversality/null-split algebra for a massless closure;
@@ -62,7 +62,7 @@ Use QLF's own status sources, not its headline prose:
 - `claim_records/*.json` and `Claim_Status.md` are the status ledger.
 - A module's "Honest scope" section is the next authority.
 - Headline prose can lag a retraction. `VacuumEnergy.md` still advertises
-  `Ω_Λ = log 2`; `Cosmological_Constant.md` retracts it and says the data
+  \(\Omega_\Lambda=\log 2\); `Cosmological_Constant.md` retracts it and says the data
   exclude it. Do not cite the log-2 value.
 - `QLF_GravitationalWaves.massless_two_polarizations` and
   `QLF_HiggsMechanism.mass_is_gauge_fold_delay` are `:= rfl`. They are

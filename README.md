@@ -53,6 +53,8 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | `docs/maxwell/` | Maxwell 1865 → Heaviside/Hertz → gauge → Whittaker → Proca, and the bridge to Tesla/Stargate |
 | `docs/lab/` | Five browser-only interactive toy models; illustrations, not measurements |
 | `docs/assets/js/lib/physics.mjs` | Pure browser formulas used by the lab; parity-tested against `sims/` |
+| `docs/assets/vendor/mathjax/` | Self-hosted MathJax 3.2.2 SVG bundle (Apache-2.0) and its license |
+| `docs/methodology/math-formatting.md` | Equation delimiters, display-block rules, table pipes, and the math audit |
 | `docs/essays/0001-whittaker-two-potentials.md` | The two-scalar representation and why it is not scalar radiation |
 | `docs/essays/0002-tesla-wireless-power.md` | Tesla's patents, near-field power, earth resonance, and the archive-item correction |
 | `docs/essays/0003-stargate-scalar-thought.md` | The Stargate scalar-thought hypothesis, corpus triage, and provenance |
@@ -88,6 +90,7 @@ make test
 make catalog
 make claims
 make claims-render
+make audit-math
 make qlf-init
 make patents
 make stargate
@@ -108,6 +111,9 @@ make verify
 - The Quantum Logical Framework is an MIT-licensed git submodule pinned at
   `69f6ae2`. It is catalogued as a T3 structural-elucidation source, not
   empirical evidence; its physical bridges are `B-OPEN`.
+- MathJax 3.2.2 is self-hosted under `docs/assets/vendor/mathjax/`
+  (Apache-2.0). There is no external math CDN; the site renders equations
+  offline.
 - Whittaker vol. 1 (1910) is US public domain; short excerpts only.
 - Whittaker vol. 2 (1951/53) is link-only. No text or excerpt is included.
 - Maxwell (1865, 1873), Heaviside (1892), and Hertz (1893) are pre-1929 and US

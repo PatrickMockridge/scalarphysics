@@ -8,7 +8,7 @@ qlf:
 claims:
   - claim_id: whittaker-decomposition
     summary: >-
-      QLF supplies a discrete lattice U(1)/Maxwell formulation and a
+      QLF supplies a discrete lattice \(U(1)\)/Maxwell formulation and a
       transversality algebra, but it has no Whittaker two-scalar or TE/TM
       decomposition. Its continuum Maxwell bridge is explicitly open.
     what_qlf_does_not_supply:
@@ -92,7 +92,7 @@ claims:
         qlf_docs:
           - Maxwell.md
         proven_statement: >-
-          The lattice U(1) plaquette is gauge invariant under the QLF link
+          The lattice \(U(1)\) plaquette is gauge invariant under the QLF link
           action.
         gap_filled: >-
           A lattice gauge template that could host a discrete analogue of the
@@ -125,7 +125,7 @@ claims:
         proven_statement: >-
           A pair polarization built from forward/backward halves is transverse
           with no time component; a massless closure splits action equally,
-          with |E| = c|B|.
+          with \(\lvert E\rvert=c\lvert B\rvert\).
         gap_filled: >-
           Gives a discrete one-step formalization of the transverse, null,
           massless mode that a longitudinal claim would have to supplement
@@ -171,7 +171,7 @@ claims:
       an emergent Higgs radial mode and a cosmological event-density field;
       a dilaton-style drifting scalar is forbidden.
     what_qlf_does_not_supply:
-      - No light scalar coupled to F Ftilde or to matter.
+      - No light scalar coupled to \(F_{\mu\nu}\tilde F^{\mu\nu}\) or to matter.
       - No new fundamental scalar field; the Higgs is emergent.
       - No mass-coupling bound beyond the standard external constraints.
     entries:
@@ -221,7 +221,7 @@ claims:
         qlf_docs:
           - Higgs.md
         proven_statement: >-
-          mass_from_depth R = 1/R by definition; QLF reads mass as a gauge-fold
+          \(\mathrm{mass\_from\_depth}(R)=1/R\) by definition; QLF reads mass as a gauge-fold
           delay and the photon as the abelian, fold-free trace.
         gap_filled: >-
           Offers a structural alternative to a fundamental scalar: the Higgs is
@@ -265,7 +265,7 @@ claims:
           The EM gauge-fold group is abelian: PauliScalar multiplication
           commutes.
         gap_filled: >-
-          Explains why the standard EM sector is the unbroken abelian U(1)
+          Explains why the standard EM sector is the unbroken abelian \(U(1)\)
           and why no Higgs-type mass is generated inside that sector.
         remains: >-
           Abelianness is not a derivation that the photon mass is zero, and it
@@ -292,7 +292,7 @@ claims:
         qlf_docs:
           - Maxwell.md
         proven_statement: >-
-          The abelian plaquette is trivial: a * b * a^-1 * b^-1 = 1; the U(1)
+          The abelian plaquette is trivial: \(a\,b\,a^{-1}b^{-1}=1\); the \(U(1)\)
           connection has no self-interaction.
         gap_filled: >-
           Gives the flat-holonomy picture behind the massless, long-range EM
@@ -321,7 +321,7 @@ claims:
         qlf_docs:
           - Higgs.md
         proven_statement: >-
-          mass_from_depth R = 1/R by definition; folded (non-abelian) states
+          \(\mathrm{mass\_from\_depth}(R)=1/R\) by definition; folded (non-abelian) states
           are massive, the fold-free abelian photon is massless.
         gap_filled: >-
           Supplies a structural contrast: a Proca mass would require a
@@ -351,7 +351,7 @@ claims:
           - QLF_GravitationalWaves.lean
           - Carbon_Superconductivity.md
         proven_statement: >-
-          graviton_polarizations = photon_polarizations by rfl, on defined
+          `graviton_polarizations = photon_polarizations` by `rfl`, on defined
           counts. Carbon_Superconductivity.md states that the photon count is
           imported, not derived.
         gap_filled: >-
@@ -739,7 +739,7 @@ claims:
     what_qlf_does_not_supply:
       - No net-work extraction mechanism.
       - No universal no-go theorem for every zero-point scheme.
-      - No support for the retracted Omega_Lambda = log 2 headline.
+      - No support for the retracted \(\Omega_\Lambda=\log 2\) headline.
     entries:
       - id: qlf-casimir-scaling
         relation: constrains
@@ -757,13 +757,13 @@ claims:
         qlf_docs:
           - VacuumEnergy.md
         proven_statement: >-
-          The Casimir force scales as 1/a^4 by dimensional analysis; the
-          per-mode vacuum quantum is finite and equals log 2 in the model.
+          The Casimir force scales as \(1/a^4\) by dimensional analysis; the
+          per-mode vacuum quantum is finite and equals \(\log 2\) in the model.
         gap_filled: >-
           Confirms that vacuum correlations are real and structurally
           constrained, while distinguishing them from extractable work.
         remains: >-
-          The exact -pi^2/240 coefficient is not derived; no extraction theorem
+          The exact \(-\pi^2/240\) coefficient is not derived; no extraction theorem
           follows.
         status_effect: adds_constraint
         empirical_status_effect: none
@@ -840,8 +840,8 @@ claims:
           - VacuumEnergy.md
           - Cosmological_Constant.md
         proven_statement: >-
-          VacuumEnergy.md advertises Omega_Lambda = log 2; Cosmological_
-          Constant.md retracts it and says the data exclude it.
+          VacuumEnergy.md advertises \(\Omega_\Lambda=\log 2\);
+          Cosmological_Constant.md retracts it and says the data exclude it.
         gap_filled: >-
           None; this is a source-hygiene warning.
         remains: >-

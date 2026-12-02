@@ -34,10 +34,12 @@ Its content includes the pieces now associated with the modern theory:
 - the electromotive force, including the motional term;
 - the constitutive relations for dielectric and conducting media;
 - the prediction that disturbances propagate with speed
-  \[
-  v=\frac{1}{\sqrt{\epsilon\mu}},
-  \]
-  whose vacuum value matches the measured speed of light.
+
+    \[
+    v=\frac{1}{\sqrt{\epsilon\mu}},
+    \]
+
+    whose vacuum value matches the measured speed of light.
 
 The modern translation of the content is familiar:
 
@@ -45,10 +47,12 @@ The modern translation of the content is familiar:
 \nabla\cdot\mathbf D=\rho,\qquad
 \nabla\cdot\mathbf B=0,
 \]
+
 \[
 \nabla\times\mathbf E=-\partial_t\mathbf B,\qquad
 \nabla\times\mathbf H=\mathbf J+\partial_t\mathbf D,
 \]
+
 with \(\mathbf D=\epsilon\mathbf E\), \(\mathbf B=\mu\mathbf H\), and
 \(\mathbf J=\sigma\mathbf E\) in a simple medium. This is a translation of the
 physics into modern notation, not a claim that Maxwell wrote these four lines.

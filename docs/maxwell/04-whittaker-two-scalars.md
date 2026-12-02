@@ -19,7 +19,7 @@ scalar-wave literature as if it implied a new kind of radiation. It does not.
 It is an exact representation of the same two transverse degrees of freedom
 that Maxwell's equations already contain.
 
-## 2. Hertz vectors and the \(F,G\) construction
+## 2. Hertz vectors and the F and G construction
 
 Choose a fixed axis \(\hat{\mathbf z}\). Define two scalars \(F\) and \(G\),
 each satisfying

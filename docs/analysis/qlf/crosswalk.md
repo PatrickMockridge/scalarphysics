@@ -25,18 +25,18 @@ empirical status.
 | Claim | QLF headline | Relation | Status effect | What QLF does not supply |
 |---|---|---|---|---|
 | [`whittaker-decomposition`](../../claims/taxonomy.md#whittaker-decomposition) | F-CANDIDATE, NONE | analogizes, formalizes, no_result | clarifies_formalization, none | No Whittaker two-scalar representation.; No TE/TM decomposition.; No derivation of the continuum Maxwell equations; the continuum is a named scaling-limit bridge.; No third propagating mode. |
-| [`light-scalar-field`](../../claims/taxonomy.md#light-scalar-field) | NONE, READING | analogizes, no_result | none | No light scalar coupled to F Ftilde or to matter.; No new fundamental scalar field; the Higgs is emergent.; No mass-coupling bound beyond the standard external constraints. |
+| [`light-scalar-field`](../../claims/taxonomy.md#light-scalar-field) | NONE, READING | analogizes, no_result | none | No light scalar coupled to \(F_{\mu\nu}\tilde F^{\mu\nu}\) or to matter.; No new fundamental scalar field; the Higgs is emergent.; No mass-coupling bound beyond the standard external constraints. |
 | [`longitudinal-vacuum`](../../claims/taxonomy.md#longitudinal-vacuum) | F-CANDIDATE, NONE, READING | analogizes, formalizes, no_result | clarifies_formalization, none | No Proca module or photon-mass parameter.; No derivation of the PDG bound or any empirical mass limit.; No longitudinal polarization count; the massless count is asserted, not derived. |
 | [`tesla-non-hertzian`](../../claims/taxonomy.md#tesla-non-hertzian) | F-CANDIDATE, NONE | analogizes, no_result | none | No Tesla or Wardenclyffe content.; No near-field wireless-power model.; No non-Hertzian channel. |
 | [`stargate-scalar-thought`](../../claims/taxonomy.md#stargate-scalar-thought) | F, F-CANDIDATE, NONE | analogizes, no_result, tension | clarifies_formalization, raises_burden | No scalar field coupled to neural activity.; No remote-viewing or information-channel formalization.; No Stargate, Kautz, psychotronics, or psi content.; No empirical comparator for anomalous cognition. |
 | [`stargate-rv`](../../claims/taxonomy.md#stargate-rv) | F, NONE | no_result | none | No remote-viewing data or mechanism.; No psi channel.; No empirical comparator. |
 | [`kautz-thoughts`](../../claims/taxonomy.md#kautz-thoughts) | F, NONE | no_result, tension | raises_burden | No scalar field carrying thought.; No encoding/decoding mechanism.; No psychokinetic channel. |
-| [`zero-point-extraction`](../../claims/taxonomy.md#zero-point-extraction) | F, F-CANDIDATE, NONE | constrains, no_result | adds_constraint, none | No net-work extraction mechanism.; No universal no-go theorem for every zero-point scheme.; No support for the retracted Omega_Lambda = log 2 headline. |
+| [`zero-point-extraction`](../../claims/taxonomy.md#zero-point-extraction) | F, F-CANDIDATE, NONE | constrains, no_result | adds_constraint, none | No net-work extraction mechanism.; No universal no-go theorem for every zero-point scheme.; No support for the retracted \(\Omega_\Lambda=\log 2\) headline. |
 | [`electrogravitics`](../../claims/taxonomy.md#electrogravitics) | F-CANDIDATE, NONE | no_result, tension | none | No asymmetric-capacitor thrust model.; No EM-gravity force mechanism.; No reactionless propulsion. |
 
 ## `whittaker-decomposition`
 
-QLF supplies a discrete lattice U(1)/Maxwell formulation and a transversality algebra, but it has no Whittaker two-scalar or TE/TM decomposition. Its continuum Maxwell bridge is explicitly open.
+QLF supplies a discrete lattice \(U(1)\)/Maxwell formulation and a transversality algebra, but it has no Whittaker two-scalar or TE/TM decomposition. Its continuum Maxwell bridge is explicitly open.
 
 **What QLF does not supply**
 
@@ -80,7 +80,7 @@ QLF supplies a discrete lattice U(1)/Maxwell formulation and a transversality al
 - **Anchors:** `QLF.LatticeGauge.plaquette_invariant`
 - **QLF docs:** [Maxwell.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Maxwell.md)
 - **Caveats:** `declared_not_audited`, `no_claim_record`, `continuum_bridge_open`
-- **What QLF proves or records:** The lattice U(1) plaquette is gauge invariant under the QLF link action.
+- **What QLF proves or records:** The lattice \(U(1)\) plaquette is gauge invariant under the QLF link action.
 - **What it fills:** A lattice gauge template that could host a discrete analogue of the two-transverse-mode structure.
 - **What remains:** No TE/TM decomposition and no derivation of the photon polarization count.
 
@@ -93,7 +93,7 @@ QLF supplies a discrete lattice U(1)/Maxwell formulation and a transversality al
 - **Anchors:** `QLF.MeadTransaction.pair_polarization_transverse`, `QLF.MeadTransaction.pair_closure_equal_split`, `QLF.MeadTransaction.equal_split_iff_null`
 - **QLF docs:** [Collective_Electrodynamics.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Collective_Electrodynamics.md)
 - **Caveats:** `declared_not_audited`, `scope_limit`, `continuum_bridge_open`
-- **What QLF proves or records:** A pair polarization built from forward/backward halves is transverse with no time component; a massless closure splits action equally, with |E| = c|B|.
+- **What QLF proves or records:** A pair polarization built from forward/backward halves is transverse with no time component; a massless closure splits action equally, with \(\lvert E\rvert=c\lvert B\rvert\).
 - **What it fills:** Gives a discrete one-step formalization of the transverse, null, massless mode that a longitudinal claim would have to supplement with a third mode.
 - **What remains:** It is an identity about one step, not a field-theoretic decomposition; no Whittaker TE/TM result and no polarization count.
 
@@ -114,7 +114,7 @@ QLF has no light scalar coupled to EM or matter. Its scalar objects are an emerg
 
 **What QLF does not supply**
 
-- No light scalar coupled to F Ftilde or to matter.
+- No light scalar coupled to \(F_{\mu\nu}\tilde F^{\mu\nu}\) or to matter.
 - No new fundamental scalar field; the Higgs is emergent.
 - No mass-coupling bound beyond the standard external constraints.
 
@@ -138,7 +138,7 @@ QLF has no light scalar coupled to EM or matter. Its scalar objects are an emerg
 - **Anchors:** `QLF.HiggsMechanism.mass_is_gauge_fold_delay`
 - **QLF docs:** [Higgs.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Higgs.md)
 - **Caveats:** `definitional_rfl`, `declared_not_audited`, `scope_limit`
-- **What QLF proves or records:** mass_from_depth R = 1/R by definition; QLF reads mass as a gauge-fold delay and the photon as the abelian, fold-free trace.
+- **What QLF proves or records:** \(\mathrm{mass\_from\_depth}(R)=1/R\) by definition; QLF reads mass as a gauge-fold delay and the photon as the abelian, fold-free trace.
 - **What it fills:** Offers a structural alternative to a fundamental scalar: the Higgs is an effective radial mode, not a new light field.
 - **What remains:** The result is definitional, not a derivation of a light scalar or of its coupling. The physical bridge is B-OPEN.
 
@@ -162,7 +162,7 @@ QLF formalizes the transverse, abelian, massless sector but contains no Proca te
 - **QLF docs:** [Maxwell.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Maxwell.md), [Claim_Status.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Claim_Status.md)
 - **Caveats:** `declared_not_audited`, `no_claim_record`, `continuum_bridge_open`
 - **What QLF proves or records:** The EM gauge-fold group is abelian: PauliScalar multiplication commutes.
-- **What it fills:** Explains why the standard EM sector is the unbroken abelian U(1) and why no Higgs-type mass is generated inside that sector.
+- **What it fills:** Explains why the standard EM sector is the unbroken abelian \(U(1)\) and why no Higgs-type mass is generated inside that sector.
 - **What remains:** Abelianness is not a derivation that the photon mass is zero, and it does not forbid an explicit Proca term. The massless reading is B-OPEN.
 
 ### `qlf-flat-holonomy`
@@ -174,7 +174,7 @@ QLF formalizes the transverse, abelian, massless sector but contains no Proca te
 - **Anchors:** `QLF.GaugeHolonomy.em_plaquette_trivial`
 - **QLF docs:** [Maxwell.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Maxwell.md)
 - **Caveats:** `declared_not_audited`, `no_claim_record`, `continuum_bridge_open`
-- **What QLF proves or records:** The abelian plaquette is trivial: a * b * a^-1 * b^-1 = 1; the U(1) connection has no self-interaction.
+- **What QLF proves or records:** The abelian plaquette is trivial: \(a\,b\,a^{-1}b^{-1}=1\); the \(U(1)\) connection has no self-interaction.
 - **What it fills:** Gives the flat-holonomy picture behind the massless, long-range EM sector.
 - **What remains:** It does not derive a Proca mass or a longitudinal state; the continuum and physical identifications remain open.
 
@@ -187,7 +187,7 @@ QLF formalizes the transverse, abelian, massless sector but contains no Proca te
 - **Anchors:** `QLF.HiggsMechanism.mass_is_gauge_fold_delay`
 - **QLF docs:** [Higgs.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Higgs.md)
 - **Caveats:** `definitional_rfl`, `declared_not_audited`, `scope_limit`
-- **What QLF proves or records:** mass_from_depth R = 1/R by definition; folded (non-abelian) states are massive, the fold-free abelian photon is massless.
+- **What QLF proves or records:** \(\mathrm{mass\_from\_depth}(R)=1/R\) by definition; folded (non-abelian) states are massive, the fold-free abelian photon is massless.
 - **What it fills:** Supplies a structural contrast: a Proca mass would require a gauge-fold delay that QLF's EM sector does not have.
 - **What remains:** This is definitional, not a Proca derivation. It does not give a photon mass or a longitudinal mode.
 
@@ -200,7 +200,7 @@ QLF formalizes the transverse, abelian, massless sector but contains no Proca te
 - **Anchors:** `QLF.massless_two_polarizations`
 - **QLF docs:** [QLF_GravitationalWaves.lean](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/QLF_GravitationalWaves.lean), [Carbon_Superconductivity.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Carbon_Superconductivity.md)
 - **Caveats:** `definitional_rfl`, `declared_not_audited`, `no_claim_record`
-- **What QLF proves or records:** graviton_polarizations = photon_polarizations by rfl, on defined counts. Carbon_Superconductivity.md states that the photon count is imported, not derived.
+- **What QLF proves or records:** `graviton_polarizations = photon_polarizations` by `rfl`, on defined counts. Carbon_Superconductivity.md states that the photon count is imported, not derived.
 - **What it fills:** Records the two-polarization assertion and QLF's own admission that the count is imported.
 - **What remains:** Do not cite this as a derivation of the photon's two polarizations.
 
@@ -399,7 +399,7 @@ QLF supplies Casimir scaling, free-field energy conservation, and a closed-cycle
 
 - No net-work extraction mechanism.
 - No universal no-go theorem for every zero-point scheme.
-- No support for the retracted Omega_Lambda = log 2 headline.
+- No support for the retracted \(\Omega_\Lambda=\log 2\) headline.
 
 ### `qlf-casimir-scaling`
 
@@ -410,9 +410,9 @@ QLF supplies Casimir scaling, free-field energy conservation, and a closed-cycle
 - **Anchors:** `QLF.Casimir.casimir_scaling`, `QLF.Casimir.casimir_vacuum_quantum`
 - **QLF docs:** [VacuumEnergy.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/VacuumEnergy.md)
 - **Caveats:** `declared_not_audited`, `no_claim_record`, `scope_limit`
-- **What QLF proves or records:** The Casimir force scales as 1/a^4 by dimensional analysis; the per-mode vacuum quantum is finite and equals log 2 in the model.
+- **What QLF proves or records:** The Casimir force scales as \(1/a^4\) by dimensional analysis; the per-mode vacuum quantum is finite and equals \(\log 2\) in the model.
 - **What it fills:** Confirms that vacuum correlations are real and structurally constrained, while distinguishing them from extractable work.
-- **What remains:** The exact -pi^2/240 coefficient is not derived; no extraction theorem follows.
+- **What remains:** The exact \(-\pi^2/240\) coefficient is not derived; no extraction theorem follows.
 
 ### `qlf-field-energy`
 
@@ -447,7 +447,7 @@ QLF supplies Casimir scaling, free-field energy conservation, and a closed-cycle
 - **Status effect:** `none`; empirical status effect: `none`
 - **QLF docs:** [VacuumEnergy.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/VacuumEnergy.md), [Cosmological_Constant.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Cosmological_Constant.md)
 - **Caveats:** `internal_contradiction`
-- **What QLF proves or records:** VacuumEnergy.md advertises Omega_Lambda = log 2; Cosmological_ Constant.md retracts it and says the data exclude it.
+- **What QLF proves or records:** VacuumEnergy.md advertises \(\Omega_\Lambda=\log 2\); Cosmological_Constant.md retracts it and says the data exclude it.
 - **What it fills:** None; this is a source-hygiene warning.
 - **What remains:** Do not cite QLF's log-2 dark-energy value as support for anything.
 

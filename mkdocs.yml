@@ -29,10 +29,14 @@ markdown_extensions:
   - pymdownx.superfences
   - toc:
       permalink: true
+hooks:
+  - scripts/mkdocs_hooks.py
 extra_css:
   - assets/css/lab.css
+  - assets/css/math.css
 extra_javascript:
-  - https://cdn.jsdelivr.net/npm/mathjax@3/es5/tex-mml-chtml.js
+  - assets/js/mathjax-config.js
+  - assets/vendor/mathjax/tex-svg-full.js
   - assets/js/lab.mjs
 nav:
   - Home: index.md
@@ -40,6 +44,7 @@ nav:
       - Editorial stance: methodology/editorial-stance.md
       - Evidence tiers: methodology/evidence-tiers.md
       - Review checklist: methodology/review-checklist.md
+      - Math formatting: methodology/math-formatting.md
   - Analysis:
       - QLF crosswalk: analysis/qlf/index.md
       - QLF claim-by-claim: analysis/qlf/crosswalk.md

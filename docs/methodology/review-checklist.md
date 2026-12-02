@@ -47,10 +47,19 @@ Use this before adding or editing a claim, source note, or simulation result.
 - [ ] A `:= rfl` result is graded `READING`, not a derivation.
 - [ ] A `CLOSED` physical bridge has a QLF claim record and a `TESTED` strange
       loop.
-- [ ] The Ω_Λ = log 2 retraction, the missing Maxwell claim record, and the
+- [ ] The \(\Omega_\Lambda=\log 2\) retraction, the missing Maxwell claim record, and the
       definitional mass/polarization results are recorded as caveats where
       relevant.
 - [ ] The frozen `claims/status-baseline.yml` is unchanged by the crosswalk.
+
+## Math formatting
+
+- [ ] `make audit-math` passes.
+- [ ] Display math is isolated with blank lines before and after it.
+- [ ] Math in table cells uses `\lvert`/`\rvert`, never a raw pipe.
+- [ ] No math in headings or navigation labels.
+
+See [Math formatting](math-formatting.md).
 
 ## Tone
 

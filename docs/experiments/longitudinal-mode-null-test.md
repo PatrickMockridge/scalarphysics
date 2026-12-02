@@ -12,11 +12,13 @@
   because the photon has a small mass (Proca) or because the theory has an
   additional scalar/longitudinal sector.
 - **Formalization:** for a Proca mass,
-  \[
-  \omega^2=c^2k^2+\left(\frac{m_\gamma c^2}{\hbar}\right)^2.
-  \]
-  A longitudinal mode has \(\mathbf E\parallel\mathbf k\) and a cutoff
-  \(\omega_0=m_\gamma c^2/\hbar\).
+
+    \[
+    \omega^2=c^2k^2+\left(\frac{m_\gamma c^2}{\hbar}\right)^2.
+    \]
+
+    A longitudinal mode has \(\mathbf E\parallel\mathbf k\) and a cutoff
+    \(\omega_0=m_\gamma c^2/\hbar\).
 - **Predicted signature:** a resonant response at a frequency that implies a
   mass above the current bound, or a coupling that cannot be explained by
   ordinary cavity/antenna modes.

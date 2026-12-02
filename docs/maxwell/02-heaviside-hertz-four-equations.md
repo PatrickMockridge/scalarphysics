@@ -36,6 +36,7 @@ fields, \(\rho\) the charge density, and \(\mathbf J\) the current density:
 \nabla\cdot\mathbf E=\frac{\rho}{\epsilon_0},\qquad
 \nabla\cdot\mathbf B=0,
 \]
+
 \[
 \nabla\times\mathbf E=-\partial_t\mathbf B,\qquad
 \nabla\times\mathbf B=\mu_0\mathbf J+\mu_0\epsilon_0\partial_t\mathbf E.
@@ -48,6 +49,7 @@ In vacuum, \(\rho=0\), \(\mathbf J=0\), and
 \nabla\cdot\mathbf E=0,\qquad
 \nabla\cdot\mathbf B=0,
 \]
+
 \[
 \nabla\times\mathbf E=-\partial_t\mathbf B,\qquad
 \nabla\times\mathbf B=\frac{1}{c^2}\partial_t\mathbf E.

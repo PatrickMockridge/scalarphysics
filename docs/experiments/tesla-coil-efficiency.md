@@ -13,11 +13,13 @@
   shielding dependence not captured by conventional near-field/ground-return
   models.
 - **Formalization:** measure
-  \[
-  \eta(d,\omega)=\frac{P_{\rm load}(d,\omega)}{P_{\rm in}(d,\omega)}.
-  \]
-  The conventional model predicts a smooth decrease with distance and a
-  resonance curve set by the coil \(Q\) and coupling \(k(d)\).
+
+    \[
+    \eta(d,\omega)=\frac{P_{\rm load}(d,\omega)}{P_{\rm in}(d,\omega)}.
+    \]
+
+    The conventional model predicts a smooth decrease with distance and a
+    resonance curve set by the coil \(Q\) and coupling \(k(d)\).
 - **Predicted signature:** a reproducible efficiency that exceeds the
   conventional model at the same distance, or a shielding dependence that the
   model cannot fit.
