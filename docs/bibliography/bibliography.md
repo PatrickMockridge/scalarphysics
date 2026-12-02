@@ -5,6 +5,36 @@ metadata but not the text. Full machine-readable entries are in
 [`references.bib`](references.bib) and the catalogs under
 [`sources/catalog/`](../../sources/catalog/).
 
+## Foundations: Maxwell, Heaviside, Hertz
+
+These are the primary works behind [Maxwell to scalar physics](../maxwell/index.md).
+All are pre-1929 and link-only in this repository; no scans or excerpts are
+stored.
+
+- **Maxwell 1865, "A Dynamical Theory of the Electromagnetic Field."**
+  *Philosophical Transactions of the Royal Society of London* 155, 459–512.
+  [doi:10.1098/rstl.1865.0008](https://doi.org/10.1098/rstl.1865.0008).
+  Link-only; US public domain. Presents twenty equations in twenty variable
+  quantities, largely in components, with the displacement current and the
+  electromagnetic theory of light.
+- **Maxwell 1873, *A Treatise on Electricity and Magnetism*.** 2 vols.,
+  Clarendon Press, Oxford.
+  [Internet Archive scan of the 1881 third edition, vol. 1](https://archive.org/details/electricityndmag01maxwrich).
+  Link-only; US public domain. The quaternion formulation and aether-era
+  synthesis. The linked scan is the 1881 third edition, edited by W. D. Niven;
+  page numbers differ from the 1873 first edition.
+- **Heaviside 1892, *Electrical Papers*, vol. 1.** Macmillan, London.
+  [Internet Archive](https://archive.org/details/electricalpapers01heavuoft).
+  Link-only; US public domain. Contains "Electromagnetic Induction and Its
+  Propagation" (1885), the duplex/vector reformulation that treats potentials
+  as auxiliary.
+- **Hertz 1893, *Electric Waves*.** Macmillan, London; authorized English
+  translation by D. E. Jones.
+  [Internet Archive](https://archive.org/details/electricwavesbe00hertgoog).
+  Link-only; US public domain. Includes the 1884 memoir "On the Fundamental
+  Equations of Electromagnetics for Bodies at Rest" and the 1887–88 wave
+  experiments.
+
 ## Whittaker
 
 - **Whittaker 1903, "On the Partial Differential Equations of Mathematical

@@ -36,7 +36,7 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
 - **Status:** `established` mathematics.
 - **Upgrade condition:** not applicable to the representation theorem; a detected
   longitudinal vacuum mode would upgrade `longitudinal-vacuum`, not this claim.
-- **Sources:** `whittaker-1903-pde`, `whittaker-1904-two-scalars`.
+- **Sources:** `maxwell-1865-dynamical`, `maxwell-1873-treatise`, `heaviside-1892-electrical-papers`, `hertz-1893-electric-waves`, `whittaker-1903-pde`, `whittaker-1904-two-scalars`.
 
 ## light-scalar-field
 

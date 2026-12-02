@@ -15,6 +15,7 @@ below records the rights basis for each class of material.
 | Whittaker, *A History of the Theories of Aether and Electricity*, vol. 1 | E. T. Whittaker, 1910 | Published before 1929; US public domain | Metadata, link, short excerpts | EU life+70 runs through 2026-12-31 |
 | Whittaker, vol. 2 | E. T. Whittaker, 1951/53 | In copyright | Link-only; no file, OCR, or excerpt | US and EU restrictions apply |
 | Whittaker 1903/1904 papers | E. T. Whittaker, 1903/1904 | Published before 1929; US public domain | DOI links; short quotations only | EU life+70 through 2026-12-31 |
+| Maxwell 1865; Maxwell, *A Treatise on Electricity and Magnetism* (1873); Heaviside, *Electrical Papers* (1892); Hertz, *Electric Waves* (1893) | J. C. Maxwell, O. Heaviside, H. Hertz, 1865–1893 | Published before 1929; US public domain; EU life+70 expired for these authors | Metadata and links; no scans or excerpts | Use the dated edition; later editorial matter may carry separate rights |
 | Harald Kautz claim in the Stargate item description | Uploader / third party | A claim, not a document | Quoted briefly and labelled as a claim | No third-party text is redistributed |
 | Wikipedia, *List of Nikola Tesla patents* | Wikipedia contributors, retrieved 2026 | CC BY-SA 4.0 | Secondary metadata for titles/grant dates; attributed | Attribution and share-alike apply to the list text |
 

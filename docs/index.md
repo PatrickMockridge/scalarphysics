@@ -9,6 +9,12 @@ documents say, what the mathematics implies, and what a test would look like.
 - [Evidence tiers](methodology/evidence-tiers.md) — T0–T6 and the status vocabulary.
 - [Review checklist](methodology/review-checklist.md) — the gate every claim passes through.
 
+## Foundations
+
+- [Maxwell to scalar physics](maxwell/index.md) — the derivation chain from
+  Maxwell's 1865 equations through Heaviside/Hertz, gauge freedom, Whittaker's
+  two scalars, and the Proca bound, ending at the Tesla and Stargate claims.
+
 ## Four reading paths
 
 ### 1. Source criticism: what is actually in the Stargate item?
@@ -21,6 +27,7 @@ documents say, what the mathematics implies, and what a test would look like.
 
 ### 2. Whittaker and the two-scalar representation
 
+- [Maxwell to scalar physics](maxwell/index.md)
 - [Whittaker's two potentials](essays/0001-whittaker-two-potentials.md)
 - [Volume 1 reading plan](study/whittaker-vol1-reading-plan.md)
 - [Volume 2: link-only note](study/whittaker-vol2-link-only.md)

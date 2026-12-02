@@ -13,8 +13,16 @@ make figures
 Current figures:
 
 - `whittaker_dipole.png` — near/far field of the Whittaker/Hertz dipole.
+- `gauge_invariance.png` — gauge-dependent potentials with invariant fields;
+  used in [Potentials and gauge](../maxwell/03-potentials-and-gauge.md).
+- `te_tm_decomposition.png` — TE/TM power fractions and Proca longitudinal
+  weight; used in [Whittaker's two scalars](../maxwell/04-whittaker-two-scalars.md).
 - `near_far_field.png` — \(1/r^3\), \(1/r^2\), \(1/r\) separation.
 - `tesla_resonator.png` — coupled LC exchange and efficiency.
 - `proca_dispersion.png` — massive-photon dispersion and required mass.
 - `earth_ionosphere.png` — ideal Schumann modes vs observed values.
 - `detection_snr.png` — matched-filter SNR vs integration time.
+
+Single-panel figures are 896×672; the two-panel figures
+(`gauge_invariance.png`, `te_tm_decomposition.png`, `proca_dispersion.png`,
+`tesla_resonator.png`) are 1400×560.

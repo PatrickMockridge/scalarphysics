@@ -13,6 +13,11 @@ material:
    scalar potentials; and
 3. Nikola Tesla's patents and inventions, especially resonant wireless power.
 
+The [Maxwell to scalar physics](docs/maxwell/index.md) section supplies the
+derivation chain that connects them: Maxwell's 1865 equations, the
+Heaviside–Hertz reformulation, gauge freedom, Whittaker's two scalars, and the
+Proca longitudinal-mode bound.
+
 The editorial stance is **sympathetic exploration**. Each claim is steelmanned,
 formalized, and turned into a predicted signature before the known constraints
 and a feasible test are recorded. "The source says X" is kept distinct from
@@ -45,6 +50,7 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 
 | Path | Contents |
 |---|---|
+| `docs/maxwell/` | Maxwell 1865 → Heaviside/Hertz → gauge → Whittaker → Proca, and the bridge to Tesla/Stargate |
 | `docs/essays/0001-whittaker-two-potentials.md` | The two-scalar representation and why it is not scalar radiation |
 | `docs/essays/0002-tesla-wireless-power.md` | Tesla's patents, near-field power, earth resonance, and the archive-item correction |
 | `docs/essays/0003-stargate-scalar-thought.md` | The Stargate scalar-thought hypothesis, corpus triage, and provenance |
@@ -55,7 +61,7 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | `sources/catalog/` | Source metadata, licenses, hashes, and relevance notes |
 | `sources/analysis/` | Generated Stargate corpus concordance and provenance triage |
 | `scripts/` | Fetch, validate, checksum, patent-index, and corpus-analysis tools |
-| `sims/` | Six reproducible physics simulations |
+| `sims/` | Eight reproducible physics simulations |
 
 ## Quickstart
 
@@ -92,6 +98,8 @@ make verify
   catalog records provenance and jurisdiction caveats.
 - Whittaker vol. 1 (1910) is US public domain; short excerpts only.
 - Whittaker vol. 2 (1951/53) is link-only. No text or excerpt is included.
+- Maxwell (1865, 1873), Heaviside (1892), and Hertz (1893) are pre-1929 and US
+  public domain; they are link-only here, with no scans or excerpts.
 - Internet Archive Public Domain Marks are uploader assertions, not legal
   determinations.
 - The Wikipedia list of Tesla patents is used as a secondary metadata source
@@ -136,6 +144,8 @@ Milestone 2 (evidence hardening):
   mark the 35 records with a missing filing or grant date;
 - full F+G Whittaker reconstruction and superposition tests;
 - claim/source validator, experiment protocols, and evidence map;
+- a Maxwell-to-scalar foundations section with gauge-invariance and TE/TM
+  decomposition checks;
 - figure, checksum, and CI automation.
 
 MkDocs Material remains the final presentation step; the Markdown structure is

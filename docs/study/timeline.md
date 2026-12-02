@@ -8,9 +8,12 @@ indicate where a document records a claim rather than an established result.
 | 1670s–1700s | Aether theories of Descartes, Newton, Huygens | Whittaker vol. 1 background |
 | 1785–1800 | Coulomb, Volta, Galvani | Electrostatics and galvanism |
 | 1820–1831 | Ørsted, Ampère, Faraday | Electromagnetism and induction |
-| 1864–1865 | Maxwell's field equations | The field replaces mechanical aether models |
+| 1864–1865 | Maxwell's field equations | Twenty equations in twenty variables; still aether-based |
+| 1873 | Maxwell, *A Treatise on Electricity and Magnetism* | Quaternion formulation; aether-era synthesis |
+| 1884–1885 | Heaviside and Hertz recast the field equations in vector form | The four equations now taught as Maxwell's |
 | 1887 | Hertz's electromagnetic-wave experiments | Transverse radiation confirmed |
 | 1888 | Tesla's AC induction motor patents | Polyphase engineering |
+| 1892–1893 | Heaviside, *Electrical Papers*; Hertz, *Electric Waves* | Vector formulation and wave experiments collected |
 | 1898 | Tesla's wireless remote-control patent (US613809) | Demonstrated radio control |
 | 1900–1905 | Tesla's resonant transmission and earth-resonance patents | Wireless-power claims |
 | 1903 | Whittaker, "On the Partial Differential Equations of Mathematical Physics" | Two-scalar representation |

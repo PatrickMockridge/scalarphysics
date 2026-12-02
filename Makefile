@@ -29,13 +29,15 @@ stargate:
 		--out sources/analysis/stargate_concordance.json
 
 sims:
-	for m in whittaker_dipole near_far_field tesla_resonator proca_dispersion earth_ionosphere detection_snr; do \
+	for m in whittaker_dipole gauge_invariance te_tm_decomposition near_far_field tesla_resonator proca_dispersion earth_ionosphere detection_snr; do \
 		uv run python -m "sims.$$m" --quick || exit 1; \
 	done
 
 figures:
 	$(MAKE) sims
 	cp artifacts/whittaker_dipole/whittaker_dipole.png docs/figures/
+	cp artifacts/gauge_invariance/gauge_invariance.png docs/figures/
+	cp artifacts/te_tm_decomposition/te_tm_decomposition.png docs/figures/
 	cp artifacts/near_far_field/near_far_field.png docs/figures/
 	cp artifacts/tesla_resonator/tesla_resonator.png docs/figures/
 	cp artifacts/proca_dispersion/proca_dispersion.png docs/figures/

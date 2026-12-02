@@ -1,0 +1,143 @@
+schema_version: 1
+collection: foundations
+sources:
+  - id: maxwell-1865-dynamical
+    type: paper
+    title: "A Dynamical Theory of the Electromagnetic Field"
+    creators:
+      - {family: Maxwell, given: James Clerk, role: author}
+    dates:
+      published: "1865"
+      retrieved: "2026-12-02"
+    identifiers:
+      doi: 10.1098/rstl.1865.0008
+      canonical_url: https://doi.org/10.1098/rstl.1865.0008
+      ia_identifier: dynamicaltheoryo00maxw
+      item_url: https://archive.org/details/dynamicaltheoryo00maxw
+      metadata_url: https://archive.org/metadata/dynamicaltheoryo00maxw
+    license:
+      name: Public domain in the US; published before 1929
+      spdx: NOASSERTION
+      basis: published_before_1929
+    copyright_status: public_domain_us
+    access: link_only
+    download_policy: forbidden
+    jurisdiction_note: >-
+      Published 1865; US public domain. The linked Internet Archive scan is
+      marked "Not in copyright" as uploaded. No text or excerpt is stored here.
+    relevance:
+      summary: >-
+        Maxwell's 1865 paper: twenty equations in twenty variable quantities,
+        presented largely in components, with the electromagnetic theory of
+        light and the displacement current.
+      claim_ids: [whittaker-decomposition]
+      evidence_tier: T0
+    tags: [maxwell, history, electromagnetism, paper, link-only]
+
+  - id: maxwell-1873-treatise
+    type: book
+    title: "A Treatise on Electricity and Magnetism"
+    creators:
+      - {family: Maxwell, given: James Clerk, role: author}
+    dates:
+      published: "1873"
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: https://archive.org/details/electricityndmag01maxwrich
+      ia_identifier: electricityndmag01maxwrich
+      item_url: https://archive.org/details/electricityndmag01maxwrich
+      metadata_url: https://archive.org/metadata/electricityndmag01maxwrich
+    license:
+      name: Public domain in the US; published before 1929
+      spdx: NOASSERTION
+      basis: published_before_1929
+    copyright_status: public_domain_us
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Catalog record for the 1873 first edition. The linked Internet Archive
+      scan is the 1881 third edition, vol. 1, edited by W. D. Niven, used as a
+      public-domain witness. Page numbers differ from the 1873 first edition.
+    jurisdiction_note: >-
+      Published 1873; US public domain. The linked scan is marked
+      "NOT_IN_COPYRIGHT". No text or excerpt is stored here.
+    relevance:
+      summary: >-
+        The Treatise's quaternion formulation and aether-era presentation;
+        the source for the historical correction about what Maxwell actually
+        wrote.
+      claim_ids: [whittaker-decomposition]
+      evidence_tier: T0
+    tags: [maxwell, treatise, quaternions, history, book, link-only]
+
+  - id: heaviside-1892-electrical-papers
+    type: book
+    title: "Electrical Papers, Vol. 1"
+    creators:
+      - {family: Heaviside, given: Oliver, role: author}
+    dates:
+      published: "1892"
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: https://archive.org/details/electricalpapers01heavuoft
+      ia_identifier: electricalpapers01heavuoft
+      item_url: https://archive.org/details/electricalpapers01heavuoft
+      metadata_url: https://archive.org/metadata/electricalpapers01heavuoft
+    license:
+      name: Public domain in the US; published before 1929
+      spdx: NOASSERTION
+      basis: published_before_1929
+    copyright_status: public_domain_us
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Contains "Electromagnetic Induction and Its Propagation" (1885), where
+      Heaviside develops the duplex/vector reformulation and treats potentials
+      as auxiliary quantities.
+    jurisdiction_note: >-
+      Published 1892; US public domain. Heaviside died in 1925, so EU life+70
+      protection expired in 1995. No text or excerpt is stored here.
+    relevance:
+      summary: >-
+        Heaviside's vector/duplex reformulation of Maxwell's equations, the
+        historical route to the four-equation form.
+      claim_ids: [whittaker-decomposition]
+      evidence_tier: T0
+    tags: [heaviside, vector-analysis, history, book, link-only]
+
+  - id: hertz-1893-electric-waves
+    type: book
+    title: "Electric Waves: Being Researches on the Propagation of Electric Action with Finite Velocity through Space"
+    creators:
+      - {family: Hertz, given: Heinrich, role: author}
+      - {family: Jones, given: D. E., role: translator}
+    dates:
+      published: "1893"
+      retrieved: "2026-12-02"
+    identifiers:
+      canonical_url: https://archive.org/details/electricwavesbe00hertgoog
+      ia_identifier: electricwavesbe00hertgoog
+      item_url: https://archive.org/details/electricwavesbe00hertgoog
+      metadata_url: https://archive.org/metadata/electricwavesbe00hertgoog
+    license:
+      name: Public domain in the US; published before 1929
+      spdx: NOASSERTION
+      basis: published_before_1929
+    copyright_status: public_domain_us
+    access: link_only
+    download_policy: forbidden
+    scope_note: >-
+      Authorized English translation by D. E. Jones of Hertz's collected
+      papers, including the 1884 memoir "On the Fundamental Equations of
+      Electromagnetics for Bodies at Rest" (Ch. XIII) and the 1887-88 wave
+      experiments.
+    jurisdiction_note: >-
+      Published 1893; US public domain. Hertz died in 1894, so EU life+70
+      protection expired in 1964. No text or excerpt is stored here.
+    relevance:
+      summary: >-
+        Hertz's vector reformulation and the experimental confirmation of
+        transverse electromagnetic waves.
+      claim_ids: [whittaker-decomposition, tesla-non-hertzian]
+      evidence_tier: T0
+    tags: [hertz, vector-analysis, electromagnetic-waves, history, book, link-only]

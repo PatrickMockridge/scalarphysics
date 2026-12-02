@@ -6,6 +6,10 @@
 
 **Status:** `established` as a representation theorem; `unsubstantiated` as evidence for observable scalar radiation.
 
+> This essay is the claim-focused argument. For the full derivation from
+> Maxwell's 1865 equations through Heaviside/Hertz, gauge freedom, and the
+> Proca limit, see [Maxwell to scalar physics](../maxwell/index.md).
+
 ## The claim
 
 Whittaker's 1903 and 1904 papers show that a source-free electromagnetic field
