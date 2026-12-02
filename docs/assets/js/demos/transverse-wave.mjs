@@ -16,7 +16,12 @@ import {
   setText,
 } from "../lib/dom.mjs";
 import { formatExp, formatFixed } from "../lib/math.mjs";
-import { transverseWave } from "../lib/physics.mjs";
+import {
+  DISPLAY_SPAN,
+  crestCount,
+  phaseMarker,
+  transverseWave,
+} from "../lib/physics.mjs";
 import { readPalette, watchTheme } from "../lib/theme.mjs";
 
 export function mount(root) {
@@ -29,7 +34,6 @@ export function mount(root) {
   };
   let palette = readPalette();
 
-  const zSpan = () => state.lambda * 2;
   const timeScale = 3.5;
 
   const view = createCanvasView(canvas, draw);
@@ -48,7 +52,7 @@ export function mount(root) {
     const midY = height * 0.53;
     const ampScale = Math.min(height * 0.28, plotWidth * 0.17);
     const depthScale = Math.min(plotWidth * 0.12, height * 0.15);
-    const zWorld = zSpan();
+    const zWorld = DISPLAY_SPAN;
     const tWorld = state.time * timeScale;
 
     const project = (u, e, b) => [
@@ -87,6 +91,29 @@ export function mount(root) {
       font: smallFont,
       align: "center",
     });
+
+    const fronts = crestCount({ lambda: state.lambda, span: zWorld }) + 1;
+    for (let index = 0; index <= fronts; index += 1) {
+      const zFront =
+        ((index * state.lambda + tWorld) % zWorld + zWorld) % zWorld;
+      const u = zFront / zWorld;
+      line(ctx, [project(u, -1.25, 0), project(u, 1.25, 0)], {
+        color: gridColor,
+        width: 1,
+        dash: [3, 6],
+      });
+    }
+
+    line(
+      ctx,
+      [project(0, state.amplitude, 0), project(1, state.amplitude, 0)],
+      { color: palette.muted, width: 0.8, dash: [2, 5] },
+    );
+    line(
+      ctx,
+      [project(0, -state.amplitude, 0), project(1, -state.amplitude, 0)],
+      { color: palette.muted, width: 0.8, dash: [2, 5] },
+    );
 
     const ePoints = [];
     const bPoints = [];
@@ -134,7 +161,7 @@ export function mount(root) {
       }
     }
 
-    const markerU = ((tWorld % zWorld) + zWorld) % zWorld / zWorld;
+    const markerU = phaseMarker({ t: tWorld, span: zWorld }) / zWorld;
     const marker = project(markerU, 0, 0);
     circle(ctx, marker[0], marker[1], 4.5, {
       fill: palette.accent,
@@ -158,17 +185,18 @@ export function mount(root) {
   }
 
   function readoutValues() {
-    const zWorld = zSpan();
     const wave = transverseWave({
       lambda: state.lambda,
       amplitude: state.amplitude,
-      z: 0.65 * zWorld,
+      z: 0.65 * DISPLAY_SPAN,
       t: state.time * timeScale,
     });
     const k = wave.k;
     const omega = wave.omega;
     const period = (2 * Math.PI) / omega;
+    const crests = crestCount({ lambda: state.lambda, span: DISPLAY_SPAN });
     setText(root, "lambda", formatFixed(state.lambda, 1));
+    setText(root, "crests", String(crests));
     setText(root, "k", formatFixed(k, 4));
     setText(root, "omega", formatFixed(omega, 4));
     setText(root, "period", formatFixed(period, 3));
@@ -176,7 +204,7 @@ export function mount(root) {
     setText(root, "probe-b", formatFixed(wave.cBy, 3));
     setReadout(
       root,
-      `λ = ${formatFixed(state.lambda, 1)} display units · k = ${formatFixed(
+      `λ = ${formatFixed(state.lambda, 1)} display units · ${crests} crests in the window · k = ${formatFixed(
         k,
         3,
       )} · E₀ = ${formatFixed(state.amplitude, 2)} · Eₓ and cB_y remain transverse`,

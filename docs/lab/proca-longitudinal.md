@@ -102,7 +102,8 @@ At 100 MHz that is about \(4.1\times10^{-7}\ \mathrm{eV}/c^2\), roughly
 
 ## Static fallback
 
-![Proca dispersion and the mass required for a 100 MHz longitudinal mode](../figures/proca_dispersion.png)
+![Proca dispersion and the mass required for a 100 MHz longitudinal mode](../figures/proca_dispersion.png#only-light)
+![Proca dispersion and the mass required for a 100 MHz longitudinal mode](../figures/proca_dispersion-dark.png#only-dark)
 
 *The PNG is the reproducible static version; the canvas is an illustration, not
 a measurement.*

@@ -229,7 +229,8 @@ identities.
 **What this does not check:** whether a new physical scalar/longitudinal channel
 exists. That requires an experiment; the simulation cannot detect one.
 
-![Whittaker/Hertz dipole near and far field](../figures/whittaker_dipole.png)
+![Whittaker/Hertz dipole near and far field](../figures/whittaker_dipole.png#only-light)
+![Whittaker/Hertz dipole near and far field](../figures/whittaker_dipole-dark.png#only-dark)
 
 *The radial component falls as \(1/r^3\) in the near field; the transverse
 component develops the \(1/r\) radiation term. The plot is a toy calculation,

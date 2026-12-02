@@ -3,6 +3,8 @@ from __future__ import annotations
 import re
 from pathlib import Path
 
+import yaml
+
 ROOT = Path(__file__).resolve().parents[1]
 DOCS = ROOT / "docs"
 SIM_TABLE = DOCS / "figures" / "simulations.md"
@@ -43,6 +45,40 @@ def test_review_table_has_absolute_sources_and_existing_diagrams() -> None:
         diagram = re.search(r"\]\(([a-z0-9_]+\.png)\)", line)
         assert diagram, line
         assert (DOCS / "figures" / diagram.group(1)).is_file(), diagram.group(1)
+
+
+def test_every_embedded_figure_has_a_dark_variant() -> None:
+    for path in _markdown_files():
+        text = path.read_text(encoding="utf-8")
+        for line in text.splitlines():
+            if line.startswith("!["):
+                assert "#only-light" in line or "#only-dark" in line, (
+                    f"{path.relative_to(ROOT)}: unpaired image {line}"
+                )
+        for match in re.finditer(
+            r"!\[[^\]]*\]\(([^)#]+)\.png#only-light\)", text
+        ):
+            light = match.group(1) + ".png"
+            dark = match.group(1) + "-dark.png"
+            assert (path.parent / light).is_file(), f"{path}: missing {light}"
+            assert (path.parent / dark).is_file(), f"{path}: missing {dark}"
+            assert f"{match.group(1)}-dark.png#only-dark" in text
+
+
+def test_theme_has_light_and_dark_palettes() -> None:
+    config = yaml.safe_load((ROOT / "mkdocs.yml").read_text(encoding="utf-8"))
+    schemes = {
+        entry.get("scheme") for entry in config.get("theme", {}).get("palette", [])
+    }
+    assert {"default", "slate"} <= schemes
+
+
+def test_every_simulation_has_an_animation() -> None:
+    table = SIM_TABLE.read_text(encoding="utf-8")
+    assert "diagram only" not in table.lower()
+    for line in table.splitlines():
+        if line.startswith("| `"):
+            assert "../lab/" in line, line
 
 
 def test_built_site_has_no_repo_relative_hrefs() -> None:

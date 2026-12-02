@@ -45,6 +45,7 @@ oscillates in the other, with the two in phase.
 <summary>Text summary and current values</summary>
 <table>
 <tr><th>Wavelength &lambda;</th><td data-value="lambda"></td></tr>
+<tr><th>Crests in window</th><td data-value="crests"></td></tr>
 <tr><th>Wavenumber k</th><td data-value="k"></td></tr>
 <tr><th>Angular frequency &omega;</th><td data-value="omega"></td></tr>
 <tr><th>Period T</th><td data-value="period"></td></tr>
@@ -81,9 +82,12 @@ speed.
 
 ## Try this
 
-1. Increase the wavelength. The spatial oscillation stretches and \(k\) falls.
-2. Reduce the amplitude to zero. The fields vanish; the phase marker remains.
-3. Uncheck “Show cB” and confirm that \(E_x\) still oscillates alone. The
+1. Drag the wavelength from 12 to 6. The crest count in the fixed window goes
+   from 2 to 4, and the spacing between the moving phase fronts halves.
+2. Drag it to 3. Eight crests fit, \(k\) rises, and the probe at the fixed
+   position oscillates faster.
+3. Reduce the amplitude to zero. The fields vanish; the phase marker remains.
+4. Uncheck “Show cB” and confirm that \(E_x\) still oscillates alone. The
    magnetic field is not an optional extra in the equations; the checkbox only
    hides it.
 

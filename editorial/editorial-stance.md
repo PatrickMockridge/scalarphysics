@@ -22,7 +22,7 @@ Those questions require understanding the claim from the inside.
 
 ## The seven-step protocol
 
-Every claim dossier in [the taxonomy](../claims/taxonomy.md) follows this order:
+Every claim dossier in [the taxonomy](../docs/claims/taxonomy.md) follows this order:
 
 1. **Steelman.** State the strongest version of the claim, in the claimant's own
    terms where possible.

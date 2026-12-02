@@ -815,8 +815,8 @@ entries:
     status_effect: adds_constraint
     empirical_status_effect: none
     statement: >-
-      A laboratory Lense-Thirring estimate is about 1e-14 rad/s and an
-      equivalent Delta m/m ~ 1e-15, roughly 1e9 below the claimed effect.
+      A laboratory Lense-Thirring estimate is about 2e-14 rad/s and an
+      equivalent Delta m/m ~ 4e-14, roughly 2e8 below the claimed effect.
     scope: Order-of-magnitude comparison, not a derivation of the claimed effect.
     kill_conditions: []
   - id: kc-pseudoscalar-sign

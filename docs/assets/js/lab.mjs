@@ -4,6 +4,10 @@ const DEMOS = Object.freeze({
   "te-tm-decomposition": () => import("./demos/te-tm-decomposition.mjs"),
   "proca-longitudinal": () => import("./demos/proca-longitudinal.mjs"),
   "near-far-dipole": () => import("./demos/near-far-dipole.mjs"),
+  "tesla-resonator": () => import("./demos/tesla-resonator.mjs"),
+  "schumann-cavity": () => import("./demos/schumann-cavity.mjs"),
+  "detection-snr": () => import("./demos/detection-snr.mjs"),
+  "kozyrev-consistency": () => import("./demos/kozyrev-consistency.mjs"),
 });
 
 export async function mountAll(root = document) {

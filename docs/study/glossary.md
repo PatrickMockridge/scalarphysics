@@ -3,6 +3,19 @@
 For the derivation chain behind these terms, see
 [Maxwell to scalar physics](../maxwell/index.md).
 
+## Four meanings of scalar
+
+| Usage | What it is | Independent mode? |
+|---|---|---|
+| Scalar potential \(\phi\) | Time component of \(A^\mu\); gauge dependent | No |
+| Whittaker's \(F,G\) | Hertz scalars generating the transverse field | No; a representation |
+| Proca longitudinal mode | Third polarization of a massive vector | Yes, if \(m_\gamma\neq0\) |
+| Light scalar field | Separate spin-0 field with its own coupling | Yes, as a different field |
+
+The first two describe the same two transverse polarizations. The last two are
+genuine additional degrees of freedom, but they require a mass term or a new
+field and are constrained by experiment.
+
 **Aether.** A medium postulated to carry electromagnetic or gravitational
 effects. Whittaker's history traces mechanical and field-theoretic versions; the
 modern field concept does not require a material aether.

@@ -20,7 +20,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 
-from sims.common import C, save_figure, save_json
+from sims.common import INK, C, save_figure, save_json
 
 C2_M_S = 700_000.0
 C2_UNCERTAINTY_M_S = 50_000.0
@@ -133,7 +133,7 @@ def main() -> int:
         fig, (ax1, ax2) = plt.subplots(1, 2, figsize=(10, 4))
         c2_values = np.linspace(1e5, 2e6, 300)
         ax1.plot(c2_values, GYRO_U_M_S / c2_values, label="u/c2 at u = 25 m/s")
-        ax1.axvline(C2_M_S, color="k", linestyle="--", label="claimed 700 km/s")
+        ax1.axvline(C2_M_S, color=INK, linestyle="--", label="claimed 700 km/s")
         ax1.set_xlabel("c2 (m/s)")
         ax1.set_ylabel("Delta F / F")
         ax1.set_title("Kozyrev force ratio")

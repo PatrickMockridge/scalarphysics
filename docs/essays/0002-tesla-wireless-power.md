@@ -74,7 +74,8 @@ with \(M=k\sqrt{L_1L_2}\). The normal modes are
 The simulation shows complete energy exchange near critical coupling and no
 gain. The model is a toy; it is not a measurement of a Tesla coil.
 
-![Coupled LC exchange and efficiency vs coupling](../figures/tesla_resonator.png)
+![Coupled LC exchange and efficiency vs coupling](../figures/tesla_resonator.png#only-light)
+![Coupled LC exchange and efficiency vs coupling](../figures/tesla_resonator-dark.png#only-dark)
 
 *Left: energy sloshes between the two circuits. Right: load efficiency versus
 coupling for the toy parameters. The model has no gain channel.*
@@ -94,7 +95,8 @@ real limitation of the toy model, not a refutation of the cavity. See the
 [diagram](../figures/earth_ionosphere.png) and the Python
 [source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/earth_ionosphere.py).
 
-![Ideal Schumann modes vs observed values](../figures/earth_ionosphere.png)
+![Ideal Schumann modes vs observed values](../figures/earth_ionosphere.png#only-light)
+![Ideal Schumann modes vs observed values](../figures/earth_ionosphere-dark.png#only-dark)
 
 *The perfect-conductor cavity overestimates the observed frequencies; the
 difference is a model limitation, not a measurement of a scalar channel.*

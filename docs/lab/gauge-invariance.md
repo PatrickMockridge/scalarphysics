@@ -91,7 +91,8 @@ other.
 
 ## Static fallback
 
-![Gauge-dependent potentials with invariant fields](../figures/gauge_invariance.png)
+![Gauge-dependent potentials with invariant fields](../figures/gauge_invariance.png#only-light)
+![Gauge-dependent potentials with invariant fields](../figures/gauge_invariance-dark.png#only-dark)
 
 *The PNG is the reproducible static version; the canvas is an illustration, not
 a measurement.*

@@ -1,62 +1,81 @@
-# Scalar Physics: reading paths
+# The scalar-wave question
 
-This repository is a source-grounded notebook, not a manifesto. It asks what the
-documents say, what the mathematics implies, and what a test would look like.
+Scalar waves are interesting because the strongest version of the claim is a
+theorem. In 1903 and 1904, E. T. Whittaker showed that two scalar potentials
+reproduce any source-free electromagnetic field. The theorem is exact. It also
+contains no third mode.
 
-## Start here
+Most of the scalar-wave story is the history of that distinction being lost:
+a representation of the two transverse polarizations gets promoted into a new
+force, a patent bundle gets read as a technology, an intelligence file gets read
+as a result, and a Pulkovo astronomer fits a pseudo-scalar to a laboratory
+anomaly that later experiments do not find. This site follows the mathematics
+and the documents far enough to see which parts survive.
 
-- [Editorial stance](methodology/editorial-stance.md) — how "sympathetic exploration" is operationalized.
-- [Evidence tiers](methodology/evidence-tiers.md) — T0–T6 and the status vocabulary.
-- [Review checklist](methodology/review-checklist.md) — the gate every claim passes through.
+## Five places the claim changes shape
 
-## Foundations
+### Whittaker: two scalars, two polarizations
+
+Whittaker's \(F\) and \(G\) generate the electric and magnetic fields exactly.
+They are a TE/TM decomposition, not a third propagating mode. A 100 MHz
+longitudinal vacuum mode would require a photon mass near
+\(4.1 \times 10^{-7}\) eV/\(c^2\), about eleven orders of magnitude above the
+current bound of \(10^{-18}\) eV/\(c^2\). The mathematics is settled; the
+"scalar radiation" reading is not.
+[Read the derivation](maxwell/index.md) and [the Whittaker essay](essays/0001-whittaker-two-potentials.md).
+
+### Tesla: the engineering is real, the ether is not
+
+The Internet Archive item `us-613809` is not a patent. It is a bundle of 111
+Tesla patent PDFs; US334823 (a commutator) and US613809 (wireless remote
+control) are different documents. The engineering that does survive is
+substantial: high-Q resonant transfer, near-field coupling, and the
+Earth-ionosphere cavity. The ideal Schumann estimate is 10.6 Hz; the observed
+fundamental is 7.8 Hz. The gap is a limitation of the toy cavity, not a scalar
+signal.
+[The Tesla case](tesla/index.md) · [the essay](essays/0002-tesla-wireless-power.md).
+
+### Stargate: 111 mentions, four documents, zero in the cybernetics report
+
+The Stargate item contains 13 primary documents. Four mention "scalar" at all,
+for 111 occurrences; 90 of those are in a third-party Bearden paper. The
+206-page JPRS report on Soviet cybernetics that the brief points to contains
+zero occurrences. Two program documents list vector and scalar potentials as a
+candidate transmission mechanism. None says that thoughts are scalar waves; that
+is uploader framing.
+[The document triage](essays/0003-stargate-scalar-thought.md).
+
+### Kozyrev: a beautiful model that contradicts itself
+
+Kozyrev's linear force law uses a pseudo-scalar \(c_2\). With the free factor
+\(\alpha=2\) the formula gives 700 km/s; with the fine-structure value it gives
+about 2.5 km/s; the frequently quoted 2200 km/s is a different normalization.
+A finite \(c_2=700\) km/s gives a 2.47-day delay to 1 AU, not an instantaneous
+influence, and a static conservative field in three dimensions gives \(1/r^2\)
+flux, not the claimed \(1/r\). Frame dragging is real but about
+\(2\times10^8\) times too small to explain the claimed weight change.
+[The Kozyrev case](kozyrev/index.md) · [the consistency demo](lab/kozyrev-consistency.md).
+
+### Zero point: the effects are real, the extraction is not
+
+The Casimir and Lamb effects are measured. Extracting net work from the vacuum
+is a different claim. A passive finite-dimensional model cannot return more
+work than it stores, and the proposed extraction schemes have not survived
+calorimetry and replication.
+[The claim](claims/taxonomy.md#zero-point-extraction) · [the experiments](experiments/index.md).
+
+## Where to start
 
 - [Maxwell to scalar physics](maxwell/index.md) — the derivation chain from
-  Maxwell's 1865 equations through Heaviside/Hertz, gauge freedom, Whittaker's
-  two scalars, and the Proca bound, ending at the Tesla and Stargate claims.
-- [Interactive lab](lab/index.md) — five browser toy models for the transverse
-  wave, gauge invariance, TE/TM decomposition, the Proca bound, and near/far
-  dipole fields. Illustrations, not measurements.
-- [QLF physics crosswalk](analysis/qlf/index.md) — what the pinned Quantum
-  Logical Framework's formal results do and do not supply for each claim.
-  Structural elucidation only, never empirical evidence.
+  Maxwell's 1865 equations to the Proca bound.
+- [The lab](lab/index.md) — nine browser models, including the new Tesla,
+  Schumann, SNR, and Kozyrev demos.
+- [Ten claims](claims/index.md) — the strongest version of each claim and the
+  number or document that decides it.
+- [Formal proofs](formal/index.md) — what the host Lean package actually
+  machine-checks, and what it does not.
 
-## Four reading paths
-
-### 1. Source criticism: what is actually in the Stargate item?
-
-- [The Stargate scalar-thought hypothesis](essays/0003-stargate-scalar-thought.md)
-- [Corpus concordance](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_concordance.md) (generated)
-- [Page-aware corpus hits](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_pages.md) (generated)
-- [Provenance notes](study/provenance-notes.md)
-- [Claim dossier: `stargate-scalar-thought`](claims/taxonomy.md#stargate-scalar-thought)
-
-### 2. Whittaker and the two-scalar representation
-
-- [Maxwell to scalar physics](maxwell/index.md)
-- [Whittaker's two potentials](essays/0001-whittaker-two-potentials.md)
-- [Volume 1 reading plan](study/whittaker-vol1-reading-plan.md)
-- [Volume 2: link-only note](study/whittaker-vol2-link-only.md)
-- [Glossary](study/glossary.md)
-
-### 3. Tesla's engineering
-
-- [Tesla patent index](tesla/patent-index.md)
-- [Tesla patent families](tesla/patent-families.md)
-- [Tesla, wireless power, and earth resonance](essays/0002-tesla-wireless-power.md)
-- [Full patent catalog](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/tesla-patents.yml)
-
-### 4. Claims and tests
-
-- [Claim taxonomy](claims/taxonomy.md)
-- [Evidence map](essays/0004-evidence-map.md)
-- [Experiment protocols](experiments/pre-registration-template.md)
-- [Timeline](study/timeline.md)
-- [12-week study guide](study/study-guide.md)
-- [Annotated bibliography](bibliography/bibliography.md)
-
-## What the repository will not do
-
-It will not claim a detection, free energy, antigravity, or successful remote
-viewing. It will not treat an uploader's description as a document finding. It
-will not redistribute large scans or Whittaker vol. 2. See [NOTICE.md](../NOTICE.md).
+The site reports what the documents say, what the mathematics implies, and what
+a test would look like. It does not claim a scalar-wave detection, free energy,
+antigravity, or successful remote viewing; see [NOTICE.md](https://github.com/PatrickMockridge/scalarphysics/blob/main/NOTICE.md)
+for source and licensing policy.

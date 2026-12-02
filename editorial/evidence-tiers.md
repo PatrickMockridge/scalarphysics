@@ -45,7 +45,7 @@ assessment.
 
 When citing a claim from this repository, include:
 
-- the claim ID from [the taxonomy](../claims/taxonomy.md),
+- the claim ID from [the taxonomy](../docs/claims/taxonomy.md),
 - the evidence tier,
 - the status,
 - the source catalog ID and page (where available),

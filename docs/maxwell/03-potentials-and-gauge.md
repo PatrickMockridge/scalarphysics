@@ -173,7 +173,8 @@ configuration with no physical field produces zero \(\mathbf E\) and
 \(\mathbf B\). See
 [`tests/test_sims_gauge.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/tests/test_sims_gauge.py).
 
-![Gauge-dependent potentials with invariant fields](../figures/gauge_invariance.png)
+![Gauge-dependent potentials with invariant fields](../figures/gauge_invariance.png#only-light)
+![Gauge-dependent potentials with invariant fields](../figures/gauge_invariance-dark.png#only-dark)
 
 *Left: the Coulomb and Lorenz representatives have different \(\phi\) and
 \(A_z\). Right: their \(E_x\) and \(cB_y\) curves coincide. The plot is a toy

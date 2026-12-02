@@ -1,62 +1,43 @@
-# Interactive lab: Maxwell to scalar physics
+# Interactive lab: nine windows into the argument
 
-This lab turns the derivation chain in [Maxwell to scalar physics](../maxwell/index.md)
-into browser toys. Each page isolates one idea, exposes a few parameters, and
-labels the result for what it is: a **toy model, not a measurement**.
-
-No new claim IDs are introduced. The demos link the existing dossiers for
-[`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition),
-[`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum), and
-[`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian).
+The lab turns the derivation chain and the case files into browser models. Each
+page isolates one idea, exposes a few parameters, and says what the static
+figure cannot show.
 
 !!! warning "Toy models, not measurements"
     These canvases are schematics. They do not measure a field, fit data, or
-    detect a scalar or longitudinal mode. The Python simulations and the
-    static figures remain the reproducible reference.
+    detect a scalar or longitudinal mode. The Python simulations and the static
+    figures remain the reproducible reference.
 
-## The five demonstrations
+The central distinction is the one from [the glossary](../study/glossary.md#four-meanings-of-scalar):
+a scalar potential or Whittaker scalar is a representation of the two
+transverse modes, not a third force. The lab keeps that distinction visible.
+
+## The nine demonstrations
 
 | Demo | What it shows |
 |---|---|
-| [Transverse EM wave](transverse-em-wave.md) | Animated E and cB sine curves for a vacuum plane wave; vary wavelength and amplitude. |
-| [Gauge invariance](gauge-invariance.md) | Two potential representatives, one physical field; potentials change, E and B do not. |
-| [Whittaker TE/TM](te-tm-decomposition.md) | Rotate a plane wave and split it into the F (TM) and G (TE) Hertz sectors. |
-| [Proca longitudinal mode](proca-longitudinal.md) | Explore the massive-vector weight and the required photon mass against the PDG bound. |
-| [Near/far dipole](near-far-dipole.md) | Animate a dipole cross-section and separate the reactive near field from the radiating field. |
+| [Transverse EM wave](transverse-em-wave.md) | A fixed window where wavelength visibly changes the crest count, with E and cB in phase. |
+| [Gauge invariance](gauge-invariance.md) | Two potential representatives, one physical field; the field panel stays invariant as the gauge dial moves. |
+| [Whittaker TE/TM](te-tm-decomposition.md) | The F (TM) and G (TE) Hertz sectors of a plane wave, with live power fractions. |
+| [Proca longitudinal mode](proca-longitudinal.md) | The massive-vector weight and the photon-mass bound. |
+| [Near/far dipole](near-far-dipole.md) | The \(1/r^3\), \(1/r^2\), and \(1/r\) regimes and the radiating field. |
+| [Tesla resonator](tesla-resonator.md) | Coupled LC tanks exchanging energy; efficiency versus coupling and Q. No gain. |
+| [Schumann cavity](schumann-cavity.md) | Earth-ionosphere standing modes; the ideal 10.6 Hz and observed 7.8 Hz fundamental. |
+| [Detection SNR](detection-snr.md) | Matched-filter sensitivity, threshold, and the \(1/\sqrt{T}\) improvement. |
+| [Kozyrev consistency](kozyrev-consistency.md) | The \(c_2\) arithmetic, the 1 AU delay, the \(1/r\) versus \(1/r^2\) conflict, and frame dragging. |
 
-## Four meanings of "scalar"
+## How to read a demo
 
-The word does a lot of work in scalar-wave claims. The lab keeps these four
-objects separate:
-
-| Usage | What it is | Independent mode? |
-|---|---|---|
-| Scalar potential \(\phi\) | Time component of \(A^\mu\); gauge dependent | No |
-| Whittaker's \(F,G\) | Hertz scalars generating the transverse field | No; a representation |
-| Proca longitudinal mode | Third polarization of a massive vector | Yes, if \(m_\gamma\neq0\) |
-| Light scalar field | Separate spin-0 field with its own coupling | Yes, as a different field |
-
-The first two describe the same two transverse polarizations. The last two are
-genuine additional degrees of freedom, but they require a mass term or a new
-field and are constrained by experiment.
-
-## How to read a lab demo
-
-- **Controls:** every parameter is a native range or checkbox; nothing requires
-  pointer dragging.
+- **Controls:** every parameter is a native range, checkbox, or button; nothing
+  requires pointer dragging.
 - **Text summary:** open “Text summary and current values” under a canvas to
   read the numbers without the animation.
 - **Reduced motion:** if your system requests reduced motion, the animation
-  starts paused. “Step phase” still advances one frame.
-- **Static fallback:** the matching PNG and derivation page remain available;
-  the lab is progressive enhancement, not the evidence.
+  starts paused. “Step” advances one frame.
+- **Static fallback:** each page links the matching PNG or derivation, so the
+  argument does not depend on JavaScript.
 
-## What the lab does not claim
-
-- No scalar-wave detection, no free energy, no antigravity, no remote viewing.
-- No claim that a gauge-dependent potential is a physical signal.
-- No claim that Whittaker's \(F,G\) add a third mode.
-- No claim that a Proca model weight is a measured amplitude.
-
-Continue with the derivation pages, or start with the
-[transverse wave](transverse-em-wave.md).
+Continue with [the derivation chain](../maxwell/index.md), or start with the
+[transverse wave](transverse-em-wave.md) and the
+[Kozyrev consistency](kozyrev-consistency.md) demo.

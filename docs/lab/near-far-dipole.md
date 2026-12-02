@@ -96,7 +96,8 @@ approaches \(-3\), \(-2\), or \(-1\) in the appropriate regimes.
 
 ## Static fallback
 
-![Dipole near field and radiation](../figures/near_far_field.png)
+![Dipole near field and radiation](../figures/near_far_field.png#only-light)
+![Dipole near field and radiation](../figures/near_far_field-dark.png#only-dark)
 
 *The PNG is the reproducible static version; the canvas is an illustration, not
 a measurement.*

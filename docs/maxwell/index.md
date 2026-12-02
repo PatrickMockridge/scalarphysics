@@ -30,9 +30,11 @@ ends at the Tesla and Stargate claims.
 Each derivation also has a browser toy model in the [interactive lab](../lab/index.md);
 the lab introduces no new claims and is not a measurement.
 
-The [QLF physics crosswalk](../analysis/qlf/index.md) records what the pinned
-Quantum Logical Framework's formal results do and do not supply for these
-claims. It is structural context only; it does not change any status or tier.
+The QLF crosswalk is machine-readable in
+[`claims/qlf-crosswalk.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/claims/qlf-crosswalk.yml).
+It records what the pinned Quantum Logical Framework's formal results do and do
+not supply for these claims. It is structural context only; it does not change
+any status or tier.
 
 ## Notation and conventions
 
@@ -68,16 +70,12 @@ claims. It is structural context only; it does not change any status or tier.
 
 ## Four meanings of "scalar"
 
-| Usage | What it is | Independent mode? |
-|---|---|---|
-| Scalar potential \(\phi\) | Time component of \(A^\mu\); gauge dependent | No |
-| Whittaker's \(F,G\) | Hertz scalars generating the transverse field | No; a representation |
-| Proca longitudinal mode | Third polarization of a massive vector | Yes, if \(m_\gamma\neq0\) |
-| Light scalar field | Separate spin-0 field with its own coupling | Yes, as a different field |
-
-Popular "scalar wave" claims often slide between these four. The repository
-keeps them separate. See the
-[claim taxonomy](../claims/taxonomy.md) for the status of each claim.
+Popular "scalar wave" claims often slide between four different objects: a
+gauge-dependent scalar potential, Whittaker's two Hertz scalars, the
+longitudinal polarization of a massive vector, and a separate light scalar
+field. Only the last two are additional degrees of freedom. The canonical table
+is in [the glossary](../study/glossary.md#four-meanings-of-scalar); the
+[claim taxonomy](../claims/taxonomy.md) records the status of each claim.
 
 ## Source versus assessment
 
@@ -112,8 +110,8 @@ keeps them separate. See the
 ## References
 
 - [Annotated bibliography](../bibliography/bibliography.md)
-- [Evidence tiers](../methodology/evidence-tiers.md) ·
-  [Editorial stance](../methodology/editorial-stance.md)
+- [How claims are judged](../claims/how-we-grade.md) ·
+  [Ten claims](../claims/index.md)
 - [Whittaker's two potentials](../essays/0001-whittaker-two-potentials.md) ·
   [Tesla wireless power](../essays/0002-tesla-wireless-power.md) ·
   [Stargate scalar thought](../essays/0003-stargate-scalar-thought.md) ·

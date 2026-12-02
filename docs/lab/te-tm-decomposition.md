@@ -103,7 +103,8 @@ physical signal.
 
 ## Static fallback
 
-![TE/TM power fractions and Proca weight](../figures/te_tm_decomposition.png)
+![TE/TM power fractions and Proca weight](../figures/te_tm_decomposition.png#only-light)
+![TE/TM power fractions and Proca weight](../figures/te_tm_decomposition-dark.png#only-dark)
 
 *The PNG is the reproducible static version; the canvas is an illustration, not
 a measurement.*

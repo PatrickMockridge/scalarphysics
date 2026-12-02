@@ -76,16 +76,12 @@ test-js:
 	fi
 
 figures:
-	$(MAKE) sims
-	cp artifacts/whittaker_dipole/whittaker_dipole.png docs/figures/
-	cp artifacts/gauge_invariance/gauge_invariance.png docs/figures/
-	cp artifacts/te_tm_decomposition/te_tm_decomposition.png docs/figures/
-	cp artifacts/near_far_field/near_far_field.png docs/figures/
-	cp artifacts/tesla_resonator/tesla_resonator.png docs/figures/
-	cp artifacts/proca_dispersion/proca_dispersion.png docs/figures/
-	cp artifacts/earth_ionosphere/earth_ionosphere.png docs/figures/
-	cp artifacts/detection_snr/detection_snr.png docs/figures/
-	cp artifacts/kozyrev_causal/kozyrev_causal.png docs/figures/
+	for m in whittaker_dipole gauge_invariance te_tm_decomposition near_far_field tesla_resonator proca_dispersion earth_ionosphere detection_snr kozyrev_causal; do \
+		SCALAR_FIGURE_THEME=light uv run python -m "sims.$$m" --quick || exit 1; \
+		cp "artifacts/$$m/$$m.png" docs/figures/; \
+		SCALAR_FIGURE_THEME=dark uv run python -m "sims.$$m" --quick || exit 1; \
+		cp "artifacts/$$m/$$m-dark.png" docs/figures/; \
+	done
 
 checksums:
 	uv run python scripts/verify_checksums.py --strict --allow-missing
@@ -103,7 +99,7 @@ verify:
 	uv run python scripts/render_proof_tables.py --check
 	uv run pytest -q
 	$(MAKE) test-js
-	uv run python scripts/check_links.py --paths README.md NOTICE.md docs sources/analysis sources/manifests
+	uv run python scripts/check_links.py --paths README.md CONTRIBUTING.md NOTICE.md docs editorial sources/analysis sources/manifests
 	uv run python scripts/verify_checksums.py --strict --allow-missing
 	uv run mkdocs build --strict
 	$(MAKE) audit-site-links

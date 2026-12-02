@@ -20,7 +20,7 @@ import matplotlib.pyplot as plt
 import numpy as np
 from scipy.stats import norm
 
-from sims.common import save_figure, save_json
+from sims.common import INK, save_figure, save_json
 
 
 def matched_filter_snr(amplitude: float, noise_asd: float, duration_s: float) -> float:
@@ -68,7 +68,7 @@ def main() -> int:
         for amplitude in amplitudes:
             snr = np.array([matched_filter_snr(amplitude, noise_asd, t) for t in durations])
             ax.loglog(durations, snr, label=f"A={amplitude:g}")
-        ax.axhline(threshold, color="k", linestyle="--", label="1e-6 false alarm")
+        ax.axhline(threshold, color=INK, linestyle="--", label="1e-6 false alarm")
         ax.set_xlabel("integration time (s)")
         ax.set_ylabel("matched-filter SNR")
         ax.set_title("Coherent integration scaling")

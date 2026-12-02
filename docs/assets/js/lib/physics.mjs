@@ -12,17 +12,38 @@ export function wavenumber(frequencyHz) {
 }
 
 /**
- * Display form of a vacuum plane wave with c = 1 and z measured in display
- * wavelengths. The Python simulation remains the source of truth for SI units.
+ * Fixed display width, in the same arbitrary units as the wavelength slider.
+ * It must not depend on lambda: if the domain scales with the wave, k*z becomes
+ * wavelength-independent and the animation always shows the same crest count.
  */
-export function transverseWave({ lambda, amplitude = 1, z = 0, t = 0 }) {
+export const DISPLAY_SPAN = 24;
+
+export function wavePhase({ lambda, z = 0, t = 0 }) {
   if (!(lambda > 0)) throw new Error("wavelength must be positive");
   const k = TAU / lambda;
-  const omega = k;
-  const theta = k * z - omega * t;
+  return k * z - k * t;
+}
+
+export function crestCount({ lambda, span = DISPLAY_SPAN }) {
+  if (!(lambda > 0)) throw new Error("wavelength must be positive");
+  if (!(span > 0)) throw new Error("span must be positive");
+  return Math.max(1, Math.floor(span / lambda));
+}
+
+export function phaseMarker({ t, span = DISPLAY_SPAN }) {
+  if (!(span > 0)) throw new Error("span must be positive");
+  return ((t % span) + span) % span;
+}
+
+/**
+ * Display form of a vacuum plane wave with c = 1 and z measured in display
+ * units. The Python simulation remains the source of truth for SI units.
+ */
+export function transverseWave({ lambda, amplitude = 1, z = 0, t = 0 }) {
+  const theta = wavePhase({ lambda, z, t });
   return {
-    k,
-    omega,
+    k: TAU / lambda,
+    omega: TAU / lambda,
     theta,
     eX: amplitude * Math.cos(theta),
     cBy: amplitude * Math.cos(theta),
@@ -197,4 +218,82 @@ export function dipoleLocalSlope(component, u, theta, delta = 1.01) {
   const lo = dipoleMagnitudes(u / delta, theta)[component];
   if (hi <= 0 || lo <= 0) return Number.NEGATIVE_INFINITY;
   return Math.log(hi / lo) / Math.log(delta ** 2);
+}
+
+/** Normalized coupled-resonator response, identical lossless tanks. */
+export function coupledResonatorState({ coupling, t, omega0 = 1 }) {
+  if (!(coupling >= 0 && coupling < 1)) {
+    throw new Error("coupling must satisfy 0 <= k < 1");
+  }
+  const omegaMinus = omega0 / Math.sqrt(1 + coupling);
+  const omegaPlus = omega0 / Math.sqrt(1 - coupling);
+  const beat = (omegaPlus - omegaMinus) / 2;
+  const carrier = (omegaPlus + omegaMinus) / 2;
+  const q1 = Math.cos(carrier * t) * Math.cos(beat * t);
+  const q2 = Math.sin(carrier * t) * Math.sin(beat * t);
+  return {
+    q1,
+    q2,
+    energy1: q1 * q1,
+    energy2: q2 * q2,
+    omegaPlus,
+    omegaMinus,
+  };
+}
+
+/** Resonant load efficiency for identical tanks with quality factor Q. */
+export function resonatorEfficiency({ coupling, qualityFactor }) {
+  if (!(coupling >= 0)) throw new Error("coupling must be nonnegative");
+  if (!(qualityFactor > 0)) throw new Error("quality factor must be positive");
+  const k2 = coupling * coupling;
+  return k2 / (k2 + 1 / (qualityFactor * qualityFactor));
+}
+
+/** Ideal perfect-conductor Earth-ionosphere cavity mode. */
+export function schumannFrequency({ n, radius = 6_371_000 }) {
+  if (!(Number.isInteger(n) && n >= 1)) throw new Error("mode n must be a positive integer");
+  if (!(radius > 0)) throw new Error("radius must be positive");
+  return (C / (2 * Math.PI * radius)) * Math.sqrt(n * (n + 1));
+}
+
+/** Matched-filter SNR for a known sinusoidal template in Gaussian noise. */
+export function matchedFilterSnr({ amplitude, noiseAsd, duration }) {
+  if (!(noiseAsd > 0)) throw new Error("noise ASD must be positive");
+  if (!(duration > 0)) throw new Error("duration must be positive");
+  return (amplitude * Math.sqrt(duration / 2)) / noiseAsd;
+}
+
+export function minimumDetectableAmplitude({ noiseAsd, duration, threshold }) {
+  if (!(noiseAsd > 0)) throw new Error("noise ASD must be positive");
+  if (!(duration > 0)) throw new Error("duration must be positive");
+  if (!(threshold > 0)) throw new Error("threshold must be positive");
+  return (threshold * noiseAsd) / Math.sqrt(duration / 2);
+}
+
+export function kozyrevWeightRatio({ u, c2 }) {
+  if (!(c2 > 0)) throw new Error("c2 must be positive");
+  return u / c2;
+}
+
+export function kozyrevDelaySeconds({ distanceM, c2 }) {
+  if (!(c2 > 0)) throw new Error("c2 must be positive");
+  return distanceM / c2;
+}
+
+/** Order-of-magnitude Lense-Thirring comparison at the Earth's surface. */
+export function kozyrevFrameDraggingRatio({ u, claimedDmOverM = 1e-5 }) {
+  const G = 6.6743e-11;
+  const J = 5.86e33;
+  const r = 6.371e6;
+  const g = 9.80665;
+  const omegaLt = (G * J) / (C * C * r ** 3);
+  const acceleration = omegaLt * u;
+  const equivalentDmOverM = acceleration / g;
+  return {
+    omegaLt,
+    acceleration,
+    equivalentDmOverM,
+    claimedDmOverM,
+    ratioClaimedToGr: claimedDmOverM / equivalentDmOverM,
+  };
 }

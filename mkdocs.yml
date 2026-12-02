@@ -15,10 +15,32 @@ validation:
     anchors: ignore
 theme:
   name: material
+  palette:
+    - media: "(prefers-color-scheme: light)"
+      scheme: default
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+    - media: "(prefers-color-scheme: dark)"
+      scheme: slate
+      primary: indigo
+      accent: teal
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
   features:
     - navigation.sections
     - navigation.top
     - content.code.copy
+exclude_docs: |
+  formal/grading.md
+  formal/proof-registry.md
+  analysis/qlf/index.md
+  analysis/qlf/crosswalk.md
+  experiments/pre-registration-template.md
+  figures/README.md
 markdown_extensions:
   - admonition
   - attr_list
@@ -40,62 +62,57 @@ extra_javascript:
   - assets/js/lab.mjs
 nav:
   - Home: index.md
-  - Methodology:
-      - Editorial stance: methodology/editorial-stance.md
-      - Evidence tiers: methodology/evidence-tiers.md
-      - Review checklist: methodology/review-checklist.md
-      - Math formatting: methodology/math-formatting.md
-  - Analysis:
-      - QLF crosswalk: analysis/qlf/index.md
-      - QLF claim-by-claim: analysis/qlf/crosswalk.md
-  - Formal proofs:
-      - Overview: formal/index.md
-      - Grading: formal/grading.md
-      - Proof registry: formal/proof-registry.md
-      - Electromagnetism: formal/electromagnetism.md
-      - Scalar hypotheses: formal/scalar-hypotheses.md
-      - Kozyrev reconstruction: formal/kozyrev.md
-      - Limits: formal/limits.md
-  - Maxwell to scalar physics:
+  - The argument:
       - Overview: maxwell/index.md
       - "1. Maxwell's 1865 equations": maxwell/01-maxwell-1865-to-treatise.md
       - "2. Heaviside, Hertz, and the four equations": maxwell/02-heaviside-hertz-four-equations.md
       - "3. Potentials and gauge": maxwell/03-potentials-and-gauge.md
       - "4. Whittaker's two scalars": maxwell/04-whittaker-two-scalars.md
       - "5. Longitudinal modes and Proca mass": maxwell/05-longitudinal-proca-bounds.md
-  - Interactive lab:
+      - Whittaker's two potentials: essays/0001-whittaker-two-potentials.md
+  - The lab:
       - Overview: lab/index.md
       - Transverse EM wave: lab/transverse-em-wave.md
       - Gauge invariance: lab/gauge-invariance.md
       - Whittaker TE/TM: lab/te-tm-decomposition.md
       - Proca longitudinal mode: lab/proca-longitudinal.md
       - Near/far dipole: lab/near-far-dipole.md
-  - Essays:
-      - Whittaker's two potentials: essays/0001-whittaker-two-potentials.md
+      - Tesla resonator: lab/tesla-resonator.md
+      - Schumann cavity: lab/schumann-cavity.md
+      - Detection SNR: lab/detection-snr.md
+      - Kozyrev consistency: lab/kozyrev-consistency.md
+  - The claims:
+      - Ten claims: claims/index.md
+      - How claims are judged: claims/how-we-grade.md
+      - Claim dossiers: claims/taxonomy.md
+      - What would change our mind: essays/0004-evidence-map.md
+  - Case files:
+      - Tesla: tesla/index.md
       - Tesla wireless power: essays/0002-tesla-wireless-power.md
+      - Tesla patent families: tesla/patent-families.md
       - Stargate scalar thought: essays/0003-stargate-scalar-thought.md
-      - Evidence map: essays/0004-evidence-map.md
-  - Claims: claims/taxonomy.md
-  - Kozyrev:
-      - Overview: kozyrev/index.md
-  - Study:
-      - Whittaker vol. 1 plan: study/whittaker-vol1-reading-plan.md
-      - Whittaker vol. 2 link-only: study/whittaker-vol2-link-only.md
-      - Glossary: study/glossary.md
-      - Timeline: study/timeline.md
-      - 12-week guide: study/study-guide.md
-      - Provenance notes: study/provenance-notes.md
+      - Stargate provenance: study/provenance-notes.md
+      - Kozyrev: kozyrev/index.md
+  - Formal proofs:
+      - Overview: formal/index.md
+      - Electromagnetism: formal/electromagnetism.md
+      - Scalar hypotheses: formal/scalar-hypotheses.md
+      - Kozyrev reconstruction: formal/kozyrev.md
+      - Limits: formal/limits.md
   - Experiments:
-      - Pre-registration template: experiments/pre-registration-template.md
+      - Overview: experiments/index.md
       - Longitudinal-mode null test: experiments/longitudinal-mode-null-test.md
       - Blinded RV replication: experiments/blinded-rv-protocol.md
       - Tesla coil efficiency: experiments/tesla-coil-efficiency.md
       - Schumann observation: experiments/schumann-observation.md
       - Kozyrev torsion-balance null test: experiments/kozyrev-torsion-balance.md
-  - Tesla:
+  - Reading room:
+      - 12-week guide: study/study-guide.md
+      - Timeline: study/timeline.md
+      - Glossary: study/glossary.md
+      - Whittaker vol. 1 plan: study/whittaker-vol1-reading-plan.md
+      - Whittaker vol. 2 link-only: study/whittaker-vol2-link-only.md
+      - Bibliography: bibliography/bibliography.md
+  - Appendices:
       - Patent index: tesla/patent-index.md
-      - Patent families: tesla/patent-families.md
-  - Bibliography: bibliography/bibliography.md
-  - Figures:
-      - Overview: figures/README.md
       - Simulation review: figures/simulations.md

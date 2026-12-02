@@ -1,0 +1,76 @@
+# Tesla: the engineering is real; the scalar reading is not
+
+Tesla's reputation survives on two different things: equipment that worked and
+claims that outran it. The polyphase motor, the Tesla coil, and high-frequency
+resonant transfer are engineering. The idea that the same apparatus launched a
+non-Hertzian scalar wave through the Earth is a separate claim, and the patents
+do not demonstrate it.
+
+## The archive correction
+
+The Internet Archive item often cited as `us-613809` is not a single patent. It
+is an uploader bundle of 111 Tesla patent PDFs; the item date `1928-01-03` is
+the latest grant in the set. Two records get conflated:
+
+| Patent | Title | Filed | Granted |
+|---|---|---|---|
+| US334823 | Commutator for Dynamo-Electric Machines | 1885-05-06 | 1886-01-26 |
+| US613809 | Method of and Apparatus for Controlling Mechanism of Moving Vessels or Vehicles | 1898-07-01 | 1898-11-08 |
+
+US613809 is the wireless remote-control patent. US334823 is an early dynamo
+patent that happens to sit in the same bundle. The generated catalog is in
+[the patent index](../tesla/patent-index.md); the grouping is in
+[patent families](../tesla/patent-families.md).
+
+## The three real engineering cores
+
+**Resonant near-field coupling.** Two high-Q LC circuits exchange energy
+efficiently when their frequencies match and their coupling is strong enough.
+The efficiency falls with distance, and the model has no gain channel. The
+[coupled-resonator demo](../lab/tesla-resonator.md) shows the exchange; the
+full argument is in [the Tesla essay](../essays/0002-tesla-wireless-power.md).
+
+**The Earth-ionosphere cavity.** The Earth-ionosphere system supports ELF
+resonances. The ideal perfect-conductor estimate is
+
+\[
+f_n=\frac{c}{2\pi R}\sqrt{n(n+1)},
+\]
+
+which gives about 10.6 Hz for \(n=1\). The observed fundamental is near 7.8 Hz.
+The difference is a limitation of the toy cavity model, not evidence of a scalar
+channel. The [Schumann demo](../lab/schumann-cavity.md) makes the gap visible.
+
+**Near field versus radiation.** A Hertzian dipole has \(1/r^3\), \(1/r^2\),
+and \(1/r\) terms. Only the transverse \(1/r\) terms radiate. A strong reactive
+near field is not a new propagating mode. The
+[near/far demo](../lab/near-far-dipole.md) separates the regimes.
+
+## What would make it non-Hertzian?
+
+Tesla used language such as "non-Hertzian" and "earth resonance." There are four
+readings:
+
+- near-field inductive coupling, which Hertzian theory already describes;
+- ground-return or surface-wave propagation;
+- ELF cavity modes in the Earth-ionosphere waveguide;
+- a genuine longitudinal vacuum mode, which would require a photon mass or a
+  medium.
+
+The first three are real engineering or geophysics. The fourth is the strong
+claim, and it needs a distinct signature: the Proca dispersion, or a
+medium-dependent mode that disappears in vacuum. The patents describe apparatus
+and claims, not that signature.
+
+## What would decide it
+
+A calibrated two-coil efficiency measurement versus distance and frequency,
+with input power, load power, and all losses measured, would test the
+conventional near-field model. A scalar channel would need a distance or
+shielding dependence that the conventional model cannot fit. The
+[Tesla coil efficiency protocol](../experiments/tesla-coil-efficiency.md) and
+[Schumann observation protocol](../experiments/schumann-observation.md) specify
+the measurements.
+
+The corpus supports real resonant engineering. It does not support over-unity,
+free energy, or a demonstrated scalar channel.

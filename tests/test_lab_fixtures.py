@@ -44,3 +44,18 @@ def test_fixture_is_labeled_as_toy_model() -> None:
     assert "Toy models, not measurements." in data["note"]
     assert data["gauge"]["max_abs_E_diff"] == 0.0
     assert data["gauge"]["max_abs_cB_diff"] == 0.0
+
+
+def test_fixture_covers_the_new_demos_and_the_wavelength_regression() -> None:
+    data = json.loads(FIXTURE_PATH.read_text(encoding="utf-8"))
+    counts = data["transverse_wave"]["crest_counts"]
+    assert counts["12"] == 2
+    assert counts["8"] == 3
+    assert counts["6"] == 4
+    assert counts["6"] != counts["12"]
+    assert len(data["tesla"]["couplings"]) == len(data["tesla"]["efficiencies"])
+    assert data["tesla"]["quality_factor"] > 0
+    assert data["schumann"]["ideal_frequencies_hz"][0] > data["schumann"]["observed_frequencies_hz"][0]
+    assert data["snr"]["false_alarm_threshold_1e-6"] > 4
+    assert data["kozyrev"]["weight_ratio_25_700000"] > 0
+    assert data["kozyrev"]["delay_1au_s"] > 0

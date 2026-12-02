@@ -28,7 +28,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 
-from sims.common import C, save_figure, save_json
+from sims.common import INK, C, save_figure, save_json
 from sims.proca_dispersion import longitudinal_fraction, required_mass_for_frequency
 
 AXIS = np.array([0.0, 0.0, 1.0])
@@ -238,7 +238,7 @@ def main() -> int:
         for mass in (0.0, 1e-18, 1e-12, 1e-7):
             values = np.array([proca_longitudinal_fraction(kv, mass) for kv in k_values])
             ax2.plot(frequencies, values, label=f"$m_\\gamma={mass:g}$ eV")
-        ax2.axvline(1e8, color="k", linestyle="--", label="100 MHz")
+        ax2.axvline(1e8, color=INK, linestyle="--", label="100 MHz")
         ax2.set_xscale("log")
         ax2.set_xlabel("frequency (Hz)")
         ax2.set_ylabel(r"longitudinal weight $(\omega_0/\omega)^2$")

@@ -21,12 +21,30 @@ if str(ROOT) not in sys.path:
     sys.path.insert(0, str(ROOT))
 
 from sims.common import EPS0, EV_J, HBAR_J_S, MU0, C  # noqa: E402
+from sims.detection_snr import (  # noqa: E402
+    false_alarm_threshold,
+    matched_filter_snr,
+    minimum_detectable_amplitude,
+)
+from sims.earth_ionosphere import (  # noqa: E402
+    EARTH_RADIUS_M,
+    OBSERVED_HZ,
+    schumann_frequencies,
+)
 from sims.gauge_invariance import (  # noqa: E402
     fields_from_potentials,
     potentials,
 )
 from sims.gauge_invariance import (  # noqa: E402
     wavenumber as gauge_wavenumber,
+)
+from sims.kozyrev_causal import (  # noqa: E402
+    AU_M,
+    C2_M_S,
+    LY_M,
+    delay_seconds,
+    frame_dragging,
+    weight_ratio,
 )
 from sims.near_far_field import dipole_fields, local_slope  # noqa: E402
 from sims.proca_dispersion import (  # noqa: E402
@@ -42,6 +60,11 @@ from sims.te_tm_decomposition import (  # noqa: E402
     te_tm_basis,
     transverse_basis,
     wavenumber,
+)
+from sims.tesla_resonator import (  # noqa: E402
+    normal_mode_frequencies,
+    quality_factor,
+    steady_state_efficiency,
 )
 
 FIXTURE_PATH = ROOT / "docs" / "assets" / "js" / "lab-fixtures.json"
@@ -132,6 +155,23 @@ def build_fixtures() -> dict:
             }
         )
 
+    tesla_k = [0.01, 0.05, 0.1, 0.2, 0.5]
+    tesla_w0 = 1.0 / np.sqrt(1e-3 * 1e-9)
+    tesla_efficiency = [
+        steady_state_efficiency(tesla_w0, 1e-3, 1e-9, 1e-3, 1e-9, k, 1.0, 1.0)
+        for k in tesla_k
+    ]
+    tesla_w_minus, tesla_w_plus = normal_mode_frequencies(1e-3, 1e-9, 1e-3, 1e-9, 0.1)
+    tesla_q = quality_factor(1e-3, 1e-9, 1.0)
+
+    schumann_ideal = schumann_frequencies(5, EARTH_RADIUS_M)
+    snr_threshold = false_alarm_threshold(1e-6)
+    snr_durations = [1.0, 10.0, 100.0, 1_000.0, 10_000.0]
+    snr_noise = 1e-12
+    snr_values = [matched_filter_snr(1e-12, snr_noise, t) for t in snr_durations]
+
+    kozyrev_frame = frame_dragging()
+
     return {
         "schema_version": 1,
         "generated_by": "scripts/export_lab_fixtures.py",
@@ -195,6 +235,46 @@ def build_fixtures() -> dict:
             "e_theta_over_A": _floats(np.abs(np.real(e_theta)) / amplitude),
             "b_phi_normalized": _floats(np.abs(np.real(b_phi)) / b_scale),
             "slopes": {key: float(value) for key, value in dipole_slopes.items()},
+        },
+        "transverse_wave": {
+            "span": 24,
+            "crest_counts": {
+                str(value): max(1, int(24 // value)) for value in (12, 8, 6, 4, 3)
+            },
+        },
+        "tesla": {
+            "quality_factor": float(tesla_q),
+            "normal_modes_rad_s": [float(tesla_w_minus), float(tesla_w_plus)],
+            "couplings": [float(value) for value in tesla_k],
+            "efficiencies": [float(value) for value in tesla_efficiency],
+        },
+        "schumann": {
+            "earth_radius_m": float(EARTH_RADIUS_M),
+            "ideal_frequencies_hz": _floats(schumann_ideal),
+            "observed_frequencies_hz": [float(value) for value in OBSERVED_HZ],
+        },
+        "snr": {
+            "false_alarm_threshold_1e-6": float(snr_threshold),
+            "noise_asd": float(snr_noise),
+            "durations_s": [float(value) for value in snr_durations],
+            "snr_values": [float(value) for value in snr_values],
+            "minimum_detectable_amplitude_1s": float(
+                minimum_detectable_amplitude(snr_noise, 1.0, snr_threshold)
+            ),
+            "minimum_detectable_amplitude_1e6s": float(
+                minimum_detectable_amplitude(snr_noise, 1e6, snr_threshold)
+            ),
+        },
+        "kozyrev": {
+            "c2_m_s": float(C2_M_S),
+            "weight_ratio_25_700000": float(weight_ratio()),
+            "delay_1m_s": float(delay_seconds(1.0)),
+            "delay_10m_s": float(delay_seconds(10.0)),
+            "delay_1au_s": float(delay_seconds(AU_M)),
+            "delay_sirius_years": float(delay_seconds(8.6 * LY_M) / (365.25 * 24 * 3600)),
+            "frame_dragging": {
+                key: float(value) for key, value in kozyrev_frame.items()
+            },
         },
     }
 

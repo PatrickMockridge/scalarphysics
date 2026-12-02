@@ -106,7 +106,8 @@ frequency is therefore an exclusion measurement, not a plausible discovery
 search. The protocol is
 [the longitudinal-mode null test](../experiments/longitudinal-mode-null-test.md).
 
-![Proca dispersion and the mass required for a 100 MHz longitudinal mode](../figures/proca_dispersion.png)
+![Proca dispersion and the mass required for a 100 MHz longitudinal mode](../figures/proca_dispersion.png#only-light)
+![Proca dispersion and the mass required for a 100 MHz longitudinal mode](../figures/proca_dispersion-dark.png#only-dark)
 
 *The dispersion and the mass required for a longitudinal mode at a given
 frequency. The curve is a model constraint, not a detection; the massless

@@ -19,7 +19,7 @@ from pathlib import Path
 import matplotlib.pyplot as plt
 import numpy as np
 
-from sims.common import EV_J, HBAR_J_S, C, save_figure, save_json
+from sims.common import EV_J, HBAR_J_S, INK, C, save_figure, save_json
 
 PDG_BOUND_EV = 1e-18
 
@@ -90,7 +90,7 @@ def main() -> int:
         frequencies = np.logspace(0, 11, 300)
         required = np.array([required_mass_for_frequency(f) for f in frequencies])
         ax2.loglog(frequencies, required, label="required $m_\\gamma$")
-        ax2.axhline(PDG_BOUND_EV, color="k", linestyle="--", label="PDG bound")
+        ax2.axhline(PDG_BOUND_EV, color=INK, linestyle="--", label="PDG bound")
         ax2.set_xlabel("frequency (Hz)")
         ax2.set_ylabel("$m_\\gamma$ (eV/$c^2$)")
         ax2.set_title("Mass required for a longitudinal mode")

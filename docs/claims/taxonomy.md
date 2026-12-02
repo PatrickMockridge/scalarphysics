@@ -1,34 +1,12 @@
 # Scalar-wave claim taxonomy
 
 Each claim is steelmanned, formalized, and assigned an evidence tier and status.
-The tiers are defined in [the evidence-tier note](../methodology/evidence-tiers.md);
-the protocol is in [the editorial stance](../methodology/editorial-stance.md).
-For the cross-claim synthesis, see [the evidence map](../essays/0004-evidence-map.md).
-For test designs, see [the experiment protocols](../experiments/pre-registration-template.md).
-
-## Matrix
-
-<!-- BEGIN GENERATED: taxonomy.matrix -->
-| ID | Claim | Strongest steelman | Tier | Status |
-|---|---|---|---|---|
-| `whittaker-decomposition` | A source-free EM field can be expressed by two scalar potentials. | Exact TE/TM representation; a powerful calculational decomposition. | T1 | `established` mathematics |
-| `light-scalar-field` | A new light scalar couples to EM or matter. | Well-motivated dark-sector physics (axion-like couplings). | T1 constraints | No detection; tightly constrained |
-| `longitudinal-vacuum` | Vacuum supports longitudinal/scalar EM waves. | A Proca mass or Lorentz violation gives a longitudinal mode. | T1 constraints | No evidence; \(m_\gamma<10^{-18}\) eV/\(c^2\) |
-| `tesla-non-hertzian` | Tesla used non-Hertzian earth/resonant transmission. | Near-field resonant coupling and the Earth-ionosphere cavity are real. | T2/T4 | Engineering core `supported`; scalar interpretation `unsupported` |
-| `stargate-scalar-thought` | Stargate frames thought as scalar, enabling remote viewing; cybernetics extends it. | A coherent programmatic theory would connect psi, scalar fields, and control. | T4/T6 | `unsubstantiated` as physics; partially documented as a candidate mechanism |
-| `stargate-rv` | Stargate demonstrated anomalous cognition. | A funded program reported statistical anomalies. | T4 | `contested` / no reliable evidence under controls |
-| `kautz-thoughts` | Thoughts themselves are scalar waves. | Neural activity has electromagnetic correlates. | T6 | `unsubstantiated` |
-| `zero-point-extraction` | Vacuum energy can be extracted as net work. | Casimir and Lamb effects are real. | T1/T5 | Vacuum energy `established`; extraction `unsupported` |
-| `electrogravitics` | Asymmetric capacitors produce gravity-like thrust. | Ion wind produces real thrust. | T1/T5 | Conventional ion wind; no antigravity |
-| `kozyrev-causal-mechanics` | Time's pattern/density is a physical pseudo-scalar causal agent; rotation couples to it. | A parity-odd scalar coupled to rotation and entropy is coherent and testable; the laboratory effect has been tested and not found. | T0/T1/T4/T5 | `unsupported`; primary effect falsified; reconstruction only |
-<!-- END GENERATED: taxonomy.matrix -->
+The tiers and status vocabulary are defined in
+[How claims are judged](how-we-grade.md). For the cross-claim synthesis, see
+[the evidence map](../essays/0004-evidence-map.md). For test designs, see
+[the experiment protocols](../experiments/index.md).
 
 ## whittaker-decomposition
-
-!!! note "QLF crosswalk"
-    See [what QLF does and does not supply](../analysis/qlf/crosswalk.md#whittaker-decomposition).
-    The crosswalk is structural context only; it does not change this
-    claim's status or tier.
 
 - **Steelman:** every source-free electromagnetic field admits an exact
   two-scalar (Hertz) representation. This is a useful TE/TM decomposition and a
@@ -50,11 +28,6 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
 
 ## light-scalar-field
 
-!!! note "QLF crosswalk"
-    See [what QLF does and does not supply](../analysis/qlf/crosswalk.md#light-scalar-field).
-    The crosswalk is structural context only; it does not change this
-    claim's status or tier.
-
 - **Steelman:** a light scalar coupled to \(F_{\mu\nu}\tilde F^{\mu\nu}\) or to
   matter is a legitimate dark-sector hypothesis, not automatically pseudoscience.
 - **Formalization:** \(\mathcal L\supset \frac12(\partial\phi)^2-\frac12m_\phi^2\phi^2+\frac{g}{4}\phi F\tilde F\)
@@ -71,11 +44,6 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
 - **Sources:** `goldhaber-nieto-2010`, `pdg-2025-photon`.
 
 ## longitudinal-vacuum
-
-!!! note "QLF crosswalk"
-    See [what QLF does and does not supply](../analysis/qlf/crosswalk.md#longitudinal-vacuum).
-    The crosswalk is structural context only; it does not change this
-    claim's status or tier.
 
 - **Steelman:** if the photon has a small mass, the Proca field has three
   polarizations; the longitudinal mode is a real physical possibility.
@@ -98,11 +66,6 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
 - **Sources:** `pdg-2025-photon`, `goldhaber-nieto-2010`, `proca-1936`.
 
 ## tesla-non-hertzian
-
-!!! note "QLF crosswalk"
-    See [what QLF does and does not supply](../analysis/qlf/crosswalk.md#tesla-non-hertzian).
-    The crosswalk is structural context only; it does not change this
-    claim's status or tier.
 
 - **Steelman:** Tesla's high-Q resonant coupling, near-field power transfer, and
   Earth-ionosphere cavity ideas are physically meaningful. Modern wireless power
@@ -129,11 +92,6 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
 - **Sources:** Tesla patents; `schumann-1952`.
 
 ## stargate-scalar-thought
-
-!!! note "QLF crosswalk"
-    See [what QLF does and does not supply](../analysis/qlf/crosswalk.md#stargate-scalar-thought).
-    The crosswalk is structural context only; it does not change this
-    claim's status or tier.
 
 - **Steelman:** Stargate's operational theory treats consciousness/thought as a
   scalar-field phenomenon; remote viewing is a coupling between minds through
@@ -167,11 +125,6 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
 
 ## stargate-rv
 
-!!! note "QLF crosswalk"
-    See [what QLF does and does not supply](../analysis/qlf/crosswalk.md#stargate-rv).
-    The crosswalk is structural context only; it does not change this
-    claim's status or tier.
-
 - **Steelman:** the program was real, funded, and reported some statistically
   interesting results; the documents deserve historical study.
 - **Formalization:** forced-choice/free-response protocols, hit rate \(p\),
@@ -194,11 +147,6 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
 
 ## kautz-thoughts
 
-!!! note "QLF crosswalk"
-    See [what QLF does and does not supply](../analysis/qlf/crosswalk.md#kautz-thoughts).
-    The crosswalk is structural context only; it does not change this
-    claim's status or tier.
-
 - **Steelman:** neural activity has electromagnetic correlates, and
   bioelectromagnetics is a real field.
 - **Formalization:** specify a field equation, coupling to neural tissue, and an
@@ -216,11 +164,6 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
 
 ## zero-point-extraction
 
-!!! note "QLF crosswalk"
-    See [what QLF does and does not supply](../analysis/qlf/crosswalk.md#zero-point-extraction).
-    The crosswalk is structural context only; it does not change this
-    claim's status or tier.
-
 - **Steelman:** quantum vacuum energy is real; Casimir and Lamb effects are
   measured.
 - **Formalization:** QED vacuum energy, Casimir force, energy conditions.
@@ -237,11 +180,6 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
 
 ## electrogravitics
 
-!!! note "QLF crosswalk"
-    See [what QLF does and does not supply](../analysis/qlf/crosswalk.md#electrogravitics).
-    The crosswalk is structural context only; it does not change this
-    claim's status or tier.
-
 - **Steelman:** asymmetric capacitors produce thrust (Biefeld-Brown), and
   high-voltage phenomena are real.
 - **Formalization:** electrohydrodynamic ion wind and momentum flux.
@@ -256,11 +194,6 @@ For test designs, see [the experiment protocols](../experiments/pre-registration
 - **Sources:** `bahder-fazi-2003`.
 
 ## kozyrev-causal-mechanics
-
-!!! note "QLF crosswalk"
-    See [what QLF does and does not supply](../analysis/qlf/crosswalk.md#kozyrev-causal-mechanics).
-    The crosswalk is structural context only; it does not change this
-    claim's status or tier.
 
 - **Steelman:** a parity-odd scalar coupled to rotation and entropy is a
   coherent, testable hypothesis. Kozyrev's linear force law is a definite
@@ -302,3 +235,22 @@ A mathematical representation (`whittaker-decomposition`) can be true while a
 physical channel claim (`longitudinal-vacuum`) is false or unobserved. Keep the
 two separate. A document can show that a program considered a mechanism
 (`stargate-scalar-thought`) without showing that the mechanism works.
+
+## Reference
+
+### Claim matrix
+
+<!-- BEGIN GENERATED: taxonomy.matrix -->
+| ID | Claim | Strongest steelman | Tier | Status |
+|---|---|---|---|---|
+| `whittaker-decomposition` | A source-free EM field can be expressed by two scalar potentials. | Exact TE/TM representation; a powerful calculational decomposition. | T1 | `established` mathematics |
+| `light-scalar-field` | A new light scalar couples to EM or matter. | Well-motivated dark-sector physics (axion-like couplings). | T1 constraints | No detection; tightly constrained |
+| `longitudinal-vacuum` | Vacuum supports longitudinal/scalar EM waves. | A Proca mass or Lorentz violation gives a longitudinal mode. | T1 constraints | No evidence; \(m_\gamma<10^{-18}\) eV/\(c^2\) |
+| `tesla-non-hertzian` | Tesla used non-Hertzian earth/resonant transmission. | Near-field resonant coupling and the Earth-ionosphere cavity are real. | T2/T4 | Engineering core `supported`; scalar interpretation `unsupported` |
+| `stargate-scalar-thought` | Stargate frames thought as scalar, enabling remote viewing; cybernetics extends it. | A coherent programmatic theory would connect psi, scalar fields, and control. | T4/T6 | `unsubstantiated` as physics; partially documented as a candidate mechanism |
+| `stargate-rv` | Stargate demonstrated anomalous cognition. | A funded program reported statistical anomalies. | T4 | `contested` / no reliable evidence under controls |
+| `kautz-thoughts` | Thoughts themselves are scalar waves. | Neural activity has electromagnetic correlates. | T6 | `unsubstantiated` |
+| `zero-point-extraction` | Vacuum energy can be extracted as net work. | Casimir and Lamb effects are real. | T1/T5 | Vacuum energy `established`; extraction `unsupported` |
+| `electrogravitics` | Asymmetric capacitors produce gravity-like thrust. | Ion wind produces real thrust. | T1/T5 | Conventional ion wind; no antigravity |
+| `kozyrev-causal-mechanics` | Time's pattern/density is a physical pseudo-scalar causal agent; rotation couples to it. | A parity-odd scalar coupled to rotation and entropy is coherent and testable; the laboratory effect has been tested and not found. | T0/T1/T4/T5 | `unsupported`; primary effect falsified; reconstruction only |
+<!-- END GENERATED: taxonomy.matrix -->

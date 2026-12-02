@@ -4,18 +4,31 @@ import { readFileSync } from "node:fs";
 
 import {
   C,
+  DISPLAY_SPAN,
   EPS0,
   EV_J,
   HBAR_J_S,
   MU0,
+  coupledResonatorState,
+  crestCount,
   dipoleFieldsNormalized,
   dipoleLocalSlope,
   gaugeRepresentatives,
+  kozyrevDelaySeconds,
+  kozyrevFrameDraggingRatio,
+  kozyrevWeightRatio,
+  matchedFilterSnr,
+  minimumDetectableAmplitude,
+  phaseMarker,
   procaLongitudinalFraction,
   requiredMassForFrequency,
+  resonatorEfficiency,
+  schumannFrequency,
   sectorFractions,
   teTmBasis,
   transverseBasis,
+  transverseWave,
+  wavePhase,
   wavenumber,
 } from "../../docs/assets/js/lib/physics.mjs";
 
@@ -37,6 +50,21 @@ function closeVector(actual, expected, tolerance = 1e-10) {
   assert.equal(actual.length, expected.length);
   actual.forEach((value, index) => close(value, expected[index], tolerance));
 }
+
+test("fixed display span makes wavelength visible", () => {
+  assert.equal(DISPLAY_SPAN, 24);
+  const counts = [12, 8, 6, 4, 3].map((lambda) =>
+    crestCount({ lambda, span: DISPLAY_SPAN }),
+  );
+  assert.deepEqual(counts, [2, 3, 4, 6, 8]);
+
+  const short = transverseWave({ lambda: 12, z: 1, t: 0 });
+  const long = transverseWave({ lambda: 6, z: 1, t: 0 });
+  assert.ok(Math.abs(short.eX - long.eX) > 0.1);
+  assert.ok(Math.abs(wavePhase({ lambda: 12, z: 1 }) - wavePhase({ lambda: 6, z: 1 })) > 0.1);
+  assert.equal(phaseMarker({ t: -1, span: DISPLAY_SPAN }), DISPLAY_SPAN - 1);
+  assert.equal(phaseMarker({ t: 25, span: DISPLAY_SPAN }), 1);
+});
 
 test("browser constants match the Python fixture", () => {
   close(C, fixture.constants.C, 0);
@@ -107,6 +135,79 @@ test("Proca weight and required mass match Python", () => {
       1e-9,
     );
   }
+});
+
+test("Tesla resonator model matches Python", () => {
+  const { quality_factor, normal_modes_rad_s, couplings, efficiencies } = fixture.tesla;
+  close(resonatorEfficiency({ coupling: 0.1, qualityFactor: quality_factor }), 0.9999, 1e-6);
+  couplings.forEach((coupling, index) => {
+    close(
+      resonatorEfficiency({ coupling, qualityFactor: quality_factor }),
+      efficiencies[index],
+      1e-12,
+    );
+  });
+  const modes = coupledResonatorState({ coupling: 0.1, t: 0, omega0: 1 });
+  const omega0 = 1 / Math.sqrt(1e-3 * 1e-9);
+  close(modes.omegaMinus, normal_modes_rad_s[0] / omega0, 1e-6);
+  close(modes.omegaPlus, normal_modes_rad_s[1] / omega0, 1e-6);
+  const later = coupledResonatorState({ coupling: 0.1, t: 1, omega0: 1 });
+  assert.ok(Math.abs(later.energy2 - later.energy1) >= 0);
+});
+
+test("Schumann and SNR models match Python", () => {
+  fixture.schumann.ideal_frequencies_hz.forEach((expected, index) => {
+    close(
+      schumannFrequency({ n: index + 1, radius: fixture.schumann.earth_radius_m }),
+      expected,
+      1e-10,
+    );
+  });
+  assert.ok(
+    Math.abs(
+      schumannFrequency({ n: 1 }) - fixture.schumann.observed_frequencies_hz[0],
+    ) > 1,
+  );
+  const { noise_asd, durations_s, snr_values } = fixture.snr;
+  const threshold = fixture.snr["false_alarm_threshold_1e-6"];
+  durations_s.forEach((duration, index) => {
+    close(
+      matchedFilterSnr({ amplitude: 1e-12, noiseAsd: noise_asd, duration }),
+      snr_values[index],
+      1e-12,
+    );
+  });
+  close(
+    minimumDetectableAmplitude({
+      noiseAsd: noise_asd,
+      duration: 1,
+      threshold,
+    }),
+    fixture.snr.minimum_detectable_amplitude_1s,
+    1e-12,
+  );
+});
+
+test("Kozyrev arithmetic matches Python", () => {
+  const expected = fixture.kozyrev;
+  close(
+    kozyrevWeightRatio({ u: 25, c2: expected.c2_m_s }),
+    expected.weight_ratio_25_700000,
+    1e-12,
+  );
+  close(
+    kozyrevDelaySeconds({ distanceM: 1, c2: expected.c2_m_s }),
+    expected.delay_1m_s,
+    1e-12,
+  );
+  close(
+    kozyrevDelaySeconds({ distanceM: 1.495978707e11, c2: expected.c2_m_s }),
+    expected.delay_1au_s,
+    1e-12,
+  );
+  const frame = kozyrevFrameDraggingRatio({ u: 25 });
+  close(frame.ratioClaimedToGr, expected.frame_dragging.ratio_claimed_to_gr, 1e-9);
+  assert.ok(frame.ratioClaimedToGr > 1e8);
 });
 
 test("normalized dipole fields and slopes match Python", () => {

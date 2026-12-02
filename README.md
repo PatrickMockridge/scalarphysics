@@ -22,7 +22,9 @@ The editorial stance is **sympathetic exploration**. Each claim is steelmanned,
 formalized, and turned into a predicted signature before the known constraints
 and a feasible test are recorded. "The source says X" is kept distinct from
 "the editor assesses X." No claim is accepted because it is interesting, and
-none is rejected because it is unconventional.
+none is rejected because it is unconventional. The contributor rules live in
+[CONTRIBUTING.md](CONTRIBUTING.md) and `editorial/`; the reader-facing summary is
+[How claims are judged](docs/claims/how-we-grade.md).
 
 ## What this repository is not
 
@@ -51,23 +53,23 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | Path | Contents |
 |---|---|
 | `docs/maxwell/` | Maxwell 1865 → Heaviside/Hertz → gauge → Whittaker → Proca, and the bridge to Tesla/Stargate |
-| `docs/lab/` | Five browser-only interactive toy models; illustrations, not measurements |
+| `docs/lab/` | Nine browser-only interactive toy models; illustrations, not measurements |
 | `docs/assets/js/lib/physics.mjs` | Pure browser formulas used by the lab; parity-tested against `sims/` |
 | `docs/assets/vendor/mathjax/` | Self-hosted MathJax 3.2.2 SVG bundle (Apache-2.0) and its license |
-| `docs/methodology/math-formatting.md` | Equation delimiters, display-block rules, table pipes, and the math audit |
+| `editorial/` | Contributor-only editorial stance, review checklist, math-formatting rules, and evidence tiers; not published |
+| `docs/claims/how-we-grade.md` | Reader-facing tiers, status vocabulary, and upgrade conditions |
 | `docs/essays/0001-whittaker-two-potentials.md` | The two-scalar representation and why it is not scalar radiation |
 | `docs/essays/0002-tesla-wireless-power.md` | Tesla's patents, near-field power, earth resonance, and the archive-item correction |
 | `docs/essays/0003-stargate-scalar-thought.md` | The Stargate scalar-thought hypothesis, corpus triage, and provenance |
+| `docs/claims/index.md` | Ten claims, the strongest version of each, and the decisive number |
 | `docs/claims/taxonomy.md` | Claim matrix and dossiers with evidence tiers and tests |
 | `claims/` | Typed claim ledger, frozen status baseline, constants, and the pinned QLF crosswalk |
-| `docs/analysis/qlf/` | Per-claim QLF physics crosswalk: what QLF does and does not supply |
 | `lean/` | Host Lean 4 + Mathlib proof package, axiom audit, and pinned manifest |
 | `claims/proof-registry.yml` | Canonical theorem/certificate registry with model tags and grades |
-| `docs/formal/` | Proof grading, generated registry, EM, scalar, Kozyrev, and limits |
+| `docs/formal/` | Machine-checked EM, scalar, Kozyrev, and limits |
 | `docs/kozyrev/` | Kozyrev overview, claims, sources, and reception |
-| `docs/methodology/` | Editorial stance, evidence tiers, review checklist |
-| `docs/study/` | Whittaker reading plan, timeline, 12-week study guide |
-| `docs/tesla/patent-index.md` | Generated index of the 111 local Tesla patents |
+| `docs/study/` | Glossary, timeline, Whittaker reading plan, 12-week study guide |
+| `docs/tesla/patent-index.md` | Generated index of the 111 local Tesla patents (appendix) |
 | `sources/catalog/` | Source metadata, licenses, hashes, and relevance notes |
 | `sources/analysis/` | Generated Stargate corpus concordance and provenance triage |
 | `scripts/` | Fetch, validate, checksum, patent-index, and corpus-analysis tools |
@@ -178,8 +180,9 @@ Milestone 2 (evidence hardening):
 - claim/source validator, experiment protocols, and evidence map;
 - a Maxwell-to-scalar foundations section with gauge-invariance and TE/TM
   decomposition checks;
-- an embedded interactive lab with five Canvas 2D toy models, Python-generated
-  parity fixtures, and a GitHub Pages workflow;
+- an embedded interactive lab with nine Canvas 2D toy models (including Tesla,
+  Schumann, detection-SNR, and Kozyrev consistency), Python-generated parity
+  fixtures, a wavelength-domain regression test, and a light/dark theme;
 - a typed claim ledger, a frozen status baseline, and a per-claim QLF physics
   crosswalk that grades formal results without changing empirical status;
 - a host Lean 4 + Mathlib proof layer with an exact `#print axioms` audit, a

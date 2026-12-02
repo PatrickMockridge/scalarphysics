@@ -1,36 +1,40 @@
 # Formal proofs: what is machine-checked
 
-This section records the host Lean 4 proof layer. It is deliberately separate
-from the QLF crosswalk: QLF is a pinned donor with its own audit, while these
-theorems are proved in this repository against the same Lean/Mathlib pin.
+The host Lean 4 package records what a stated model implies. It does not prove
+that the model is nature, and no formal result changes a claim's empirical
+status.
 
-The central distinction is:
+The useful distinction is between three kinds of statement:
 
 - a **model theorem** says what a stated model implies;
 - a **no-go theorem** says that a stated model cannot have a claimed property;
 - an **empirical claim** is not proved by either.
 
-No formal result changes a claim's status or tier. The proof registry records
-the model, assumptions, grade, and exact Lean axiom footprint for every entry.
+Every entry is tagged with its model, assumptions, grade, and exact Lean axiom
+footprint. The canonical registry is
+[`claims/proof-registry.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/claims/proof-registry.yml);
+the generated table and the audit rules stay in the repository but are not part
+of the public reading path.
 
-## Pages
+## What is proved
 
-- [Grading](grading.md): what `F`, `F-CANDIDATE`, `READING`, `N`, and `NONE`
-  mean, and how the audit works.
-- [Proof registry](proof-registry.md): the generated entry table.
-- [Electromagnetism](electromagnetism.md): gauge, Whittaker/TE-TM, Proca, and
-  the two-mode count.
-- [Scalar hypotheses](scalar-hypotheses.md): derivative coupling, longitudinal
-  no-go, and the remaining scalar claims.
-- [Kozyrev reconstruction](kozyrev.md): the C10 model, force law, and no-gos.
-- [Limits](limits.md): what is not formalizable and why.
+- **Electromagnetism:** gauge invariance at the mode level, Whittaker/TE-TM
+  reconstruction, the two-polarization count, and the Proca mass/no-mass
+  dichotomy. See [Electromagnetism](electromagnetism.md).
+- **Scalar hypotheses:** derivative-coupling no-force, the massless longitudinal
+  no-go, the passive no-work lemma, and the link-budget bound. See
+  [Scalar hypotheses](scalar-hypotheses.md).
+- **Kozyrev reconstruction:** the force pair, the pseudo-scalar parity behaviour,
+  the arithmetic ratios, the finite-speed delay, and the internal no-gos. See
+  [Kozyrev reconstruction](kozyrev.md).
 
-## Scope
+## What is not
+
+Kautz's "thoughts are scalar waves" has no field equation, coupling, or
+encoding. The remote-viewing claims are statistical, not a physical mechanism.
+The interpretive material is recorded as not formalizable rather than dressed
+up as a theorem. [Limits](limits.md) lists the residue.
 
 The Lean package is `lean/` with toolchain `leanprover/lean4:v4.34.0-rc1` and
-the Mathlib revision pinned in `lean/lake-manifest.json`. QLF is not imported
-or built. The package's root module is `ScalarPhysics`; `lean/Audit.lean`
-contains one `#print axioms` line per registry theorem.
-
-The host proof grade is not a QLF grade. A QLF `F` requires QLF's own audit;
-a host `F` requires the host audit. The two are reported in separate columns.
+the Mathlib revision pinned in `lean/lake-manifest.json`. QLF is not imported or
+built. A host grade is not a QLF grade; the two are reported separately.

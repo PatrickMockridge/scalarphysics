@@ -31,7 +31,7 @@ a reading, a note, and a check.
 
 - [Glossary](glossary.md)
 - [Claim taxonomy](../claims/taxonomy.md)
-- [Evidence tiers](../methodology/evidence-tiers.md)
+- [How claims are judged](../claims/how-we-grade.md)
 
 ## Rules
 

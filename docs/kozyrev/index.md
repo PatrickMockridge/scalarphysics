@@ -1,16 +1,15 @@
-# Nikolai Kozyrev: causal mechanics and the time-density claim
+# Nikolai Kozyrev: a beautiful model that contradicts itself
 
-Nikolai Aleksandrovich Kozyrev (1908–1983) was a Pulkovo Observatory
-astronomer known for observational work and for the controversial "causal
-mechanics" or "theory of time" he developed from the 1950s onward. This
-repository treats his work as a historical and mathematical hypothesis, not as
-an established physical effect.
+Nikolai Aleksandrovich Kozyrev (1908–1983) was a Pulkovo Observatory astronomer
+known for observational work and for the "causal mechanics" or "theory of time"
+he developed from the 1950s. The model is interesting because it is specific
+enough to fail in public: it fixes a force law, a speed, and a list of
+laboratory effects, and the numbers do not fit together.
 
-## What is claimed
+## The claim
 
-Kozyrev's linear model introduces a pseudo-scalar "course of time"
-\(c_2=dx/dt\), a force pair, and an additional force along the axis of a
-rotating body:
+Kozyrev's linear model introduces a pseudo-scalar "course of time" \(c_2\), a
+force pair, and an additional force along the axis of a rotating body:
 
 \[
 \Delta\Phi = +\,j\,\frac{u}{c_2}\,\lvert\Phi_0\rvert,
@@ -19,35 +18,59 @@ rotating body:
 \]
 
 He fitted \(c_2\approx700\pm50\) km/s from gyroscope and pendulum
-observations. Later texts describe a variable "density" or "intensity" of
-time, a claimed \(1/r\) influence, and an instantaneous, unshielded
-transmission that does not carry momentum.
+observations. Later texts describe a variable "density" or "intensity" of time,
+a claimed \(1/r\) influence, and an instantaneous, unshielded transmission that
+does not carry momentum.
 
 The model is incomplete as physics: Kozyrev supplied no field equation,
 gradient formula, Lagrangian, or coupling for time density. Any scalar-field
 version is a reconstruction by this repository, not Kozyrev's derivation.
 
-## What the evidence shows
+## The arithmetic is the problem
 
-- Precision gyroscope-weighing experiments report null results at or below the
-  \(10^{-6}\) level, far below the claimed \(10^{-5}\): Faller et al. (1990),
-  Quinn & Picard (1990), Nitschke & Wilmarth (1990), Imanishi et al. (1991),
-  and Lörincz & Tajmar (2015).
-- The 1960 USSR Academy of Sciences commission found the theory lacking a
-  clear axiomatics, the laboratory precision inadequate, and Saturn's
-  asymmetry absent; Jupiter's apparent asymmetry was attributed to banding.
-- The fitted values are inconsistent: the 1958 formula with the free factor
-  \(\alpha=2\) gives \(700\) km/s, while using the fine-structure value gives
-  about \(2.5\) km/s; the frequently quoted \(2200\) km/s is a different
-  normalization.
-- A finite \(c_2\) gives a positive delay and a \(1/r^2\) radial flux for a
-  static conservative field in three dimensions. The claimed instantaneous
-  \(1/r\) influence requires a different, non-conserved model.
+Three numbers cannot all come from the same formula.
 
-The overall claim is therefore `unsupported`, with the primary laboratory
-effect falsified. The steelman that survives is narrower: a parity-odd scalar
-coupled to rotation or entropy is a coherent hypothesis, and it has been
-tested and not found at the claimed strength.
+- The 1958 relation with the free factor \(\alpha=2\) gives \(c_2=700\) km/s.
+- Using the fine-structure value instead gives about 2.5 km/s.
+- The frequently quoted 2200 km/s is \(\alpha c\), a different normalization,
+  not a second measurement.
+
+The fitted speed also fixes a delay. At \(c_2=700\) km/s, a signal from 1 AU
+takes 2.47 days, and one from Sirius takes about \(3.7\times10^3\) years. The
+claimed instantaneous influence requires \(c_2=\infty\), which contradicts the
+finite value used for the force law.
+
+The claimed \(1/r\) radial influence conflicts with a static conservative field
+in three dimensions: constant flux through a sphere gives \(1/r^2\). A \(1/r\)
+force needs a different, non-conserved model, not the one used to fit the
+laboratory data.
+
+## What the experiments show
+
+Precision gyroscope-weighing experiments report null results at or below the
+\(10^{-6}\) level, far below the claimed \(10^{-5}\): Faller et al. (1990),
+Quinn & Picard (1990), Nitschke & Wilmarth (1990), Imanishi et al. (1991), and
+Lörincz & Tajmar (2015).
+
+The 1960 USSR Academy of Sciences commission found the theory lacking a clear
+axiomatics, the laboratory precision inadequate, and Saturn's asymmetry absent;
+Jupiter's apparent asymmetry was attributed to banding.
+
+Frame dragging is real but not a rescue. At a laboratory rotor speed of 25 m/s,
+the Lense–Thirring acceleration is equivalent to
+\(\Delta m/m\sim4\times10^{-14}\), about \(2\times10^8\) times smaller than the
+claimed \(10^{-5}\).
+
+## What survives
+
+The steelman that survives is narrower: a parity-odd scalar coupled to rotation
+or entropy is a coherent hypothesis, and it has been tested and not found at the
+claimed strength. That is a real physical idea. It is not the 1958 model, and it
+does not inherit the model's evidential problems.
+
+The overall claim is `unsupported`, with the primary laboratory effect
+falsified. The [consistency demo](../lab/kozyrev-consistency.md) lets you move
+\(c_2\) and watch the delay and the contradictions change.
 
 ## Scope and attribution
 
@@ -62,6 +85,7 @@ tested and not found at the claimed strength.
 ## Where to go next
 
 - [C10 in the claim taxonomy](../claims/taxonomy.md#kozyrev-causal-mechanics)
+- [Kozyrev consistency demo](../lab/kozyrev-consistency.md)
 - [Kozyrev torsion-balance protocol](../experiments/kozyrev-torsion-balance.md)
-- `claims/ledger/kozyrev-causal-mechanics.yml` — canonical machine record
-- `sources/catalog/kozyrev.yml` — source metadata and link-only policy
+- [`claims/ledger/kozyrev-causal-mechanics.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/claims/ledger/kozyrev-causal-mechanics.yml)
+- [`sources/catalog/kozyrev.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/kozyrev.yml)

@@ -5,7 +5,7 @@ to its strongest document, its strongest constraint, the next test, and the
 condition that would change its status.
 
 Full dossiers: [claim taxonomy](../claims/taxonomy.md). Protocols:
-[experiments](../experiments/pre-registration-template.md). Corpus:
+[experiments](../experiments/index.md). Corpus:
 [page-aware hits](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_pages.md).
 
 ## Matrix
@@ -76,6 +76,6 @@ physics is unsubstantiated.*
 - For the source text and page cites, open the relevant essay and the
   [page-aware concordance](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_pages.md).
 - For a test design, open the relevant protocol under
-  [experiments](../experiments/pre-registration-template.md).
+  [experiments](../experiments/index.md).
 - If a new result appears, update the status and the upgrade condition, not just
   the prose.

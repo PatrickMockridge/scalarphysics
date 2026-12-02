@@ -175,7 +175,8 @@ See the tests
 and
 [`test_sims_whittaker.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/tests/test_sims_whittaker.py).
 
-![TE/TM power fractions and Proca longitudinal weight](../figures/te_tm_decomposition.png)
+![TE/TM power fractions and Proca longitudinal weight](../figures/te_tm_decomposition.png#only-light)
+![TE/TM power fractions and Proca longitudinal weight](../figures/te_tm_decomposition-dark.png#only-dark)
 
 *Left: a transverse field splits into \(F\) (TM) and \(G\) (TE) power
 fractions, and the fractions sum to one. Right: the Proca longitudinal weight

@@ -96,12 +96,15 @@ def test_search_converter_makes_readable_snippets() -> None:
     )
 
 
-def test_math_page_is_in_nav_and_linked_from_checklist() -> None:
-    page = Path("docs/methodology/math-formatting.md")
+def test_authoring_rules_are_internal_not_published() -> None:
+    page = Path("editorial/math-formatting.md")
     assert page.is_file()
     config = yaml.safe_load(Path("mkdocs.yml").read_text(encoding="utf-8"))
-    assert "methodology/math-formatting.md" in str(config.get("nav", []))
-    checklist = Path("docs/methodology/review-checklist.md").read_text(encoding="utf-8")
+    nav = str(config.get("nav", []))
+    assert "editorial/math-formatting.md" not in nav
+    assert "methodology/math-formatting.md" not in nav
+    assert "claims/how-we-grade.md" in nav
+    checklist = Path("editorial/review-checklist.md").read_text(encoding="utf-8")
     assert "math-formatting.md" in checklist
 
 
