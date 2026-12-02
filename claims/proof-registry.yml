@@ -1016,31 +1016,6 @@ entries:
     scope: Two-level toy model; not a general thermodynamic no-go.
     kill_conditions:
       - A passive two-level state that gains energy from a population swap.
-  - id: stargate-link-budget-lean
-    claim_id: stargate-scalar-thought
-    model: standard-link
-    proof_grade: F
-    audit_status: audited
-    theorem: ScalarPhysics.Scalar.Signal.link_power_double_distance
-    lean_module: ScalarPhysics/Scalar/Signal.lean
-    axiom_footprint: [Classical.choice, Quot.sound, propext]
-    assumptions:
-      - Friis link budget.
-      - Fixed apertures and wavelength.
-    assumption_review:
-      exhaustive: true
-      reviewer: engineering
-      reviewed_at: '2026-12-02'
-    python_certificate: proofs/statistics.py::link_budget
-    constant_refs: []
-    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#stargate-scalar-thought
-    physical_bridge: NOT_APPLICABLE
-    status_effect: adds_constraint
-    empirical_status_effect: none
-    statement: Doubling the distance quarters the Friis received power.
-    scope: Standard link budget; it does not model a hypothetical scalar channel.
-    kill_conditions:
-      - A fixed-aperture channel whose received power does not fall as 1/d^2.
   - id: tesla-lc-modes
     claim_id: tesla-non-hertzian
     model: ideal-cavity
@@ -1132,29 +1107,6 @@ entries:
     empirical_status_effect: none
     statement: A binomial tail gives the null probability for a stated hit count and chance rate.
     scope: Statistical certificate only; it does not establish anomalous cognition.
-    kill_conditions: []
-  - id: stargate-link-budget
-    claim_id: stargate-scalar-thought
-    model: statistical-null
-    proof_grade: N
-    audit_status: numerical
-    theorem: null
-    lean_module: null
-    axiom_footprint: []
-    assumptions:
-      - Friis link budget.
-    assumption_review:
-      exhaustive: true
-      reviewer: engineering
-      reviewed_at: '2026-12-02'
-    python_certificate: proofs/statistics.py::link_budget
-    constant_refs: []
-    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#stargate-scalar-thought
-    physical_bridge: NOT_APPLICABLE
-    status_effect: adds_constraint
-    empirical_status_effect: none
-    statement: Received power falls with distance squared for a fixed aperture and wavelength.
-    scope: Standard link budget; it does not model a hypothetical scalar channel.
     kill_conditions: []
   - id: zero-point-scope
     claim_id: zero-point-extraction

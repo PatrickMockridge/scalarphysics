@@ -107,9 +107,6 @@ defeaters:
   conceptual: >-
     A metaphor or vocabulary co-occurrence is not a channel; a gauge potential is not a separate field.
 dependencies:
-- relation: presupposes
-  target: stargate-scalar-thought
-  note: The cleaned channel is the mechanistic core of the Stargate scalar-thought hypothesis.
 - relation: constrained_by
   target: longitudinal-vacuum
   note: Any EM scalar or longitudinal version inherits the Proca bound.

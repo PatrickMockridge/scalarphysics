@@ -65,5 +65,5 @@ mechanism, a replicated Kozyrev gyroscope effect at the claimed strength, or a
 calibrated Tesla transfer that no conventional near-field, ground-return, or
 cavity model can fit.
 
-Continue with [the ten claims](index.md), [the experiment protocols](../experiments/index.md),
+Continue with [the nine claims](index.md), [the experiment protocols](../experiments/index.md),
 or [the open questions](../open-questions.md).

@@ -153,9 +153,6 @@ dependencies:
 - relation: independent_of
   target: light-scalar-field
   note: The closest formal home is a parity-odd scalar coupling, but Kozyrev does not state a Lagrangian.
-- relation: independent_of
-  target: stargate-scalar-thought
-  note: No documentary or formal link to Stargate in the primary texts.
 sources:
 - source_id: kozyrev-1958-causal-mechanics
   statement_type: primary_document

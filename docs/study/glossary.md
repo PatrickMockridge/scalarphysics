@@ -39,7 +39,7 @@ Kozyrev, or Stargate content, and its physical bridges are open. See
 **Kautz sentence.** The uploader-attributed slogan that thoughts themselves are
 scalar waves. It names no field, coupling, receiver, or decoder; the cleaned
 channel is this repository's reconstruction. See
-[the Stargate hypothesis](../stargate/hypothesis.md).
+[the Stargate channel case](../stargate/channel.md).
 
 **Bearden paper.** The 1984 third-party paper *STAR WARS Now!* included in the
 Stargate item. It supplies 90 of the item's 111 “scalar” occurrences and the
@@ -53,18 +53,17 @@ modern field concept does not require a material aether.
 **Convergence.** The later secondary-literature assembly of Whittaker's
 representation, Tesla's engineering, Kozyrev's time model, and the Stargate
 documents into one claimed non-transverse channel. It is a reception pattern,
-not a citation chain, a shared field equation, or a measurement. Stargate is
-the best-supported *organizing hypothesis* for the scalar/Tesla/psi branch, not
-a validated mechanism. The convergence page also gives the positive complement:
-one ansatz, three sectors, four traditions, conditional on the Wardenclyffe
-premise. See [the convergence](../convergence.md) and
-[the Stargate hypothesis](../stargate/hypothesis.md).
+not a citation chain, a shared field equation, or a measurement. The Stargate
+record is a documentary case, not a validated mechanism. The convergence page
+also gives the positive complement: one ansatz, three sectors, four records,
+conditional on the Wardenclyffe premise. See [the convergence](../convergence.md)
+and [the Stargate channel case](../stargate/channel.md).
 
 **Ansatz space.** The minimal field content plus the six application choices
 from [the framework page](../maxwell/00-maxwell-as-a-framework.md):
 constitutive relations, gauge, source model, boundary, regime, and solution
-basis. Whittaker and Tesla occupy the Maxwell sector; Stargate and Kozyrev are
-conditional scalar reconstructions. See
+basis. Whittaker and Tesla occupy the Maxwell sector; Kozyrev is a conditional
+scalar reconstruction; the Stargate record is a channel case. See
 [the integration section](../convergence.md#the-positive-complement-one-ansatz-three-sectors).
 
 **Wardenclyffe premise.** The working assumption, adopted at the user's
@@ -77,17 +76,12 @@ condition for a model, not a measurement or a status upgrade. See
 injects current into a conducting half-space and a buried bulb sees the radial
 voltage gradient \(V_g=\rho I d/(2\pi r^2)\). It is valid for \(r\ll\delta\),
 where \(\delta\) is the skin depth. See
-[the thread integration lab](../lab/thread-integration.md).
+[the earth-return lab](../lab/thread-integration.md).
 
-**Organizing hypothesis.** A formulation that names the sender, the candidate
-channel, the coupling, the receiver, the decoder, and a protocol that can fail.
-Completeness and testability are judged separately from the mechanism's truth.
-See [the Stargate hypothesis](../stargate/hypothesis.md).
-
-**Resolution ladder.** The three scales at which two terms can co-occur: a
-document, a page, or a scalar context. The Stargate corpus reaches the document
-rung for scalar and thought, but not the page or context rung. See
-[the Stargate hypothesis](../stargate/hypothesis.md).
+**Channel case.** A formal model of a scalar information channel: source, field
+equation, coupling, receiver, decoder, and noise. The Stargate corpus is a
+documentary case; it does not specify these parameters. See
+[the Stargate channel case](../stargate/channel.md).
 
 **Scalar-thought channel.** The cleaned version of the Kautz slogan: a scalar
 field with a nonzero coupling to neural activity, a receiver, a decoder, and a

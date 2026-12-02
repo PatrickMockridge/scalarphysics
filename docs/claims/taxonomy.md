@@ -100,38 +100,6 @@ closes, see [the open questions](../open-questions.md).
   `nyt-tesla-fire-1895`; `carlson-tesla-2013`;
   `carlson-harnessing-earth-2007`.
 
-## stargate-scalar-thought
-
-- **Steelman:** Stargate's operational theory treats consciousness/thought as a
-  scalar-field phenomenon; remote viewing is a coupling between minds through
-  that field; cybernetics is the engineering/control extension, which is why a
-  Soviet cybernetics report belongs in the corpus.
-- **Formalization:** a scalar field \(\phi(x,t)\) coupled to neural activity;
-  an information-transfer channel; a receiver model. Distinguish "thoughts are
-  scalar waves" (ontological) from "scalar fields mediate psi" (mechanistic).
-- **Signature:** above-chance, blinded remote-viewing performance correlated with
-  a measured field quantity; distance/shielding dependence; replication across
-  laboratories; a documented programmatic statement of the mechanism.
-- **Constraints:** no passage in the 13-item OCR corpus puts "thought" and
-  "scalar" in the same immediate context; no text-analyzed document states the
-  Kautz thesis (the local-only image-only document is unanalyzed); the 206-page
-  JPRS report contains zero "scalar" occurrences; two program documents list
-  vector/scalar potentials as candidate transmission mechanisms, which is
-  interest, not demonstration; the AIR 1995 evaluation concluded that
-  operational utility and reliable replicability had not been demonstrated; the
-  physics constraints in `longitudinal-vacuum` apply.
-- **Test:** corpus concordance and provenance research (done/ongoing); a
-  pre-registered blinded RV experiment with field monitoring; a
-  longitudinal-mode null test.
-- **Status:** `unsubstantiated` as a physical theory; partially documented as a
-  candidate mechanism in program-adjacent documents; the cybernetics extension
-  is `inferential`.
-- **Upgrade condition:** a primary Stargate document that states the coupling, or
-  a replicated blinded RV effect with a measured field correlate, or a detected
-  longitudinal vacuum mode above the current mass bound.
-- **Sources:** `ia-project-stargate-scalar-waves`, `cia-rdp82-00850r000200090047-9`,
-  `mumford-rose-goslin-1995`, `utts-1995`.
-
 ## stargate-rv
 
 - **Steelman:** the program was real, funded, and reported some statistically
@@ -258,10 +226,10 @@ closes, see [the open questions](../open-questions.md).
 
 A mathematical representation (`whittaker-decomposition`) can be true while a
 physical channel claim (`longitudinal-vacuum`) is false or unobserved. Keep the
-two separate. A document can show that a program considered a mechanism
-(`stargate-scalar-thought`) without showing that the mechanism works. For how
-the four traditions are assembled into one narrative, see
-[the convergence](../convergence.md).
+two separate. A document can show that a program considered a mechanism without
+showing that the mechanism works; [the Stargate channel case](../stargate/channel.md)
+records the missing parameters. For the mathematical convergence of the records,
+see [the convergence](../convergence.md).
 
 ## Reference
 
@@ -274,7 +242,6 @@ the four traditions are assembled into one narrative, see
 | `light-scalar-field` | A new light scalar couples to EM or matter. | Well-motivated dark-sector physics (axion-like couplings). | T1 constraints | No detection; tightly constrained |
 | `longitudinal-vacuum` | Vacuum supports longitudinal/scalar EM waves. | A Proca mass or Lorentz violation gives a longitudinal mode. | T1 constraints | No evidence; \(m_\gamma<10^{-18}\) eV/\(c^2\) |
 | `tesla-non-hertzian` | Tesla used non-Hertzian earth/resonant transmission. | Near-field resonant coupling and the Earth-ionosphere cavity are real. | T2/T4 | Engineering core `supported`; scalar interpretation `unsupported` |
-| `stargate-scalar-thought` | Stargate frames thought as scalar, enabling remote viewing; cybernetics extends it. | A coherent programmatic theory would connect psi, scalar fields, and control. | T4/T6 | `unsubstantiated` as physics; partially documented as a candidate mechanism |
 | `stargate-rv` | Stargate demonstrated anomalous cognition. | A funded program reported statistical anomalies. | T4 | `contested` / no reliable evidence under controls |
 | `kautz-thoughts` | A neural scalar-field channel encodes thought content; a blinded decoder recovers it above chance. | Neural activity has electromagnetic correlates; a scalar channel is a testable extension with a defined coupling and decoder. | T6 | `unsubstantiated` (T6); restated as a testable channel, status unchanged |
 | `zero-point-extraction` | Vacuum energy can be extracted as net work. | Casimir and Lamb effects are real. | T1/T5 | Vacuum energy `established`; extraction `unsupported` |

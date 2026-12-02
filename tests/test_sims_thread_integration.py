@@ -118,13 +118,13 @@ def test_sector_ledger_maps_two_traditions_to_maxwell() -> None:
     assert sectors == {
         "whittaker": "maxwell",
         "tesla": "maxwell",
-        "stargate": "phi",
+        "stargate": "phi (conditional embedding)",
         "kozyrev": "chi",
     }
     assert added == {
         "whittaker": 0,
         "tesla": 0,
-        "stargate": 1,
+        "stargate": 0,
         "kozyrev": 1,
     }
 

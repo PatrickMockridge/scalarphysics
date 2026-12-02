@@ -12,7 +12,7 @@ nature. The following are outside the formal layer:
 - **Kautz thoughts, cleaned channel.** The finite Bayes/channel audit is
   `F-CANDIDATE`; its four theorems are about the audit model, not the physical
   channel. The cleaned channel is our reconstruction, not the claimant's. See
-  [the Stargate hypothesis](../stargate/hypothesis.md).
+  [the Stargate hypothesis](../stargate/channel.md).
 - **Remote viewing as physics.** The statistical protocol can be formalized as
   a binomial or matched-filter bound; that does not establish anomalous
   cognition.

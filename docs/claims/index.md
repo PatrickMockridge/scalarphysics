@@ -1,4 +1,4 @@
-# Ten claims, one question
+# Nine claims, one question
 
 The claims in this repository are variations on one question: when a document or
 a theory invokes a "scalar," does the mathematics leave a door open for a new
@@ -37,15 +37,6 @@ in this corpus shows its signature. The history is on
 [the Tesla case](../tesla/index.md); the later attribution is on
 [the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md).
 
-**[`stargate-scalar-thought`](taxonomy.md#stargate-scalar-thought).** The
-hypothesis is that Stargate framed thoughts as scalar phenomena. The documents
-support something narrower: four of thirteen primary texts mention scalar, and
-two program documents list vector/scalar potentials as a candidate transmission
-mechanism. The thought-scalar thesis is uploader framing. The document triage is
-[the Stargate essay](../essays/0003-stargate-scalar-thought.md); the measured
-citation trail is on
-[the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md).
-
 **[`stargate-rv`](taxonomy.md#stargate-rv).** The program reported statistical
 anomalies, but the evidence is contested and has not survived controls. The
 steelman is a funded program with a positive internal result; the constraint is
@@ -56,7 +47,7 @@ thoughts are scalar waves has no field equation, coupling, or encoding. It is
 restated in place as a neural scalar-field channel: specify the field, the
 coupling, the receiver, the decoder, and the noise model, then test whether a
 blinded held-out decoder beats chance. The status stays `unsubstantiated` (T6).
-See [Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md).
+See [the Stargate channel case](../stargate/channel.md).
 
 **[`zero-point-extraction`](taxonomy.md#zero-point-extraction).** Casimir and
 Lamb effects are real. Extracting net work from the vacuum is not. A passive
@@ -88,7 +79,7 @@ and the host proof registry. No formal result changes an empirical status.
 
 ## What this unlocks
 
-Ten claims, one question, and a status for each. The next pages turn the claims
+Nine claims, one question, and a status for each. The next pages turn the claims
 into test designs and formal results: [the experiments](../experiments/index.md)
 state what would decide each one, and [the formal layer](../formal/index.md)
 records what is machine-checked. The [open questions](../open-questions.md) page

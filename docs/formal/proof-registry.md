@@ -17,7 +17,6 @@ not formalized.
 | `light-scalar-field` | 1 | 0 | 1 | 0 | 0 |
 | `longitudinal-vacuum` | 4 | 2 | 2 | 0 | 0 |
 | `stargate-rv` | 1 | 0 | 0 | 1 | 0 |
-| `stargate-scalar-thought` | 2 | 1 | 0 | 1 | 0 |
 | `tesla-non-hertzian` | 7 | 1 | 3 | 3 | 0 |
 | `whittaker-decomposition` | 6 | 6 | 0 | 0 | 0 |
 | `zero-point-extraction` | 2 | 0 | 1 | 0 | 1 |
@@ -62,12 +61,10 @@ not formalized.
 | `kozyrev-causal-mechanics` | `kc-ftl-causality` | `N` | `lorentz-sr` | `proofs/kozyrev_lorentz.py::reverse_spacelike` | `For a spacelike pair with 0 < t < x, a boost with \lvertv\lvert < 1 reverses the time order; an instantaneous signal therefore admits a frame with the effect before the cause.` |
 | `kozyrev-causal-mechanics` | `kc-energy-momentum` | `N` | `lorentz-sr` | `proofs/kozyrev_lorentz.py::energy_momentum_certificate` | `If a state has zero momentum and nonzero energy in S, a boost gives p' = -gamma v E, which is nonzero; "energy without momentum" is frame-dependent under a four-vector interpretation.` |
 | `zero-point-extraction` | `zero-point-passive-lean` | `F-CANDIDATE` | `two-level-passive` | `ScalarPhysics.Scalar.Thermo.passive_no_work` | `A passive two-level state cannot gain energy by swapping its populations; the ground state pays energy for the swap.` |
-| `stargate-scalar-thought` | `stargate-link-budget-lean` | `F` | `standard-link` | `ScalarPhysics.Scalar.Signal.link_power_double_distance` | `Doubling the distance quarters the Friis received power.` |
 | `tesla-non-hertzian` | `tesla-lc-modes` | `N` | `ideal-cavity` | `proofs/tesla.py::lc_normal_modes` | `Coupled identical LC resonators have normal-mode frequencies omega0/sqrt(1 +/- k).` |
 | `tesla-non-hertzian` | `tesla-schumann` | `N` | `ideal-cavity` | `proofs/tesla.py::schumann` | `The ideal cavity gives f_n = c/(2 pi R) sqrt(n(n+1)); the fundamental is about 10.6 Hz.` |
 | `tesla-non-hertzian` | `tesla-efficiency` | `N` | `ideal-cavity` | `proofs/tesla.py::passive_efficiency` | `The ideal passive transfer efficiency is at most one.` |
 | `stargate-rv` | `stargate-rv-binomial` | `N` | `statistical-null` | `proofs/statistics.py::binomial_tail` | `A binomial tail gives the null probability for a stated hit count and chance rate.` |
-| `stargate-scalar-thought` | `stargate-link-budget` | `N` | `statistical-null` | `proofs/statistics.py::link_budget` | `Received power falls with distance squared for a fixed aperture and wavelength.` |
 | `zero-point-extraction` | `zero-point-scope` | `NONE` | `interpretive-scope` | `—` | `No host Lean thermodynamic no-go is claimed yet; the extraction claim remains unsupported.` |
 | `electrogravitics` | `electrogravitics-scope` | `NONE` | `interpretive-scope` | `—` | `No host Lean electrogravitics theorem is claimed; the ion-wind explanation remains the supported one.` |
 | `kautz-thoughts` | `kautz-scope` | `NONE` | `interpretive-scope` | `—` | `The literal slogan "thoughts are scalar waves" specifies no field equation, coupling, or encoding; it remains NONE/interpretive. The cleaned channel is formalized in the separate finite-audit entries.` |

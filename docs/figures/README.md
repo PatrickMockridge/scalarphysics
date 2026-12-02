@@ -21,29 +21,34 @@ Current figures:
 - `tesla_resonator.png` — coupled LC exchange and efficiency.
 - `proca_dispersion.png` — massive-photon dispersion and required mass.
 - `earth_ionosphere.png` — ideal Schumann modes vs observed values.
+- `helmholtz_limit.png` — exact duct-cavity resonance versus the lumped
+  Helmholtz limit; used in
+  [the Helmholtz convergence lab](../lab/helmholtz-limit.md).
 - `detection_snr.png` — matched-filter SNR vs integration time.
 - `kozyrev_causal.png` — Kozyrev force ratios, finite-\(c_2\) delays, and the
   frame-dragging comparison.
 - `convergence_summary.png` — the four decisive records behind the convergence
   page: Whittaker reconstruction, Tesla near/far baseline, Kozyrev nulls, and
   Stargate counts.
+- `sector_convergence.png` — record contributions and conditional mode counts;
+  used in [the convergence lab](../lab/convergence.md).
 - `stargate_evidence.png` — the resolution ladder, the finite Bayes audit, the
   zero-coupling channel, and the organizing-hypothesis rubric; used in
-  [the Stargate hypothesis page](../stargate/hypothesis.md).
+  [the Stargate channel case](../stargate/channel.md).
 - `thread_integration.png` — the three-sector ansatz, three conventional Tesla
   paths with validity edges, and the matching efficiency; used in
-  [the convergence integration section](../convergence.md#the-positive-complement-one-ansatz-three-sectors).
+  [the earth-return lab](../lab/thread-integration.md).
 
-Interactive versions of the gauge, TE/TM, Proca, near/far, convergence, Stargate
-evidence, and thread integration demonstrations live under
-[`docs/lab/`](../lab/index.md); the PNGs remain static fallbacks.
-The lab is browser-only and is not a measurement.
+Interactive versions of the gauge, TE/TM, Proca, near/far, Tesla, Schumann, SNR,
+and Kozyrev demonstrations live under [`docs/lab/`](../lab/index.md); the
+convergence, Helmholtz, and earth-return pages are computational reports. The
+PNGs remain static fallbacks. The lab is not a measurement.
 
-See the [simulation review](simulations.md) for every script's animation,
+See the [simulation review](simulations.md) for every script's lab page,
 diagram, and absolute GitHub source link.
 
-Single-panel figures are 896×672; the two-panel figures
-(`gauge_invariance.png`, `te_tm_decomposition.png`, `proca_dispersion.png`,
-`tesla_resonator.png`) are 1400×560; the four-panel figures
+Single-panel figures are 896×672; the two-panel figures (`gauge_invariance.png`,
+`te_tm_decomposition.png`, `proca_dispersion.png`, `tesla_resonator.png`, and
+`sector_convergence.png`) are 1400×560; the four-panel figures
 (`convergence_summary.png`, `stargate_evidence.png`, `thread_integration.png`)
 are 1260×980.

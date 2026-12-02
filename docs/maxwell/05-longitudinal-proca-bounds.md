@@ -153,9 +153,9 @@ claims while saying their existence is not proven. No document in the item
 states the full Kautz thought-scalar thesis. The physics constraints above apply
 to any such mechanism; the documentary counts are on the
 [lineage page](07-tesla-stargate-scalar-lineage.md) and
-[the document triage](../essays/0003-stargate-scalar-thought.md). The cleaned
-channel is our reconstruction and remains `unsubstantiated`; Stargate is the
-best-supported organizing hypothesis, not a validated mechanism.
+[the channel case](../stargate/channel.md). The cleaned channel is our
+reconstruction and remains `unsubstantiated`; the channel case is a formal
+model, not a validated mechanism.
 
 ## What would change the assessment
 
@@ -201,8 +201,8 @@ A replicated longitudinal vacuum mode above the current mass bound, or a
 replicated light-scalar coupling, would upgrade
 [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum) or
 [`light-scalar-field`](../claims/taxonomy.md#light-scalar-field). A primary
-document plus a replicated field correlate would upgrade
-[`stargate-scalar-thought`](../claims/taxonomy.md#stargate-scalar-thought).
+document plus a replicated field correlate would make
+[the channel case](../stargate/channel.md) well posed; no such document exists.
 
 ## What this unlocks
 

@@ -1,127 +1,128 @@
-# Interactive lab: the convergence
+# Computational lab: records, sectors, and residuals
 
-**Companion:** [The convergence: four traditions, one claimed field](../convergence.md)
+**Companion:** [The convergence](../convergence.md)
 
-**Claims touched:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition),
-[`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian),
-[`stargate-scalar-thought`](../claims/taxonomy.md#stargate-scalar-thought),
-[`kozyrev-causal-mechanics`](../claims/taxonomy.md#kozyrev-causal-mechanics),
-[`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum)
+!!! warning "Computational report, not a measurement"
+    The tables below report certificate residuals, algebraic mode counts, and a
+    numerical convergence. They are not measurements of a scalar channel and do
+    not change any claim status.
 
-!!! warning "Toy model, not a measurement"
-    This canvas is a schematic of how four traditions are assembled. It is not
-    a measurement, fit, or detection, and it does not create a scalar channel.
+## What is computed
 
-<div class="lab" data-lab="convergence">
-<div class="lab-stage">
-<canvas class="lab-canvas" width="960" height="540" role="img" aria-labelledby="conv-desc">
-Four warrant cards feeding a claimed scalar channel, beside a mode-space panel
-with two transverse vectors and an optional longitudinal vector.
-</canvas>
-<p id="conv-desc" class="sr-only">
-On the left, four cards label Whittaker as a representation, Tesla as an
-engineering regime, Stargate as a document set, and Kozyrev as a model with no
-field equation. Arrows run to a central box labelled "claimed scalar channel;
-one object, zero measurements." On the right, two transverse mode vectors F and
-G are always present; a third longitudinal vector appears only when a nonzero
-Proca mass is selected. A dashed node outside the mode space marks the Kozyrev
-time density, which has no field equation.
-</p>
-</div>
-<div class="lab-controls" role="group" aria-label="Convergence ledger controls">
-<label class="lab-control-row"><input type="checkbox" data-control="whittaker" checked> Whittaker: representation</label>
-<label class="lab-control-row"><input type="checkbox" data-control="tesla" checked> Tesla: engineering</label>
-<label class="lab-control-row"><input type="checkbox" data-control="stargate" checked> Stargate: documents</label>
-<label class="lab-control-row"><input type="checkbox" data-control="kozyrev" checked> Kozyrev: model</label>
-<label class="lab-control-row"><input type="checkbox" data-control="massless" checked> Massless photon (m = 0)</label>
-<label><span>Mass (eV/c<sup>2</sup>)</span>
-<input type="range" data-control="mass-log" min="-18" max="-6" step="0.25" value="-18">
-<output class="lab-output" data-output="mass-log"></output>
-</label>
-<div class="lab-buttons">
-<button type="button" data-action="play">Play</button>
-<button type="button" data-action="step">Step</button>
-<button type="button" data-action="reset">Reset</button>
-</div>
-</div>
-<div class="lab-legend">
-<span class="legend-f">F (TM)</span>
-<span class="legend-g">G (TE)</span>
-<span class="legend-b">longitudinal (mass only)</span>
-</div>
-<p class="lab-readout" data-readout aria-live="polite"></p>
-<details class="lab-data">
-<summary>Text summary and current values</summary>
-<table>
-<tr><th>Traditions selected</th><td data-value="selected"></td></tr>
-<tr><th>Transverse modes</th><td data-value="modes-transverse"></td></tr>
-<tr><th>Longitudinal modes</th><td data-value="modes-longitudinal"></td></tr>
-<tr><th>Independent modes</th><td data-value="modes-total"></td></tr>
-<tr><th>Proca longitudinal weight</th><td data-value="proca-fraction"></td></tr>
-<tr><th>Kozyrev status</th><td data-value="kozyrev-status"></td></tr>
-</table>
-</details>
-<p class="lab-error" hidden>The interactive canvas could not load. The equations and static figure below still apply.</p>
-<noscript><p>JavaScript is disabled. The static convergence figure and the equations below still apply.</p></noscript>
-</div>
+The report runs five independent certificates and one algebraic map:
 
-## What the demo computes
+| Certificate | What it checks | Source |
+|---|---|---|
+| Helmholtz | exact-to-lumped series and numerical convergence | [`proofs/helmholtz_limit.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/helmholtz_limit.py) |
+| Clock field | ADM proper-time and unit-normal identities | [`proofs/clock_field.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/clock_field.py) |
+| Sector map | block determinant and conditional mode count | [`proofs/sector_map.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/sector_map.py) |
+| Kozyrev | delay, flux, and passive-response no-gos | [`proofs/kozyrev_telescope.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/kozyrev_telescope.py) |
+| Stargate channel | binary-channel bounds | [`proofs/channel.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/channel.py) |
 
-The two transverse modes are Maxwell's. Whittaker's \(F,G\), Tesla's
-near-field regime, the Stargate documents, and Kozyrev's model do not add a
-mode; they are a representation, an engineering application, a document set, and
-a model without a field equation.
+The cross-check is
+[`sims/sector_convergence.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/sector_convergence.py).
 
-A nonzero Proca mass would add one longitudinal polarization, with weight
+## Certificate residuals
+
+| Check | Result |
+|---|---|
+| Helmholtz series residual through the retained order | 0 |
+| Clock-field residuals, general diagonal metric | all 0 |
+| Clock-field residuals, Schwarzschild | all 0 |
+| Clock-field residuals, flat FLRW | all 0 |
+| Sector determinant residual | 0 |
+| Kozyrev no-go checks | all true |
+| Channel checks | all true |
+
+The symbolic residuals are zero for the identities they test. They are not
+statements about nature. The clock certificate checks local algebra, not the
+Einstein equations. The Helmholtz certificate checks a one-dimensional acoustic
+model, not a scalar vacuum mode.
+
+## The record map
+
+| Record | Assignment | New independent modes |
+|---|---|---|
+| Whittaker | Maxwell representation | 0 |
+| Tesla | Maxwell boundary-value application | 0 |
+| Kozyrev | conditional \(\chi\) block | 1 |
+| Stargate | channel case, not a block | 0 |
+
+The Stargate record contributes no block by itself. It embeds in the
+\(\phi\) sector only after \((g,h,D,N)\) and a field equation are specified.
+
+## Mode counts
+
+| Scenario | Maxwell | \(\phi\) | \(\chi\) | Total |
+|---|---|---|---|---|
+| Maxwell only | 2 | 0 | 0 | 2 |
+| Maxwell plus Kozyrev | 2 | 0 | 1 | 3 |
+| Maxwell plus both scalars | 2 | 1 | 1 | 4 |
+
+At zero cross-coupling the determinant is the block product
 
 \[
-w=\left(\frac{\omega_0}{\omega}\right)^2,\qquad
-\omega_0=\frac{m_\gamma c^2}{\hbar}.
+\det M_0=q_m^2q_\phi q_\chi.
 \]
 
-The mass slider is the only control that changes the independent-mode count. At
-or below the bound \(m_\gamma<10^{-18}\ \mathrm{eV}/c^2\), the weight is
-negligible; above it, the model mode exists but is excluded by the bound.
+![Record contributions and conditional mode counts](../figures/sector_convergence.png#only-light)
+![Record contributions and conditional mode counts (dark)](../figures/sector_convergence-dark.png#only-dark)
 
-Toggling a tradition changes the warrant count, never the mode count:
+*The left panel is the new-mode count for each record. The right panel is the
+conditional total. The Stargate record adds no mode as a case; Kozyrev adds one
+conditional scalar mode.*
 
-\[
-N_{\text{modes}}=2+\begin{cases}1,&m_\gamma>0,\\0,&m_\gamma=0.\end{cases}
-\]
+## Helmholtz convergence
 
-## What it does not show
+| \(\alpha\) | Exact \(x\) | Lumped \(x\) | Relative error | Error divided by \(\alpha\) |
+|---|---|---|---|---|
+| \(1.0\times10^{-4}\) | 0.00999983 | 0.01000000 | \(-1.6666\times10^{-5}\) | \(-0.166664\) |
+| \(1.0\times10^{-3}\) | 0.03161751 | 0.03162278 | \(-1.6664\times10^{-4}\) | \(-0.166636\) |
+| \(1.0\times10^{-2}\) | 0.09983364 | 0.10000000 | \(-1.6636\times10^{-3}\) | \(-0.166361\) |
+| \(3.0\times10^{-2}\) | 0.17234380 | 0.17320508 | \(-4.9726\times10^{-3}\) | \(-0.165753\) |
 
-- No measurement of a scalar or longitudinal channel.
-- No claim that the four traditions share a field equation.
-- No reconstruction of Kozyrev's apparatus or the Stargate sessions.
-- No claim that a mass term makes the photon massive; the bound is empirical.
+The fitted slopes are \(0.999177\) against \(\alpha\) and \(2.001341\) against
+\(x\). The full table and the derivation are in
+[the Helmholtz convergence lab](helmholtz-limit.md).
 
-## Try this
+## Kozyrev and channel checks
 
-1. Leave “Massless photon” checked. All four traditions can be selected, and the
-   independent-mode count stays at two.
-2. Uncheck “Massless photon” and move the mass slider to the right. A third
-   longitudinal vector appears; the readout says it is above the bound.
-3. Press “Reset.” The four warrants return, the mass returns to the bound, and
-   the mode count returns to two.
-4. Uncheck each tradition in turn. The warrant count falls; the mode count does
-   not move.
+| Quantity | Value |
+|---|---|
+| Delay to 1 AU at \(c_2=700\) km/s | 2.4735 days |
+| Delay from Sirius | \(3.68\times10^3\) years |
+| Flux of a \(1/r\) profile | grows as \(4\pi r\) |
+| Flux of a \(1/r^2\) profile | constant \(4\pi\) |
+| Passive group delay at 118 Hz, \(Q=20\) | 0.05395 s |
+| Required \(Q\) for 2.47 days at 1 kHz | \(6.70\times10^8\) |
+| Channel at \(g=0\) | zero bits, chance accuracy |
+| Channel at \(g=1\) | one bit per use |
 
-## Static fallback
+These are arithmetic and finite-model results. The channel value \(g\) is not
+measured, and the Kozyrev model has no field equation for \(c_2\).
 
-![Four decisive results from the convergence record](../figures/convergence_summary.png#only-light)
-![Four decisive results from the convergence record (dark)](../figures/convergence_summary-dark.png#only-dark)
+## Reproduce
 
-*The PNG is the reproducible static record; the canvas is an illustration, not a
-measurement.*
+```bash
+uv run python -m sims.sector_convergence --quick
+uv run pytest -q tests/test_sims_sector_convergence.py
+```
+
+The report is deterministic. It writes
+`artifacts/sector_convergence/result.json`; the figure is copied to
+`docs/figures/` by the figure target.
+
+## What this does not show
+
+- No measured scalar or longitudinal mode.
+- No detection of the Kozyrev effect.
+- No field equation for the Stargate channel.
+- No change to any claim status.
 
 ## References
 
 - [The convergence](../convergence.md)
-- [Whittaker's two scalars](../maxwell/04-whittaker-two-scalars.md)
-- [Longitudinal modes and Proca mass](../maxwell/05-longitudinal-proca-bounds.md)
-- [The Tesla thread](../maxwell/06-the-tesla-thread.md)
-- [The scalar-potential lineage](../maxwell/07-tesla-stargate-scalar-lineage.md)
-- [Kozyrev overview](../kozyrev/index.md)
-- [Convergence summary source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/convergence_summary.py)
-- [Interactive lab overview](index.md)
+- [The Helmholtz convergence lab](helmholtz-limit.md)
+- [The earth-return lab](thread-integration.md)
+- [The Stargate channel case](../stargate/channel.md)
+- [Simulation review](../figures/simulations.md)

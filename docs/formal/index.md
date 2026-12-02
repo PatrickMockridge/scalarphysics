@@ -37,6 +37,16 @@ the public reading path.
   the arithmetic ratios, the finite-speed delay, and the internal no-gos. See
   [Kozyrev reconstruction](kozyrev.md).
 
+## Mathematical explorations outside the claim registry
+
+The Helmholtz exact-to-lumped limit, the ADM clock-field identities, the
+four-record sector map, the Kozyrev telescope no-gos, and the Stargate channel
+bounds are mathematical results, not claims. They are registered in
+[`claims/exploration-registry.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/claims/exploration-registry.yml),
+which has no claim IDs and no status effects. The results are presented in
+[the convergence](../convergence.md) and
+[time, proper time, and the scalar sectors](../study/time-and-scalar-sectors.md).
+
 ## What is not
 
 Kautz's literal "thoughts are scalar waves" has no field equation, coupling, or

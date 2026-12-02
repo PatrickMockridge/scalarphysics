@@ -6,7 +6,7 @@ policy:
   status_moves: false
   empirical_status_effect: none
   host_imports_qlf: false
-  crosswalk_array_length: 10
+  crosswalk_array_length: 9
 
 qlf:
   repository: https://github.com/jimscarver/quantum-logical-framework
@@ -26,7 +26,6 @@ theory_requirements:
     claim_refs:
       - whittaker-decomposition
       - tesla-non-hertzian
-      - stargate-scalar-thought
       - kozyrev-causal-mechanics
   - id: R2
     kind: coupling
@@ -36,7 +35,6 @@ theory_requirements:
     claim_refs:
       - whittaker-decomposition
       - tesla-non-hertzian
-      - stargate-scalar-thought
       - kozyrev-causal-mechanics
   - id: R3
     kind: dispersion_stability
@@ -61,7 +59,6 @@ theory_requirements:
     current_state: open
     claim_refs:
       - longitudinal-vacuum
-      - stargate-scalar-thought
       - stargate-rv
       - kozyrev-causal-mechanics
   - id: R6
@@ -81,7 +78,6 @@ theory_requirements:
     claim_refs:
       - whittaker-decomposition
       - tesla-non-hertzian
-      - stargate-scalar-thought
       - kozyrev-causal-mechanics
   - id: R8
     kind: status_discipline
@@ -93,7 +89,6 @@ theory_requirements:
       - light-scalar-field
       - longitudinal-vacuum
       - tesla-non-hertzian
-      - stargate-scalar-thought
       - stargate-rv
       - kautz-thoughts
       - zero-point-extraction
@@ -122,7 +117,6 @@ gaps:
     claim_refs:
       - whittaker-decomposition
       - tesla-non-hertzian
-      - stargate-scalar-thought
       - kozyrev-causal-mechanics
     source_refs:
       - docs/convergence.md#the-positive-complement-one-ansatz-three-sectors
@@ -184,10 +178,9 @@ gaps:
       measurement.
     verdict: no_qlf_content
     claim_refs:
-      - stargate-scalar-thought
       - kautz-thoughts
     source_refs:
-      - docs/stargate/hypothesis.md#what-the-hypothesis-would-need
+      - docs/stargate/channel.md#what-the-channel-would-need
       - docs/formal/limits.md
     host_anchor_refs: []
     qlf_entries:
@@ -307,11 +300,10 @@ gaps:
       Documentary gap outside QLF's formal scope.
     verdict: no_qlf_content
     claim_refs:
-      - stargate-scalar-thought
       - kautz-thoughts
     source_refs:
       - docs/maxwell/07-tesla-stargate-scalar-lineage.md
-      - docs/stargate/hypothesis.md
+      - docs/stargate/channel.md
       - docs/study/provenance-notes.md
     host_anchor_refs: []
     qlf_entries:
@@ -321,7 +313,7 @@ gaps:
         qlf_module: null
         anchors: []
         bridge_axioms: []
-        crosswalk_ref: stargate-scalar-thought#qlf-no-psi-content
+        crosswalk_ref: null
         physical_bridge: NOT_APPLICABLE
         what_qlf_supplies: >-
           Nothing documentary. QLF has no Stargate or psi content.
@@ -492,7 +484,6 @@ gaps:
     verdict: no_qlf_content
     claim_refs:
       - longitudinal-vacuum
-      - stargate-scalar-thought
       - stargate-rv
       - kozyrev-causal-mechanics
     source_refs:
@@ -533,12 +524,11 @@ gaps:
       conserved current.
     verdict: not_closed
     claim_refs:
-      - stargate-scalar-thought
       - kautz-thoughts
       - light-scalar-field
     source_refs:
       - docs/convergence.md#the-positive-complement-one-ansatz-three-sectors
-      - docs/stargate/hypothesis.md
+      - docs/stargate/channel.md
       - docs/analysis/qlf/index.md
     host_anchor_refs:
       - kautz-bayes-constant
@@ -552,7 +542,7 @@ gaps:
         anchors:
           - QLF.MultiObserver.observers_agree
         bridge_axioms: []
-        crosswalk_ref: stargate-scalar-thought#qlf-a06-no-observer-potency
+        crosswalk_ref: null
         physical_bridge: OPEN
         what_qlf_supplies: >-
           A formal result that observers agree and no observer potency is added.
@@ -569,7 +559,7 @@ gaps:
           - QLF.ConsciousFacets.closed_thought_invisible
           - QLF.ConsciousFacets.thought_changes_continuations_iff_open
         bridge_axioms: []
-        crosswalk_ref: stargate-scalar-thought#qlf-c31-thought-closure
+        crosswalk_ref: null
         physical_bridge: OPEN
         what_qlf_supplies: >-
           A thought-as-closure formalism: closed thought is invisible and only
@@ -688,7 +678,6 @@ maximal_construction:
   claim_refs:
     - whittaker-decomposition
     - tesla-non-hertzian
-    - stargate-scalar-thought
     - kozyrev-causal-mechanics
   empirical_status_effect: none
 

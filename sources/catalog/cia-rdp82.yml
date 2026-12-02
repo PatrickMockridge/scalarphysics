@@ -42,6 +42,6 @@ sources:
       quality: fair
     relevance:
       summary: "Central provenance test: a cybernetics report in a scalar-wave/Stargate uploader collection."
-      claim_ids: [stargate-scalar-thought, stargate-rv]
+      claim_ids: [stargate-rv]
       evidence_tier: T0
     tags: [stargate, cia, jprs, cybernetics, provenance]

@@ -71,4 +71,4 @@ conditional results formalize its audit core:
 
 These are theorems about a finite audit model, not evidence that the channel
 exists. The cleaned channel is our reconstruction, not the claimant's. See
-[Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md).
+[Stargate as the best-supported organizing hypothesis](../stargate/channel.md).

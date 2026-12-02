@@ -24,9 +24,9 @@ electromagnetism in a different notation?
 Whittaker's two scalars are an exact representation, not a third mode. Tesla's
 engineering is real but is ordinary near-field, ground-return, and cavity
 physics. Kozyrev's model is internally inconsistent and its primary effect is
-null. Stargate is the best-supported organizing hypothesis for the
-scalar/Tesla/psi branch, not a measured mechanism. The traditions converge on a
-question and a test programme, not on a shared field.
+null. The Stargate documents supply the corpus for a formal channel case; they
+do not specify a measured mechanism. The traditions converge on a question and a
+test programme, not on a shared field.
 
 ## The path
 
@@ -48,7 +48,7 @@ The site is one argument in four parts:
 | [Start here](start-here.md) | What do the terms and labels mean? | Vocabulary and paths |
 | [I. The premise](maxwell/index.md) | What do the equations actually permit? | Maxwell's 1865 equations |
 | [II. The claims in their time](maxwell/06-the-tesla-thread.md) | What did Tesla, Kozyrev, and Stargate claim? | The Tesla thread |
-| [III. How the claims are tested](claims/index.md) | What would count for or against each claim? | Ten claims |
+| [III. How the claims are tested](claims/index.md) | What would count for or against each claim? | Nine claims |
 | [IV. Synthesis and open questions](convergence.md) | What survives, and what is missing? | The convergence |
 
 ## What this site is not

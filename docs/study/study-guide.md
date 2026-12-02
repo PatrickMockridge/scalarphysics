@@ -13,10 +13,10 @@ a reading, a note, and a check.
 | 6 | Whittaker 1903/1904 + [the Whittaker claim assessment](../essays/0001-whittaker-two-potentials.md) | Two scalars | Run `sims.whittaker_dipole --check` |
 | 7 | Tesla patents: US381968, US382280, US454622 | Polyphase and resonance | Summarize one claim |
 | 8 | Tesla patents: US645576, US649621, US787412, US1119732 + [the wireless-power claim assessment](../essays/0002-tesla-wireless-power.md) + [the integration section](../convergence.md#the-positive-complement-one-ansatz-three-sectors) | Wireless power and the earth-return anchor | Run `sims.tesla_resonator --quick` and `sims.thread_integration --quick` |
-| 9 | [Stargate essay](../essays/0003-stargate-scalar-thought.md) + [the Stargate hypothesis](../stargate/hypothesis.md) + concordance + [the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md) | Source vs assessment | Re-derive the count table and the resolution ladder |
+| 9 | [The Stargate channel case](../stargate/channel.md) + concordance + [the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md) | Channel specification vs corpus | Define the field, coupling, receiver, decoder, and noise the corpus would need |
 | 10 | [Claim taxonomy](../claims/taxonomy.md), rows 1–5 | Steelman and constrain | Write one dossier |
 | 11 | [Claim taxonomy](../claims/taxonomy.md), rows 6–9 | Tests and statuses | Design a null test |
-| 12 | [The convergence](../convergence.md) + [open questions](../open-questions.md) + [the Stargate hypothesis](../stargate/hypothesis.md) + [evidence map](../essays/0004-evidence-map.md) | What would change your mind? | Update one status with a reason; state what the anchor does not show |
+| 12 | [Time and scalar sectors](time-and-scalar-sectors.md) + [the convergence](../convergence.md) + [open questions](../open-questions.md) + [the Stargate channel case](../stargate/channel.md) + [evidence map](../essays/0004-evidence-map.md) | What would change your mind? | Update one status with a reason; state what the anchor does not show |
 
 ## Deliverables
 

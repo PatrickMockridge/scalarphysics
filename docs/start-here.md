@@ -15,10 +15,9 @@ programme. It is one argument in four parts, not a collection of essays.
 Whittaker's two scalars are an exact representation of the two transverse
 polarizations, not a third mode. Tesla's engineering is real but is ordinary
 near-field, ground-return, and cavity physics. Kozyrev's model is internally
-inconsistent and its primary effect is null. Stargate is the best-supported
-*organizing hypothesis* for the scalar/Tesla/psi branch, not a measured
-mechanism. The traditions converge on a question and a test programme, not on a
-shared field.
+inconsistent and its primary effect is null. The Stargate documents supply the
+corpus for a formal channel case; they do not specify a measured mechanism. The
+traditions converge on a question and a test programme, not on a shared field.
 
 ## The story in six dates
 
@@ -39,7 +38,7 @@ The full chronology is in [the timeline](study/timeline.md).
 |---|---|---|
 | I. The premise | What do the equations actually permit? | [Foundations](maxwell/index.md) |
 | II. The claims in their time | What did Tesla, Kozyrev, and Stargate actually claim? | [The Tesla thread](maxwell/06-the-tesla-thread.md) |
-| III. How the claims are tested | What would count for or against each claim? | [Ten claims](claims/index.md) |
+| III. How the claims are tested | What would count for or against each claim? | [Nine claims](claims/index.md) |
 | IV. Synthesis and open questions | What survives, and what is still missing? | [The convergence](convergence.md) |
 
 ## Vocabulary, defined once
@@ -118,7 +117,7 @@ The [glossary](study/glossary.md) has the longer definitions.
 | Proca bound and the 100 MHz exclusion | [Longitudinal modes and the Proca bound](maxwell/05-longitudinal-proca-bounds.md) |
 | Schumann 10.6 Hz ideal versus 7.8 Hz observed | [The Tesla case](tesla/index.md), [Schumann lab](lab/schumann-cavity.md) |
 | The `us-613809` archive correction | [The Tesla case](tesla/index.md#the-archive-correction) |
-| Stargate 13/4/111/90 document counts | [The lineage page](maxwell/07-tesla-stargate-scalar-lineage.md), [document triage](essays/0003-stargate-scalar-thought.md) |
+| Stargate 13/4/111/90 document counts | [The lineage page](maxwell/07-tesla-stargate-scalar-lineage.md), [the channel case](stargate/channel.md) |
 | Kozyrev 700/2200/2.5 km/s and \(1/r\) versus \(1/r^2\) | [The Kozyrev case](kozyrev/index.md) |
 | The four meanings of “scalar” | [Glossary](study/glossary.md#four-meanings-of-scalar) |
 
@@ -130,9 +129,9 @@ when it is doing local work.
 1. **Linear:** Start here → Part I → Part II → Part III → Part IV. This is the
    intended order.
 2. **Case-first:** [Tesla](maxwell/06-the-tesla-thread.md) →
-   [Kozyrev](kozyrev/index.md) → [Stargate](stargate/hypothesis.md) →
+   [Kozyrev](kozyrev/index.md) → [Stargate](stargate/channel.md) →
    [convergence](convergence.md).
-3. **Evidence-first:** [ten claims](claims/index.md) →
+3. **Evidence-first:** [nine claims](claims/index.md) →
    [experiments](experiments/index.md) → [formal proofs](formal/index.md) →
    [open questions](open-questions.md).
 

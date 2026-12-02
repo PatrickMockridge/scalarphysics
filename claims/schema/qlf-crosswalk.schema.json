@@ -17,8 +17,8 @@
     },
     "claims": {
       "type": "array",
-      "minItems": 10,
-      "maxItems": 10,
+      "minItems": 9,
+      "maxItems": 9,
       "items": {
         "type": "object",
         "required": ["claim_id", "summary", "what_qlf_does_not_supply", "entries"],
@@ -29,7 +29,6 @@
               "light-scalar-field",
               "longitudinal-vacuum",
               "tesla-non-hertzian",
-              "stargate-scalar-thought",
               "stargate-rv",
               "kautz-thoughts",
               "zero-point-extraction",

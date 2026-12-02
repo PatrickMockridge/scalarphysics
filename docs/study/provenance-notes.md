@@ -88,8 +88,9 @@ finds 111 "scalar" occurrences across 4 of the 13 primary documents (page-aware 
 
 The two program plans independently list vector/scalar potentials as **candidate
 transmission mechanisms** for anomalous cognition. That is the strongest
-documentary support for the scalar-thought hypothesis found so far. It is
-interest and hypothesis generation, not a demonstrated channel or a measurement.
+documentary support for treating the scalar potentials as a channel candidate.
+It is interest and hypothesis generation, not a demonstrated channel or a
+measurement.
 The Tesla references in the corpus are tabulated separately on
 [page 7](../maxwell/07-tesla-stargate-scalar-lineage.md): the two plans that list
 the potentials do not mention Tesla.
@@ -109,7 +110,7 @@ report was collected for Stargate.
   document.
 - No document states the literal Kautz slogan or the cleaned coupling/encoding;
   the uploader description is the only source for the slogan. See
-  [the Stargate hypothesis](../stargate/hypothesis.md).
+  [the Stargate hypothesis](../stargate/channel.md).
 - No document puts Tesla, scalar, and a mechanism in one citation chain. The
   two plans that list vector/scalar potentials have zero Tesla mentions; the
   Tesla-heavy 1992 memo has zero scalar mentions.

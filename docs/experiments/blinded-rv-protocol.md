@@ -1,8 +1,8 @@
 # Protocol: blinded remote-viewing replication
 
-**Claim IDs:** `stargate-rv`, `stargate-scalar-thought`
+**Claim IDs:** `stargate-rv`
 
-**Status of claims:** `stargate-rv` contested; `stargate-scalar-thought` unsubstantiated as physics
+**Status of claims:** `stargate-rv` contested
 
 **Protocol status:** design sketch, not a completed experiment
 
@@ -12,7 +12,7 @@
   blinded conditions at a rate above chance, and the performance correlates with
   a measured field quantity at the receiver.
 - **Formalization:** let \(p\) be the hit rate under a pre-registered scoring
-  rule. The null is \(p=p_0\) (chance). The scalar-thought variant adds a field
+  rule. The null is \(p=p_0\) (chance). A field-correlate variant adds a field
   correlate \(C\) and predicts \(\mathrm{corr}(p,C)>0\).
 - **Predicted signature:** above-chance hit rate with no sensory leakage,
   replicated across laboratories, and a field correlate that survives blinding.
@@ -67,9 +67,10 @@
 ## Upgrade condition
 
 A replicated effect would upgrade `stargate-rv` from `contested` to `supported`.
-A field correlate would additionally support the mechanistic part of
-`stargate-scalar-thought`. A null result leaves the claim where it is; it does
-not prove that no such effect exists, only that this protocol did not detect it.
+A field correlate would make [the channel case](../stargate/channel.md) well
+posed; the channel case is not a claim. A null result leaves `stargate-rv` where
+it is; it does not prove that no such effect exists, only that this protocol did
+not detect it.
 
 ## Ethics
 

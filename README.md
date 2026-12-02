@@ -23,10 +23,10 @@ Tesla pursued through the 1895 lab fire and the 1904 Wardenclyffe funding
 collapse, and
 [the scalar-potential lineage](docs/maxwell/07-tesla-stargate-scalar-lineage.md)
 traces how later scalar-wave and Stargate literature took up Tesla's
-earth-current vocabulary. [The Stargate hypothesis](docs/stargate/hypothesis.md)
-restates the Kautz slogan as a testable neural scalar-field channel and argues
-that Stargate is the best-supported *organizing hypothesis* for the
-scalar/Tesla/psi branch, not a validated mechanism.
+earth-current vocabulary. [The Stargate channel case](docs/stargate/channel.md)
+states the formal conditions a scalar channel would need and shows that the
+corpus supplies neither the coupling, the receiver, nor the decoder. It is a
+case study, not an organizing hypothesis or a validated mechanism.
 
 The editorial stance is **sympathetic exploration**. Each claim is steelmanned,
 formalized, and turned into a predicted signature before the known constraints
@@ -66,16 +66,15 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | `docs/maxwell/` | Maxwell 1865 → Heaviside/Hertz → gauge → Whittaker → Proca; framework versus application; the Tesla thread and the scalar-potential lineage |
 | `docs/convergence.md` | The four-tradition synthesis: Kozyrev, Whittaker, Tesla, and Stargate; the conditional three-sector integration and the near-tower earth-return anchor |
 | `docs/open-questions.md` | The public capstone: what is settled, the ten open gaps, the eight necessary conditions, and what would close each |
-| `docs/stargate/hypothesis.md` | The cleaned Kautz channel, the resolution ladder, and why Stargate is the best-supported organizing hypothesis without validating the mechanism |
-| `docs/lab/` | Twelve browser-only interactive toy models; illustrations, not measurements |
+| `docs/stargate/channel.md` | The formal channel case: source, field, coupling, receiver, decoder, capacity bounds, and the corpus's missing parameters |
+| `docs/lab/` | Eleven browser-only interactive toy models; illustrations, not measurements |
 | `docs/assets/js/lib/physics.mjs` | Pure browser formulas used by the lab; parity-tested against `sims/` |
 | `docs/assets/vendor/mathjax/` | Self-hosted MathJax 3.2.2 SVG bundle (Apache-2.0) and its license |
 | `editorial/` | Contributor-only editorial stance, review checklist, math-formatting rules, and evidence tiers; not published |
 | `docs/claims/how-we-grade.md` | Reader-facing tiers, status vocabulary, and upgrade conditions |
 | `docs/essays/0001-whittaker-two-potentials.md` | The two-scalar representation and why it is not scalar radiation |
 | `docs/essays/0002-tesla-wireless-power.md` | Tesla's patents, near-field power, earth resonance, and the archive-item correction |
-| `docs/essays/0003-stargate-scalar-thought.md` | The Stargate scalar-thought hypothesis, corpus triage, and provenance |
-| `docs/claims/index.md` | Ten claims, the strongest version of each, and the decisive number |
+| `docs/claims/index.md` | Nine claims, the strongest version of each, and the decisive number |
 | `docs/claims/taxonomy.md` | Claim matrix and dossiers with evidence tiers and tests |
 | `claims/` | Typed claim ledger, frozen status baseline, constants, and the pinned QLF crosswalk |
 | `lean/` | Host Lean 4 + Mathlib proof package, axiom audit, and pinned manifest |
@@ -178,8 +177,9 @@ Three source corrections are built into the catalog:
   including a claim attributed to Harald Kautz. The IA item is uploader-curated,
   not an official CIA file series; see
   [`docs/study/provenance-notes.md`](docs/study/provenance-notes.md). The
-  repository treats the proposed scalar-thought-cybernetics chain as a
-  hypothesis with partial documentary support, not as an established finding.
+  repository treats the scalar-thought proposal as a retired hypothesis and
+  replaces it with the formal channel case in
+  [`docs/stargate/channel.md`](docs/stargate/channel.md).
 - Tesla's checked texts do not supply the scalar vocabulary: the 1919 article
   uses "scalar" zero times and "non-Hertzian" zero times. Tesla is cited heavily
   in Bearden's third-party paper and a 1992 memo about Tesla's estate, but zero
@@ -205,9 +205,9 @@ Milestone 2 (evidence hardening):
 - claim/source validator, experiment protocols, and evidence map;
 - a Maxwell-to-scalar foundations section with gauge-invariance and TE/TM
   decomposition checks;
-- an embedded interactive lab with twelve Canvas 2D toy models (including Tesla,
-  Schumann, detection-SNR, Kozyrev consistency, the convergence ledger,
-  Stargate evidence, and the earth-return anchor), Python-generated parity
+- an embedded interactive lab with eleven Canvas 2D toy models (including Tesla,
+  Schumann, detection-SNR, Kozyrev consistency, the convergence ledger, and the
+  earth-return anchor), Python-generated parity
   fixtures, a wavelength-domain regression test, and a light/dark theme;
 - a convergence synthesis page and figure comparing the Whittaker, Tesla,
   Kozyrev, and Stargate records without adding a claim, plus a conditional

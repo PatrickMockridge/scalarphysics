@@ -6,8 +6,9 @@ parity-odd scalar chi. Four traditions map onto them:
 
 * Whittaker: an exact representation of the Maxwell sector (no new mode);
 * Tesla: a conducting-half-space boundary-value application (no new mode);
-* Stargate: a conditional phi reconstruction with a neural coupling;
-* Kozyrev: a conditional chi reconstruction of the c2 role.
+* Stargate: a channel case, not a sector; it embeds in phi only when the field
+  equation, coupling, receiver, decoder, and noise are specified;
+* Kozyrev: a conditional chi reconstruction of the c2 role (one mode).
 
 The Tesla anchor is a near-tower, quasi-static model. A hemispherical electrode
 injects current I into a uniform half-space of resistivity rho; a bulb inserted
@@ -83,11 +84,11 @@ def sector_ledger() -> list[dict[str, object]]:
         },
         {
             "id": "stargate",
-            "sector": "phi",
-            "relation": "conditional reconstruction",
-            "new_modes": 1,
-            "claim_id": "stargate-scalar-thought",
-            "status": "unsubstantiated",
+            "sector": "phi (conditional embedding)",
+            "relation": "channel case; not a block",
+            "new_modes": 0,
+            "claim_id": "kautz-thoughts",
+            "status": "channel unspecified",
         },
         {
             "id": "kozyrev",
@@ -128,7 +129,8 @@ def ansatz_spectrum(
         "cutoffs_hz": cutoffs_hz,
         "note": (
             "The scalar sectors are new fields, not a third massless "
-            "electromagnetic polarization."
+            "electromagnetic polarization. The Stargate record is a channel "
+            "case and contributes no block by itself."
         ),
     }
 

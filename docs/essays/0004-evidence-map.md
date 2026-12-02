@@ -17,7 +17,6 @@ are in [the open questions](../open-questions.md).
 | `light-scalar-field` | No detection; tightly constrained | Dark-sector theory literature | CAST/ADMX/torsion-balance/Casimir bounds | Pre-registered cavity/force experiment |
 | `longitudinal-vacuum` | No evidence; \(m_\gamma<10^{-18}\) eV/\(c^2\) | Proca 1936 | \(m_\gamma<10^{-18}\) eV/\(c^2\); 100 MHz mode needs \(\sim4.1\times10^{-7}\) eV/\(c^2\) | Cavity/antenna null test |
 | `tesla-non-hertzian` | Engineering core `supported`; scalar interpretation `unsupported` | US613809; US787412; Schumann 1952 | Near-field coupling, finite cavity \(Q\), no over-unity | Two-coil efficiency vs distance |
-| `stargate-scalar-thought` | `unsubstantiated` as physics; partially documented as a candidate mechanism | 1994 research plan pp. 14, 19; comprehensive plan pp. 17, 41 | JPRS report has 0 "scalar"; no document states Kautz thesis; physics bounds | Page-cited corpus + blinded RV/field test |
 | `stargate-rv` | `contested` / no reliable evidence under controls | Program reports and Utts | AIR 1995; leakage/selection effects | Pre-registered blinded replication |
 | `kautz-thoughts` | `unsubstantiated` (T6); restated as a testable channel, status unchanged | Uploader description; no primary coupling/encoding document | No primary mechanism; zero scalar+thought pages; photon-mass/fifth-force bounds | Blinded held-out decoder with measured field correlate |
 | `zero-point-extraction` | Vacuum energy `established`; extraction `unsupported` | Casimir 1948; Lamb 1947 | Thermodynamics; quantum inequalities | Calorimetric null test |
@@ -34,9 +33,8 @@ while saying their existence is not proven; the literal "thoughts are scalar
 waves" sentence is uploader/Kautz framing, and no document in the item states
 it. The cybernetics report contains zero scalar occurrences, so the
 cybernetics-to-scalar link is inferential. The documents are analyzed on
-[the document triage](0003-stargate-scalar-thought.md); the verdict is on
-[the Stargate hypothesis](../stargate/hypothesis.md); the Tesla citation counts
-are on [the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md).
+[the channel case](../stargate/channel.md); the Tesla citation counts are on
+[the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md).
 
 On the Tesla attribution specifically: the two plans that list the potentials
 have zero Tesla mentions; the Tesla-heavy 2 March 1992 memo has zero scalar

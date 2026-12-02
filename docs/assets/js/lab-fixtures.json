@@ -736,7 +736,7 @@
         "chi": 0.0,
         "phi": 0.0
       },
-      "note": "The scalar sectors are new fields, not a third massless electromagnetic polarization."
+      "note": "The scalar sectors are new fields, not a third massless electromagnetic polarization. The Stargate record is a channel case and contributes no block by itself."
     },
     "defaults": {
       "area_rx_m2": 10.0,
@@ -825,12 +825,12 @@
         "status": "engineering core supported; scalar interpretation unsupported"
       },
       {
-        "claim_id": "stargate-scalar-thought",
+        "claim_id": "kautz-thoughts",
         "id": "stargate",
-        "new_modes": 1,
-        "relation": "conditional reconstruction",
-        "sector": "phi",
-        "status": "unsubstantiated"
+        "new_modes": 0,
+        "relation": "channel case; not a block",
+        "sector": "phi (conditional embedding)",
+        "status": "channel unspecified"
       },
       {
         "claim_id": "kozyrev-causal-mechanics",

@@ -343,7 +343,7 @@ test("thread integration sector counts match the fixture", () => {
   assert.equal(ansatzSpectrum({ g: 1, theta: 1 }).coupled.total, 4);
   assert.deepEqual(
     data.sector_ledger.map((row) => row.new_modes),
-    [0, 0, 1, 1],
+    [0, 0, 0, 1],
   );
 });
 

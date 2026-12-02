@@ -54,7 +54,6 @@ When citing a claim from this repository, include:
 
 Example:
 
-> `stargate-scalar-thought` (T4/T1 constraints, `unsubstantiated` as physics):
-> two Stargate program documents list vector/scalar potentials as candidate
-> transmission mechanisms; no document in the item states that thoughts are
-> scalar waves.
+> `kautz-thoughts` (T6, `unsubstantiated`): the corpus contains a claimed
+> thought channel, but no document supplies a field equation, coupling,
+> receiver, decoder, or noise model for it.

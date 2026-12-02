@@ -170,10 +170,9 @@ It is a conditional consistency check, not one of the items above.
 ## What this unlocks
 
 The lineage is a history of a notation being mistaken for an ontology. The next
-step is to test the Stargate documents directly: what they contain, what they
-do not, and why Stargate is the best-supported organizing hypothesis without
-being a measured mechanism. Read
-[the document triage](../essays/0003-stargate-scalar-thought.md).
+step is to test the Stargate documents directly: what they contain, what a
+scalar channel would need, and which parameters the corpus does not supply. Read
+[the channel case](../stargate/channel.md).
 
 ## References
 
@@ -182,8 +181,7 @@ being a measured mechanism. Read
 - [Longitudinal modes and Proca mass](05-longitudinal-proca-bounds.md)
 - [The Tesla thread](06-the-tesla-thread.md)
 - [Tesla wireless power](../essays/0002-tesla-wireless-power.md)
-- [The Stargate scalar-thought hypothesis](../essays/0003-stargate-scalar-thought.md)
-- [Stargate as the best-supported organizing hypothesis](../stargate/hypothesis.md)
+- [The Stargate channel case](../stargate/channel.md)
 - [Stargate provenance notes](../study/provenance-notes.md)
 - [The Stargate corpus concordance](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/analysis/stargate_concordance.md)
 - [Tesla history catalog](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/tesla-history.yml)

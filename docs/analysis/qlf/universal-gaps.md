@@ -121,7 +121,7 @@ Counts: 0 `closed`; 1 `comes_close`; 1 `shared_gap`; 3 `not_closed`; 5 `no_qlf_c
 - **What QLF supplies:** Nothing empirical. QLF's own records are formal or computational.
 - **What remains:** A measurement of g or a field correlate, with a decision rule.
 
-**Sources:** [docs/stargate/hypothesis.md#what-the-hypothesis-would-need](../../stargate/hypothesis.md#what-the-hypothesis-would-need), [docs/formal/limits.md](../../formal/limits.md)
+**Sources:** [docs/stargate/channel.md#what-the-channel-would-need](../../stargate/channel.md#what-the-channel-would-need), [docs/formal/limits.md](../../formal/limits.md)
 
 ### G3 — Kozyrev field equation and c2 convention
 
@@ -198,12 +198,12 @@ Counts: 0 `closed`; 1 `comes_close`; 1 `shared_gap`; 3 `not_closed`; 5 `no_qlf_c
 - **QLF module:** none
 - **Anchors:** none
 - **Bridge axioms:** none
-- **Crosswalk reference:** `stargate-scalar-thought#qlf-no-psi-content`
+- **Crosswalk reference:** none
 - **Physical bridge:** `NOT_APPLICABLE`
 - **What QLF supplies:** Nothing documentary. QLF has no Stargate or psi content.
 - **What remains:** A primary document that states the mechanism.
 
-**Sources:** [docs/maxwell/07-tesla-stargate-scalar-lineage.md](../../maxwell/07-tesla-stargate-scalar-lineage.md), [docs/stargate/hypothesis.md](../../stargate/hypothesis.md), [docs/study/provenance-notes.md](../../study/provenance-notes.md)
+**Sources:** [docs/maxwell/07-tesla-stargate-scalar-lineage.md](../../maxwell/07-tesla-stargate-scalar-lineage.md), [docs/stargate/channel.md](../../stargate/channel.md), [docs/study/provenance-notes.md](../../study/provenance-notes.md)
 
 ### G6 — Continuum limit and boundary-value problem
 
@@ -342,7 +342,7 @@ Counts: 0 `closed`; 1 `comes_close`; 1 `shared_gap`; 3 `not_closed`; 5 `no_qlf_c
 - **QLF module:** `lean/QLF_MultiObserver.lean`
 - **Anchors:** `QLF.MultiObserver.observers_agree`
 - **Bridge axioms:** none
-- **Crosswalk reference:** `stargate-scalar-thought#qlf-a06-no-observer-potency`
+- **Crosswalk reference:** none
 - **Physical bridge:** `OPEN`
 - **What QLF supplies:** A formal result that observers agree and no observer potency is added.
 - **What remains:** The result is a tension with a channel that lets thought act on a field; it supplies no neural current.
@@ -354,14 +354,14 @@ Counts: 0 `closed`; 1 `comes_close`; 1 `shared_gap`; 3 `not_closed`; 5 `no_qlf_c
 - **QLF module:** `lean/QLF_ConsciousFacets.lean`
 - **Anchors:** `QLF.ConsciousFacets.thought_closure_not_content_closure`, `QLF.ConsciousFacets.closed_thought_invisible`, `QLF.ConsciousFacets.thought_changes_continuations_iff_open`
 - **Bridge axioms:** none
-- **Crosswalk reference:** `stargate-scalar-thought#qlf-c31-thought-closure`
+- **Crosswalk reference:** none
 - **Physical bridge:** `OPEN`
 - **What QLF supplies:** A thought-as-closure formalism: closed thought is invisible and only open thought changes continuations.
 - **What remains:** A scalar-thought channel is not the closure model; the ontology bridge and the conserved current are missing.
 
 **Host proof-registry anchors:** `kautz-bayes-constant`, `kautz-zero-coupling-posterior`, `kautz-zero-coupling-decoder`
 
-**Sources:** [docs/convergence.md#the-positive-complement-one-ansatz-three-sectors](../../convergence.md#the-positive-complement-one-ansatz-three-sectors), [docs/stargate/hypothesis.md](../../stargate/hypothesis.md), [docs/analysis/qlf/index.md](index.md)
+**Sources:** [docs/convergence.md#the-positive-complement-one-ansatz-three-sectors](../../convergence.md#the-positive-complement-one-ansatz-three-sectors), [docs/stargate/channel.md](../../stargate/channel.md), [docs/analysis/qlf/index.md](index.md)
 
 ### G10 — Energy closure and over-unity
 

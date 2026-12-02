@@ -1,0 +1,83 @@
+schema_version: 1
+policy:
+  claim_status_effect: none
+  purpose: >-
+    Register mathematical certificates and simulations that are not claims and
+    are not tied to a claim status. Every entry is conditional on its stated
+    model and scope.
+entries:
+  - id: helmholtz-lumped-limit
+    kind: combined
+    statement: >-
+      The one-dimensional duct-cavity resonance x tan x = alpha has the lumped
+      limit x^2 = alpha with relative frequency error -alpha/6 + O(alpha^2).
+    artifact: proofs/helmholtz_limit.py::certificate
+    numerical: sims/helmholtz_limit.py::build_result
+    assumptions:
+      - One-dimensional neck with an open outer end.
+      - Lumped cavity compliance C = V/(rho c^2).
+      - No end correction, radiation, or viscothermal loss.
+    scope: Pure acoustics; not a scalar or gravitational measurement.
+
+  - id: adm-clock-field
+    kind: symbolic
+    statement: >-
+      For a scalar with a timelike gradient, the normalized normal has
+      g^{mu nu} n_mu n_nu = -1, and in unitary gauge the lapse is
+      1/sqrt(-g^{mu nu} d_mu Phi d_nu Phi).
+    artifact: proofs/clock_field.py::certificate
+    numerical: null
+    assumptions:
+      - Local ADM algebra.
+      - Timelike scalar gradient.
+      - Unitary gauge Phi = t.
+    scope: >-
+      Does not derive the Einstein equations or assert that a physical clock
+      field exists.
+
+  - id: four-record-sector-map
+    kind: symbolic
+    statement: >-
+      At zero cross-coupling the four-mode block has determinant
+      q_m^2 q_phi q_chi and mode count 2 + I_phi + I_chi; Stargate contributes
+      no block, and Kozyrev contributes one conditional chi mode.
+    artifact: proofs/sector_map.py::certificate
+    numerical: sims/sector_convergence.py::build_result
+    assumptions:
+      - Maxwell block with two transverse modes.
+      - One conditional mode for each scalar block.
+      - Zero cross-coupling.
+    scope: >-
+      Finite algebraic count; does not establish the existence of the scalar
+      blocks or a shared field equation.
+
+  - id: kozyrev-telescope-nogos
+    kind: numerical
+    statement: >-
+      A finite c2 gives a positive delay, a static 1/r field conflicts with
+      constant 1/r^2 flux, and a passive single-pole resonator has positive
+      group delay; a 2.47-day delay at 1 kHz needs Q about 6.7e8.
+    artifact: proofs/kozyrev_telescope.py::certificate
+    numerical: null
+    assumptions:
+      - Linear Kozyrev model with c2 = 700 km/s for the delay table.
+      - Static radial field in three dimensions for the flux comparison.
+      - Single-pole passive response.
+    scope: >-
+      No-gos for the stated model; not an exclusion of every parity-odd model.
+
+  - id: stargate-channel-bounds
+    kind: symbolic
+    statement: >-
+      A binary symmetric channel with coupling g has accuracy (1+g)/2 and
+      mutual information 1 - H_b((1-g)/2); at g = 0 it is chance and at g = 1
+      it carries one bit.
+    artifact: proofs/channel.py::certificate
+    numerical: null
+    assumptions:
+      - Binary input and output.
+      - Uniform input prior.
+      - Symmetric channel with coupling in [0, 1].
+    scope: >-
+      Conditional on the channel model; the corpus does not specify g, the
+      receiver, the decoder, or the noise.

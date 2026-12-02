@@ -37,7 +37,6 @@ CLAIM_IDS = {
     "light-scalar-field",
     "longitudinal-vacuum",
     "tesla-non-hertzian",
-    "stargate-scalar-thought",
     "stargate-rv",
     "kautz-thoughts",
     "zero-point-extraction",
@@ -50,7 +49,6 @@ GENERATED_SURFACES = {"taxonomy.matrix", "essay.0004.matrix", "maxwell.index.tab
 ESSAY_FILES = {
     "essay.0001.status": ROOT / "docs" / "essays" / "0001-whittaker-two-potentials.md",
     "essay.0002.status": ROOT / "docs" / "essays" / "0002-tesla-wireless-power.md",
-    "essay.0003.status": ROOT / "docs" / "essays" / "0003-stargate-scalar-thought.md",
 }
 
 PROTOCOL_FILES = {

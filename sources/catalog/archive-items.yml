@@ -100,8 +100,8 @@ sources:
         evidence_tier: T4
         status: hypothesis under investigation
     relevance:
-      summary: "Primary corpus for the Stargate scalar-thought claim and provenance analysis."
-      claim_ids: [stargate-scalar-thought, stargate-rv, kautz-thoughts]
+      summary: "Primary corpus for the Stargate channel case and provenance analysis."
+      claim_ids: [stargate-rv, kautz-thoughts]
       evidence_tier: T4
     tags: [stargate, cia, scalar-waves, remote-viewing]
 

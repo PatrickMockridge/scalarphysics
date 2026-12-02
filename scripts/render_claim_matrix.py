@@ -26,7 +26,6 @@ CLAIM_ORDER = [
     "light-scalar-field",
     "longitudinal-vacuum",
     "tesla-non-hertzian",
-    "stargate-scalar-thought",
     "stargate-rv",
     "kautz-thoughts",
     "zero-point-extraction",

@@ -57,10 +57,7 @@ defeaters:
   numerical: An underpowered or post hoc statistical analysis.
   empirical: A pre-registered, blinded replication with a stable effect.
   conceptual: A statistical anomaly is not a demonstrated information channel.
-dependencies:
-- relation: independent_of
-  target: stargate-scalar-thought
-  note: RV evidence can be assessed without assuming the scalar mechanism.
+dependencies: []
 sources:
 - source_id: mumford-rose-goslin-1995
   statement_type: primary_document

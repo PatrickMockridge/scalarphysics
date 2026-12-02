@@ -73,7 +73,7 @@ def test_theme_has_light_and_dark_palettes() -> None:
     assert {"default", "slate"} <= schemes
 
 
-def test_every_simulation_has_an_animation() -> None:
+def test_every_simulation_has_a_lab_page() -> None:
     table = SIM_TABLE.read_text(encoding="utf-8")
     assert "diagram only" not in table.lower()
     for line in table.splitlines():

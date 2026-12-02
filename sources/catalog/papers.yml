@@ -113,7 +113,7 @@ sources:
     download_policy: allowed
     relevance:
       summary: "The 1995 AIR evaluation of the Stargate remote-viewing program."
-      claim_ids: [stargate-rv, stargate-scalar-thought]
+      claim_ids: [stargate-rv]
       evidence_tier: T4
     tags: [stargate, remote-viewing, evaluation]
 

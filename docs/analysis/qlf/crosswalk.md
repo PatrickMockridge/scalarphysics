@@ -28,7 +28,6 @@ empirical status.
 | [`light-scalar-field`](../../claims/taxonomy.md#light-scalar-field) | NONE, READING | analogizes, no_result | none | No light scalar coupled to \(F_{\mu\nu}\tilde F^{\mu\nu}\) or to matter.; No new fundamental scalar field; the Higgs is emergent.; No mass-coupling bound beyond the standard external constraints. |
 | [`longitudinal-vacuum`](../../claims/taxonomy.md#longitudinal-vacuum) | F-CANDIDATE, NONE, READING | analogizes, formalizes, no_result | clarifies_formalization, none | No Proca module or photon-mass parameter.; No derivation of the PDG bound or any empirical mass limit.; No longitudinal polarization count; the massless count is asserted, not derived. |
 | [`tesla-non-hertzian`](../../claims/taxonomy.md#tesla-non-hertzian) | F-CANDIDATE, NONE | analogizes, no_result | none | No Tesla or Wardenclyffe content.; No near-field wireless-power model.; No non-Hertzian channel. |
-| [`stargate-scalar-thought`](../../claims/taxonomy.md#stargate-scalar-thought) | F, F-CANDIDATE, NONE | analogizes, no_result, tension | clarifies_formalization, raises_burden | No scalar field coupled to neural activity.; No remote-viewing or information-channel formalization.; No Stargate, Kautz, psychotronics, or psi content.; No empirical comparator for anomalous cognition. |
 | [`stargate-rv`](../../claims/taxonomy.md#stargate-rv) | F, NONE | no_result | none | No remote-viewing data or mechanism.; No psi channel.; No empirical comparator. |
 | [`kautz-thoughts`](../../claims/taxonomy.md#kautz-thoughts) | F, NONE | no_result, tension | raises_burden | No scalar field carrying thought.; No encoding/decoding mechanism.; No psychokinetic channel. |
 | [`zero-point-extraction`](../../claims/taxonomy.md#zero-point-extraction) | F, F-CANDIDATE, NONE | constrains, no_result | adds_constraint, none | No net-work extraction mechanism.; No universal no-go theorem for every zero-point scheme.; No support for the retracted \(\Omega_\Lambda=\log 2\) headline. |
@@ -262,67 +261,6 @@ QLF has no Tesla, wireless-power, or near-field power-transfer content. Its near
 - **What QLF proves or records:** A closed magnetic cycle (flux returns to its start) induces zero net EMF.
 - **What it fills:** A formal closed-cycle conservation identity, not a near-field power-transfer result.
 - **What remains:** It does not constrain Tesla's proposed channel or efficiency.
-
-## `stargate-scalar-thought`
-
-QLF contains no scalar-thought, psi, RV, Stargate, or Kautz content. Its formal treatment of thought as closure/listener and its no-observer- potency principle are a tension with, not support for, the scalar-thought reading.
-
-**What QLF does not supply**
-
-- No scalar field coupled to neural activity.
-- No remote-viewing or information-channel formalization.
-- No Stargate, Kautz, psychotronics, or psi content.
-- No empirical comparator for anomalous cognition.
-
-### `qlf-no-psi-content`
-
-- **Relation:** `no_result`
-- **QLF grade:** `NONE` (theorem `NONE`, audit `absent`, anchor `absent`, bridge `NOT_APPLICABLE`)
-- **Status effect:** `raises_burden`; empirical status effect: `none`
-- **QLF docs:** [Claim_Status.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Claim_Status.md), [Principles.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Principles.md)
-- **Caveats:** `absence_of_formalization`
-- **What QLF proves or records:** Exhaustive search finds no RV/Stargate/psi/scalar-thought content and no scalar field coupled to neural activity.
-- **What it fills:** Nothing; QLF does not formalize the claim.
-- **What remains:** The programmatic and empirical gaps are untouched.
-
-### `qlf-a06-no-observer-potency`
-
-- **Relation:** `tension`
-- **QLF grade:** `F` (theorem `F`, audit `audited`, anchor `theorem`, bridge `OPEN`)
-- **Status effect:** `raises_burden`; empirical status effect: `none`
-- **QLF module:** [lean/QLF_MultiObserver.lean](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/lean/QLF_MultiObserver.lean)
-- **Anchors:** `QLF.MultiObserver.observers_agree`
-- **QLF docs:** [Principles.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Principles.md), [Framing.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Framing.md)
-- **Caveats:** `scope_limit`
-- **What QLF proves or records:** No observer appears in ZFA; observers agree on closure and fold under frame relabelings.
-- **What it fills:** Clarifies that QLF's ontology contains no observer potency of the kind a thought-selects-outcome reading would need.
-- **What remains:** This is a structural tension, not an empirical disproof of psi; it raises the burden on any claim that QLF supplies the mechanism.
-
-### `qlf-c31-thought-closure`
-
-- **Relation:** `tension`
-- **QLF grade:** `F` (theorem `F`, audit `audited`, anchor `theorem`, bridge `OPEN`)
-- **Status effect:** `raises_burden`; empirical status effect: `none`
-- **QLF module:** [lean/QLF_ConsciousFacets.lean](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/lean/QLF_ConsciousFacets.lean)
-- **Anchors:** `QLF.ConsciousFacets.thought_closure_not_content_closure`, `QLF.ConsciousFacets.closed_thought_invisible`, `QLF.ConsciousFacets.thought_changes_continuations_iff_open`
-- **QLF docs:** [Principles.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Principles.md), [Conscious_Dynamics_QLF.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Conscious_Dynamics_QLF.md)
-- **Caveats:** `scope_limit`
-- **What QLF proves or records:** A thought is a closure with consequences, not a command; no psychokinesis; a closed thought leaves continuations unchanged.
-- **What it fills:** Supplies a competing formal model: thought as a listener-relative closure, not a scalar field.
-- **What remains:** No bridge to neural fields or to RV; the model is a formal candidate, not a physical mechanism.
-
-### `qlf-conscious-update`
-
-- **Relation:** `analogizes`
-- **QLF grade:** `F-CANDIDATE` (theorem `F`, audit `audited`, anchor `theorem`, bridge `OPEN`)
-- **Status effect:** `clarifies_formalization`; empirical status effect: `none`
-- **QLF module:** [lean/QLF_ConsciousUpdateRule.lean](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/lean/QLF_ConsciousUpdateRule.lean)
-- **Anchors:** `QLF.ConsciousUpdateRule.independent_mode`, `QLF.ConsciousUpdateRule.reset_threshold`
-- **QLF docs:** [claim_records/conscious_update_rule.json](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/claim_records/conscious_update_rule.json), [Conscious_Update_Rule.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Conscious_Update_Rule.md)
-- **Caveats:** `scope_limit`, `no_empirical_comparator`
-- **What QLF proves or records:** Two candidate update rules give the same modal expression in a four-candidate race; quieting switches the winner at a threshold.
-- **What it fills:** Offers a receiver-regime toy model that could be adapted to a psi claim, but only as a declared candidate.
-- **What remains:** The update rule is not derived, the bridge is OPEN, and no neural or field implementation exists.
 
 ## `stargate-rv`
 

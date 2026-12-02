@@ -67,7 +67,7 @@ stargate:
 		--out sources/analysis/stargate_concordance.json
 
 sims:
-	for m in whittaker_dipole gauge_invariance te_tm_decomposition near_far_field tesla_resonator proca_dispersion earth_ionosphere detection_snr kozyrev_causal convergence_summary stargate_evidence thread_integration; do \
+	for m in whittaker_dipole gauge_invariance te_tm_decomposition near_far_field tesla_resonator proca_dispersion earth_ionosphere helmholtz_limit detection_snr kozyrev_causal convergence_summary sector_convergence stargate_evidence thread_integration; do \
 		uv run python -m "sims.$$m" --quick || exit 1; \
 	done
 
@@ -82,7 +82,7 @@ test-js:
 	fi
 
 figures:
-	for m in whittaker_dipole gauge_invariance te_tm_decomposition near_far_field tesla_resonator proca_dispersion earth_ionosphere detection_snr kozyrev_causal convergence_summary stargate_evidence thread_integration; do \
+	for m in whittaker_dipole gauge_invariance te_tm_decomposition near_far_field tesla_resonator proca_dispersion earth_ionosphere helmholtz_limit detection_snr kozyrev_causal convergence_summary sector_convergence stargate_evidence thread_integration; do \
 		SCALAR_FIGURE_THEME=light uv run python -m "sims.$$m" --quick || exit 1; \
 		cp "artifacts/$$m/$$m.png" docs/figures/; \
 		SCALAR_FIGURE_THEME=dark uv run python -m "sims.$$m" --quick || exit 1; \
@@ -101,6 +101,7 @@ verify:
 	uv run python scripts/qlf_adapter.py
 	uv run python scripts/validate_claim_ledger.py --check
 	uv run python scripts/validate_proof_registry.py --static
+	uv run python scripts/validate_exploration_registry.py --check
 	uv run python scripts/validate_universal_gap_map.py --check
 	uv run python scripts/render_claim_matrix.py --check
 	uv run python scripts/render_proof_tables.py --check

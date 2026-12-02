@@ -81,12 +81,11 @@ nav:
       - Kozyrev: kozyrev/index.md
       - Stargate:
           - The scalar-potential lineage: maxwell/07-tesla-stargate-scalar-lineage.md
-          - Document triage: essays/0003-stargate-scalar-thought.md
-          - The best-supported hypothesis: stargate/hypothesis.md
+          - The channel case: stargate/channel.md
           - Provenance notes: study/provenance-notes.md
   - "Part III — How the claims are tested":
       - The claims:
-          - Ten claims: claims/index.md
+          - Nine claims: claims/index.md
           - How claims are judged: claims/how-we-grade.md
           - Claim dossiers: claims/taxonomy.md
           - What would change our mind: essays/0004-evidence-map.md
@@ -110,15 +109,16 @@ nav:
           - Whittaker TE/TM: lab/te-tm-decomposition.md
           - Proca longitudinal mode: lab/proca-longitudinal.md
           - Near/far dipole: lab/near-far-dipole.md
+          - Helmholtz convergence: lab/helmholtz-limit.md
           - Tesla resonator: lab/tesla-resonator.md
           - Schumann cavity: lab/schumann-cavity.md
           - Detection SNR: lab/detection-snr.md
           - Kozyrev consistency: lab/kozyrev-consistency.md
           - The convergence: lab/convergence.md
-          - Stargate evidence: lab/stargate-evidence.md
           - Thread integration: lab/thread-integration.md
   - "Part IV — Synthesis and open questions":
       - The convergence: convergence.md
+      - Time and scalar sectors: study/time-and-scalar-sectors.md
       - Where the question stands: open-questions.md
   - Reference:
       - Glossary: study/glossary.md
@@ -131,3 +131,4 @@ nav:
           - 12-week guide: study/study-guide.md
           - Whittaker vol. 1 plan: study/whittaker-vol1-reading-plan.md
           - Whittaker vol. 2 link-only: study/whittaker-vol2-link-only.md
+          - Red-team audit: study/red-team-audit.md

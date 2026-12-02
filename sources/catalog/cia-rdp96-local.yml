@@ -23,7 +23,7 @@ sources:
       scalar weapons. It is advocacy included in the file, not a Stargate
       program result; quote only a short identifying phrase and do not excerpt
       it in this repository.
-    relevance: {claim_ids: [stargate-rv, stargate-scalar-thought], evidence_tier: T0}
+    relevance: {claim_ids: [stargate-rv], evidence_tier: T0}
     tags: [stargate, cia, local, bearden, third-party]
 
   - id: cia-rdp96-00789r002200320001-2

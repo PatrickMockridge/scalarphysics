@@ -88,7 +88,6 @@ any status or tier.
 | [`light-scalar-field`](../claims/taxonomy.md#light-scalar-field) | No detection; tightly constrained | Page 5 |
 | [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum) | No evidence; \(m_\gamma<10^{-18}\) eV/\(c^2\) | Pages 2–5, 7 |
 | [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) | Engineering core `supported`; scalar interpretation `unsupported` | Pages 5–7 |
-| [`stargate-scalar-thought`](../claims/taxonomy.md#stargate-scalar-thought) | `unsubstantiated` as physics; partially documented as a candidate mechanism | Pages 5, 7 |
 <!-- END GENERATED: maxwell.index.table -->
 
 The "Where" column keeps the original Foundations numbering; pages 6–7 now
@@ -113,4 +112,4 @@ with [the Tesla thread](06-the-tesla-thread.md).
 - [Annotated bibliography](../bibliography/bibliography.md)
 - [The Whittaker claim, assessed](../essays/0001-whittaker-two-potentials.md)
 - [How claims are judged](../claims/how-we-grade.md) ·
-  [Ten claims](../claims/index.md)
+  [Nine claims](../claims/index.md)

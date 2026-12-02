@@ -31,14 +31,6 @@ claims:
       - {axis: engineering_core, status: supported}
       - {axis: scalar_interpretation, status: unsupported}
     tier: [T2, T4]
-  stargate-scalar-thought:
-    primary: unsubstantiated
-    qualifier: partially_documented_candidate_mechanism
-    components:
-      - {axis: physical_theory, status: unsubstantiated}
-      - {axis: documentary_candidate_mechanism, status: supported}
-      - {axis: cybernetics_extension, status: unsubstantiated}
-    tier: [T4, T6]
   stargate-rv:
     primary: contested
     qualifier: no_reliable_evidence_under_controls
