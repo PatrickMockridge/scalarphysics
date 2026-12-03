@@ -1,7 +1,10 @@
 # Computational lab: the Helmholtz exact-to-lumped limit
 
-**Companion:** [The convergence](../convergence.md) and
-[time, proper time, and the scalar sectors](../study/time-and-scalar-sectors.md)
+**Companion:** [The cavity response](helmholtz-response.md),
+[The convergence](../convergence.md), and
+[time, proper time, and the scalar sectors](../study/time-and-scalar-sectors.md).
+The passive bound and the KMS face of the same response are on the
+cavity-response lab.
 
 !!! warning "Computational report, not a measurement"
     This page reports a theorem and its numerical certificate. The theorem is

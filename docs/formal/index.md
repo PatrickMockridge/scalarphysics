@@ -26,6 +26,11 @@ the public reading path.
   longitudinal potential as pure gauge, Whittaker/TE-TM reconstruction, the
   two-polarization count, and the Proca mass/no-mass dichotomy. See
   [Electromagnetism](electromagnetism.md).
+- **Cavity response:** the exact-to-lumped Helmholtz condition, the massive
+  shift, the passive reflection bound, the KMS detailed-balance ratio, and the
+  pole-type classification. These are the components of the
+  `helmholtz-scalar-cavity` claim. See
+  [the cavity-response study](../study/helmholtz-response.md).
 - **Scalar hypotheses:** derivative-coupling no-force, the massless longitudinal
   no-go, the passive no-work lemma, and the link-budget bound. See
   [Scalar hypotheses](scalar-hypotheses.md).
@@ -39,11 +44,15 @@ the public reading path.
 
 ## Mathematical explorations outside the claim registry
 
-The Helmholtz exact-to-lumped limit, the ADM clock-field identities, the
-four-record sector map, the Kozyrev telescope no-gos, and the Stargate channel
-bounds are mathematical results, not claims. They are registered in
+The ADM clock-field identities, the four-record sector map, the Kozyrev
+telescope no-gos, the Stargate channel bounds, and the Haramein/horizon chain
+are mathematical results outside the claim registry. They are registered in
 [`claims/exploration-registry.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/claims/exploration-registry.yml),
-which has no claim IDs and no status effects. The results are presented in
+which has no claim IDs and no status effects. The Helmholtz exact-to-lumped
+limit, the massive shift, the passive bound, the KMS ratio, and the pole
+classification are no longer exploration entries: they are components of the
+[`helmholtz-scalar-cavity`](../claims/taxonomy.md#helmholtz-scalar-cavity)
+claim. The results are presented in
 [the convergence](../convergence.md) and
 [time, proper time, and the scalar sectors](../study/time-and-scalar-sectors.md).
 

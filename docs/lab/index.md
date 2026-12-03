@@ -32,6 +32,7 @@ equations support several regimes, see
 | [Proca longitudinal mode](proca-longitudinal.md) | The massive-vector weight and the photon-mass bound. |
 | [Near/far dipole](near-far-dipole.md) | The \(1/r^3\), \(1/r^2\), and \(1/r\) regimes and the radiating field. |
 | [Scalar-sector classification](scalar-sector.md) | The four scalar objects, the null-wave invariants, the Whittaker rank diagnostic, the Proca weight and PDG threshold, and the two-mode bound. |
+| [Cavity response](helmholtz-response.md) | The exact-to-lumped pole, the massive shift, the passive reflection bound, the KMS detailed-balance ratio, and the pole classification. |
 | [Helmholtz convergence](helmholtz-limit.md) | The exact duct-cavity condition, the lumped limit, the scalar realization, and the massive-scalar shift. |
 
 ### Part II: the claims in their time

@@ -27,6 +27,9 @@ Current figures:
 - `helmholtz_scalar.png` — scalar realization of the duct-cavity condition and
   the massive-scalar correction suppression; used in
   [the Helmholtz convergence lab](../lab/helmholtz-limit.md).
+- `helmholtz_response.png` — exact-to-lumped error, massive suppression,
+  passive bound, and KMS detailed-balance ratio; used in
+  [the cavity-response lab](../lab/helmholtz-response.md).
 - `detection_snr.png` — matched-filter SNR vs integration time.
 - `kozyrev_causal.png` — Kozyrev force ratios, finite-\(c_2\) delays, and the
   frame-dragging comparison.
@@ -67,4 +70,4 @@ figures (`gauge_invariance.png`, `te_tm_decomposition.png`,
 `helmholtz_scalar.png`, `holofractal_identities.png`, `scalar_sector.png`, and
 `horizon_thermodynamics.png`) are 1400×560; the four-panel figures
 (`convergence_summary.png`, `stargate_evidence.png`, `thread_integration.png`)
-are 1260×980.
+are 1260×980. The four-panel `helmholtz_response.png` is also 1260×980.

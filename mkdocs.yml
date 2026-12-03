@@ -111,6 +111,7 @@ nav:
           - Proca longitudinal mode: lab/proca-longitudinal.md
           - Near/far dipole: lab/near-far-dipole.md
           - Scalar-sector classification: lab/scalar-sector.md
+          - Cavity response: lab/helmholtz-response.md
           - Helmholtz convergence: lab/helmholtz-limit.md
           - Holofractal identities: lab/holofractal-identities.md
           - Horizon thermodynamics: lab/horizon-thermodynamics.md
@@ -121,7 +122,8 @@ nav:
           - The convergence: lab/convergence.md
           - Thread integration: lab/thread-integration.md
   - "Part IV — Synthesis and open questions":
-      - The convergence: convergence.md
+      - "The cavity response: the theorem": study/helmholtz-response.md
+      - "The convergence: one argument": convergence.md
       - Time and scalar sectors: study/time-and-scalar-sectors.md
       - The holofractographic universe: study/holofractographic-universe.md
       - Where the question stands: open-questions.md

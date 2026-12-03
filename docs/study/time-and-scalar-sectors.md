@@ -237,6 +237,12 @@ sector when that sector is given.
 
 ### Thermal time and the horizon
 
+The response function is the organizing object. The cavity-response theorem on
+[the cavity response](helmholtz-response.md) gives the exact-to-lumped pole,
+the passive bound, and the KMS face as properties of one response. The passive
+bound is a theorem for positive-real response; the KMS identity is a Gibbs
+identity; the horizon KMS is a model identification, not a theorem.
+
 The geometric clock and the resonator are two time concepts. A third is the
 modular flow of a thermal state. For a finite-dimensional Gibbs state
 \(\rho=e^{-\beta H}/Z\), the modular flow is
@@ -383,6 +389,7 @@ documents would have to supply.
 | Massive-scalar Helmholtz shift | symbolic and numerical certificate | a measurement of a massive scalar |
 | Holographic mass and critical-density identities | symbolic certificate, exact identities | a microscopic derivation of the PSU dilution |
 | Horizon chain | symbolic certificate, exact algebra | a microscopic derivation of the screen entropy and a horizon KMS theorem |
+| Cavity response (poles, passive bound, KMS) | exact model theorem plus Gibbs identity | a physical scalar sector, a continuum existence theorem, and a horizon KMS theorem |
 | QLF sub-Planck theorem | exact theorem with a domain | a literal Schwarzschild-proton reading at \(r_p\) |
 | Scalar-sector classification C1-C6 | plane-wave and model theorems | continuum Whittaker existence (gap G6) and a physical scalar sector |
 | Entropic gravity | symbolic certificate under four inputs | a derivation of the Einstein equations |

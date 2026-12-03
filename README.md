@@ -64,7 +64,7 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 |---|---|
 | `docs/start-here.md` | The vocabulary, the six-date chronology, and the route map through Parts I–IV |
 | `docs/maxwell/` | Maxwell 1865 → Heaviside/Hertz → gauge → Whittaker → Proca; framework versus application; the Tesla thread and the scalar-potential lineage |
-| `docs/convergence.md` | The four-tradition synthesis: Kozyrev, Whittaker, Tesla, and Stargate; the conditional three-sector integration and the near-tower earth-return anchor |
+| `docs/convergence.md` | The cavity-response synthesis: one exact-to-lumped, passive, and KMS response function; the Whittaker, Tesla, Kozyrev, Stargate, and horizon records as parameter regimes; the conditional three-sector integration and the near-tower earth-return anchor |
 | `docs/open-questions.md` | The public capstone: what is settled, the ten open gaps, the eight necessary conditions, and what would close each |
 | `docs/stargate/channel.md` | The formal channel case: source, field, coupling, receiver, decoder, capacity bounds, and the corpus's missing parameters |
 | `docs/lab/` | Eleven browser-only interactive toy models; illustrations, not measurements |
@@ -74,7 +74,7 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | `docs/claims/how-we-grade.md` | Reader-facing tiers, status vocabulary, and upgrade conditions |
 | `docs/essays/0001-whittaker-two-potentials.md` | The two-scalar representation and why it is not scalar radiation |
 | `docs/essays/0002-tesla-wireless-power.md` | Tesla's patents, near-field power, earth resonance, and the archive-item correction |
-| `docs/claims/index.md` | Nine claims, the strongest version of each, and the decisive number |
+| `docs/claims/index.md` | Ten claims, the strongest version of each, and the decisive number |
 | `docs/claims/taxonomy.md` | Claim matrix and dossiers with evidence tiers and tests |
 | `claims/` | Typed claim ledger, frozen status baseline, constants, and the pinned QLF crosswalk |
 | `lean/` | Host Lean 4 + Mathlib proof package, axiom audit, and pinned manifest |
@@ -87,7 +87,7 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | `sources/catalog/` | Source metadata, licenses, hashes, and relevance notes |
 | `sources/analysis/` | Generated Stargate corpus concordance and provenance triage |
 | `scripts/` | Fetch, validate, checksum, patent-index, and corpus-analysis tools |
-| `sims/` | Twelve reproducible physics simulations (including the Kozyrev arithmetic/no-go checks, the convergence summary, the Stargate evidence audit, and the thread integration model) |
+| `sims/` | Twenty reproducible physics simulations (including the cavity response, the Kozyrev arithmetic/no-go checks, the convergence summary, the Stargate evidence audit, and the thread integration model) |
 
 ## Quickstart
 

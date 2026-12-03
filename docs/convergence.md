@@ -1,25 +1,82 @@
-# The convergence: four records, three sectors, one conditional map
+# The cavity response: one argument from Whittaker to the horizon
 
-**Claims referenced:** [`whittaker-decomposition`](claims/taxonomy.md#whittaker-decomposition),
+**Claims referenced:** [`helmholtz-scalar-cavity`](claims/taxonomy.md#helmholtz-scalar-cavity),
+[`whittaker-decomposition`](claims/taxonomy.md#whittaker-decomposition),
 [`tesla-non-hertzian`](claims/taxonomy.md#tesla-non-hertzian),
 [`kautz-thoughts`](claims/taxonomy.md#kautz-thoughts),
 [`kozyrev-causal-mechanics`](claims/taxonomy.md#kozyrev-causal-mechanics),
 [`longitudinal-vacuum`](claims/taxonomy.md#longitudinal-vacuum),
 [`stargate-rv`](claims/taxonomy.md#stargate-rv)
 
-**Status of this page:** a mathematical synthesis. It adds no claim ID, changes
-no status or tier, and does not move the frozen baseline. The results are
-certificates and a numerical convergence, not measurements.
+**Status of this page:** the argument for the new mathematical claim
+`helmholtz-scalar-cavity`. It introduces that claim and moves no existing
+empirical status, tier, qualifier, or component. The results are exact model
+theorems, a standard passivity theorem, a Gibbs/KMS identity, and a model
+identification, not measurements.
+
+## The organizing theorem
+
+Every scalar claim is, at its strongest, a claim about a linear response of a
+cavity or medium. Where a record supplies a field equation and boundary
+conditions, the response function \(Z(\omega)\) is the common object. Its poles
+satisfy
+
+\[
+\kappa L\tan(\kappa L)=\alpha,
+\qquad
+\kappa^2=\frac{\omega^2}{c^2}-\mu^2,
+\qquad
+\alpha=\frac{SL}{V}.
+\]
+
+The lumped pole and the relative shift are
+
+\[
+\omega_0^2=c^2\mu^2+\frac{c^2S}{LV},
+\qquad
+\frac{\omega}{\omega_0}-1
+=-\frac{\alpha}{6}\frac{\alpha}{\mu^2L^2+\alpha}+O(\alpha^2).
+\]
+
+The same response has a passive face (a positive-real response is contractive,
+\(|\Gamma|\le1\); the two-mode efficiency is at most one) and a thermal face (a
+linear Gaussian Gibbs bath gives \(S(\omega)=e^{\beta\omega}S(-\omega)\) and
+\(\tau=\beta t\)). These are three properties of one response, not one theorem
+implying the others.
+
+**Assumptions.** One-dimensional neck; lumped cavity; no end correction,
+radiation, or viscothermal loss; passive linear response and equilibrium for
+the bound; linear Gaussian bath for the KMS ratio. The theorem is exact for the
+model. It is not a three-dimensional continuum existence theorem, a loss model,
+a general energy no-go, or a detection.
+
+The full statement, the passive and thermal faces, and the pole table are on
+[the cavity response](study/helmholtz-response.md). The numerical certificate is
+in [the cavity-response lab](lab/helmholtz-response.md).
+
+## The record-to-response map
+
+The convergence is a map from records to response parameters and pole types,
+not a shared measured field.
+
+| Record | Response parameter | Pole type | What it supplies | What it does not |
+|---|---|---|---|---|
+| Whittaker | representation axis, \(k_T\) | rank-two auxiliary pole at \(k^2=0\) | exact TE/TM encoding of the two transverse modes | a third mode, a physical scalar, or a continuum existence theorem |
+| Tesla | coupling \(\kappa\), cavity \(Q\) | passive two-port/cavity pole, \(\lvert S\rvert\le1\) | near-field, ground-return, and cavity engineering; efficiency bound | a non-Hertzian channel, gain, or over-unity |
+| Kozyrev | conditional parity-odd mass/gap \(\mu_\chi\) | conditional spin-zero response; no field equation | a testable reconstruction and arithmetic/no-go constraints | a field equation, a coupling, or a measured effect |
+| Stargate | channel coupling \(g=0\) in the corpus | no response specified | the documentary corpus and the channel formalism | a field, coupling, receiver, decoder, or noise model |
+| Haramein / PSU | \(\beta_H\), area-law density of states | thermal KMS / area-law limit (model identification) | the exact horizon algebra and its thermodynamic face | a microscopic screen-entropy derivation or a horizon KMS theorem |
 
 ## What convergence means here
 
 A convergence claim is a claim about a map, not a mood. The four records are
-Whittaker, Tesla, Kozyrev, and Stargate. The target is the conditional ansatz
-with a Maxwell field \(A^\mu\), a parity-even scalar \(\phi\), and a parity-odd
-scalar \(\chi\).
+Whittaker, Tesla, Kozyrev, and Stargate. The target is not a shared measured
+field; it is the response function and its pole structure. The conditional
+ansatz with a Maxwell field \(A^\mu\), a parity-even scalar \(\phi\), and a
+parity-odd scalar \(\chi\) is the model space in which the map is written.
 
-An **embedding** from the records to the ansatz, or to a channel case, is a
-mathematical assignment with four properties:
+An **embedding** from the records to the response is a mathematical assignment
+with four properties:
 
 1. a representation or boundary-value record preserves the mode count;
 2. a conditional scalar record adds one mode only after its field equation and
@@ -31,7 +88,7 @@ The four records satisfy properties 1 and 3. They satisfy property 2 only
 conditionally, and property 4 is open. The rest of this page proves the
 algebraic part and states the conditional part precisely.
 
-## What GR means here
+## The clock field as a response
 
 **GR** is general relativity: the metric theory of gravity with a Lorentzian
 metric \(g_{\mu\nu}\) and Einstein's equations
@@ -68,21 +125,20 @@ dogma that closes the question.
 
 The acoustic resonator is the second clock. Its resonance frequency is a time
 standard; the exact-to-lumped limit says when a distributed cavity can be
-treated as a lumped clock. That limit is Theorem 1.
+treated as a lumped clock. That limit is Theorem 1. In the response language,
+the ADM lapse is the geometric clock response and the resonator is its lumped
+realization. The time sector is an instance of the same response, not a
+separate premise.
 
-## Four traditions, four objects
+## Four traditions, one response
 
-| Tradition | What it supplies | Mathematical object | Independent mode | What decides it |
-|---|---|---|---|---|
-| Whittaker | a representation theorem | two Hertz scalars \(F,G\) | no | exact reconstruction of the two transverse modes |
-| Tesla | an engineering regime | near-field, ground-return, and cavity boundary-value problems | no | ordinary Maxwell solutions in the stated regime |
-| Kozyrev | a speculative model | parity-odd pseudo-scalar \(c_2\) | conditional | no field equation; a claimed \(1/r\) influence conflicts with \(1/r^2\) flux |
-| Stargate | a documentary record | a proposed channel, not a field | no by itself | no measured coupling, receiver, decoder, or noise model |
-
-Only Whittaker's row is a theorem about standard electromagnetism. Tesla's row is
-an application of the Maxwell sector. Kozyrev's row is a conditional
+The record-to-response map above replaces the older "four objects" table.
+Only Whittaker's row is a theorem about standard electromagnetism. Tesla's row
+is an application of the passive Maxwell sector. Kozyrev's row is a conditional
 reconstruction with one extra scalar mode. The Stargate row is a case, not a
-sector: it embeds in the \(\phi\) sector only when the channel tuple is supplied.
+sector: it embeds in the \(\phi\) sector only when the channel tuple is
+supplied. The Haramein/PSU row is the area-law limit, as a model
+identification.
 
 The scalar objects themselves are classified on
 [the scalar sector](study/scalar-sector.md): the gauge potential, Whittaker's
@@ -90,11 +146,11 @@ The scalar objects themselves are classified on
 different mathematical objects, not four names for one field. The classification
 is Theorem 3a below.
 
-## The cross-tradition theorems
+## Instances of the response theorem
 
-The statements below are the mathematical content of the convergence. Each has a
-symbolic or numerical certificate under `proofs/` or `sims/`; none is a claim
-status move.
+The theorems below are instances of the organizing theorem; the numbering is
+retained for links. Each has a symbolic or numerical certificate under
+`proofs/` or `sims/`; none moves an existing claim status.
 
 ### Theorem 1: Helmholtz exact-to-lumped convergence
 
@@ -215,6 +271,44 @@ resonance condition is the same. The massive case uses the same algebra with
 [`proofs/scalar_helmholtz.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/scalar_helmholtz.py);
 the numerical table and figure are in
 [the Helmholtz convergence lab](lab/helmholtz-limit.md).
+
+### Theorem 1b: the passive face
+
+A one-port response is passive if it is positive-real:
+\(\operatorname{Re}Z\ge0\). For a reference \(Z_0>0\), the reflection
+coefficient \(\Gamma=(Z-Z_0)/(Z+Z_0)\) satisfies
+
+\[
+|\Gamma|^2-1
+=-\frac{4Z_0\operatorname{Re}Z}{|Z+Z_0|^2}\le0.
+\]
+
+A passive cavity is contractive. For two passively coupled linear modes,
+\(\eta(\kappa)=4\kappa^2/(1+\kappa^2)^2\le1\), with maximum one at
+\(\kappa=1\). A passive state under unitary cyclic operations extracts no net
+work (Pusz-Woronowicz). The scope is passive linear response and equilibrium;
+dynamical Casimir, Unruh, and Hawking extraction use an external energy source
+and are outside the theorem. This is not a general energy no-go. The
+certificate is
+[`proofs/helmholtz_response.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/helmholtz_response.py).
+
+### Theorem 1c: the thermal face
+
+For a linear Gaussian Gibbs bath at inverse temperature \(\beta\), the
+two-sided spectral density satisfies
+
+\[
+S_{xx}(\omega)=e^{\beta\hbar\omega}S_{xx}(-\omega),
+\]
+
+and the modular flow is Hamiltonian evolution in \(\tau=\beta t\) (with
+\(\hbar=1\); \(\tau=\beta\hbar t\) restored). The damped-oscillator
+susceptibility has the same detailed-balance ratio; damping changes the
+linewidth and the residue, not the ratio. The exact-to-lumped limit commutes
+with the thermal limit in the linear Gaussian model. The horizon identification
+is a model identification, not a theorem; QLF fixes \(S_{\rm BH}=A/4\) via the
+first law but has no KMS content. The certificate is
+[`proofs/helmholtz_response.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/helmholtz_response.py).
 
 ### Theorem 2: proper time and the clock field
 
@@ -401,11 +495,14 @@ The corpus does not specify \(g\), the field equation, the receiver, the
 decoder, or the noise; the bounds are conditional on the model. The case is
 developed in [the Stargate channel case](stargate/channel.md).
 
-### The holographic vacuum
+### The horizon as the area-law limit (model identification)
 
-The PSU counting of the holofractographic model supplies a candidate
-realization of the scalar sector. Two identities matter here. For a sphere of
-radius \(r\), the surface-to-volume count reproduces the Schwarzschild mass:
+The horizon is the area-law limit of the same response, as a model
+identification: the response's density of states is replaced by the area law,
+and the thermal face is evaluated at the Hawking temperature. The PSU counting
+of the holofractographic model supplies a candidate realization of the scalar
+sector. Two identities matter here. For a sphere of radius \(r\), the
+surface-to-volume count reproduces the Schwarzschild mass:
 
 \[
 \frac{R}{\eta}=\frac{r}{2l_P},
@@ -478,7 +575,9 @@ boundary, regime, and solution basis). The ansatz is
 \]
 
 The three sectors are Maxwell \(A^\mu\), the parity-even scalar \(\phi\), and
-the parity-odd scalar \(\chi\). The map is:
+the parity-odd scalar \(\chi\). The observable of the ansatz is the response
+function \(Z(\omega)\); the map below assigns each record a response parameter
+and a pole type. The map is:
 
 | Record | Target | Relation | New degree of freedom |
 |---|---|---|---|
@@ -498,12 +597,12 @@ is pure gauge, and a third mode requires a Proca mass or a new field.
 
 This table states mathematical conditions, not claim-status preferences.
 
-| Record | What is already specified | What would turn it into a channel or field |
-|---|---|---|
-| Whittaker | exact two-scalar representation of the transverse field | a source coupling and a detector; representation alone is not a channel |
-| Tesla | Maxwell boundary-value model in the near-field and cavity regimes | a non-Maxwell field equation with a longitudinal vacuum mode and a measured coupling |
-| Kozyrev | a parity-odd pseudo-scalar \(c_2\) and a force pair | a field equation for the \(\chi\) sector, a coupling, and a replicated effect with a stated error model |
-| Stargate | scalar vocabulary in program documents | \((g,h,D,N)\), a field equation, and a pre-registered test |
+| Record | Response parameter | What is already specified | What would turn it into a channel or field |
+|---|---|---|---|
+| Whittaker | representation axis, \(k_T\) | exact two-scalar representation of the transverse field | a source coupling and a detector; representation alone is not a channel |
+| Tesla | coupling \(\kappa\), cavity \(Q\) | Maxwell boundary-value model in the near-field and cavity regimes | a non-Maxwell field equation with a longitudinal vacuum mode and a measured coupling |
+| Kozyrev | conditional \(\mu_\chi\) | a parity-odd pseudo-scalar \(c_2\) and a force pair | a field equation for the \(\chi\) sector, a coupling, and a replicated effect with a stated error model |
+| Stargate | channel coupling \(g\) | scalar vocabulary in program documents | \((g,h,D,N)\), a field equation, and a pre-registered test |
 
 None of these additions follows from the documents or from the representation
 theorem. The conditional ansatz is a map of what would have to be true, not a
@@ -545,8 +644,11 @@ the conventional curves. The mathematical content is in
 
 ## References
 
+- [The cavity response](study/helmholtz-response.md)
+- [The cavity-response lab](lab/helmholtz-response.md)
 - [The Helmholtz convergence lab](lab/helmholtz-limit.md)
 - [The convergence lab report](lab/convergence.md)
+- [The horizon-lab report](lab/horizon-thermodynamics.md)
 - [The earth-return lab](lab/thread-integration.md)
 - [The Stargate channel case](stargate/channel.md)
 - [The formal electromagnetism page](formal/electromagnetism.md)

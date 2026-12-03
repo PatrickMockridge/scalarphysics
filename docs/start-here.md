@@ -17,11 +17,15 @@ transverse polarizations, not a third mode. The four objects that carry the name
 "scalar" are classified by invariant content and mode count: a gauge potential
 (no invariant content for a null wave), Whittaker's two scalars (rank-two
 representation), a Proca longitudinal mode (mass gap), and an independent light
-scalar (new field). Tesla's engineering is real but is ordinary near-field,
-ground-return, and cavity physics. Kozyrev's model is overdetermined and its
-primary effect is null. The Stargate documents supply the corpus for a formal
-channel case; they do not specify a measured mechanism. The traditions converge
-on a question and a test programme, not on a shared field.
+scalar (new field). The unifying object is the cavity response function: the
+exact-to-lumped limit, the passive bound, and the KMS face are properties of
+one linear response. The four traditions are parameter regimes or pole types of
+it. This is a mathematical unification, not a shared measured field. Tesla's
+engineering is real but is ordinary near-field, ground-return, and cavity
+physics. Kozyrev's model is overdetermined and its primary effect is null. The
+Stargate documents supply the corpus for a formal channel case; they do not
+specify a measured mechanism. The traditions converge on a response problem and
+a test programme, not on a shared field.
 
 ## The story in six dates
 
@@ -42,7 +46,7 @@ The full chronology is in [the timeline](study/timeline.md).
 |---|---|---|
 | I. The premise | What do the equations actually permit? | [Foundations](maxwell/index.md), [the scalar sector](study/scalar-sector.md) |
 | II. The claims in their time | What did Tesla, Kozyrev, and Stargate actually claim? | [The Tesla thread](maxwell/06-the-tesla-thread.md) |
-| III. How the claims are tested | What would count for or against each claim? | [Nine claims](claims/index.md) |
+| III. How the claims are tested | What would count for or against each claim? | [Ten claims](claims/index.md) |
 | IV. Synthesis and open questions | What survives, and what is still missing? | [The convergence](convergence.md), [the holofractographic universe](study/holofractographic-universe.md) |
 
 ## Vocabulary, defined once
@@ -89,6 +93,10 @@ No formal grade changes an empirical status.
 
 ### Core terms
 
+- **Cavity response:** the response function \(Z(\omega)\) of a linear cavity;
+  its poles satisfy the exact-to-lumped Helmholtz condition, its passive face
+  is contractive, and its thermal face is KMS. The Helmholtz resonator is its
+  canonical lumped realization.
 - **Scalar potential:** the time component of \(A^\mu\), gauge dependent, not an
   independent mode.
 - **Whittaker's \(F,G\):** two Hertz scalars that generate the transverse field;
@@ -136,7 +144,7 @@ when it is doing local work.
 2. **Case-first:** [Tesla](maxwell/06-the-tesla-thread.md) →
    [Kozyrev](kozyrev/index.md) → [Stargate](stargate/channel.md) →
    [convergence](convergence.md).
-3. **Evidence-first:** [nine claims](claims/index.md) →
+3. **Evidence-first:** [ten claims](claims/index.md) →
    [experiments](experiments/index.md) → [formal proofs](formal/index.md) →
    [open questions](open-questions.md).
 

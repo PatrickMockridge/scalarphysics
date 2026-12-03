@@ -29,8 +29,12 @@ nature. The following are outside the formal layer:
   problem, the capacitive return, and the tower-scale transfer are not
   formalized.
 - **Quantum thermodynamics.** A two-level passive no-work lemma is in Lean
-  (`F-CANDIDATE`); a general thermodynamic no-go for every zero-point scheme is
-  not. The extraction claim remains `unsupported`.
+  (`F-CANDIDATE`) and the `helmholtz-scalar-cavity` claim adds a scoped passive
+  reflection bound; a general thermodynamic no-go for every zero-point scheme
+  is not. The extraction claim remains `unsupported`.
+- **Horizon KMS.** The cavity KMS ratio is a Gibbs identity; the horizon KMS
+  identification is a model identification, not a theorem. The QLF has no
+  modular-flow or KMS content.
 - **A universal theory.** No universal theory is claimed. The
   [universal-closure gap map](https://github.com/PatrickMockridge/scalarphysics/blob/main/claims/universal-gap-map.yml)
   records what such a theory would need and what the pinned QLF supplies. It

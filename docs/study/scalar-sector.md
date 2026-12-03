@@ -28,6 +28,11 @@ cavity mode of an independent scalar field with Neumann walls and a Dirichlet
 aperture. The classification says which scalar that can be. It is not the gauge
 potential and it is not the Proca mode.
 
+The four objects are also the pole types of the cavity response. The response
+function, the exact-to-lumped limit, the passive bound, and the KMS face are on
+[the cavity response](helmholtz-response.md). The classification is the bulk
+limit of that response, not a separate taxonomy.
+
 The certificates are in
 [`proofs/scalar_sector.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/scalar_sector.py)
 and

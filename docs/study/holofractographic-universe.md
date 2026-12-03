@@ -78,6 +78,13 @@ S_{\rm BH}=\frac{\pi}{16}k_B\eta
 =\frac{k_BA}{4l_P^2}.
 \]
 
+In the response language, this is the area-law limit of the cavity response:
+the response's density of states is replaced by the area law, and the thermal
+face is evaluated at the Hawking temperature. The exact-to-lumped pole, the
+passive bound, and the KMS face are on
+[the cavity response](helmholtz-response.md). The horizon identification remains
+a model identification, not a theorem.
+
 The mass, the proton relation, the critical density, the entropy, and the
 characteristic time are evaluations of this object. The chain is exact under
 the PSU definitions, the factor-2-corrected proton branch
