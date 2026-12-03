@@ -51,7 +51,7 @@ evidence:
     - axis: longitudinal_vacuum_mode
       status: unsupported
   axes:
-    formal: NOT_ESTABLISHED
+    formal: VERIFIED
     numerical: REPRODUCED
     documentary: NOT_APPLICABLE
     empirical: UNSUPPORTED

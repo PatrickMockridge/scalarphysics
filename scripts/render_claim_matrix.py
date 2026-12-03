@@ -22,6 +22,7 @@ BEGIN = "<!-- BEGIN GENERATED: {name} -->"
 END = "<!-- END GENERATED: {name} -->"
 
 CLAIM_ORDER = [
+    "helmholtz-scalar-cavity",
     "whittaker-decomposition",
     "light-scalar-field",
     "longitudinal-vacuum",

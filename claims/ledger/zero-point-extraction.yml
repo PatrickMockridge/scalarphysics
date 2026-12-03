@@ -50,7 +50,7 @@ evidence:
     - axis: extraction
       status: unsupported
   axes:
-    formal: NOT_ESTABLISHED
+    formal: CANDIDATE
     numerical: REPRODUCED
     documentary: NOT_APPLICABLE
     empirical: UNSUPPORTED

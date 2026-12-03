@@ -24,6 +24,7 @@ empirical status.
 
 | Claim | QLF headline | Relation | Status effect | What QLF does not supply |
 |---|---|---|---|---|
+| [`helmholtz-scalar-cavity`](../../claims/taxonomy.md#helmholtz-scalar-cavity) | NONE | no_result | none | No cavity response function or exact-to-lumped limit.; No passive-state or passivity theorem.; No modular-flow or KMS theorem.; No derivation of an area-law density of states from a cavity. |
 | [`whittaker-decomposition`](../../claims/taxonomy.md#whittaker-decomposition) | F-CANDIDATE, NONE | analogizes, formalizes, no_result | clarifies_formalization, none | No Whittaker two-scalar representation.; No TE/TM decomposition.; No derivation of the continuum Maxwell equations; the continuum is a named scaling-limit bridge.; No third propagating mode. |
 | [`light-scalar-field`](../../claims/taxonomy.md#light-scalar-field) | NONE, READING | analogizes, no_result | none | No light scalar coupled to \(F_{\mu\nu}\tilde F^{\mu\nu}\) or to matter.; No new fundamental scalar field; the Higgs is emergent.; No mass-coupling bound beyond the standard external constraints. |
 | [`longitudinal-vacuum`](../../claims/taxonomy.md#longitudinal-vacuum) | F-CANDIDATE, NONE, READING | analogizes, formalizes, no_result | clarifies_formalization, none | No Proca module or photon-mass parameter.; No derivation of the PDG bound or any empirical mass limit.; No longitudinal polarization count; the massless count is asserted, not derived. |
@@ -33,6 +34,27 @@ empirical status.
 | [`zero-point-extraction`](../../claims/taxonomy.md#zero-point-extraction) | F, F-CANDIDATE, NONE | constrains, no_result | adds_constraint, none | No net-work extraction mechanism.; No universal no-go theorem for every zero-point scheme.; No support for the retracted \(\Omega_\Lambda=\log 2\) headline. |
 | [`electrogravitics`](../../claims/taxonomy.md#electrogravitics) | F-CANDIDATE, NONE | no_result, tension | none | No asymmetric-capacitor thrust model.; No EM-gravity force mechanism.; No reactionless propulsion. |
 | [`kozyrev-causal-mechanics`](../../claims/taxonomy.md#kozyrev-causal-mechanics) | NONE | no_result | none | No causal-mechanics force law or pseudo-scalar c2.; No time-density field, gradient, or wave equation.; No torsion-balance or gyroscope-weight formalization.; No observational or planetary-asymmetry analysis. |
+
+## `helmholtz-scalar-cavity`
+
+QLF has no Helmholtz cavity, lumped-response, passivity, or KMS content. Its Maxwell and horizon results are adjacent, not a derivation of this response theorem.
+
+**What QLF does not supply**
+
+- No cavity response function or exact-to-lumped limit.
+- No passive-state or passivity theorem.
+- No modular-flow or KMS theorem.
+- No derivation of an area-law density of states from a cavity.
+
+### `qlf-no-cavity-response`
+
+- **Relation:** `no_result`
+- **QLF grade:** `NONE` (theorem `NONE`, audit `absent`, anchor `absent`, bridge `NOT_APPLICABLE`)
+- **Status effect:** `none`; empirical status effect: `none`
+- **Caveats:** `absence_of_formalization`
+- **What QLF proves or records:** No cavity-response, passivity, or KMS result appears in QLF at the pinned commit.
+- **What it fills:** Nothing; the cavity response is a host mathematical result.
+- **What remains:** The host theorem stands on its own certificates and Lean anchors. QLF's horizon first-law theorem fixes the Bekenstein-Hawking normalization but supplies no KMS content.
 
 ## `whittaker-decomposition`
 

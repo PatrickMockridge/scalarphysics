@@ -18,4 +18,4 @@ def test_parse_claims_finds_all_dossiers() -> None:
     assert "stargate-rv" in claims
     assert "zero-point-extraction" in claims
     assert "kozyrev-causal-mechanics" in claims
-    assert len(claims) == 9
+    assert len(claims) == 10

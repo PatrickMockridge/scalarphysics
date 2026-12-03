@@ -17,7 +17,11 @@ senses:
   note: No new scalar radiation is claimed.
 formalization:
   kind: representation
-  statement: Two scalars F,G with Box F = Box G = 0; E and B are constructed from zhat F and zhat G.
+  statement: >-
+    Mode-level theorem: for a fixed axis with nonzero transverse wavevector,
+    two scalars F,G with Box F = Box G = 0 represent the two transverse
+    polarizations; E and B are constructed from zhat F and zhat G. The general
+    continuum existence theorem is not claimed here (gap G6).
   assumptions:
   - source-free region
   - vacuum
@@ -46,7 +50,7 @@ evidence:
     - axis: representation
       status: established
   axes:
-    formal: CANDIDATE
+    formal: VERIFIED
     numerical: REPRODUCED
     documentary: NOT_APPLICABLE
     empirical: NOT_APPLICABLE
@@ -57,7 +61,10 @@ inputs:
   provenance: declared
   source: Maxwell theory
 defeaters:
-  formal: A counterexample to the two-scalar representation.
+  formal: >-
+    A counterexample to the two-scalar representation, or the continuum
+    Whittaker existence theorem remains open (G6); this is a mode-level
+    verification.
   interpretation: Treating the representation as a third propagating mode.
   numerical: A reconstruction or divergence-check failure.
   empirical: 'Not applicable: the claim is a representation theorem, not an empirical effect.'

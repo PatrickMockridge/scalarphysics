@@ -17,14 +17,15 @@
     },
     "claims": {
       "type": "array",
-      "minItems": 9,
-      "maxItems": 9,
+      "minItems": 10,
+      "maxItems": 10,
       "items": {
         "type": "object",
         "required": ["claim_id", "summary", "what_qlf_does_not_supply", "entries"],
         "properties": {
           "claim_id": {
             "enum": [
+              "helmholtz-scalar-cavity",
               "whittaker-decomposition",
               "light-scalar-field",
               "longitudinal-vacuum",

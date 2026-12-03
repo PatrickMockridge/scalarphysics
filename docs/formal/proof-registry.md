@@ -12,6 +12,7 @@ not formalized.
 | Claim | Entries | F | F-CANDIDATE | N | NONE |
 |---|---|---|---|---|---|
 | `electrogravitics` | 1 | 0 | 0 | 0 | 1 |
+| `helmholtz-scalar-cavity` | 6 | 0 | 0 | 5 | 1 |
 | `kautz-thoughts` | 5 | 0 | 4 | 0 | 1 |
 | `kozyrev-causal-mechanics` | 25 | 7 | 6 | 11 | 1 |
 | `light-scalar-field` | 1 | 0 | 1 | 0 | 0 |
@@ -77,6 +78,12 @@ not formalized.
 | `tesla-non-hertzian` | `tesla-ground-voltage-scaling` | `F` | `tesla-ground-return` | `ScalarPhysics.Integration.TeslaTransfer.ground_voltage_double_distance` | `In the quasi-static half-space model, doubling the range quarters the ground-return voltage across a fixed radial separation.` |
 | `tesla-non-hertzian` | `tesla-two-mode-efficiency` | `F-CANDIDATE` | `two-mode-coupled` | `ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_le_one` | `The normalized two-mode transfer 4 kappa^2 / (1 + kappa^2)^2 is at most one, with value zero at zero coupling and one at unit coupling.` |
 | `tesla-non-hertzian` | `tesla-passive-fraction` | `F-CANDIDATE` | `two-mode-coupled` | `ScalarPhysics.Integration.TeslaTransfer.passive_fraction_bounds` | `The passive certificate fraction 1/(1+k) lies in the interval (0, 1] for nonnegative coupling.` |
+| `helmholtz-scalar-cavity` | `helmholtz-response-condition` | `N` | `scalar-cavity` | `proofs/helmholtz_response.py::cavity_response` | `The duct-cavity response has poles satisfying kappa L tan(kappa L) = alpha, with kappa^2 = omega^2/c^2 - mu^2 and alpha = S L / V.` |
+| `helmholtz-scalar-cavity` | `helmholtz-response-massive-shift` | `N` | `scalar-cavity` | `proofs/helmholtz_response.py::massive_shift` | `The massive cavity has omega0^2 = c^2 mu^2 + c^2 S/(L V) and relative correction -(alpha/6) alpha/(mu^2 L^2 + alpha) + O(alpha^2).` |
+| `helmholtz-scalar-cavity` | `helmholtz-response-passive-bound` | `N` | `passive-response` | `proofs/helmholtz_response.py::passive_reflection_bound` | `A positive-real response has reflection coefficient modulus at most one; the two-mode efficiency is at most one.` |
+| `helmholtz-scalar-cavity` | `helmholtz-response-kms` | `N` | `thermal-bath` | `proofs/helmholtz_response.py::kms_spectrum` | `A linear Gaussian Gibbs bath gives S(omega)/S(-omega) = exp(beta omega) and modular flow tau = beta t.` |
+| `helmholtz-scalar-cavity` | `helmholtz-response-classification` | `N` | `scalar-classification` | `proofs/helmholtz_response.py::classification_poles` | `The gauge potential, Whittaker F,G, Proca longitudinal mode, and independent light scalar are distinct pole types at the plane-wave level.` |
+| `helmholtz-scalar-cavity` | `helmholtz-response-horizon-identification` | `NONE` | `interpretive-scope` | `—` | `The horizon is the area-law/KMS limit of the same response only as a model identification; no horizon KMS theorem is claimed.` |
 
 ## Models
 
@@ -98,4 +105,8 @@ not formalized.
 | `finite-channel` | `TOY` | `TOY` | `Binary input and output symbols.; Uniform input prior.; Symmetric channel with coupling g in [0, 1].` |
 | `sector-ansatz` | `TOY` | `TOY` | `Two finite sectors, a Maxwell-like quadratic block and one scalar block.; A single bilinear coupling term.; The zero-coupling limit is separable.` |
 | `two-mode-coupled` | `TOY` | `TOY` | `Two weakly coupled modes with a normalized coupling kappa.; Transfer efficiency 4 kappa^2 / (1 + kappa^2)^2.; Passive normalization; no gain channel.` |
+| `scalar-cavity` | `STANDARD` | `STANDARD` | `Linear field with a canonical kinetic term.; One-dimensional neck with a Dirichlet aperture.; Neumann cavity walls and a lumped compliance.; No end correction, radiation, or viscothermal loss.` |
+| `passive-response` | `STANDARD` | `STANDARD` | `Positive-real immittance.; No gain channel.` |
+| `thermal-bath` | `STANDARD` | `STANDARD` | `Gibbs bath at inverse temperature beta.; Linear Gaussian coupling.` |
+| `scalar-classification` | `STANDARD` | `STANDARD` | `Four-dimensional Minkowski space, signature (+,-,-,-).; Plane-wave mode; fixed Whittaker axis with nonzero transverse wavevector.` |
 | `tesla-ground-return` | `STANDARD` | `STANDARD` | `Uniform half-space resistivity.; Hemispherical electrode; remote return.; Quasi-static limit r much less than the skin depth.; Radial electrode separation d much less than r.` |

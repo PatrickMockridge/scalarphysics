@@ -1,0 +1,209 @@
+schema_version: 1
+claim_id: helmholtz-scalar-cavity
+title: A linear scalar cavity has a response function whose poles, passive bound, and KMS face unify the scalar claims.
+dossier: docs/claims/taxonomy.md#helmholtz-scalar-cavity
+senses:
+- kind: light_scalar_field
+  role: subject
+  note: An independent spin-zero field in a cavity with Neumann walls and a Dirichlet aperture.
+- kind: hertz_scalar
+  role: invokes
+  note: Whittaker F,G are the rank-two representation, not an independent cavity mode.
+- kind: longitudinal_mode
+  role: not_claimed
+  note: The Proca longitudinal mode is a different boundary-value problem and is not realized by this cavity.
+formalization:
+  kind: equation
+  statement: >-
+    For a linear field u with (Box - mu^2)u = 0 in a cavity of volume V with
+    Neumann walls, a neck of length L and area S, a Dirichlet aperture, and
+    lumped compliance C = V/(rho c^2), the response Z(omega) = Z_neck + Z_cav
+    has poles satisfying kappa L tan(kappa L) = alpha, kappa^2 = omega^2/c^2 -
+    mu^2, alpha = S L / V. The lumped pole is omega0^2 = c^2 mu^2 + c^2 S/(L V)
+    and omega/omega0 - 1 = -(alpha/6) alpha/(mu^2 L^2 + alpha) + O(alpha^2).
+    A positive-real response has |Gamma| <= 1 and two-mode
+    eta = 4 kappa^2/(1+kappa^2)^2 <= 1; a passive state under unitary cyclic
+    operations extracts no net work. A linear Gaussian Gibbs bath gives the
+    KMS ratio S(omega) = exp(beta omega) S(-omega) and modular flow
+    tau = beta t. The four scalar objects are distinct pole types at the
+    plane-wave level. The horizon identification is a model identification,
+    not a theorem.
+  assumptions:
+  - linear field with a canonical kinetic term
+  - one-dimensional neck with an open outer end
+  - Neumann cavity walls and a Dirichlet aperture
+  - lumped cavity compliance C = V/(rho c^2)
+  - no end correction, radiation, or viscothermal loss
+  - passive response for the reflection bound
+  - linear Gaussian equilibrium bath for the KMS ratio
+  - plane-wave/mode-level classification
+  - horizon identification is a model identification
+  toy_model: false
+signature:
+  description: >-
+    A mathematical response theorem. A counterexample to the pole condition,
+    the passive reflection inequality, or the KMS ratio falsifies it under the
+    stated assumptions.
+  observable: >-
+    Exact-to-lumped frequency shift; passive transfer bound; KMS
+    detailed-balance ratio; pole-type classification.
+  falsifiable: true
+constraints:
+- kind: theoretical
+  description: >-
+    The exact condition is a model theorem for the stated boundary-value
+    problem; it does not include end corrections, losses, a continuum
+    existence theorem, or a physical scalar detection.
+  strength: qualitative
+  source_ids:
+  - whittaker-1904-two-scalars
+- kind: thermodynamic
+  description: >-
+    Passive states and passive responses cannot yield net cyclic work; the
+    vacuum is passive under unitary operations, but dynamical Casimir, Unruh,
+    and Hawking extraction use an external energy source and are outside this
+    scope.
+  strength: exclusion
+  source_ids:
+  - ford-roman-1995
+evidence:
+  tier:
+    primary: T1
+    additional: []
+  status:
+    primary: established
+    qualifier: mathematics
+    components:
+    - axis: spectral_condition
+      status: established
+      note: Exact x tan x = alpha for the stated duct-cavity boundary-value problem.
+    - axis: scalar_realization
+      status: established
+      note: The condition is field-agnostic for a linear field with the stated boundary conditions.
+    - axis: massive_shift
+      status: established
+      note: Lumped frequency and relative correction through the retained order.
+    - axis: passive_bound
+      status: established
+      note: Positive-real response gives |Gamma| <= 1; two-mode eta <= 1; passive-state no-work.
+    - axis: thermal_kms
+      status: established
+      note: KMS/detailed balance for a linear Gaussian Gibbs bath; finite-dimensional certificate.
+    - axis: spectral_classification
+      status: established
+      note: Plane-wave/mode-level taxonomy of four pole types; not a single-field identity.
+    - axis: horizon_identification
+      status: not_applicable
+      note: Model identification of the horizon with an area-law/KMS response; not a theorem of this claim.
+  axes:
+    formal: VERIFIED
+    numerical: REPRODUCED
+    documentary: NOT_APPLICABLE
+    empirical: NOT_APPLICABLE
+    bridge: OPEN
+inputs:
+- name: cavity geometry
+  value: V, L, S, c
+  provenance: declared
+  source: model parameters
+- name: scalar mass
+  value: mu (zero for the massless realization)
+  provenance: declared
+  source: model parameter
+- name: bath temperature
+  value: beta
+  provenance: declared
+  source: model parameter
+defeaters:
+  formal: >-
+    A counterexample to x tan x = alpha under the stated boundary-value
+    problem, a failure of the passive reflection inequality for Re Z >= 0, or a
+    KMS violation in the linear Gaussian model.
+  interpretation: >-
+    Treating the horizon identification as a theorem or the model as a physical
+    scalar detection.
+  numerical: A certificate residual or a regression-table mismatch.
+  empirical: >-
+    Not applicable: the claim is mathematical; a physical scalar detection
+    would move the bridge/empirical axes of light-scalar-field, not this claim.
+  conceptual: >-
+    Claiming a general no-go beyond the passive/equilibrium scope; dynamical
+    Casimir, Unruh, and Hawking extraction use external energy sources.
+dependencies:
+- relation: presupposes
+  target: whittaker-decomposition
+  note: The rank-two representation fixes what the cavity does not add.
+- relation: bridges_to
+  target: light-scalar-field
+  note: The cavity is a boundary realization of an independent light-scalar pole.
+- relation: constrained_by
+  target: longitudinal-vacuum
+  note: The Proca longitudinal mode is a different boundary-value problem; its mass bound is empirical.
+- relation: bridges_to
+  target: tesla-non-hertzian
+  note: The passive two-mode bound is the formal core of the engineering claim.
+- relation: bridges_to
+  target: zero-point-extraction
+  note: The passive no-go is the formal core of the extraction no-go.
+- relation: bridges_to
+  target: kozyrev-causal-mechanics
+  note: The passive single-pole response is one row of the Kozyrev conjunction.
+sources:
+- source_id: whittaker-1904-two-scalars
+  statement_type: primary_document
+- source_id: maxwell-1873-treatise
+  statement_type: primary_document
+- source_id: pdg-2025-photon
+  statement_type: secondary_source
+- source_id: ford-roman-1995
+  statement_type: secondary_source
+upgrade_conditions:
+- id: hsc-upgrade-1
+  description: >-
+    A physical scalar detection or a continuum existence theorem for the
+    scalar boundary-value problem would move the bridge/empirical axes; a
+    horizon KMS theorem would move horizon_identification from a model
+    identification to a theorem.
+  evidence_required: detection
+  independent_replication: true
+- id: hsc-upgrade-2
+  description: >-
+    A machine-checked continuum limit and end-correction theorem would extend
+    the formal scope beyond the one-dimensional lumped model.
+  evidence_required: theory
+  independent_replication: false
+downgrade_conditions:
+- A counterexample to the exact pole condition under the stated assumptions.
+- A passive response with Re Z >= 0 but |Gamma| > 1.
+- A KMS violation in the linear Gaussian equilibrium model.
+tests:
+- protocol_status: completed
+  kill_condition: >-
+    A counterexample to x tan x = alpha, the passive reflection bound, or the
+    KMS ratio under the stated assumptions.
+  decision_rule: >-
+    Run proofs.helmholtz_response and sims.helmholtz_response; compare the
+    certificate residuals and regression tables against the recorded values.
+  sim_path: sims/helmholtz_response.py
+qlf_crosswalk: claims/qlf-crosswalk.yml#helmholtz-scalar-cavity
+constants: []
+render:
+  surfaces:
+    taxonomy.dossier:
+    - established
+    - mathematics
+    essay.0004.matrix:
+    - established
+    - mathematics
+  matrix:
+    claim: A linear scalar cavity has a response function whose poles, passive bound, and KMS face unify the scalar claims.
+    steelman: The exact-to-lumped limit, the passive bound, and the KMS face are theorems about one response function; the four traditions are parameter regimes or pole types.
+    tier: T1
+    status: '`established` mathematics'
+  essay:
+    document: Whittaker 1904; Maxwell 1873; Helmholtz/Rayleigh cavity theory
+    constraint: One-dimensional neck, lumped cavity, no end correction/loss; passive/equilibrium scope
+    test: Symbolic and numerical response certificates
+provenance:
+  authored_by: cavity-response synthesis
+  last_reviewed: '2026-12-03'

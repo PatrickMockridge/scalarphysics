@@ -44,7 +44,7 @@ sources:
     download_policy: forbidden
     jurisdiction_note: "Published before 1929; US public domain. EU status follows life+70 through 2026-12-31."
     relevance:
-      summary: "The two-scalar-potential representation often cited in scalar-wave literature."
-      claim_ids: [whittaker-decomposition, longitudinal-vacuum]
+      summary: "The two-scalar-potential representation often cited in scalar-wave literature; also the representation anchor for the cavity-response claim."
+      claim_ids: [whittaker-decomposition, longitudinal-vacuum, helmholtz-scalar-cavity]
       evidence_tier: T1
     tags: [whittaker, scalar-potentials, paper, link-only]

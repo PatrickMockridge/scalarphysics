@@ -1,4 +1,4 @@
-# Nine claims, one question
+# Ten claims, one question
 
 The claims in this repository are variations on one question: when a document or
 a theory invokes a "scalar," does the mathematics leave a door open for a new
@@ -9,6 +9,15 @@ The statuses are deliberately conservative. The interesting part is the
 argument and the number that decides it.
 
 ## The claims
+
+**[`helmholtz-scalar-cavity`](taxonomy.md#helmholtz-scalar-cavity).** The
+organizing mathematical claim: a linear scalar cavity has one response
+function. Its poles satisfy \(\kappa L\tan(\kappa L)=\alpha\); its lumped
+frequency is \(\omega_0^2=c^2\mu^2+c^2S/(LV)\); its passive face is
+contractive; its thermal face is KMS. The four scalar objects are distinct
+pole types, and the four traditions are parameter regimes of the same
+response. Status: established mathematics. The physical bridge remains open.
+See [the cavity-response study](../study/helmholtz-response.md).
 
 **[`whittaker-decomposition`](taxonomy.md#whittaker-decomposition).** Every
 source-free electromagnetic field admits an exact two-scalar Hertz
@@ -79,7 +88,7 @@ and the host proof registry. No formal result changes an empirical status.
 
 ## What this unlocks
 
-Nine claims, one question, and a status for each. The next pages turn the claims
+Ten claims, one question, and a status for each. The next pages turn the claims
 into test designs and formal results: [the experiments](../experiments/index.md)
 state what would decide each one, and [the formal layer](../formal/index.md)
 records what is machine-checked. The [open questions](../open-questions.md) page

@@ -43,7 +43,7 @@ evidence:
     - axis: light_scalar_coupling
       status: unsupported
   axes:
-    formal: NOT_ESTABLISHED
+    formal: CANDIDATE
     numerical: NOT_APPLICABLE
     documentary: NOT_APPLICABLE
     empirical: UNSUPPORTED

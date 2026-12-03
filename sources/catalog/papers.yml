@@ -187,7 +187,7 @@ sources:
 
   - id: ford-roman-1995
     type: paper
-    title: "Quantum field theory constrains traversable wormhole geometries"
+    title: "Averaged Energy Conditions and Quantum Inequalities"
     creators:
       - {family: Ford, given: Lawrence H., role: author}
       - {family: Roman, given: Thomas A., role: author}
@@ -204,10 +204,10 @@ sources:
     access: link_only
     download_policy: forbidden
     relevance:
-      summary: "Quantum inequalities constrain sustained negative energy density; relevant to extraction claims."
-      claim_ids: [zero-point-extraction]
+      summary: "Quantum inequalities constrain negative energy and passive/equilibrium extraction claims."
+      claim_ids: [helmholtz-scalar-cavity, zero-point-extraction]
       evidence_tier: T1
-    tags: [quantum-inequalities, negative-energy, link-only]
+    tags: [quantum-inequalities, energy-conditions, link-only]
 
   - id: wikipedia-tesla-patents
     type: document

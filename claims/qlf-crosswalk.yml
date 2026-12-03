@@ -6,6 +6,42 @@ qlf:
   submodule_path: vendor/quantum-logical-framework
 
 claims:
+  - claim_id: helmholtz-scalar-cavity
+    summary: >-
+      QLF has no Helmholtz cavity, lumped-response, passivity, or KMS content.
+      Its Maxwell and horizon results are adjacent, not a derivation of this
+      response theorem.
+    what_qlf_does_not_supply:
+      - No cavity response function or exact-to-lumped limit.
+      - No passive-state or passivity theorem.
+      - No modular-flow or KMS theorem.
+      - No derivation of an area-law density of states from a cavity.
+    entries:
+      - id: qlf-no-cavity-response
+        relation: no_result
+        theorem_grade: NONE
+        audit_status: absent
+        anchor_kind: absent
+        qlf_record_id: null
+        qlf_record_grade: NONE
+        physical_bridge: NOT_APPLICABLE
+        qlf_grade: NONE
+        qlf_module: null
+        anchors: []
+        qlf_docs: []
+        proven_statement: >-
+          No cavity-response, passivity, or KMS result appears in QLF at the
+          pinned commit.
+        gap_filled: Nothing; the cavity response is a host mathematical result.
+        remains: >-
+          The host theorem stands on its own certificates and Lean anchors.
+          QLF's horizon first-law theorem fixes the Bekenstein-Hawking
+          normalization but supplies no KMS content.
+        status_effect: none
+        empirical_status_effect: none
+        caveats:
+          - absence_of_formalization
+
   - claim_id: whittaker-decomposition
     summary: >-
       QLF supplies a discrete lattice \(U(1)\)/Maxwell formulation and a

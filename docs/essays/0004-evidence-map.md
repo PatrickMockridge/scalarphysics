@@ -13,6 +13,7 @@ are in [the open questions](../open-questions.md).
 <!-- BEGIN GENERATED: essay.0004.matrix -->
 | Claim | Status | Strongest document | Strongest constraint | Next test |
 |---|---|---|---|---|
+| `helmholtz-scalar-cavity` | `established` mathematics | Whittaker 1904; Maxwell 1873; Helmholtz/Rayleigh cavity theory | One-dimensional neck, lumped cavity, no end correction/loss; passive/equilibrium scope | Symbolic and numerical response certificates |
 | `whittaker-decomposition` | `established` mathematics | Whittaker 1903/1904 | It is a representation; two scalars = two transverse polarizations | Numerical/ symbolic reconstruction (done) |
 | `light-scalar-field` | No detection; tightly constrained | Dark-sector theory literature | CAST/ADMX/torsion-balance/Casimir bounds | Pre-registered cavity/force experiment |
 | `longitudinal-vacuum` | No evidence; \(m_\gamma<10^{-18}\) eV/\(c^2\) | Proca 1936 | \(m_\gamma<10^{-18}\) eV/\(c^2\); 100 MHz mode needs \(\sim4.1\times10^{-7}\) eV/\(c^2\) | Cavity/antenna null test |

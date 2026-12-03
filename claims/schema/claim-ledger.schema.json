@@ -28,6 +28,7 @@
     "schema_version": {"const": 1},
     "claim_id": {
       "enum": [
+        "helmholtz-scalar-cavity",
         "whittaker-decomposition",
         "light-scalar-field",
         "longitudinal-vacuum",
@@ -213,6 +214,7 @@
           "relation": {"enum": ["presupposes", "constrained_by", "bridges_to", "independent_of"]},
           "target": {
             "enum": [
+              "helmholtz-scalar-cavity",
               "whittaker-decomposition",
               "light-scalar-field",
               "longitudinal-vacuum",

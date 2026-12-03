@@ -6,7 +6,7 @@ policy:
   status_moves: false
   empirical_status_effect: none
   host_imports_qlf: false
-  crosswalk_array_length: 9
+  crosswalk_array_length: 10
 
 qlf:
   repository: https://github.com/jimscarver/quantum-logical-framework
@@ -50,6 +50,7 @@ theory_requirements:
     closure_condition: A formal continuum limit, a Whittaker existence theorem, and a solved boundary-value problem.
     current_state: open
     claim_refs:
+      - helmholtz-scalar-cavity
       - whittaker-decomposition
       - tesla-non-hertzian
   - id: R5
@@ -67,6 +68,7 @@ theory_requirements:
     closure_condition: A general energy and closure no-go, not only scoped toy results.
     current_state: partial
     claim_refs:
+      - helmholtz-scalar-cavity
       - tesla-non-hertzian
       - zero-point-extraction
       - electrogravitics
@@ -76,6 +78,7 @@ theory_requirements:
     closure_condition: A relation map that states what is representation, application, reconstruction, or reading.
     current_state: partial
     claim_refs:
+      - helmholtz-scalar-cavity
       - whittaker-decomposition
       - tesla-non-hertzian
       - kozyrev-causal-mechanics
@@ -85,6 +88,7 @@ theory_requirements:
     closure_condition: A frozen baseline and machine-checkable anti-inflation rules.
     current_state: satisfied
     claim_refs:
+      - helmholtz-scalar-cavity
       - whittaker-decomposition
       - light-scalar-field
       - longitudinal-vacuum
@@ -262,7 +266,7 @@ gaps:
     claim_refs:
       - kozyrev-causal-mechanics
     source_refs:
-      - docs/convergence.md#four-traditions-four-objects
+      - docs/convergence.md#four-traditions-one-response
       - docs/formal/kozyrev.md
     host_anchor_refs:
       - kc-delay-positive
@@ -340,13 +344,16 @@ gaps:
       QLF demonstrates the gap rather than closing it.
     verdict: shared_gap
     claim_refs:
+      - helmholtz-scalar-cavity
       - whittaker-decomposition
       - tesla-non-hertzian
     source_refs:
       - docs/formal/limits.md
       - docs/formal/electromagnetism.md
-      - docs/convergence.md#the-cross-tradition-theorems
+      - docs/study/helmholtz-response.md#the-organizing-theorem
+      - docs/convergence.md#instances-of-the-response-theorem
     host_anchor_refs:
+      - helmholtz-response-condition
       - em-whittaker-basis
       - em-whittaker-ef
       - em-whittaker-eg
@@ -588,14 +595,17 @@ gaps:
       every extraction claim.
     verdict: comes_close
     claim_refs:
+      - helmholtz-scalar-cavity
       - tesla-non-hertzian
       - zero-point-extraction
       - electrogravitics
     source_refs:
       - docs/convergence.md#the-wardenclyffe-premise-and-the-scaled-tesla-anchor
       - docs/formal/scalar-hypotheses.md
+      - docs/study/helmholtz-response.md#the-passive-face
       - docs/claims/taxonomy.md#zero-point-extraction
     host_anchor_refs:
+      - helmholtz-response-passive-bound
       - zero-point-passive-lean
       - tesla-two-mode-efficiency
       - tesla-passive-fraction
@@ -684,7 +694,8 @@ maximal_construction:
 non_claims:
   - No universal theory is claimed.
   - No physical unification is claimed.
-  - No claim status, tier, qualifier, or component moves.
+  - The cavity-response claim is a mathematical claim; no existing empirical
+    status, tier, qualifier, or component moves.
   - No empirical status effect is recorded anywhere in this map.
   - No QLF physical bridge is closed.
   - The three-sector ansatz is a conditional reconstruction, not a measured mechanism.

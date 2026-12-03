@@ -106,7 +106,7 @@ evidence:
     - axis: primary_documentation
       status: established
   axes:
-    formal: NOT_ESTABLISHED
+    formal: CANDIDATE
     numerical: CANDIDATE
     documentary: ESTABLISHED
     empirical: UNSUPPORTED

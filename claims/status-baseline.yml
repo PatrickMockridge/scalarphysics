@@ -6,6 +6,22 @@ note: >-
   values. A genuine new empirical result requires a deliberate edit here,
   with a source and reviewer.
 claims:
+  # 2026-12-03: Added helmholtz-scalar-cavity as a new mathematical claim
+  # (T1, established, qualifier mathematics). No existing empirical status,
+  # qualifier, tier, or component moved. Source: proofs/helmholtz_response.py
+  # and claims/proof-registry.yml. Reviewer: repository owner (plan approval).
+  helmholtz-scalar-cavity:
+    primary: established
+    qualifier: mathematics
+    components:
+      - {axis: spectral_condition, status: established}
+      - {axis: scalar_realization, status: established}
+      - {axis: massive_shift, status: established}
+      - {axis: passive_bound, status: established}
+      - {axis: thermal_kms, status: established}
+      - {axis: spectral_classification, status: established}
+      - {axis: horizon_identification, status: not_applicable}
+    tier: [T1]
   whittaker-decomposition:
     primary: established
     qualifier: mathematics

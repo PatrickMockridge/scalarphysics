@@ -8,6 +8,35 @@ The tiers and status vocabulary are defined in
 [the experiment protocols](../experiments/index.md). For the gaps no claim
 closes, see [the open questions](../open-questions.md).
 
+## helmholtz-scalar-cavity
+
+- **Steelman:** a linear scalar field in a cavity with Neumann walls, a
+  Dirichlet aperture, and a lumped compliance has one response function. Its
+  pole condition is exact-to-lumped, its passive face is contractive, and its
+  thermal face is KMS. The four scalar objects are distinct pole types, and the
+  four traditions are parameter regimes of the same response where they supply
+  a field equation and boundary conditions.
+- **Formalization:** \(\kappa L\tan(\kappa L)=\alpha\),
+  \(\kappa^2=\omega^2/c^2-\mu^2\), \(\alpha=SL/V\);
+  \(\omega_0^2=c^2\mu^2+c^2S/(LV)\);
+  \(\omega/\omega_0-1=-(\alpha/6)\alpha/(\mu^2L^2+\alpha)+O(\alpha^2)\);
+  \(\lvert\Gamma\rvert\le1\) for \(\operatorname{Re}Z\ge0\);
+  \(\eta(\kappa)=4\kappa^2/(1+\kappa^2)^2\le1\);
+  \(S(\omega)=e^{\beta\omega}S(-\omega)\).
+- **Signature:** the exact-to-lumped frequency shift, the passive transfer
+  bound, the KMS detailed-balance ratio, and the pole-type classification.
+- **Constraints:** one-dimensional neck; lumped cavity; no end correction,
+  radiation, or viscothermal loss; passive/equilibrium scope. The horizon
+  identification is a model identification, not a theorem.
+- **Test:** symbolic and numerical certificates in
+  `proofs/helmholtz_response.py` and `sims/helmholtz_response.py`; see the
+  [response lab](../lab/helmholtz-response.md).
+- **Status:** `established` mathematics.
+- **Upgrade condition:** a physical scalar detection or a continuum existence
+  theorem would move the bridge/empirical axes; a horizon KMS theorem would
+  move `horizon_identification` from a model identification to a theorem.
+- **Sources:** `whittaker-1904-two-scalars`, `maxwell-1873-treatise`, `pdg-2025-photon`, `ford-roman-1995`.
+
 ## whittaker-decomposition
 
 - **Steelman:** every source-free electromagnetic field admits an exact
@@ -238,6 +267,7 @@ see [the convergence](../convergence.md).
 <!-- BEGIN GENERATED: taxonomy.matrix -->
 | ID | Claim | Strongest steelman | Tier | Status |
 |---|---|---|---|---|
+| `helmholtz-scalar-cavity` | A linear scalar cavity has a response function whose poles, passive bound, and KMS face unify the scalar claims. | The exact-to-lumped limit, the passive bound, and the KMS face are theorems about one response function; the four traditions are parameter regimes or pole types. | T1 | `established` mathematics |
 | `whittaker-decomposition` | A source-free EM field can be expressed by two scalar potentials. | Exact TE/TM representation; a powerful calculational decomposition. | T1 | `established` mathematics |
 | `light-scalar-field` | A new light scalar couples to EM or matter. | Well-motivated dark-sector physics (axion-like couplings). | T1 constraints | No detection; tightly constrained |
 | `longitudinal-vacuum` | Vacuum supports longitudinal/scalar EM waves. | A Proca mass or Lorentz violation gives a longitudinal mode. | T1 constraints | No evidence; \(m_\gamma<10^{-18}\) eV/\(c^2\) |

@@ -11,6 +11,18 @@ proof and the model, not the truth of the physical hypothesis.
 | `N` | Reproducible Python certificate only; not a Lean proof. |
 | `NONE` | No formal result. |
 
+## Axis meaning
+
+The claim ledger's `axes.formal` records the state of the claim's stated
+formalization. It is a separate record from the proof grade.
+
+| `axes.formal` | Meaning |
+|---|---|
+| `VERIFIED` | The claim's stated formalization is proved by Lean `F`/`F-CANDIDATE` anchors or an exact symbolic certificate, with the assumptions listed. Open extensions are recorded as defeaters or gaps. |
+| `CANDIDATE` | A model theorem or toy is proved, but the claim's intended content is not fully formalized. |
+| `NOT_ESTABLISHED` | No adequate formalization. |
+| `NOT_APPLICABLE` | The claim has no formal content. |
+
 ## Models
 
 | Tag | Meaning |

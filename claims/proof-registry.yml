@@ -108,6 +108,32 @@ models:
       - Two weakly coupled modes with a normalized coupling kappa.
       - Transfer efficiency 4 kappa^2 / (1 + kappa^2)^2.
       - Passive normalization; no gain channel.
+  - id: scalar-cavity
+    layer: STANDARD
+    model_tag: STANDARD
+    assumptions:
+      - Linear field with a canonical kinetic term.
+      - One-dimensional neck with a Dirichlet aperture.
+      - Neumann cavity walls and a lumped compliance.
+      - No end correction, radiation, or viscothermal loss.
+  - id: passive-response
+    layer: STANDARD
+    model_tag: STANDARD
+    assumptions:
+      - Positive-real immittance.
+      - No gain channel.
+  - id: thermal-bath
+    layer: STANDARD
+    model_tag: STANDARD
+    assumptions:
+      - Gibbs bath at inverse temperature beta.
+      - Linear Gaussian coupling.
+  - id: scalar-classification
+    layer: STANDARD
+    model_tag: STANDARD
+    assumptions:
+      - Four-dimensional Minkowski space, signature (+,-,-,-).
+      - Plane-wave mode; fixed Whittaker axis with nonzero transverse wavevector.
   - id: tesla-ground-return
     layer: STANDARD
     model_tag: STANDARD
@@ -1427,3 +1453,172 @@ entries:
       measurement and not the normalized two-mode transfer.
     kill_conditions:
       - A nonnegative coupling with a passive fraction outside (0, 1].
+  - id: helmholtz-response-condition
+    claim_id: helmholtz-scalar-cavity
+    model: scalar-cavity
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions:
+      - One-dimensional neck with a Dirichlet aperture.
+      - Neumann cavity walls and a lumped compliance.
+      - No end correction, radiation, or viscothermal loss.
+    assumption_review:
+      exhaustive: true
+      reviewer: cavity response
+      reviewed_at: '2026-12-03'
+    python_certificate: proofs/helmholtz_response.py::cavity_response
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#helmholtz-scalar-cavity
+    physical_bridge: OPEN
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      The duct-cavity response has poles satisfying kappa L tan(kappa L) =
+      alpha, with kappa^2 = omega^2/c^2 - mu^2 and alpha = S L / V.
+    scope: One-dimensional lumped cavity model; no end correction or loss.
+    kill_conditions:
+      - A counterexample to the pole condition under the stated assumptions.
+  - id: helmholtz-response-massive-shift
+    claim_id: helmholtz-scalar-cavity
+    model: scalar-cavity
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions:
+      - One-dimensional neck with a Dirichlet aperture.
+      - Neumann cavity walls and a lumped compliance.
+      - A massive scalar with the stated dispersion.
+    assumption_review:
+      exhaustive: true
+      reviewer: cavity response
+      reviewed_at: '2026-12-03'
+    python_certificate: proofs/helmholtz_response.py::massive_shift
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#helmholtz-scalar-cavity
+    physical_bridge: OPEN
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      The massive cavity has omega0^2 = c^2 mu^2 + c^2 S/(L V) and relative
+      correction -(alpha/6) alpha/(mu^2 L^2 + alpha) + O(alpha^2).
+    scope: Massive scalar in the stated lumped cavity; no physical-scalar claim.
+    kill_conditions:
+      - A counterexample to the massive shift under the stated assumptions.
+  - id: helmholtz-response-passive-bound
+    claim_id: helmholtz-scalar-cavity
+    model: passive-response
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions:
+      - Positive-real immittance.
+      - No gain channel.
+    assumption_review:
+      exhaustive: true
+      reviewer: cavity response
+      reviewed_at: '2026-12-03'
+    python_certificate: proofs/helmholtz_response.py::passive_reflection_bound
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#helmholtz-scalar-cavity
+    physical_bridge: OPEN
+    status_effect: adds_constraint
+    empirical_status_effect: none
+    statement: >-
+      A positive-real response has reflection coefficient modulus at most one;
+      the two-mode efficiency is at most one.
+    scope: >-
+      Passive linear response and equilibrium; not a general energy no-go.
+      Dynamical Casimir, Unruh, and Hawking extraction are outside this scope.
+    kill_conditions:
+      - A passive response with Re Z >= 0 but |Gamma| > 1.
+  - id: helmholtz-response-kms
+    claim_id: helmholtz-scalar-cavity
+    model: thermal-bath
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions:
+      - Gibbs bath at inverse temperature beta.
+      - Linear Gaussian coupling.
+    assumption_review:
+      exhaustive: true
+      reviewer: cavity response
+      reviewed_at: '2026-12-03'
+    python_certificate: proofs/helmholtz_response.py::kms_spectrum
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#helmholtz-scalar-cavity
+    physical_bridge: OPEN
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      A linear Gaussian Gibbs bath gives S(omega)/S(-omega) = exp(beta omega)
+      and modular flow tau = beta t.
+    scope: >-
+      Two-level/finite-dimensional Gibbs identity; the horizon KMS is a model
+      identification, not a theorem.
+    kill_conditions:
+      - A KMS violation in the linear Gaussian equilibrium model.
+  - id: helmholtz-response-classification
+    claim_id: helmholtz-scalar-cavity
+    model: scalar-classification
+    proof_grade: N
+    audit_status: numerical
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions:
+      - Four-dimensional Minkowski space, signature (+,-,-,-).
+      - Plane-wave mode; fixed Whittaker axis with nonzero transverse wavevector.
+    assumption_review:
+      exhaustive: true
+      reviewer: cavity response
+      reviewed_at: '2026-12-03'
+    python_certificate: proofs/helmholtz_response.py::classification_poles
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#helmholtz-scalar-cavity
+    physical_bridge: OPEN
+    status_effect: clarifies_formalization
+    empirical_status_effect: none
+    statement: >-
+      The gauge potential, Whittaker F,G, Proca longitudinal mode, and
+      independent light scalar are distinct pole types at the plane-wave level.
+    scope: >-
+      Taxonomy, not a single-field identity; the cavity realizes the
+      light-scalar pole.
+    kill_conditions:
+      - A scalar object that is not one of the classified pole types.
+  - id: helmholtz-response-horizon-identification
+    claim_id: helmholtz-scalar-cavity
+    model: interpretive-scope
+    proof_grade: NONE
+    audit_status: absent
+    theorem: null
+    lean_module: null
+    axiom_footprint: []
+    assumptions:
+      - No horizon KMS theorem is claimed.
+      - The horizon identification is interpretive.
+    assumption_review:
+      exhaustive: true
+      reviewer: cavity response
+      reviewed_at: '2026-12-03'
+    python_certificate: null
+    constant_refs: []
+    qlf_crosswalk_ref: claims/qlf-crosswalk.yml#helmholtz-scalar-cavity
+    physical_bridge: NOT_APPLICABLE
+    status_effect: none
+    empirical_status_effect: none
+    statement: >-
+      The horizon is the area-law/KMS limit of the same response only as a
+      model identification; no horizon KMS theorem is claimed.
+    scope: Model identification; QLF fixes S_BH = A/4 but has no KMS content.
+    kill_conditions: []

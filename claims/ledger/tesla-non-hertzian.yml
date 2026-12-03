@@ -54,7 +54,7 @@ evidence:
     - axis: scalar_interpretation
       status: unsupported
   axes:
-    formal: NOT_ESTABLISHED
+    formal: CANDIDATE
     numerical: REPRODUCED
     documentary: ESTABLISHED
     empirical: SUPPORTED

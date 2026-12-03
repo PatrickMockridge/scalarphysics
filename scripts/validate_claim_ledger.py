@@ -33,6 +33,7 @@ BASELINE_PATH = ROOT / "claims" / "status-baseline.yml"
 TAXONOMY_PATH = ROOT / "docs" / "claims" / "taxonomy.md"
 
 CLAIM_IDS = {
+    "helmholtz-scalar-cavity",
     "whittaker-decomposition",
     "light-scalar-field",
     "longitudinal-vacuum",

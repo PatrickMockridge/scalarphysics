@@ -31,7 +31,7 @@
         "status_moves": {"const": false},
         "empirical_status_effect": {"const": "none"},
         "host_imports_qlf": {"const": false},
-        "crosswalk_array_length": {"const": 9}
+        "crosswalk_array_length": {"const": 10}
       }
     },
     "qlf": {
@@ -244,6 +244,7 @@
   "$defs": {
     "claim_id": {
       "enum": [
+        "helmholtz-scalar-cavity",
         "whittaker-decomposition",
         "light-scalar-field",
         "longitudinal-vacuum",

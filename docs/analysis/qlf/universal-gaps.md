@@ -177,7 +177,7 @@ Counts: 0 `closed`; 1 `comes_close`; 1 `shared_gap`; 3 `not_closed`; 5 `no_qlf_c
 
 **Host proof-registry anchors:** `kc-delay-positive`, `kc-delay-zero`, `kc-delay-limit`, `kc-ftl-causality-lean`, `kc-gauss-no-inverse-r`
 
-**Sources:** [docs/convergence.md#four-traditions-four-objects](../../convergence.md#four-traditions-four-objects), [docs/formal/kozyrev.md](../../formal/kozyrev.md)
+**Sources:** [docs/convergence.md#four-traditions-one-response](../../convergence.md#four-traditions-one-response), [docs/formal/kozyrev.md](../../formal/kozyrev.md)
 
 ### G5 — Primary document stating a mechanism
 
@@ -253,9 +253,9 @@ Counts: 0 `closed`; 1 `comes_close`; 1 `shared_gap`; 3 `not_closed`; 5 `no_qlf_c
 - **What QLF supplies:** A causal-set continuum programme with a named Benincasa-Dowker limit axiom.
 - **What remains:** The continuum limit is an axiom; no Whittaker existence, TE/TM decomposition, conducting-earth boundary value, or near and far asymptotics is supplied.
 
-**Host proof-registry anchors:** `em-whittaker-basis`, `em-whittaker-ef`, `em-whittaker-eg`, `em-whittaker-orthogonal`, `tesla-ground-voltage-scaling`
+**Host proof-registry anchors:** `helmholtz-response-condition`, `em-whittaker-basis`, `em-whittaker-ef`, `em-whittaker-eg`, `em-whittaker-orthogonal`, `tesla-ground-voltage-scaling`
 
-**Sources:** [docs/formal/limits.md](../../formal/limits.md), [docs/formal/electromagnetism.md](../../formal/electromagnetism.md), [docs/convergence.md#the-cross-tradition-theorems](../../convergence.md#the-cross-tradition-theorems)
+**Sources:** [docs/formal/limits.md](../../formal/limits.md), [docs/formal/electromagnetism.md](../../formal/electromagnetism.md), [docs/study/helmholtz-response.md#the-organizing-theorem](../../study/helmholtz-response.md#the-organizing-theorem), [docs/convergence.md#instances-of-the-response-theorem](../../convergence.md#instances-of-the-response-theorem)
 
 ### G7 — Photon-mass bound and Proca sector
 
@@ -399,9 +399,9 @@ Counts: 0 `closed`; 1 `comes_close`; 1 `shared_gap`; 3 `not_closed`; 5 `no_qlf_c
 - **What QLF supplies:** Zero net electromotive force on a closed flux cycle.
 - **What remains:** The theorem constrains closed-cycle schemes; it does not exclude every open-cycle or non-electromagnetic extraction claim.
 
-**Host proof-registry anchors:** `zero-point-passive-lean`, `tesla-two-mode-efficiency`, `tesla-passive-fraction`, `integration-sector-zero-coupling`
+**Host proof-registry anchors:** `helmholtz-response-passive-bound`, `zero-point-passive-lean`, `tesla-two-mode-efficiency`, `tesla-passive-fraction`, `integration-sector-zero-coupling`
 
-**Sources:** [docs/convergence.md#the-wardenclyffe-premise-and-the-scaled-tesla-anchor](../../convergence.md#the-wardenclyffe-premise-and-the-scaled-tesla-anchor), [docs/formal/scalar-hypotheses.md](../../formal/scalar-hypotheses.md), [docs/claims/taxonomy.md#zero-point-extraction](../../claims/taxonomy.md#zero-point-extraction)
+**Sources:** [docs/convergence.md#the-wardenclyffe-premise-and-the-scaled-tesla-anchor](../../convergence.md#the-wardenclyffe-premise-and-the-scaled-tesla-anchor), [docs/formal/scalar-hypotheses.md](../../formal/scalar-hypotheses.md), [docs/study/helmholtz-response.md#the-passive-face](../../study/helmholtz-response.md#the-passive-face), [docs/claims/taxonomy.md#zero-point-extraction](../../claims/taxonomy.md#zero-point-extraction)
 
 ## The maximal supported construction
 
@@ -430,7 +430,7 @@ Terms:
 
 - No universal theory is claimed.
 - No physical unification is claimed.
-- No claim status, tier, qualifier, or component moves.
+- The cavity-response claim is a mathematical claim; no existing empirical status, tier, qualifier, or component moves.
 - No empirical status effect is recorded anywhere in this map.
 - No QLF physical bridge is closed.
 - The three-sector ansatz is a conditional reconstruction, not a measured mechanism.

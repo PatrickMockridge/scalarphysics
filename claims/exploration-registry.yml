@@ -6,22 +6,6 @@ policy:
     are not tied to a claim status. Every entry is conditional on its stated
     model and scope.
 entries:
-  - id: helmholtz-lumped-limit
-    kind: combined
-    statement: >-
-      The one-dimensional duct-cavity resonance x tan x = alpha has the lumped
-      limit x^2 = alpha with relative frequency error -alpha/6 + O(alpha^2).
-    artifact: proofs/helmholtz_limit.py::certificate
-    numerical: sims/helmholtz_limit.py::build_result
-    assumptions:
-      - One-dimensional neck with an open outer end.
-      - Lumped cavity compliance C = V/(rho c^2).
-      - No end correction, radiation, or viscothermal loss.
-    scope: >-
-      Field-agnostic duct-cavity boundary-value theorem; the acoustic pressure
-      is one realization. A scalar realization assumes Neumann cavity walls, a
-      Dirichlet aperture, and an independent scalar block. Not a measurement.
-
   - id: adm-clock-field
     kind: symbolic
     statement: >-
@@ -84,42 +68,6 @@ entries:
     scope: >-
       Conditional on the channel model; the corpus does not specify g, the
       receiver, the decoder, or the noise.
-
-  - id: scalar-helmholtz-realization
-    kind: combined
-    statement: >-
-      The duct-cavity condition x tan x = alpha is field-agnostic: it depends
-      on the wave equation, Neumann cavity walls, a Dirichlet aperture, the
-      lumped compliance C = V/(rho c^2), and impedance matching, not on the
-      field's physical identity. Acoustic pressure and an independent scalar
-      field are realizations.
-    artifact: proofs/scalar_helmholtz.py::certificate
-    numerical: sims/helmholtz_scalar.py::build_result
-    assumptions:
-      - One-dimensional neck with a Dirichlet aperture.
-      - Neumann cavity walls and a lumped cavity compliance.
-      - The field has a canonical kinetic term and the stated boundary conditions.
-    scope: >-
-      Field-agnostic boundary-value theorem. A scalar realization is an
-      independent scalar field, not the conducting-cavity electrostatic
-      potential. No claim about a physical scalar sector.
-
-  - id: massive-scalar-helmholtz
-    kind: combined
-    statement: >-
-      For Box(phi) - mu^2 phi = 0 the condition is x tan x = alpha with
-      x = kappa L and kappa^2 = omega^2/c^2 - mu^2. The lumped frequency is
-      omega0^2 = c^2 mu^2 + c^2 S/(LV), and the relative correction is
-      -(alpha/6) alpha/(mu^2 L^2 + alpha) + O(alpha^2).
-    artifact: proofs/scalar_helmholtz.py::certificate
-    numerical: sims/helmholtz_scalar.py::build_result
-    assumptions:
-      - Same duct-cavity boundary-value problem as the massless case.
-      - A massive scalar with the stated dispersion.
-      - Lumped cavity compliance.
-    scope: >-
-      The mass shifts the leading frequency, imposes the cutoff omega > c mu,
-      and suppresses the finite-length correction. No physical-scalar claim.
 
   - id: haramein-holographic-mass
     kind: combined
@@ -187,62 +135,6 @@ entries:
     scope: >-
       Algebraic derivation under the stated inputs; not a derivation of the
       Einstein equations and not a claim that the screen is physical.
-
-  - id: thermal-time-modular-flow
-    kind: symbolic
-    statement: >-
-      For a two-level Gibbs state rho = exp(-beta H)/Z, the modular flow
-      rho^(i t) A rho^(-i t) equals exp(-i beta t H) A exp(i beta t H) and
-      satisfies the KMS condition omega(A sigma_(i beta)(B)) = omega(B A).
-    artifact: proofs/thermal_time.py::certificate
-    numerical: null
-    assumptions:
-      - Finite-dimensional two-level system.
-      - Gibbs state with a diagonal Hamiltonian.
-      - Modular flow rho^(i t) A rho^(-i t).
-    scope: >-
-      Identity for Gibbs states; the finite-dimensional form of the thermal-time
-      hypothesis. It does not derive physical time for an arbitrary state.
-
-  - id: scalar-sector-classification
-    kind: combined
-    statement: >-
-      The scalar sector separates into four objects by invariant content and
-      mode count: the gauge potential (zero gauge-invariant content), Whittaker
-      Hertz scalars (an exact rank-two representation of the two transverse
-      modes), a Proca longitudinal mode (one extra mode only for m > 0), and an
-      independent light scalar (one mode with its own coupling). For a null
-      plane wave F^2 = F Ftilde = 0 and the longitudinal potential is pure
-      gauge.
-    artifact: proofs/scalar_sector.py::certificate
-    numerical: sims/scalar_sector.py::build_result
-    assumptions:
-      - Four-dimensional Minkowski space with signature (+,-,-,-).
-      - Plane-wave mode with real field components.
-      - Whittaker reconstruction for a fixed axis with nonzero transverse
-        wavevector.
-      - Proca mass parameter m; light scalar with a dimension-five coupling.
-    scope: >-
-      Plane-wave and mode-level classification. The invariant-ring generation
-      statement is standard, not proved here. Continuum Whittaker existence for
-      an arbitrary source-free field remains open (gap G6). No physical-scalar
-      claim.
-
-  - id: two-mode-transfer-bound
-    kind: combined
-    statement: >-
-      For two passively coupled linear modes with normalized coupling kappa,
-      eta = 4 kappa^2/(1+kappa^2)^2 satisfies 0 <= eta <= 1, with
-      1 - eta = (kappa^2-1)^2/(1+kappa^2)^2; the maximum one is at kappa = 1.
-    artifact: proofs/coupled_modes.py::certificate
-    numerical: sims/coupled_modes.py::build_result
-    assumptions:
-      - Two coupled linear modes.
-      - Passive normalization; no gain channel.
-      - Normalized coupling kappa >= 0.
-    scope: >-
-      Two-port passive model. It does not exclude a third port, active gain, or
-      a non-Maxwell field equation; those are separate models.
 
   - id: kozyrev-axiomatization-conjunction
     kind: symbolic
