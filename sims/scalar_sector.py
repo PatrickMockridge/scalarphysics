@@ -36,9 +36,7 @@ def whittaker_table() -> list[dict[str, float]]:
         kx, ky, kz = math.sin(theta), 0.0, math.cos(theta)
         k_squared = kx**2 + ky**2 + kz**2
         transverse_squared = kx**2 + ky**2
-        e_f = np.array(
-            [-kz * kx, -kz * ky, k_squared - kz**2], dtype=float
-        )
+        e_f = np.array([-kz * kx, -kz * ky, k_squared - kz**2], dtype=float)
         omega = math.sqrt(k_squared)
         e_g = np.array([-omega * ky, omega * kx, 0.0], dtype=float)
         a, b = 1.0, 0.7
@@ -47,19 +45,14 @@ def whittaker_table() -> list[dict[str, float]]:
         recovered_b = float(np.dot(field, e_g) / np.dot(e_g, e_g))
         reconstructed = recovered_a * e_f + recovered_b * e_g
         error = float(np.max(np.abs(reconstructed - field)))
-        gram = float(
-            np.dot(e_f, e_f) * np.dot(e_g, e_g)
-            - np.dot(e_f, e_g) ** 2
-        )
+        gram = float(np.dot(e_f, e_f) * np.dot(e_g, e_g) - np.dot(e_f, e_g) ** 2)
         rows.append(
             {
                 "theta_deg": theta_deg,
                 "k_transverse_squared": transverse_squared,
                 "gram_determinant": gram,
                 "max_abs_error": error,
-                "coefficient_error": max(
-                    abs(recovered_a - a), abs(recovered_b - b)
-                ),
+                "coefficient_error": max(abs(recovered_a - a), abs(recovered_b - b)),
             }
         )
     return rows
@@ -80,25 +73,13 @@ def build_result() -> dict[str, object]:
     light = scalar_sector.light_scalar()
     checks = {
         "classification_has_five_rows": len(classification) == 5,
-        "whittaker_error_is_machine_zero": all(
-            row["max_abs_error"] < 1e-12 for row in whittaker
-        ),
+        "whittaker_error_is_machine_zero": all(row["max_abs_error"] < 1e-12 for row in whittaker),
         "whittaker_coefficients_are_exact": all(
             row["coefficient_error"] < 1e-12 for row in whittaker
         ),
-        "gram_determinant_vanishes_at_zero_angle": math.sin(
-            math.radians(1.0)
-        )
-        ** 4
-        < 1e-6,
-        "proca_weight_at_twice_cutoff": proca_rows[2][
-            "longitudinal_weight"
-        ]
-        == 0.25,
-        "pdg_threshold_microhertz": abs(
-            pdg["cutoff_hz"] - 2.417989e-4
-        )
-        < 1e-9,
+        "gram_determinant_vanishes_at_zero_angle": math.sin(math.radians(1.0)) ** 4 < 1e-6,
+        "proca_weight_at_twice_cutoff": proca_rows[2]["longitudinal_weight"] == 0.25,
+        "pdg_threshold_microhertz": abs(pdg["cutoff_hz"] - 2.417989e-4) < 1e-9,
         "light_scalar_dimensions": light["operator_dimension"] == 5
         and light["suppressed_dimension"] == 4,
     }
@@ -129,9 +110,7 @@ def plot_result(result: dict[str, object], outdir: Path) -> None:
     proca = result["proca_weight_table"]
     whittaker = result["whittaker_table"]
     x = np.array([row["omega_over_omega0"] for row in proca], dtype=float)
-    weight = np.array(
-        [row["longitudinal_weight"] for row in proca], dtype=float
-    )
+    weight = np.array([row["longitudinal_weight"] for row in proca], dtype=float)
     theta = np.array([row["theta_deg"] for row in whittaker], dtype=float)
     gram = np.array([row["gram_determinant"] for row in whittaker], dtype=float)
 

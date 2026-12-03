@@ -150,12 +150,7 @@ def ground_voltage(
     angle_rad: float = 0.0,
 ) -> float:
     """Radial gradient times electrode separation: the buried-bulb voltage."""
-    return (
-        ground_potential(rho, current, r)
-        * separation
-        * float(np.cos(angle_rad))
-        / r
-    )
+    return ground_potential(rho, current, r) * separation * float(np.cos(angle_rad)) / r
 
 
 def inductive_voltage(
@@ -254,27 +249,14 @@ def lighting_distance(
             return None
         return float(np.sqrt(coefficient / threshold_v))
     if path == "inductive":
-        coefficient = (
-            MU0
-            * 2.0
-            * np.pi
-            * frequency_hz
-            * current
-            * area_tx
-            * area_rx
-            / (2.0 * np.pi)
-        )
+        coefficient = MU0 * 2.0 * np.pi * frequency_hz * current * area_tx * area_rx / (2.0 * np.pi)
         if coefficient <= 0.0:
             return None
         return float((coefficient / threshold_v) ** (1.0 / 3.0))
     if path == "radiated":
         wavelength = C / frequency_hz
         coefficient = (
-            float(np.sqrt(MU0 / EPS0))
-            * current
-            * length_tx
-            * length_rx
-            / (2.0 * wavelength)
+            float(np.sqrt(MU0 / EPS0)) * current * length_tx * length_rx / (2.0 * wavelength)
         )
         if coefficient <= 0.0:
             return None
@@ -299,20 +281,14 @@ def constraint_ledger() -> list[dict[str, object]]:
     return [
         {
             "sector": "maxwell",
-            "constraint": (
-                "longitudinal potential is pure gauge; no third massless mode"
-            ),
-            "theorem": (
-                "ScalarPhysics.Convergence.LongitudinalGauge."
-                "longitudinal_part_is_gauge"
-            ),
+            "constraint": ("longitudinal potential is pure gauge; no third massless mode"),
+            "theorem": ("ScalarPhysics.Convergence.LongitudinalGauge.longitudinal_part_is_gauge"),
             "grade": "F",
         },
         {
             "sector": "maxwell",
             "constraint": (
-                "a longitudinal electromagnetic mode needs a Proca mass, "
-                "bounded by 1e-18 eV"
+                "a longitudinal electromagnetic mode needs a Proca mass, bounded by 1e-18 eV"
             ),
             "theorem": "ScalarPhysics.EM.Proca.proca_massless_gauge",
             "grade": "F",
@@ -320,36 +296,25 @@ def constraint_ledger() -> list[dict[str, object]]:
         {
             "sector": "tesla",
             "constraint": "ground voltage falls as 1/r^2; doubling range quarters it",
-            "theorem": (
-                "ScalarPhysics.Integration.TeslaTransfer."
-                "ground_voltage_double_distance"
-            ),
+            "theorem": ("ScalarPhysics.Integration.TeslaTransfer.ground_voltage_double_distance"),
             "grade": "F",
         },
         {
             "sector": "tesla",
             "constraint": "two-mode transfer efficiency is at most one",
-            "theorem": (
-                "ScalarPhysics.Integration.TeslaTransfer."
-                "two_mode_efficiency_le_one"
-            ),
+            "theorem": ("ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_le_one"),
             "grade": "F-CANDIDATE",
         },
         {
             "sector": "kozyrev",
             "constraint": "parity-odd; a 1/r law conflicts with 1/r^2 flux",
-            "theorem": (
-                "ScalarPhysics.Kozyrev.TimeDensity.no_inverse_r_with_constant_flux"
-            ),
+            "theorem": ("ScalarPhysics.Kozyrev.TimeDensity.no_inverse_r_with_constant_flux"),
             "grade": "F-CANDIDATE",
         },
         {
             "sector": "stargate",
             "constraint": "zero coupling gives a decoder at chance",
-            "theorem": (
-                "ScalarPhysics.Evidence.Channel."
-                "zero_coupling_no_decoder_beats_chance"
-            ),
+            "theorem": ("ScalarPhysics.Evidence.Channel.zero_coupling_no_decoder_beats_chance"),
             "grade": "F-CANDIDATE",
         },
     ]
@@ -399,9 +364,7 @@ def build_summary(
 ) -> dict[str, object]:
     """Assemble the deterministic summary used by the docs, lab, and tests."""
     distances = list(RANGE_M)
-    ground = [
-        ground_voltage(rho, current, r, separation) for r in distances
-    ]
+    ground = [ground_voltage(rho, current, r, separation) for r in distances]
     inductive = [
         inductive_voltage(
             current=current,
@@ -440,9 +403,7 @@ def build_summary(
             "inductive": r < near_edge,
             "radiated": r > wavelength,
         }
-        candidates = {
-            name: value for name, value in values.items() if valid[name]
-        }
+        candidates = {name: value for name, value in values.items() if valid[name]}
         dominant_valid_path.append(
             max(candidates, key=candidates.__getitem__) if candidates else None
         )
@@ -536,23 +497,16 @@ def build_summary(
                 "ground_quasi_static_edge_m": delta,
                 "inductive_near_field_edge_m": near_edge,
                 "radiated_far_field_edge_m": wavelength,
-                "ground_threshold_within_domain": within(
-                    "ground", lighting["ground"]
-                ),
-                "inductive_threshold_within_domain": within(
-                    "inductive", lighting["inductive"]
-                ),
-                "radiated_threshold_within_domain": within(
-                    "radiated", lighting["radiated"]
-                ),
+                "ground_threshold_within_domain": within("ground", lighting["ground"]),
+                "inductive_threshold_within_domain": within("inductive", lighting["inductive"]),
+                "radiated_threshold_within_domain": within("radiated", lighting["radiated"]),
             },
         },
         "transfer": efficiency,
         "constraints": constraint_ledger(),
         "scale": scale_table(),
         "interpretation": (
-            "The Tesla anchor is reproduced in the Maxwell sector with scalar "
-            "couplings at zero."
+            "The Tesla anchor is reproduced in the Maxwell sector with scalar couplings at zero."
         ),
     }
 
@@ -617,9 +571,7 @@ def plot_summary(summary: dict[str, object], outdir: Path) -> None:
 
     # (b) Three conventional paths, each shaded outside its validity domain.
     ax_b.loglog(distances, ground, color=COLOR_GROUND, marker="o", label="ground")
-    ax_b.loglog(
-        distances, inductive, color=COLOR_INDUCTIVE, marker="s", label="inductive"
-    )
+    ax_b.loglog(distances, inductive, color=COLOR_INDUCTIVE, marker="s", label="inductive")
     ax_b.loglog(
         distances,
         radiated,
@@ -675,9 +627,7 @@ def plot_summary(summary: dict[str, object], outdir: Path) -> None:
     # (d) Modes added by each tradition: two add none.
     labels = [row["id"] for row in ledger]
     added = [int(row["new_modes"]) for row in ledger]
-    colors = [
-        COLOR_MUTED if value == 0 else COLOR_SECTOR for value in added
-    ]
+    colors = [COLOR_MUTED if value == 0 else COLOR_SECTOR for value in added]
     ax_d.barh(labels, added, color=colors)
     ax_d.set_xlim(0, 1.75)
     ax_d.set_xlabel("independent modes added", fontsize=10)

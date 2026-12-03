@@ -148,9 +148,7 @@ def report(
     f_coefficient, g_coefficient = decompose_transverse(field, k_vec, omega)
     f_fraction, g_fraction = sector_fractions(field, k_vec, omega)
     reconstructed = reconstruct(f_coefficient, g_coefficient, k_vec, omega)
-    reconstruction_error = float(
-        np.linalg.norm(reconstructed - field) / np.linalg.norm(field)
-    )
+    reconstruction_error = float(np.linalg.norm(reconstructed - field) / np.linalg.norm(field))
     transversality = float(
         abs(np.dot(field, k_vec)) / (np.linalg.norm(field) * np.linalg.norm(k_vec))
     )
@@ -194,9 +192,7 @@ def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--quick", action="store_true")
     parser.add_argument("--check", action="store_true", help="Print the TE/TM checks.")
-    parser.add_argument(
-        "--outdir", type=Path, default=Path("artifacts/te_tm_decomposition")
-    )
+    parser.add_argument("--outdir", type=Path, default=Path("artifacts/te_tm_decomposition"))
     parser.add_argument("--no-plot", action="store_true")
     parser.add_argument("--frequency", type=float, default=1e9, help="Frequency in Hz.")
     parser.add_argument("--theta-deg", type=float, default=35.0)

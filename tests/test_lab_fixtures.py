@@ -55,7 +55,9 @@ def test_fixture_covers_the_new_demos_and_the_wavelength_regression() -> None:
     assert counts["6"] != counts["12"]
     assert len(data["tesla"]["couplings"]) == len(data["tesla"]["efficiencies"])
     assert data["tesla"]["quality_factor"] > 0
-    assert data["schumann"]["ideal_frequencies_hz"][0] > data["schumann"]["observed_frequencies_hz"][0]
+    assert (
+        data["schumann"]["ideal_frequencies_hz"][0] > data["schumann"]["observed_frequencies_hz"][0]
+    )
     assert data["snr"]["false_alarm_threshold_1e-6"] > 4
     assert data["kozyrev"]["weight_ratio_25_700000"] > 0
     assert data["kozyrev"]["delay_1au_s"] > 0

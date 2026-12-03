@@ -147,12 +147,22 @@ relitigated as if the site had not addressed them:
 - whether a massless photon has a longitudinal vacuum mode;
 - whether Tesla's patents demonstrate a non-Hertzian vacuum mode;
 - whether the Stargate documents contain a page-level scalar-thought statement;
-- whether Kozyrev's quoted speeds are mutually consistent;
-- whether asymmetric capacitors demonstrate antigravity.
+- whether Kozyrev's quoted speeds are mutually consistent.
 
 The photon-mass bound is empirical: a future measurement below it would reopen
-the Proca question. That is a different statement from “the present corpus
-demonstrates a mode.”
+the Proca question. That is a different statement from "the present corpus
+demonstrates a mode."
+
+## Provisional assessments
+
+The electrogravitic reading of asymmetric capacitors is sometimes treated as
+settled. The current assessment is conventional ion wind and no antigravity,
+but the evidence path is still open in the following sense: a replicated
+vacuum or liquid-metal force anomaly, correlated with the electromagnetic
+energy and surviving the conventional nulls, would revise the assessment. The
+[electrogravitic U-tube](study/electrogravitic-utube.md) and
+[Lab 13](lab/electrogravitic-utube.md) state that path and do not move the
+current status.
 
 ## How this page is maintained
 

@@ -20,9 +20,7 @@ def test_massless_error_over_alpha() -> None:
 def test_massive_correction_matches_prediction() -> None:
     result = helmholtz_scalar.build_result()
     for row in result["massive_table"]:
-        assert row["relative_error"] == pytest.approx(
-            row["predicted_correction"], rel=5e-3
-        )
+        assert row["relative_error"] == pytest.approx(row["predicted_correction"], rel=5e-3)
 
 
 def test_mass_suppresses_the_correction() -> None:

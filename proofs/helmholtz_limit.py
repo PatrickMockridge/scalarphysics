@@ -40,9 +40,7 @@ def inverse_series(order: int = 3) -> sp.Expr:
     y = sp.symbols("y", positive=True)
     lhs = neck_series(order)
     coeffs = sp.symbols(f"a2:{order + 1}")
-    y_series = alpha + sum(
-        coeff * alpha ** (index + 2) for index, coeff in enumerate(coeffs)
-    )
+    y_series = alpha + sum(coeff * alpha ** (index + 2) for index, coeff in enumerate(coeffs))
     residual = sp.expand(lhs.subs(y, y_series) - alpha)
     solution: dict[sp.Symbol, sp.Expr] = {}
     for power, coeff in zip(range(2, order + 1), coeffs, strict=False):
@@ -59,9 +57,7 @@ def relative_error_series(order: int = 3) -> sp.Expr:
     """Series of x/sqrt(alpha) - 1 in alpha."""
     alpha = sp.symbols("alpha", positive=True)
     y_series = inverse_series(order)
-    return sp.series(
-        sp.sqrt(y_series) / sp.sqrt(alpha) - 1, alpha, 0, order + 1
-    ).removeO()
+    return sp.series(sp.sqrt(y_series) / sp.sqrt(alpha) - 1, alpha, 0, order + 1).removeO()
 
 
 def certificate() -> dict[str, object]:
@@ -78,9 +74,7 @@ def certificate() -> dict[str, object]:
         "neck_series": sp.sstr(lhs),
         "series_y": sp.sstr(y_series),
         "relative_error": sp.sstr(error),
-        "leading_error_coefficient": sp.sstr(
-            sp.expand(error).coeff(alpha)
-        ),
+        "leading_error_coefficient": sp.sstr(sp.expand(error).coeff(alpha)),
         "residual": sp.sstr(residual),
         "residual_is_zero": residual == 0,
         "scope": (

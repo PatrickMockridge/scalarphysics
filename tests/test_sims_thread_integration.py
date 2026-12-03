@@ -16,9 +16,7 @@ def test_ground_potential_and_gradient_scalings() -> None:
     voltage = ti.ground_voltage(100.0, 10.0, 1.0, 1.0)
     assert voltage == pytest.approx(potential)
     assert ti.ground_voltage(100.0, 10.0, 2.0, 1.0) == pytest.approx(voltage / 4.0)
-    assert ti.ground_voltage(100.0, 10.0, 1.0, 1.0, math.pi / 2.0) == pytest.approx(
-        0.0, abs=1e-9
-    )
+    assert ti.ground_voltage(100.0, 10.0, 1.0, 1.0, math.pi / 2.0) == pytest.approx(0.0, abs=1e-9)
 
 
 def test_inductive_and_radiated_scalings() -> None:
@@ -60,9 +58,7 @@ def test_lighting_distances_invert_the_path_laws() -> None:
     assert inductive == pytest.approx(1.0792, rel=1e-3)
     assert radiated == pytest.approx(0.6283, rel=1e-3)
 
-    assert ti.ground_voltage(100.0, 10.0, ground, 1.0) == pytest.approx(
-        100.0, rel=1e-6
-    )
+    assert ti.ground_voltage(100.0, 10.0, ground, 1.0) == pytest.approx(100.0, rel=1e-6)
     assert ti.inductive_voltage(
         current=10.0,
         frequency_hz=1.0e5,
@@ -135,9 +131,9 @@ def test_validity_domains_flag_the_radiated_threshold() -> None:
     assert validity["ground_threshold_within_domain"] is True
     assert validity["inductive_threshold_within_domain"] is True
     assert validity["radiated_threshold_within_domain"] is False
-    assert summary["tesla"]["lighting_distance_m"]["radiated"] < validity[
-        "radiated_far_field_edge_m"
-    ]
+    assert (
+        summary["tesla"]["lighting_distance_m"]["radiated"] < validity["radiated_far_field_edge_m"]
+    )
 
 
 def test_build_summary_is_deterministic() -> None:

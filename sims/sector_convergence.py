@@ -81,9 +81,7 @@ def plot_result(result: dict[str, object], outdir: Path) -> None:
         dtype=float,
     )
 
-    fig, (ax_records, ax_counts) = plt.subplots(
-        1, 2, figsize=(10.0, 4.0), constrained_layout=True
-    )
+    fig, (ax_records, ax_counts) = plt.subplots(1, 2, figsize=(10.0, 4.0), constrained_layout=True)
     positions = np.arange(len(labels))
     ax_records.bar(positions, new_modes, color=INK)
     ax_records.set_xticks(positions, labels)

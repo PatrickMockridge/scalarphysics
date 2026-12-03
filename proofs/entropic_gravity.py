@@ -28,9 +28,7 @@ import sympy as sp
 
 def entropic_force() -> sp.Expr:
     """Return F - m a for the screen entropy and Unruh temperature."""
-    k_B, m, c, x, hbar, a = sp.symbols(
-        "k_B m c x hbar a", positive=True
-    )
+    k_B, m, c, x, hbar, a = sp.symbols("k_B m c x hbar a", positive=True)
     entropy = 2 * sp.pi * k_B * m * c * x / hbar
     temperature = hbar * a / (2 * sp.pi * k_B * c)
     force = sp.simplify(temperature * sp.diff(entropy, x))
@@ -39,9 +37,7 @@ def entropic_force() -> sp.Expr:
 
 def holographic_acceleration() -> sp.Expr:
     """Return a - G M/r^2 from N = A c^3/(G hbar) and equipartition."""
-    A, G, hbar, c, M, r, k_B, temperature = sp.symbols(
-        "A G hbar c M r k_B T", positive=True
-    )
+    A, G, hbar, c, M, r, k_B, temperature = sp.symbols("A G hbar c M r k_B T", positive=True)
     bits = A * c**3 / (G * hbar)
     equipartition = sp.Eq(M * c**2, sp.Rational(1, 2) * bits * k_B * temperature)
     solved = sp.solve(equipartition, temperature)

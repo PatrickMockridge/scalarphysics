@@ -127,9 +127,7 @@ def build_fixtures() -> dict:
     f_coefficient, g_coefficient = decompose_transverse(field, k_vec, omega)
     f_fraction, g_fraction = sector_fractions(field, k_vec, omega)
     reconstructed = reconstruct(f_coefficient, g_coefficient, k_vec, omega)
-    reconstruction_error = float(
-        np.linalg.norm(reconstructed - field) / np.linalg.norm(field)
-    )
+    reconstruction_error = float(np.linalg.norm(reconstructed - field) / np.linalg.norm(field))
     transversality = float(
         abs(np.dot(field, k_vec)) / (np.linalg.norm(field) * np.linalg.norm(k_vec))
     )
@@ -164,8 +162,7 @@ def build_fixtures() -> dict:
     tesla_k = [0.01, 0.05, 0.1, 0.2, 0.5]
     tesla_w0 = 1.0 / np.sqrt(1e-3 * 1e-9)
     tesla_efficiency = [
-        steady_state_efficiency(tesla_w0, 1e-3, 1e-9, 1e-3, 1e-9, k, 1.0, 1.0)
-        for k in tesla_k
+        steady_state_efficiency(tesla_w0, 1e-3, 1e-9, 1e-3, 1e-9, k, 1.0, 1.0) for k in tesla_k
     ]
     tesla_w_minus, tesla_w_plus = normal_mode_frequencies(1e-3, 1e-9, 1e-3, 1e-9, 0.1)
     tesla_q = quality_factor(1e-3, 1e-9, 1.0)
@@ -184,10 +181,7 @@ def build_fixtures() -> dict:
     thread_summary = thread_integration_summary()
     thread_tesla = thread_summary["tesla"]
     stargate_rungs = {
-        term: {
-            key: int(rung[key])
-            for key in ("documents", "pages", "contexts")
-        }
+        term: {key: int(rung[key]) for key in ("documents", "pages", "contexts")}
         for term, rung in stargate_ladder["rungs"].items()
     }
 
@@ -257,9 +251,7 @@ def build_fixtures() -> dict:
         },
         "transverse_wave": {
             "span": 24,
-            "crest_counts": {
-                str(value): max(1, int(24 // value)) for value in (12, 8, 6, 4, 3)
-            },
+            "crest_counts": {str(value): max(1, int(24 // value)) for value in (12, 8, 6, 4, 3)},
         },
         "tesla": {
             "quality_factor": float(tesla_q),
@@ -291,9 +283,7 @@ def build_fixtures() -> dict:
             "delay_10m_s": float(delay_seconds(10.0)),
             "delay_1au_s": float(delay_seconds(AU_M)),
             "delay_sirius_years": float(delay_seconds(8.6 * LY_M) / (365.25 * 24 * 3600)),
-            "frame_dragging": {
-                key: float(value) for key, value in kozyrev_frame.items()
-            },
+            "frame_dragging": {key: float(value) for key, value in kozyrev_frame.items()},
         },
         "stargate_evidence": {
             "resolution_ladder": stargate_rungs,

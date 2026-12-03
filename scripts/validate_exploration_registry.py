@@ -49,14 +49,10 @@ def validate() -> list[str]:
         data = yaml.safe_load(REGISTRY_PATH.read_text(encoding="utf-8"))
         schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
         validator = jsonschema.Draft202012Validator(schema)
-        schema_errors = sorted(
-            validator.iter_errors(data), key=lambda error: list(error.path)
-        )
+        schema_errors = sorted(validator.iter_errors(data), key=lambda error: list(error.path))
         if schema_errors:
             first = schema_errors[0]
-            raise ValueError(
-                f"exploration registry schema: {first.message} at {list(first.path)}"
-            )
+            raise ValueError(f"exploration registry schema: {first.message} at {list(first.path)}")
         if data["policy"]["claim_status_effect"] != "none":
             raise ValueError("exploration registry may not move claim status")
         seen: set[str] = set()

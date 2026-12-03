@@ -30,7 +30,7 @@
   locked.
 - **Field monitoring:** continuous EEG/EMG and environmental EM measurements at
   the receiver; a scalar/longitudinal detector channel if available. The field
-  data are analyzed only after the behavioral endpoint is locked.
+  data are analysed only after the behavioural endpoint is locked.
 - **Sample size:** pre-register the effect size of interest and compute power.
   A small effect needs a large N; do not run a underpowered "pilot" and call it a
   test.

@@ -1,11 +1,14 @@
-# Lab 16 — The convergence: what does the whole argument look like?
+# Lab 17 — The convergence: what does the whole argument look like?
 
-**Claim:** [`helmholtz-scalar-cavity`](../claims/taxonomy.md#helmholtz-scalar-cavity) · **Status:** established mathematics; no empirical status changed · **Type:** computational report · **What this lab tests:** the record-to-response map.
+**Claim:** [`helmholtz-scalar-cavity`](../claims/taxonomy.md#helmholtz-scalar-cavity) ·
+**Status:** established mathematics; no empirical status changed ·
+**Type:** computational report ·
+**What this lab tests:** the record-to-response map.
 {: .lab-meta }
 
 ## The question
 
-The course began with the scalar question: does a “scalar” leave room for a new
+The course began with the scalar question: does a "scalar" leave room for a new
 physical effect, or does it describe the two transverse polarizations in a
 different notation? This lab assembles the answer. The records are regimes of
 one response; the mode count says what each record adds; the residuals say what
@@ -188,9 +191,14 @@ Where the course landed:
 | 01–05 | the mode count: two transverse modes, no gauge mode, Whittaker rank two, the Proca cost, the reactive near field |
 | 06 | the scalar map: four vacuum objects plus a medium mode |
 | 07–08 | the response: poles, passive bound, KMS face, and the exact-to-lumped limit |
-| 09–12 | the records: two-mode transfer, Schumann resonance, earth return, and the null test |
-| 13–15 | time and the horizon: the Kozyrev conjunction, the identities, and the thermal face |
-| 16 | the record map: the records as regimes of one response |
+| 09–13 | the records and the test: two-mode transfer, Schumann resonance, earth return, the null test, and the electrogravitic question |
+| 14–16 | time and the horizon: the Kozyrev conjunction, the identities, and the thermal face |
+| 17 | the record map: the records as regimes of one response |
+
+The electrogravitic question is the force counterpart, not another record or a
+regime of the scalar response: the U-tube is a conventional actuator plus a
+coupling target. See [the electrogravitic lab](electrogravitic-utube.md) and
+[the study](../study/electrogravitic-utube.md).
 
 ## Reproduce
 
@@ -222,5 +230,5 @@ change any claim status.
 - [The Stargate channel case](../stargate/channel.md)
 - [Simulation review](../figures/simulations.md)
 
-**Previous:** [Lab 15 — Horizon thermodynamics](horizon-thermodynamics.md) · **Next:** [The convergence: one argument](../convergence.md) · [Course map](index.md)
+**Previous:** [Lab 16 — Horizon thermodynamics](horizon-thermodynamics.md) · **Next:** [The convergence: one argument](../convergence.md) · [Course map](index.md)
 {: .lab-next }

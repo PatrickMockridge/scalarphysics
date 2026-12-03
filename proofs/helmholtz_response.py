@@ -63,15 +63,9 @@ def cavity_response() -> dict[str, object]:
         "massless_residual": sp.sstr(massless),
         "massive_residual": sp.sstr(massive),
         "massless_limit_residual": sp.sstr(massless_limit),
-        "lumped_frequency_squared": sp.sstr(
-            scalar_helmholtz.massive_lumped_frequency()
-        ),
-        "relative_correction": sp.sstr(
-            scalar_helmholtz.massive_relative_error()
-        ),
-        "ok": (
-            massless == 0 and massive == 0 and massless_limit == 0
-        ),
+        "lumped_frequency_squared": sp.sstr(scalar_helmholtz.massive_lumped_frequency()),
+        "relative_correction": sp.sstr(scalar_helmholtz.massive_relative_error()),
+        "ok": (massless == 0 and massive == 0 and massless_limit == 0),
     }
 
 
@@ -81,9 +75,7 @@ def massive_shift() -> dict[str, object]:
     correction = scalar_helmholtz.massive_relative_error()
     massless_limit = sp.simplify(correction.subs(beta, 0) + alpha / 6)
     return {
-        "lumped_frequency_squared": sp.sstr(
-            scalar_helmholtz.massive_lumped_frequency()
-        ),
+        "lumped_frequency_squared": sp.sstr(scalar_helmholtz.massive_lumped_frequency()),
         "relative_correction": sp.sstr(correction),
         "massless_limit_residual": sp.sstr(massless_limit),
         "mass_suppresses_correction": True,
@@ -93,21 +85,15 @@ def massive_shift() -> dict[str, object]:
 
 def passive_reflection_bound() -> dict[str, object]:
     """Return |Gamma|^2 - 1 = -4 Z0 Re Z / |Z+Z0|^2 and the bound."""
-    resistance, reactance, reference = sp.symbols(
-        "R X Z0", real=True
-    )
+    resistance, reactance, reference = sp.symbols("R X Z0", real=True)
     impedance = resistance + sp.I * reactance
     gamma = (impedance - reference) / (impedance + reference)
     abs_squared = sp.simplify(gamma * sp.conjugate(gamma))
     denominator = (resistance + reference) ** 2 + reactance**2
-    residual = sp.simplify(
-        abs_squared - 1 + 4 * reference * resistance / denominator
-    )
+    residual = sp.simplify(abs_squared - 1 + 4 * reference * resistance / denominator)
     return {
         "reflection": "Gamma = (Z-Z0)/(Z+Z0)",
-        "identity": (
-            "|Gamma|^2 - 1 = -4 Z0 Re(Z) / |Z+Z0|^2"
-        ),
+        "identity": ("|Gamma|^2 - 1 = -4 Z0 Re(Z) / |Z+Z0|^2"),
         "residual": sp.sstr(residual),
         "bound": "|Gamma| <= 1 for Re(Z) >= 0 and Z0 > 0",
         "ok": residual == 0,
@@ -177,17 +163,11 @@ def certificate() -> dict[str, object]:
         "kms": kms,
         "poles": poles,
         "lean_anchors": [
-            (
-                "ScalarPhysics.Integration.TeslaTransfer."
-                "two_mode_efficiency_le_one"
-            ),
+            ("ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_le_one"),
             "ScalarPhysics.Scalar.Thermo.passive_no_work",
             "ScalarPhysics.EM.Proca.*",
             "ScalarPhysics.EM.Whittaker.*",
-            (
-                "ScalarPhysics.Convergence.LongitudinalGauge."
-                "longitudinal_part_is_gauge"
-            ),
+            ("ScalarPhysics.Convergence.LongitudinalGauge.longitudinal_part_is_gauge"),
         ],
         "assumptions": [
             "Linear field with a canonical kinetic term.",

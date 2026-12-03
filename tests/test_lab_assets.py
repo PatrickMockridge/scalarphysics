@@ -59,7 +59,8 @@ def test_lab_assets_are_wired_into_mkdocs() -> None:
     assert "assets/css/lab.css" in extra_css
     assert any(
         item == "assets/js/lab.mjs"
-        or isinstance(item, dict) and item.get("path") == "assets/js/lab.mjs"
+        or isinstance(item, dict)
+        and item.get("path") == "assets/js/lab.mjs"
         for item in extra_js
     )
     assert CSS_PATH.is_file()

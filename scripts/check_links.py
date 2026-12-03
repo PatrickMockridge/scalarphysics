@@ -45,7 +45,9 @@ def main() -> int:
         ],
     )
     parser.add_argument("--root", type=Path, default=Path.cwd())
-    parser.add_argument("--external", action="store_true", help="Accepted; external links are not fetched.")
+    parser.add_argument(
+        "--external", action="store_true", help="Accepted; external links are not fetched."
+    )
     args = parser.parse_args()
     root = args.root.resolve()
 

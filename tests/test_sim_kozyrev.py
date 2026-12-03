@@ -27,10 +27,10 @@ def test_c2_values_do_not_agree() -> None:
 
 def test_delays_are_finite_and_large_at_astronomical_distance() -> None:
     assert kozyrev_causal.delay_seconds(1.0) == pytest.approx(1.4285714285714286e-6)
-    assert kozyrev_causal.delay_seconds(kozyrev_causal.AU_M) == pytest.approx(213711.243857, rel=1e-6)
-    sirius_years = kozyrev_causal.delay_seconds(8.6 * kozyrev_causal.LY_M) / (
-        365.25 * 24 * 3600
+    assert kozyrev_causal.delay_seconds(kozyrev_causal.AU_M) == pytest.approx(
+        213711.243857, rel=1e-6
     )
+    sirius_years = kozyrev_causal.delay_seconds(8.6 * kozyrev_causal.LY_M) / (365.25 * 24 * 3600)
     assert sirius_years > 3_000
     assert sirius_years < 4_000
 

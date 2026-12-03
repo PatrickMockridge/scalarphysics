@@ -78,7 +78,9 @@ def parse_us_patents(page: str) -> dict[str, dict[str, str]]:
     return records
 
 
-def merge(existing: dict[str, dict], wikipedia: dict[str, dict], source_url: str) -> dict[str, dict]:
+def merge(
+    existing: dict[str, dict], wikipedia: dict[str, dict], source_url: str
+) -> dict[str, dict]:
     merged = {number: dict(values) for number, values in existing.items()}
     for number, values in wikipedia.items():
         current = merged.setdefault(number, {})
@@ -106,7 +108,9 @@ def merge(existing: dict[str, dict], wikipedia: dict[str, dict], source_url: str
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--cache", type=Path, default=Path("data/cache/wikipedia/tesla-patents.html"))
+    parser.add_argument(
+        "--cache", type=Path, default=Path("data/cache/wikipedia/tesla-patents.html")
+    )
     parser.add_argument(
         "--overrides",
         type=Path,

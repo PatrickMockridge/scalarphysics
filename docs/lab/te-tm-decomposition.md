@@ -1,6 +1,9 @@
 # Lab 03 — Whittaker's two scalars: representation or third mode?
 
-**Claim:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition) · **Status:** established mathematics · **Type:** interactive model · **What this lab tests:** the rank-two representation.
+**Claim:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition) ·
+**Status:** established mathematics ·
+**Type:** interactive model ·
+**What this lab tests:** the rank-two representation.
 {: .lab-meta }
 
 ## The question

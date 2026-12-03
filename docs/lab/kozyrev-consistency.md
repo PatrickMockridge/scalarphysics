@@ -1,11 +1,14 @@
-# Lab 13 — Kozyrev's arithmetic: why does the 1958 model fail?
+# Lab 14 — Kozyrev's arithmetic: why does the 1958 model fail?
 
-**Claim:** [`kozyrev-causal-mechanics`](../claims/taxonomy.md#kozyrev-causal-mechanics) · **Status:** no reliable evidence; primary effect falsified · **Type:** interactive model · **What this lab tests:** the consistency conjunction.
+**Claim:** [`kozyrev-causal-mechanics`](../claims/taxonomy.md#kozyrev-causal-mechanics) ·
+**Status:** no reliable evidence; primary effect falsified ·
+**Type:** interactive model ·
+**What this lab tests:** the consistency conjunction.
 {: .lab-meta }
 
 ## The question
 
-Kozyrev's 1958 model assigns a pseudo-scalar \(c_2\) to the “course of time” and
+Kozyrev's 1958 model assigns a pseudo-scalar \(c_2\) to the "course of time" and
 a rotation-dependent force. The question is not whether the idea is
 sympathetic; it is whether the arithmetic closes. This lab composes the rows
 that make the stated model overdetermined: a finite \(c_2\), an instantaneous
@@ -167,5 +170,5 @@ three-dimensional field.
 - [Kozyrev torsion-balance null test](../experiments/kozyrev-torsion-balance.md)
 - [Simulation source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/kozyrev_causal.py)
 
-**Previous:** [Lab 12 — A null test](detection-snr.md) · **Next:** [Lab 14 — Horizon identities](holofractal-identities.md)
+**Previous:** [Lab 13 — The electrogravitic question](electrogravitic-utube.md) · **Next:** [Lab 15 — Horizon identities](holofractal-identities.md)
 {: .lab-next }

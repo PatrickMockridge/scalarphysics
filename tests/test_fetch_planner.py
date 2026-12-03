@@ -52,7 +52,9 @@ def test_forbidden_source_is_not_planned(tmp_path: Path) -> None:
         "download_policy": "forbidden",
         "identifiers": {"ia_identifier": "restricted-item"},
     }
-    entries = fetch_sources.plan_item(source, {"files": []}, "text", raw_dir=tmp_path, allow_large=False)
+    entries = fetch_sources.plan_item(
+        source, {"files": []}, "text", raw_dir=tmp_path, allow_large=False
+    )
     assert entries[0]["action"] == "forbidden"
 
 
@@ -91,7 +93,9 @@ def test_metadata_cache_roundtrip(tmp_path: Path) -> None:
 
 
 def test_resolve_targets_alias() -> None:
-    args = argparse.Namespace(ids=["ia-stargate-scalar-waves"], collection=None, catalog_dir=Path("sources/catalog"))
+    args = argparse.Namespace(
+        ids=["ia-stargate-scalar-waves"], collection=None, catalog_dir=Path("sources/catalog")
+    )
     source_map = fetch_sources.source_index(Path("sources/catalog"))
     targets = fetch_sources.resolve_targets(source_map, args)
     assert targets[0]["id"] == "ia-project-stargate-scalar-waves"

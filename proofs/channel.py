@@ -46,17 +46,14 @@ def certificate() -> dict[str, object]:
     zero = values[0]
     full = values[-1]
     monotone = all(
-        values[index + 1]["mutual_information"]
-        >= values[index]["mutual_information"]
+        values[index + 1]["mutual_information"] >= values[index]["mutual_information"]
         for index in range(len(values) - 1)
     )
     checks = {
         "zero_coupling_information_is_zero": zero["mutual_information"] == 0.0,
         "zero_coupling_accuracy_is_half": zero["accuracy"] == 0.5,
         "full_coupling_information_is_one": full["mutual_information"] == 1.0,
-        "capacity_at_most_one": all(
-            row["mutual_information"] <= 1.0 + 1e-15 for row in values
-        ),
+        "capacity_at_most_one": all(row["mutual_information"] <= 1.0 + 1e-15 for row in values),
         "monotone_in_coupling": monotone,
     }
     return {

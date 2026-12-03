@@ -121,17 +121,20 @@ nav:
               - "Lab 10 — The Schumann cavity": lab/schumann-cavity.md
               - "Lab 11 — The earth-return anchor": lab/thread-integration.md
               - "Lab 12 — A null test": lab/detection-snr.md
+              - "Lab 13 — The electrogravitic question": lab/electrogravitic-utube.md
           - "Act IV — Time and the horizon":
-              - "Lab 13 — Kozyrev's arithmetic": lab/kozyrev-consistency.md
-              - "Lab 14 — Horizon identities": lab/holofractal-identities.md
-              - "Lab 15 — Horizon thermodynamics": lab/horizon-thermodynamics.md
+              - "Lab 14 — Kozyrev's arithmetic": lab/kozyrev-consistency.md
+              - "Lab 15 — Horizon identities": lab/holofractal-identities.md
+              - "Lab 16 — Horizon thermodynamics": lab/horizon-thermodynamics.md
           - "Act V — The synthesis":
-              - "Lab 16 — The convergence": lab/convergence.md
+              - "Lab 17 — The convergence": lab/convergence.md
   - "Part IV — Synthesis and open questions":
       - "The cavity response: the theorem": study/helmholtz-response.md
       - "The convergence: one argument": convergence.md
       - "The generous case: the strongest conditional proof": study/generous-case.md
       - "The generous world: what would change": study/generous-world.md
+      - "The waterspout: a rotating electrolyte": study/waterspout.md
+      - "The electrogravitic U-tube: z, energy, and time": study/electrogravitic-utube.md
       - Time and scalar sectors: study/time-and-scalar-sectors.md
       - The holofractographic universe: study/holofractographic-universe.md
       - Where the question stands: open-questions.md

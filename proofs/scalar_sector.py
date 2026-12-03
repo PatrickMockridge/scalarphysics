@@ -71,18 +71,14 @@ def null_wave_invariants() -> dict[str, object]:
     )
     field_squared = sp.simplify(
         sum(
-            (1 if mu == 0 else -1)
-            * (1 if nu == 0 else -1)
-            * field[mu, nu] ** 2
+            (1 if mu == 0 else -1) * (1 if nu == 0 else -1) * field[mu, nu] ** 2
             for mu in range(4)
             for nu in range(4)
         )
     )
     dual_contraction = sp.simplify(
         sum(
-            field[mu, nu]
-            * sp.LeviCivita(mu, nu, rho, sigma)
-            * field[rho, sigma]
+            field[mu, nu] * sp.LeviCivita(mu, nu, rho, sigma) * field[rho, sigma]
             for mu in range(4)
             for nu in range(4)
             for rho in range(4)
@@ -122,9 +118,7 @@ def whittaker_reconstruction() -> dict[str, object]:
     k = sp.Matrix([kx, ky, kz])
     k_squared = sp.simplify(k.dot(k))
     transverse_squared = sp.simplify(kx**2 + ky**2)
-    e_f = sp.Matrix(
-        [-kz * kx, -kz * ky, sp.simplify(k_squared - kz**2)]
-    )
+    e_f = sp.Matrix([-kz * kx, -kz * ky, sp.simplify(k_squared - kz**2)])
     omega = sp.sqrt(k_squared)
     e_g = sp.Matrix([-omega * ky, omega * kx, 0])
     transverse_f = sp.simplify(k.dot(e_f))
@@ -191,9 +185,7 @@ def proca_dispersion() -> dict[str, object]:
     k_squared = dot(k, k)
     # Contract the equation with k: the first term is (k^2-m^2)(k.A) and the
     # second is -k^2 (k.A), so the sum is -m^2 (k.A).
-    contraction_expression = sp.simplify(
-        (k_squared - m2) * k_dot_a - k_squared * k_dot_a
-    )
+    contraction_expression = sp.simplify((k_squared - m2) * k_dot_a - k_squared * k_dot_a)
     lorenz_solutions = sp.solve(sp.Eq(contraction_expression, 0), k_dot_a)
     on_shell = sp.simplify(k_squared - m2)
     omega0, omega_sym = sp.symbols("omega0 omega", positive=True)
@@ -207,9 +199,7 @@ def proca_dispersion() -> dict[str, object]:
     return {
         "equation": "(k^2 - m^2) A^mu - k^mu (k.A) = 0",
         "contraction_expression": sp.sstr(contraction_expression),
-        "contraction_residual": sp.sstr(
-            sp.simplify(contraction_expression + m2 * k_dot_a)
-        ),
+        "contraction_residual": sp.sstr(sp.simplify(contraction_expression + m2 * k_dot_a)),
         "lorenz_condition": "m^2 (k.A) = 0; for m != 0, k.A = 0",
         "lorenz_solutions": [sp.sstr(item) for item in lorenz_solutions],
         "on_shell_condition": sp.sstr(on_shell),
@@ -225,9 +215,7 @@ def proca_dispersion() -> dict[str, object]:
             "ratio": required_mass_100MHz / bound_eV,
         },
         "ok": (
-            contraction_expression == -m2 * k_dot_a
-            and lorenz_solutions == [0]
-            and massless == 0
+            contraction_expression == -m2 * k_dot_a and lorenz_solutions == [0] and massless == 0
         ),
     }
 
@@ -236,9 +224,7 @@ def light_scalar() -> dict[str, object]:
     """Check the scalar dispersion, operator dimensions, and decoupling."""
     omega, kappa, mu = sp.symbols("omega kappa mu", positive=True)
     dispersion_expression = sp.simplify(omega**2 - kappa**2 - mu**2)
-    on_shell_residual = sp.simplify(
-        dispersion_expression.subs(mu, sp.sqrt(omega**2 - kappa**2))
-    )
+    on_shell_residual = sp.simplify(dispersion_expression.subs(mu, sp.sqrt(omega**2 - kappa**2)))
     q_m, q_phi = sp.symbols("q_m q_phi", positive=True)
     block = sp.diag(q_m, q_m, q_phi)
     determinant = sp.factor(sp.simplify(block.det()))
@@ -273,43 +259,32 @@ def classification_table() -> list[dict[str, object]]:
         {
             "object": "Whittaker F,G",
             "invariant_content": (
-                "exact rank-2 representation of the two transverse "
-                "polarizations"
+                "exact rank-2 representation of the two transverse polarizations"
             ),
             "independent_modes": 0,
             "mass_gap": None,
-            "what_would_detect_it": (
-                "the two transverse electromagnetic polarizations"
-            ),
+            "what_would_detect_it": ("the two transverse electromagnetic polarizations"),
         },
         {
             "object": "Proca longitudinal mode",
             "invariant_content": "third polarization of a massive vector",
             "independent_modes": 1,
             "mass_gap": "omega0 = m_gamma c^2/hbar",
-            "what_would_detect_it": (
-                "a cavity or beam mode above the photon-mass bound"
-            ),
+            "what_would_detect_it": ("a cavity or beam mode above the photon-mass bound"),
         },
         {
             "object": "independent light scalar",
-            "invariant_content": (
-                "separate spin-0 field with coupling (phi/Lambda)F^2"
-            ),
+            "invariant_content": ("separate spin-0 field with coupling (phi/Lambda)F^2"),
             "independent_modes": 1,
             "mass_gap": "mu c",
-            "what_would_detect_it": (
-                "a fifth force or a light-shining-through-wall coupling"
-            ),
+            "what_would_detect_it": ("a fifth force or a light-shining-through-wall coupling"),
         },
         {
             "object": "medium longitudinal mode",
             "invariant_content": "collective mode of a medium",
             "independent_modes": 1,
             "mass_gap": "medium-dependent",
-            "what_would_detect_it": (
-                "a plasma or waveguide mode that disappears in vacuum"
-            ),
+            "what_would_detect_it": ("a plasma or waveguide mode that disappears in vacuum"),
         },
     ]
 

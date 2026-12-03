@@ -32,7 +32,7 @@ stored.
   Publishing Co., London.
   [Internet Archive](https://archive.org/details/electromagnetict01heavuoft).
   Link-only; US public domain. The systematic statement of the field-first
-  program: forces and fluxes, circuital laws, energy flux, vector analysis with
+  programme: forces and fluxes, circuital laws, energy flux, vector analysis with
   potentials as auxiliary, and guided waves. OCR is poor; cite the preface and
   sections rather than exact page images.
 - **Hertz 1893, *Electric Waves*.** Macmillan, London; authorized English

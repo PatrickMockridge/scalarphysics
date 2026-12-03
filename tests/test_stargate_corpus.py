@@ -13,7 +13,13 @@ def test_page_hits_and_contexts(tmp_path: Path) -> None:
     jsonl = pages_dir / f"{record}.jsonl"
     rows = [
         {"record": record, "page": 1, "text": "ordinary text", "char_count": 13, "quality": "fair"},
-        {"record": record, "page": 2, "text": "a scalar wave appears here", "char_count": 26, "quality": "good"},
+        {
+            "record": record,
+            "page": 2,
+            "text": "a scalar wave appears here",
+            "char_count": 26,
+            "quality": "good",
+        },
     ]
     jsonl.write_text("\n".join(json.dumps(row) for row in rows) + "\n", encoding="utf-8")
     index = {

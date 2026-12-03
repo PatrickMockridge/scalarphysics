@@ -33,7 +33,7 @@ transmission mechanisms; a program-adjacent memo summarizes scalar-wave claims
 while saying their existence is not proven; the literal "thoughts are scalar
 waves" sentence is uploader/Kautz framing, and no document in the item states
 it. The cybernetics report contains zero scalar occurrences, so the
-cybernetics-to-scalar link is inferential. The documents are analyzed on
+cybernetics-to-scalar link is inferential. The documents are analysed on
 [the channel case](../stargate/channel.md); the Tesla citation counts are on
 [the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md).
 

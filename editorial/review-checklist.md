@@ -86,6 +86,12 @@ Use this before adding or editing a claim, source note, or simulation result.
 
 See [Math formatting](math-formatting.md).
 
+## Style
+
+- [ ] Prose follows [the style guide](style-guide.md): Oxford British spelling,
+      ASCII quotes, 80-column prose, and no trailing whitespace.
+- [ ] `make style` passes.
+
 ## Tone
 
 - [ ] No motive attribution.

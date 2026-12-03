@@ -206,9 +206,7 @@ def _check_status_baseline(ledger: dict, baseline: dict) -> None:
         raise ValueError(f"{claim_id}: primary status changed")
     if status.get("qualifier") != expected.get("qualifier"):
         raise ValueError(f"{claim_id}: status qualifier changed")
-    actual_components = {
-        (item["axis"], item["status"]) for item in status.get("components", [])
-    }
+    actual_components = {(item["axis"], item["status"]) for item in status.get("components", [])}
     expected_components = {
         (item["axis"], item["status"]) for item in expected.get("components", [])
     }
@@ -340,7 +338,7 @@ def _check_crosswalk(
                 if not info.present:
                     raise ValueError(f"{label}: anchor not found: {anchor}")
                 if entry["anchor_kind"] == "definitional_rfl" and not info.is_rfl:
-                    raise ValueError(f"{label}: labeled rfl but not definitional: {anchor}")
+                    raise ValueError(f"{label}: labelled rfl but not definitional: {anchor}")
             if entry["theorem_grade"] == "F":
                 if entry["audit_status"] != "audited":
                     raise ValueError(f"{label}: F requires audited status")
@@ -351,7 +349,9 @@ def _check_crosswalk(
                         raise ValueError(f"{label}: F anchor not audited: {anchor}")
             if entry["audit_status"] == "declared_not_audited":
                 if entry["theorem_grade"] not in {"F-CANDIDATE", "N", "F+N", "NONE"}:
-                    raise ValueError(f"{label}: unaudited theorem cannot be stronger than F-CANDIDATE")
+                    raise ValueError(
+                        f"{label}: unaudited theorem cannot be stronger than F-CANDIDATE"
+                    )
 
     for caveat in contract.get("internal_caveats", []):
         required = caveat.get("required_in_crosswalk")

@@ -1,11 +1,14 @@
-# Lab 06 — The scalar map: which object called “scalar” is which?
+# Lab 06 — The scalar map: which object called "scalar" is which?
 
-**Claim:** [`helmholtz-scalar-cavity`](../claims/taxonomy.md#helmholtz-scalar-cavity) · **Status:** established mathematics · **Type:** computational report · **What this lab tests:** the C1–C5 classification.
+**Claim:** [`helmholtz-scalar-cavity`](../claims/taxonomy.md#helmholtz-scalar-cavity) ·
+**Status:** established mathematics ·
+**Type:** computational report ·
+**What this lab tests:** the C1–C5 classification.
 {: .lab-meta }
 
 ## The question
 
-A document can invoke a “scalar” and mean four different things. The scalar
+A document can invoke a "scalar" and mean four different things. The scalar
 question cannot be answered until the object is identified. This lab is the map:
 invariant content, independent modes, mass gap, and the detection signature for
 each object.
@@ -169,7 +172,7 @@ Whittaker rank determinant.
 
 ## What this establishes
 
-Four vacuum objects carry the name “scalar”; a fifth is a medium mode. Only a
+Four vacuum objects carry the name "scalar"; a fifth is a medium mode. Only a
 mass term, a separate field, or a medium adds a mode. This is the map the rest
 of the course uses; the full classification is on
 [the scalar sector](../study/scalar-sector.md).

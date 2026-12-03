@@ -103,9 +103,7 @@ def geometry_example(
     x = exact_root(alpha)
     mu = beta / neck_length_m
     exact_hz = c_m_s * math.sqrt(mu**2 + (x / neck_length_m) ** 2) / (2 * math.pi)
-    lumped_hz = (
-        c_m_s * math.sqrt(mu**2 + alpha / neck_length_m**2) / (2 * math.pi)
-    )
+    lumped_hz = c_m_s * math.sqrt(mu**2 + alpha / neck_length_m**2) / (2 * math.pi)
     return {
         "volume_m3": volume_m3,
         "neck_length_m": neck_length_m,
@@ -145,29 +143,19 @@ def plot_result(result: dict[str, object], outdir: Path) -> None:
     errors = np.array([row["relative_error"] for row in massless], dtype=float)
     massive = result["massive_table"]
     betas = np.array([row["beta"] for row in massive], dtype=float)
-    massive_errors = np.array(
-        [row["relative_error"] for row in massive], dtype=float
-    )
-    predicted = np.array(
-        [row["predicted_correction"] for row in massive], dtype=float
-    )
+    massive_errors = np.array([row["relative_error"] for row in massive], dtype=float)
+    predicted = np.array([row["predicted_correction"] for row in massive], dtype=float)
 
     fig, axes = plt.subplots(1, 2, figsize=(10, 4))
-    axes[0].loglog(
-        alphas, np.abs(errors), "o-", color=INK, label="|exact/lumped - 1|"
-    )
+    axes[0].loglog(alphas, np.abs(errors), "o-", color=INK, label="|exact/lumped - 1|")
     axes[0].loglog(alphas, alphas / 6.0, "--", color=INK, label="alpha/6")
     axes[0].set_xlabel("alpha = S L / V")
     axes[0].set_ylabel("relative frequency error")
     axes[0].set_title("Massless scalar: exact-to-lumped")
     axes[0].legend(fontsize=8)
 
-    axes[1].semilogy(
-        betas, np.abs(massive_errors), "o-", color=INK, label="|exact/lumped - 1|"
-    )
-    axes[1].semilogy(
-        betas, np.abs(predicted), "--", color=INK, label="predicted"
-    )
+    axes[1].semilogy(betas, np.abs(massive_errors), "o-", color=INK, label="|exact/lumped - 1|")
+    axes[1].semilogy(betas, np.abs(predicted), "--", color=INK, label="predicted")
     axes[1].set_xlabel("beta = mu L")
     axes[1].set_ylabel("relative frequency error")
     axes[1].set_title("Massive scalar: correction suppression")

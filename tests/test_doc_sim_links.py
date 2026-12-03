@@ -55,9 +55,7 @@ def test_every_embedded_figure_has_a_dark_variant() -> None:
                 assert "#only-light" in line or "#only-dark" in line, (
                     f"{path.relative_to(ROOT)}: unpaired image {line}"
                 )
-        for match in re.finditer(
-            r"!\[[^\]]*\]\(([^)#]+)\.png#only-light\)", text
-        ):
+        for match in re.finditer(r"!\[[^\]]*\]\(([^)#]+)\.png#only-light\)", text):
             light = match.group(1) + ".png"
             dark = match.group(1) + "-dark.png"
             assert (path.parent / light).is_file(), f"{path}: missing {light}"
@@ -67,9 +65,7 @@ def test_every_embedded_figure_has_a_dark_variant() -> None:
 
 def test_theme_has_light_and_dark_palettes() -> None:
     config = yaml.safe_load((ROOT / "mkdocs.yml").read_text(encoding="utf-8"))
-    schemes = {
-        entry.get("scheme") for entry in config.get("theme", {}).get("palette", [])
-    }
+    schemes = {entry.get("scheme") for entry in config.get("theme", {}).get("palette", [])}
     assert {"default", "slate"} <= schemes
 
 
@@ -86,9 +82,7 @@ def test_built_site_has_no_repo_relative_hrefs() -> None:
     if not site.is_dir():
         return
     sims = re.compile(r'href="([^"]*sims/[a-z0-9_]+\.py)"')
-    escaping = re.compile(
-        r'href="((?:\.\./)+(?:sims|tests|sources|scripts)/[^"]*)"'
-    )
+    escaping = re.compile(r'href="((?:\.\./)+(?:sims|tests|sources|scripts)/[^"]*)"')
     offenders = []
     for path in site.rglob("*.html"):
         text = path.read_text(encoding="utf-8", errors="ignore")

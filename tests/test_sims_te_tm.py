@@ -25,9 +25,7 @@ def test_basis_vectors_are_transverse_and_orthogonal() -> None:
     k_vec, omega = _configuration()
     e_f, e_g = te_tm_basis(k_vec, omega)
     for vector in (e_f, e_g):
-        cosine = abs(np.dot(vector, k_vec)) / (
-            np.linalg.norm(vector) * np.linalg.norm(k_vec)
-        )
+        cosine = abs(np.dot(vector, k_vec)) / (np.linalg.norm(vector) * np.linalg.norm(k_vec))
         assert cosine < 1e-12
     cosine = abs(np.dot(e_f, e_g)) / (np.linalg.norm(e_f) * np.linalg.norm(e_g))
     assert cosine < 1e-12
@@ -53,9 +51,7 @@ def test_sector_fractions_follow_the_polarization_angle() -> None:
     psi = np.deg2rad(37.0)
     assert abs(result["f_sector_fraction"] - np.sin(psi) ** 2) < 1e-12
     assert abs(result["g_sector_fraction"] - np.cos(psi) ** 2) < 1e-12
-    assert abs(
-        result["f_sector_fraction"] + result["g_sector_fraction"] - 1.0
-    ) < 1e-12
+    assert abs(result["f_sector_fraction"] + result["g_sector_fraction"] - 1.0) < 1e-12
 
 
 def test_massless_field_has_no_longitudinal_component() -> None:

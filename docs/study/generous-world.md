@@ -46,7 +46,7 @@ face gives \(\lvert\Gamma\rvert^2\le1\) and
 \(\eta(\kappa)=4\kappa^2/(1+\kappa^2)^2\le1\). The vacuum is a medium, not a
 reservoir. This is the most generous possible answer to the extraction question,
 because it is definitive. A field that can state its ceiling precisely is not a
-field of “can't”; it is a field with a design space.
+field of "can't"; it is a field with a design space.
 
 Renewable energy is the practical realization of the same insight. Solar, wind,
 and thermal gradients are sources of exergy; the engineering task is to convert
@@ -57,15 +57,15 @@ not ambient harvesting. The scalar does not change the solar constant; it
 changes the instruments and the accounting. The ceiling is what makes the
 frontier legible.
 
-Tesla's 1900 phrase, “the efficient utilization of the energy of the ambient
-medium,” reads differently in this world. The ambient medium does supply
+Tesla's 1900 phrase, "the efficient utilization of the energy of the ambient
+medium," reads differently in this world. The ambient medium does supply
 energy: as sunlight, wind, and temperature differences. The response framework
 tells you how to convert those gradients. The aspiration was right; the
 reservoir was the sky, not the vacuum.
 
 Energy stops being a substance and becomes a response. The question shifts from
-“where does the energy come from?” to “what gradient is available, and what is
-the response of the system that converts it?” That is exergy, made concrete
+"where does the energy come from?" to "what gradient is available, and what is
+the response of the system that converts it?" That is exergy, made concrete
 across cavities, fields, and horizons. It is also a better basis for policy: a
 ceiling can be engineered against; a miracle cannot.
 
@@ -92,7 +92,7 @@ useful for sensing and interfaces, not a replacement for radio, and not an
 energy technology. Its importance is that it converts a slogan into a measured
 information channel.
 
-The cultural consequence is large. The end of “free energy” as a serious
+The cultural consequence is large. The end of "free energy" as a serious
 research line frees capital and attention for conversion, storage, and
 metrology. The field becomes normal science, with a ceiling, a design space, and
 a measurement programme. That is a liberation, not a loss.
@@ -109,8 +109,8 @@ physical sector.
 Start with the clock field. The ADM scalar is a foliation choice until it has a
 kinetic term and a coupling; A2 and A4 supply them. Time's surfaces of
 simultaneity become dynamical. The arrow becomes a field property rather than a
-coordinate convention. That is a different kind of statement from “time is
-relative”: it makes the local rate an object with a response.
+coordinate convention. That is a different kind of statement from "time is
+relative": it makes the local rate an object with a response.
 
 A3 makes thermal time a theorem at horizons. The modular flow is a real clock,
 not a metaphor: the horizon state is KMS at \(\beta_H=8\pi GM/c^3\), and the
@@ -118,21 +118,21 @@ area-law density of states is derived rather than identified. The arrow acquires
 a statistical-geometric basis. The same response function that gives a cavity
 its pole gives the horizon its temperature.
 
-A4 adds a fifth time concept: the parity-odd \(\chi\) field, with a local “time
-density” that couples to rotation. The 1958 model failed for want of a field
+A4 adds a fifth time concept: the parity-odd \(\chi\) field, with a local "time
+density" that couples to rotation. The 1958 model failed for want of a field
 equation and causal propagation; A4 supplies both. This is not a rescue of the
 1958 axiomatization; it is the field theory the surviving steelman needs.
 Kozyrev's insight is rescued as a sector, not vindicated as a machine.
 
 The positive frontier is temporal engineering. A field that shapes the local
 rate is a new kind of medium: temporal metamaterials, time-varying couplings,
-clock networks, and gyroscope arrays. A “time lens” — a configuration that
+clock networks, and gyroscope arrays. A "time lens" — a configuration that
 changes the rate across a region — becomes a design object rather than a
 metaphor. The first experiments are precision metrology: clocks, gyroscopes, and
 cavity frequency comparisons. A global array of optical clocks, cavity
 resonators, and atom interferometers becomes a scalar-gradient telescope and a
-test of the lapse. The first question is not “can we travel in time?” but “what
-does a controllable rate do to a clock network?”
+test of the lapse. The first question is not "can we travel in time?" but "what
+does a controllable rate do to a clock network?"
 
 Time travel becomes a calculation. If \(\chi\) can be sourced and shaped, the
 question is whether a configuration produces a chronology horizon. The generous
@@ -166,6 +166,11 @@ sector is measured. The equivalence principle becomes a map of scalar charge,
 not a casualty: different materials couple differently, and the screening is
 measurable.
 
+A tabletop version of the source question is
+[the electrogravitic U-tube](electrogravitic-utube.md) and its
+[guided lab](../lab/electrogravitic-utube.md): the conventional electrostatic
+actuator is real; the broad coupling target is \(\kappa_*\).
+
 The positive frontier is the derivation of the Einstein equations from the
 response and its thermodynamics. The site currently says entropic gravity
 recovers Newton, not Einstein; A3 supplies the key theorem and makes the full
@@ -187,9 +192,9 @@ The case does not hand you a drive. It hands you three handles and a precise
 calculation, which is more than the current situation. The governing shift is
 from metric engineering to response engineering: instead of asking how to warp a
 metric directly, ask what response a controllable spacetime would have and which
-field supplies it. The first question is not “is travel possible?” but “what is
+field supplies it. The first question is not "is travel possible?" but "what is
 the minimal response that produces a chronology horizon, and what field supplies
-it?”
+it?"
 
 ### A new force is a new propulsion channel
 
@@ -284,26 +289,26 @@ The scalar sector moves from an anomaly to an inventory. The claim ledger
 becomes an instrument: claims move with evidence, constraints are recorded as
 exclusions, and a scenario analysis is not an entry.
 
-Energy policy changes because the ceiling is a theorem. The “free energy”
+Energy policy changes because the ceiling is a theorem. The "free energy"
 narrative loses its grip; investment shifts to conversion, storage, and
 metrology. The strategic premium shifts from resources to conversion, storage,
 and materials; distributed renewables become the rational architecture. A new
 force changes mission design before it changes travel.
 
 Time changes from a parameter to a measurable field. The arrow becomes a
-research object; metaphysics gets an empirical handle. The question “what is
-time?” does not disappear, but it acquires a laboratory.
+research object; metaphysics gets an empirical handle. The question "what is
+time?" does not disappear, but it acquires a laboratory.
 
 GR changes because thermodynamics becomes a theorem. Geometry and thermodynamics
 become one subject; the realism debate about spacetime gets a new argument.
 
 Science culture changes because the template is transferable. Response,
-passivity, and KMS give a general way to evaluate any future “new field” claim:
+passivity, and KMS give a general way to evaluate any future "new field" claim:
 specify the response, its passivity, and its thermal environment. That template
 is the lasting contribution, even if only some of the premises hold.
 
-The biggest change is the question. It shifts from “is there a scalar?” to “what
-are the couplings?” That is what a mature research programme looks like: a
+The biggest change is the question. It shifts from "is there a scalar?" to "what
+are the couplings?" That is what a mature research programme looks like: a
 general structure, a short list of measurements, and a design space.
 
 ## Scope and status

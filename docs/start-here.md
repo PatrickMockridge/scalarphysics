@@ -59,7 +59,7 @@ The full chronology is in [the timeline](study/timeline.md).
 | `T1` | Established or replicated physics. |
 | `T2` | Peer-reviewed single result. |
 | `T3` | Preprint or conference result. |
-| `T4` | Government or gray literature. |
+| `T4` | Government or grey literature. |
 | `T5` | Secondary or advocacy source. |
 | `T6` | Anecdote or unsourced claim. |
 
@@ -104,7 +104,7 @@ No formal grade changes an empirical status.
 - **Proca longitudinal mode:** the third polarization a massive vector would
   have; excluded in vacuum by the photon-mass bound.
 - **Light scalar field:** a separate spin-0 field with its own coupling;
-  constrained by experiment, not automatically “scalar radiation.”
+  constrained by experiment, not automatically "scalar radiation."
 - **Gauge transformation:** \(A_\mu\to A_\mu+\partial_\mu\Lambda\); it changes
   the potentials, not the fields.
 - **Near field:** reactive terms that fall faster than \(1/r\) and carry no net
@@ -115,7 +115,7 @@ No formal grade changes an empirical status.
 - **Kautz sentence:** the uploader-attributed slogan that thoughts themselves are
   scalar waves; it names no field, coupling, or receiver.
 - **Bearden paper:** the 1984 third-party scalar-weapon paper in the Stargate
-  item; it supplies 90 of the item's 111 “scalar” occurrences.
+  item; it supplies 90 of the item's 111 "scalar" occurrences.
 - **Wardenclyffe premise:** the T6 assumption that Tesla's ground-coupled
   lighting worked at practical scale; a boundary condition for a model, not a
   measurement.
@@ -131,7 +131,7 @@ The [glossary](study/glossary.md) has the longer definitions.
 | The `us-613809` archive correction | [The Tesla case](tesla/index.md#the-archive-correction) |
 | Stargate 13/4/111/90 document counts | [The lineage page](maxwell/07-tesla-stargate-scalar-lineage.md), [the channel case](stargate/channel.md) |
 | Kozyrev 700/2200/2.5 km/s and \(1/r\) versus \(1/r^2\) | [The Kozyrev case](kozyrev/index.md) |
-| The four meanings of “scalar” | [Glossary](study/glossary.md#four-meanings-of-scalar), [the scalar sector](study/scalar-sector.md) |
+| The four meanings of "scalar" | [Glossary](study/glossary.md#four-meanings-of-scalar), [the scalar sector](study/scalar-sector.md) |
 | The Proca threshold and the two-mode bound | [The scalar-sector lab](lab/scalar-sector.md) |
 
 Elsewhere these results are linked, not restated. A local number appears only
@@ -149,8 +149,11 @@ when it is doing local work.
    [open questions](open-questions.md).
 4. **Lab-first:** [the lab course](lab/index.md) →
    [Lab 01](lab/transverse-em-wave.md) →
-   [Lab 06](lab/scalar-sector.md) → [Lab 16](lab/convergence.md). The course
-   follows the scalar question from the mode count to the record map.
+   [Lab 06](lab/scalar-sector.md) →
+   [Lab 13](lab/electrogravitic-utube.md) →
+   [Lab 17](lab/convergence.md). The course follows the scalar question from
+   the mode count to the record map, with the force question before the
+   synthesis.
 
 ## What this site does not claim
 

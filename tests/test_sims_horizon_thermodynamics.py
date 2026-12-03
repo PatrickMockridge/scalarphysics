@@ -23,12 +23,8 @@ def test_proton_time_chain() -> None:
 def test_gamma_values() -> None:
     result = horizon_thermodynamics.build_result()
     proton = result["proton_chain"]
-    assert proton["gamma_1_over_2phi2"] == pytest.approx(
-        3.387625e38, rel=1e-5
-    )
-    assert proton["gamma_2_over_alpha_g"] == pytest.approx(
-        3.386301e38, rel=1e-5
-    )
+    assert proton["gamma_1_over_2phi2"] == pytest.approx(3.387625e38, rel=1e-5)
+    assert proton["gamma_2_over_alpha_g"] == pytest.approx(3.386301e38, rel=1e-5)
     assert proton["r_p_over_r_s"] == pytest.approx(3.386963e38, rel=1e-5)
 
 
@@ -49,7 +45,4 @@ def test_sub_planck_domain() -> None:
 
 
 def test_result_is_deterministic() -> None:
-    assert (
-        horizon_thermodynamics.build_result()
-        == horizon_thermodynamics.build_result()
-    )
+    assert horizon_thermodynamics.build_result() == horizon_thermodynamics.build_result()

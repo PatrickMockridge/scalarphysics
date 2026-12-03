@@ -21,8 +21,7 @@ def test_information_is_bounded_and_monotone() -> None:
     values = [channel.binary_channel(g) for g in (0.0, 0.25, 0.5, 0.75, 1.0)]
     assert all(0.0 <= row["mutual_information"] <= 1.0 for row in values)
     assert all(
-        values[index + 1]["mutual_information"]
-        >= values[index]["mutual_information"]
+        values[index + 1]["mutual_information"] >= values[index]["mutual_information"]
         for index in range(len(values) - 1)
     )
 

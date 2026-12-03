@@ -52,7 +52,9 @@ def source_index(catalog_dir: Path) -> dict[str, dict[str, Any]]:
     return index
 
 
-def resolve_targets(source_map: dict[str, dict[str, Any]], args: argparse.Namespace) -> list[dict[str, Any]]:
+def resolve_targets(
+    source_map: dict[str, dict[str, Any]], args: argparse.Namespace
+) -> list[dict[str, Any]]:
     if args.ids:
         targets: list[dict[str, Any]] = []
         for token in args.ids:
@@ -154,11 +156,7 @@ def select_files(
         return sorted(selected, key=lambda item: item["name"])
     if profile == "page-text":
         return sorted(
-            [
-                item
-                for item in named
-                if item["name"].lower().endswith("_text.pdf")
-            ],
+            [item for item in named if item["name"].lower().endswith("_text.pdf")],
             key=lambda item: item["name"],
         )
     if profile == "primary":
@@ -166,8 +164,7 @@ def select_files(
             [
                 item
                 for item in named
-                if item["name"].lower().endswith(".pdf")
-                and not item["name"].endswith("_text.pdf")
+                if item["name"].lower().endswith(".pdf") and not item["name"].endswith("_text.pdf")
             ],
             key=lambda item: item["name"],
         )
@@ -223,7 +220,9 @@ def plan_item(
                 "md5": item.get("md5") or "",
                 "sha1": item.get("sha1") or "",
                 "format": item.get("format") or "",
-                "url": IA_DOWNLOAD.format(identifier=quote(ia_identifier, safe=""), name=quote(name)),
+                "url": IA_DOWNLOAD.format(
+                    identifier=quote(ia_identifier, safe=""), name=quote(name)
+                ),
                 "local_path": str(target),
                 "action": action,
             }
@@ -325,7 +324,9 @@ def main() -> int:
         action="store_true",
         help="Plan only (the default); accepted for explicitness in scripts.",
     )
-    parser.add_argument("--allow-large", action="store_true", help="Allow profile=all and large items.")
+    parser.add_argument(
+        "--allow-large", action="store_true", help="Allow profile=all and large items."
+    )
     parser.add_argument("--yes", action="store_true", help="Confirm large downloads.")
     parser.add_argument("--offline", action="store_true", help="Use cached metadata only.")
     parser.add_argument("--refresh-metadata", action="store_true")
@@ -418,7 +419,9 @@ def main() -> int:
                 "file_count": len(entries),
                 "size_bytes": sum(entry.get("size_bytes") or 0 for entry in entries),
                 "downloaded_bytes": downloaded_bytes,
-                "would_download": sum(1 for entry in entries if entry.get("action") == "would_download"),
+                "would_download": sum(
+                    1 for entry in entries if entry.get("action") == "would_download"
+                ),
                 "forbidden": sum(1 for entry in entries if entry.get("action") == "forbidden"),
             },
         }

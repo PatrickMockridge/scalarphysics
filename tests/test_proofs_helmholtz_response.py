@@ -15,9 +15,7 @@ def test_cavity_response_residuals() -> None:
     assert response["massless_residual"] == "0"
     assert response["massive_residual"] == "0"
     assert response["massless_limit_residual"] == "0"
-    assert response["lumped_frequency_squared"] == (
-        "c**2*(L*V*mu**2 + S)/(L*V)"
-    )
+    assert response["lumped_frequency_squared"] == ("c**2*(L*V*mu**2 + S)/(L*V)")
 
 
 def test_massive_shift_massless_limit() -> None:

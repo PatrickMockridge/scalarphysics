@@ -33,7 +33,9 @@ def test_display_layout_detector_catches_tight_list_and_adjacent_blocks() -> Non
     findings = audit_math.check_text("adjacent.md", adjacent, data_tokens)
     assert any(finding.rule == "display-layout" for finding in findings)
 
-    fixed = "- **Formalization:** for a mass,\n\n    \\[\n    \\omega^2=c^2k^2.\n    \\]\n\n    next\n"
+    fixed = (
+        "- **Formalization:** for a mass,\n\n    \\[\n    \\omega^2=c^2k^2.\n    \\]\n\n    next\n"
+    )
     findings = audit_math.check_text("fixed.md", fixed, data_tokens)
     assert not [finding for finding in findings if finding.rule == "display-layout"]
 
@@ -62,7 +64,7 @@ def test_pipe_in_table_math_is_detected() -> None:
 
 def test_unmarked_heuristic_masks_code_paths_quotes_and_data_tokens() -> None:
     masked = (
-        "`Omega_Lambda` and `QLF_GaussLaw.lean` and \"B=0\" and no_result\n"
+        '`Omega_Lambda` and `QLF_GaussLaw.lean` and "B=0" and no_result\n'
         "A path sims/proca_dispersion.py is not math.\n"
     )
     assert audit_math.check_text("masked.md", masked, {"no_result"}) == []

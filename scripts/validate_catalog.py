@@ -43,7 +43,11 @@ def validate(catalog_dir: Path, schema_path: Path) -> int:
             errors.append(f"duplicate source id: {source_id} ({count} occurrences)")
 
     vol2 = next(
-        (source for _, source, _ in _iter(catalog_dir) if source.get("id") == "whittaker-aether-vol2-1953"),
+        (
+            source
+            for _, source, _ in _iter(catalog_dir)
+            if source.get("id") == "whittaker-aether-vol2-1953"
+        ),
         None,
     )
     if vol2 is None:
@@ -52,7 +56,11 @@ def validate(catalog_dir: Path, schema_path: Path) -> int:
         errors.append("Whittaker vol. 2 must be download_policy=forbidden")
 
     stargate = next(
-        (source for _, source, _ in _iter(catalog_dir) if source.get("id") == "ia-project-stargate-scalar-waves"),
+        (
+            source
+            for _, source, _ in _iter(catalog_dir)
+            if source.get("id") == "ia-project-stargate-scalar-waves"
+        ),
         None,
     )
     if stargate is None:

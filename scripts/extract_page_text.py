@@ -49,7 +49,15 @@ def extract_pdf(pdf: Path, out_dir: Path) -> dict[str, Any]:
         # Fall back to a single attempt; the index records the uncertainty.
         text = page_text(pdf, 1)
         pages = 1
-        page_rows = [{"record": record, "page": 1, "char_count": len(text), "quality": quality_label(text, 1), "text": text}]
+        page_rows = [
+            {
+                "record": record,
+                "page": 1,
+                "char_count": len(text),
+                "quality": quality_label(text, 1),
+                "text": text,
+            }
+        ]
     else:
         page_rows = []
         for page in range(1, pages + 1):
@@ -80,15 +88,21 @@ def extract_pdf(pdf: Path, out_dir: Path) -> dict[str, Any]:
         "char_total": char_total or sum(row["char_count"] for row in page_rows),
         "pages_with_text": sum(1 for row in page_rows if row["char_count"] > 20),
         "pages_good_or_fair": good_pages,
-        "text_status": "text" if (char_total or sum(row["char_count"] for row in page_rows)) > 100 else "image_only",
+        "text_status": "text"
+        if (char_total or sum(row["char_count"] for row in page_rows)) > 100
+        else "image_only",
         "jsonl": str(jsonl_path),
     }
 
 
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument("--input-dir", type=Path, default=Path("data/raw") / "Project-Stargate-Scalar-Waves")
-    parser.add_argument("--out-dir", type=Path, default=Path("data/pages") / "Project-Stargate-Scalar-Waves")
+    parser.add_argument(
+        "--input-dir", type=Path, default=Path("data/raw") / "Project-Stargate-Scalar-Waves"
+    )
+    parser.add_argument(
+        "--out-dir", type=Path, default=Path("data/pages") / "Project-Stargate-Scalar-Waves"
+    )
     parser.add_argument("--glob", default="*_text.pdf")
     parser.add_argument("--extra-pdf", action="append", type=Path, default=[])
     args = parser.parse_args()
@@ -104,7 +118,9 @@ def main() -> int:
     results = []
     for pdf in pdfs:
         if not pdf.exists():
-            results.append({"record": record_name(pdf), "source_file": pdf.name, "text_status": "missing"})
+            results.append(
+                {"record": record_name(pdf), "source_file": pdf.name, "text_status": "missing"}
+            )
             continue
         try:
             results.append(extract_pdf(pdf, args.out_dir))

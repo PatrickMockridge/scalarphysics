@@ -225,6 +225,18 @@ The first two rows describe the same two transverse polarizations. The third
 and fourth rows are genuine additional degrees of freedom, but they need a mass
 term or a new field. The fifth row is not a vacuum mode.
 
+A rotating electrolyte adds the static companion to the fifth row. The
+sedimentation field of a spinning salt solution is a longitudinal electric
+field slaved to the rotation; it has no independent mode and disappears when
+the rotation stops. It is a medium polarization, not a vacuum object. The
+waterspout model computes it in [the waterspout](waterspout.md).
+
+A liquid-metal U-tube is a different case. The device is an electrostatic level
+actuator; its EM energy is a source and a gravitational baseline, not a new
+medium mode. The coupling target is on
+[the electrogravitic U-tube](electrogravitic-utube.md), with the guided version
+in [Lab 13](../lab/electrogravitic-utube.md).
+
 ## The boundary-value member: Helmholtz
 
 The Helmholtz resonator is the lumped limit of a field in a cavity. Its exact

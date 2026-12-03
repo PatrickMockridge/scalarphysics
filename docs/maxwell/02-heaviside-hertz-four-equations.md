@@ -13,7 +13,7 @@ electric and magnetic sides symmetric and treats potentials as auxiliary
 quantities. Hertz's 1884 memoir, translated in *Electric Waves* (1893) as
 Chapter XIII, "On the Fundamental Equations of Electromagnetics for Bodies at
 Rest," presents the field equations in vector form. Heaviside's *Electromagnetic
-Theory*, vol. 1 (1893), then systematizes the program: forces and fluxes as the
+Theory*, vol. 1 (1893), then systematizes the programme: forces and fluxes as the
 working objects, the circuital laws, energy flux and Poynting's theorem, vector
 analysis with the potentials kept subordinate, and guided waves along wires.
 

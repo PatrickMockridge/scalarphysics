@@ -26,9 +26,9 @@ def gauge_residuals() -> dict[str, object]:
     e_after = electric(shifted, phi + lam * omega)
     b_before = magnetic(A)
     b_after = magnetic(shifted)
-    residuals = [
-        sp.simplify(e_after[i] - e_before[i]) for i in range(3)
-    ] + [sp.simplify(b_after[i] - b_before[i]) for i in range(3)]
+    residuals = [sp.simplify(e_after[i] - e_before[i]) for i in range(3)] + [
+        sp.simplify(b_after[i] - b_before[i]) for i in range(3)
+    ]
     return {
         "residuals": [str(item) for item in residuals],
         "ok": all(item == 0 for item in residuals),
@@ -75,10 +75,7 @@ def longitudinal_gauge() -> dict[str, object]:
     coefficient = dot(k, A) / dot(k, k)
     transverse = tuple(A[i] - coefficient * k[i] for i in range(3))
     e_before = [omega * A[i] - k[i] * phi for i in range(3)]
-    e_after = [
-        omega * transverse[i] - k[i] * (phi - coefficient * omega)
-        for i in range(3)
-    ]
+    e_after = [omega * transverse[i] - k[i] * (phi - coefficient * omega) for i in range(3)]
     b_before = cross(k, A)
     b_after = cross(k, transverse)
     residuals = [

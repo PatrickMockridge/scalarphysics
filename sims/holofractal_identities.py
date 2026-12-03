@@ -32,9 +32,7 @@ def build_result() -> dict[str, object]:
     cosmology = numbers["cosmology"]
     entropy = numbers["entropy_proton"]
     time = numbers["time"]
-    codata = next(
-        row for row in proton_rows if row["radius_name"] == "codata_2018"
-    )
+    codata = next(row for row in proton_rows if row["radius_name"] == "codata_2018")
     return {
         "constants": {
             "l_planck_m": identities.L_PLANCK,
@@ -52,21 +50,10 @@ def build_result() -> dict[str, object]:
         "time": time,
         "checks": {
             "psu_ratio_is_exact": True,
-            "proton_muonic_within_1e-3": abs(
-                proton_rows[0]["mass_rel_residual"]
-            )
-            < 1e-3,
-            "proton_codata2018_within_1e-3": abs(
-                codata["mass_rel_residual"]
-            )
-            < 1e-3,
-            "cosmology_mass_within_1e-5": abs(
-                cosmology["mass_rel_residual"]
-            )
-            < 1e-5,
-            "entropy_ratio_close": abs(
-                entropy["eta_over_entropy"] - entropy["expected_ratio"]
-            )
+            "proton_muonic_within_1e-3": abs(proton_rows[0]["mass_rel_residual"]) < 1e-3,
+            "proton_codata2018_within_1e-3": abs(codata["mass_rel_residual"]) < 1e-3,
+            "cosmology_mass_within_1e-5": abs(cosmology["mass_rel_residual"]) < 1e-5,
+            "entropy_ratio_close": abs(entropy["eta_over_entropy"] - entropy["expected_ratio"])
             < 1e-12,
         },
         "scope": (
@@ -81,9 +68,7 @@ def build_result() -> dict[str, object]:
 def plot_result(result: dict[str, object], outdir: Path) -> None:
     proton_rows = result["proton_table"]
     radii = np.array([row["radius_m"] for row in proton_rows], dtype=float)
-    ratios = np.array(
-        [row["radius_over_lambdabar"] for row in proton_rows], dtype=float
-    )
+    ratios = np.array([row["radius_over_lambdabar"] for row in proton_rows], dtype=float)
     cosmology = result["cosmology"]
 
     fig, axes = plt.subplots(1, 2, figsize=(10, 4))
@@ -131,10 +116,7 @@ def main() -> int:
                 f"mass_residual={row['mass_rel_residual']:.3e}"
             )
         cosmology = result["cosmology"]
-        print(
-            "rho_l/eta_H = "
-            f"{cosmology['rho_l_over_eta_H_kg_m3']:.6e} kg/m^3"
-        )
+        print(f"rho_l/eta_H = {cosmology['rho_l_over_eta_H_kg_m3']:.6e} kg/m^3")
         print(f"rho_crit = {cosmology['rho_crit_kg_m3']:.6e} kg/m^3")
         print(f"entropy ratio = {result['entropy']['eta_over_entropy']:.6f}")
         print(f"t_p = {result['time']['t_p_s']:.6e} s")

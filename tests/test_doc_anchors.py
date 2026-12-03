@@ -68,9 +68,7 @@ def _anchor_errors() -> list[str]:
                 dest = source
             ids = cache.setdefault(dest, _heading_ids(dest))
             if fragment not in ids:
-                errors.append(
-                    f"{source.relative_to(ROOT)} -> {target}: no heading id {fragment!r}"
-                )
+                errors.append(f"{source.relative_to(ROOT)} -> {target}: no heading id {fragment!r}")
     return errors
 
 

@@ -7,9 +7,7 @@ from proofs import sector_map
 
 def test_zero_coupling_determinant_is_the_block_product() -> None:
     qm, qphi, qchi = sp.symbols("qm qphi qchi", positive=True)
-    assert sp.simplify(
-        sector_map.zero_coupling_determinant() - qm**2 * qphi * qchi
-    ) == 0
+    assert sp.simplify(sector_map.zero_coupling_determinant() - qm**2 * qphi * qchi) == 0
 
 
 def test_record_map_has_no_new_mode_for_whittaker_tesla_or_stargate() -> None:

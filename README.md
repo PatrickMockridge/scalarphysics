@@ -51,7 +51,7 @@ redistribute large scans or Whittaker vol. 2.
 | T1 | Established or replicated physics. |
 | T2 | Peer-reviewed single result. |
 | T3 | Preprint or conference result. |
-| T4 | Government or gray literature. |
+| T4 | Government or grey literature. |
 | T5 | Secondary or advocacy source. |
 | T6 | Anecdote or unsourced claim. |
 
@@ -69,10 +69,10 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | `docs/study/generous-world.md` | The positive scenario: what would change in energy, time, relativity, and travel if the generous case's premises were verified |
 | `docs/open-questions.md` | The public capstone: what is settled, the ten open gaps, the eight necessary conditions, and what would close each |
 | `docs/stargate/channel.md` | The formal channel case: source, field, coupling, receiver, decoder, capacity bounds, and the corpus's missing parameters |
-| `docs/lab/` | Eleven browser-only interactive toy models; illustrations, not measurements |
+| `docs/lab/` | The guided lab course: interactive Canvas models and computational reports; illustrations, not measurements |
 | `docs/assets/js/lib/physics.mjs` | Pure browser formulas used by the lab; parity-tested against `sims/` |
 | `docs/assets/vendor/mathjax/` | Self-hosted MathJax 3.2.2 SVG bundle (Apache-2.0) and its license |
-| `editorial/` | Contributor-only editorial stance, review checklist, math-formatting rules, and evidence tiers; not published |
+| `editorial/` | Contributor-only editorial stance, review checklist, style guide, math-formatting rules, and evidence tiers; not published |
 | `docs/claims/how-we-grade.md` | Reader-facing tiers, status vocabulary, and upgrade conditions |
 | `docs/essays/0001-whittaker-two-potentials.md` | The two-scalar representation and why it is not scalar radiation |
 | `docs/essays/0002-tesla-wireless-power.md` | Tesla's patents, near-field power, earth resonance, and the archive-item correction |
@@ -89,7 +89,7 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | `sources/catalog/` | Source metadata, licenses, hashes, and relevance notes |
 | `sources/analysis/` | Generated Stargate corpus concordance and provenance triage |
 | `scripts/` | Fetch, validate, checksum, patent-index, and corpus-analysis tools |
-| `sims/` | Twenty reproducible physics simulations (including the cavity response, the Kozyrev arithmetic/no-go checks, the convergence summary, the Stargate evidence audit, and the thread integration model) |
+| `sims/` | Reproducible physics simulations (including the cavity response, the Kozyrev arithmetic/no-go checks, the convergence summary, the Stargate evidence audit, the thread integration model, the waterspout, and the electrogravitic U-tube) |
 
 ## Quickstart
 
@@ -116,6 +116,7 @@ make gaps
 make gaps-render
 make proofs-render
 make audit-math
+make style
 make lean-setup
 make lean-build
 make lean-audit
@@ -207,10 +208,11 @@ Milestone 2 (evidence hardening):
 - claim/source validator, experiment protocols, and evidence map;
 - a Maxwell-to-scalar foundations section with gauge-invariance and TE/TM
   decomposition checks;
-- an embedded interactive lab with eleven Canvas 2D toy models (including Tesla,
-  Schumann, detection-SNR, Kozyrev consistency, the convergence ledger, and the
-  earth-return anchor), Python-generated parity
-  fixtures, a wavelength-domain regression test, and a light/dark theme;
+- an embedded guided lab course with nine Canvas 2D models and eight
+  computational reports (including Tesla, Schumann, detection-SNR, Kozyrev
+  consistency, the convergence ledger, the earth-return anchor, and the
+  electrogravitic U-tube), Python-generated parity fixtures, a
+  wavelength-domain regression test, and a light/dark theme;
 - a convergence synthesis page and figure comparing the Whittaker, Tesla,
   Kozyrev, and Stargate records without adding a claim, plus a conditional
   three-sector integration and a near-tower earth-return anchor;
@@ -219,6 +221,8 @@ Milestone 2 (evidence hardening):
 - a host Lean 4 + Mathlib proof layer with an exact `#print axioms` audit, a
   proof registry, Python certificates, and a new canonical Kozyrev claim
   (`kozyrev-causal-mechanics`, `unsupported` / `primary_effect_falsified`);
+- a prose style guide, a mechanical style audit, and a pinned `ruff format`
+  check in CI;
 - figure, checksum, and CI automation.
 
 MkDocs Material remains the final presentation step; the Markdown structure is

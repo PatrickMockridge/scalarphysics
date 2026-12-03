@@ -7,10 +7,11 @@ pages under `docs/` are published; the rules for editing them live here and in
 ## Before editing
 
 - Read [the editorial stance](editorial/editorial-stance.md).
+- Follow [the style guide](editorial/style-guide.md) and
+  [the math formatting rules](editorial/math-formatting.md); the audits reject
+  curly quotes, `$$`, math in headings, and unescaped table pipes.
 - Run [the review checklist](editorial/review-checklist.md) before changing a
   claim, source note, simulation, or proof entry.
-- Follow [the math formatting rules](editorial/math-formatting.md); the site
-  audit rejects `$$`, math in headings, and unescaped table pipes.
 
 ## Evidence and status
 
@@ -24,6 +25,9 @@ A reader-facing explanation of tiers, statuses, and upgrade conditions is in
 ## Verification
 
 ```bash
+uv run ruff check .
+uv run ruff format --check .
+uv run python scripts/audit_style.py --check
 uv run pytest -q
 uv run python scripts/validate_claims.py
 uv run python scripts/validate_claim_ledger.py --check

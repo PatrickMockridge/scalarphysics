@@ -70,8 +70,7 @@ def _assert_no_pipe_in_table_math(text: str) -> None:
             body = match.group(1) if match.group(1) is not None else match.group(2)
             if "|" in body:
                 raise ValueError(
-                    "pipe inside table math; use \\lvert/\\rvert or \\vert: "
-                    + line.strip()
+                    "pipe inside table math; use \\lvert/\\rvert or \\vert: " + line.strip()
                 )
 
 
@@ -215,9 +214,7 @@ def crosswalk_page(crosswalk: dict) -> str:
                     "- **QLF docs:** " + ", ".join(_qlf_link(path) for path in entry["qlf_docs"])
                 )
             if entry.get("caveats"):
-                lines.append(
-                    "- **Caveats:** " + ", ".join(f"`{c}`" for c in entry["caveats"])
-                )
+                lines.append("- **Caveats:** " + ", ".join(f"`{c}`" for c in entry["caveats"]))
             lines.extend(
                 [
                     f"- **What QLF proves or records:** {entry['proven_statement']}",

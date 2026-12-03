@@ -63,12 +63,8 @@ def main() -> int:
     result = {
         "pdg_bound_eV": PDG_BOUND_EV,
         "required_mass_100MHz_eV": required_mass_for_frequency(1e8),
-        "massless_limit_max_relative_error": float(
-            np.max(np.abs(omega(k, 0.0) - C * k) / (C * k))
-        ),
-        "group_velocity_below_c": bool(
-            np.all(group_velocity(k, 1e-18) <= C * (1 + 1e-12))
-        ),
+        "massless_limit_max_relative_error": float(np.max(np.abs(omega(k, 0.0) - C * k) / (C * k))),
+        "group_velocity_below_c": bool(np.all(group_velocity(k, 1e-18) <= C * (1 + 1e-12))),
         "cutoff_1e-18_eV_rad_s": omega0(1e-18),
         "interpretation": "A longitudinal vacuum mode is a massive-photon or medium effect, not a generic Maxwell mode.",
     }

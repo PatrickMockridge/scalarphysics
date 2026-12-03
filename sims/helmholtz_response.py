@@ -36,14 +36,11 @@ OSCILLATOR_LEVELS = 6
 def kms_rows() -> list[dict[str, float]]:
     rows = []
     for beta_omega in BETA_OMEGA_VALUES:
-        weights = [
-            math.exp(-beta_omega * level) for level in range(OSCILLATOR_LEVELS)
-        ]
+        weights = [math.exp(-beta_omega * level) for level in range(OSCILLATOR_LEVELS)]
         partition = sum(weights)
         populations = [weight / partition for weight in weights]
         adjacent_ratios = [
-            populations[level] / populations[level + 1]
-            for level in range(OSCILLATOR_LEVELS - 1)
+            populations[level] / populations[level + 1] for level in range(OSCILLATOR_LEVELS - 1)
         ]
         exact = math.exp(beta_omega)
         rows.append(
@@ -51,9 +48,7 @@ def kms_rows() -> list[dict[str, float]]:
                 "beta_omega": beta_omega,
                 "exact_ratio": exact,
                 "p0_over_p1": adjacent_ratios[0],
-                "max_ratio_error": max(
-                    abs(ratio - exact) for ratio in adjacent_ratios
-                ),
+                "max_ratio_error": max(abs(ratio - exact) for ratio in adjacent_ratios),
             }
         )
     return rows
@@ -84,21 +79,14 @@ def build_result() -> dict[str, object]:
     kms = kms_rows()
     poles = helmholtz_response.classification_poles()["classification"]
     checks = {
-        "massless_errors_negative": all(
-            row["error_over_alpha"] < 0 for row in massless
-        ),
+        "massless_errors_negative": all(row["error_over_alpha"] < 0 for row in massless),
         "massive_correction_matches": all(
-            abs(row["relative_error"] - row["predicted_correction"]) < 1e-5
-            for row in massive
+            abs(row["relative_error"] - row["predicted_correction"]) < 1e-5 for row in massive
         ),
         "mass_suppresses_correction": abs(massive[0]["relative_error"])
         > abs(massive[-1]["relative_error"]),
-        "passive_bound": all(
-            0.0 <= row["efficiency"] <= 1.0 for row in passive
-        ),
-        "passive_factorization": all(
-            abs(row["factorization_residual"]) < 1e-15 for row in passive
-        ),
+        "passive_bound": all(0.0 <= row["efficiency"] <= 1.0 for row in passive),
+        "passive_factorization": all(abs(row["factorization_residual"]) < 1e-15 for row in passive),
         "kms_ratio": all(row["max_ratio_error"] < 1e-12 for row in kms),
         "pole_rows": len(poles) == 5,
     }
@@ -128,12 +116,8 @@ def plot_result(result: dict[str, object], outdir: Path) -> None:
     errors = np.array([row["relative_error"] for row in massless], dtype=float)
     massive = result["massive_table"]
     betas = np.array([row["beta"] for row in massive], dtype=float)
-    massive_errors = np.array(
-        [row["relative_error"] for row in massive], dtype=float
-    )
-    predicted = np.array(
-        [row["predicted_correction"] for row in massive], dtype=float
-    )
+    massive_errors = np.array([row["relative_error"] for row in massive], dtype=float)
+    predicted = np.array([row["predicted_correction"] for row in massive], dtype=float)
     passive = result["passive_table"]
     kappa = np.array([row["kappa"] for row in passive], dtype=float)
     eta = np.array([row["efficiency"] for row in passive], dtype=float)
@@ -142,9 +126,7 @@ def plot_result(result: dict[str, object], outdir: Path) -> None:
     exact_ratio = np.array([row["exact_ratio"] for row in kms], dtype=float)
 
     fig, axes = plt.subplots(2, 2, figsize=(9, 7))
-    axes[0, 0].loglog(
-        alphas, np.abs(errors), "o-", color=INK, label="|exact/lumped - 1|"
-    )
+    axes[0, 0].loglog(alphas, np.abs(errors), "o-", color=INK, label="|exact/lumped - 1|")
     axes[0, 0].loglog(alphas, alphas / 6.0, "--", color=INK, label="alpha/6")
     axes[0, 0].set_xlabel("alpha = S L / V")
     axes[0, 0].set_ylabel("relative frequency error")
@@ -158,9 +140,7 @@ def plot_result(result: dict[str, object], outdir: Path) -> None:
         color=INK,
         label="|exact/lumped - 1|",
     )
-    axes[0, 1].semilogy(
-        betas, np.abs(predicted), "--", color=INK, label="predicted"
-    )
+    axes[0, 1].semilogy(betas, np.abs(predicted), "--", color=INK, label="predicted")
     axes[0, 1].set_xlabel("beta = mu L")
     axes[0, 1].set_ylabel("relative frequency error")
     axes[0, 1].set_title("Massive-scalar suppression")

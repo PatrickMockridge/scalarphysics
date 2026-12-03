@@ -7,9 +7,7 @@ import yaml
 
 
 def _map() -> dict:
-    return yaml.safe_load(
-        validate_universal_gap_map.MAP_PATH.read_text(encoding="utf-8")
-    )
+    return yaml.safe_load(validate_universal_gap_map.MAP_PATH.read_text(encoding="utf-8"))
 
 
 def test_gap_map_is_valid() -> None:
@@ -19,9 +17,7 @@ def test_gap_map_is_valid() -> None:
 def test_exactly_ten_gaps_and_eight_requirements() -> None:
     data = _map()
     assert [gap["id"] for gap in data["gaps"]] == [f"G{i}" for i in range(1, 11)]
-    assert [req["id"] for req in data["theory_requirements"]] == [
-        f"R{i}" for i in range(1, 9)
-    ]
+    assert [req["id"] for req in data["theory_requirements"]] == [f"R{i}" for i in range(1, 9)]
 
 
 def test_headline_verdicts_match_entries() -> None:

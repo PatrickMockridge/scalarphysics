@@ -162,11 +162,11 @@ def render(data: dict | None = None) -> str:
             module = entry["qlf_module"]
             lines.append(f"#### {entry['id']}")
             lines.append("")
-            lines.append(f"- **Relation:** {_code(entry['relation'])} — {RELATION_HELP[entry['relation']]}")
-            lines.append(f"- **Verdict:** {_code(entry['verdict'])}")
             lines.append(
-                "- **QLF module:** " + (_code(module) if module else "none")
+                f"- **Relation:** {_code(entry['relation'])} — {RELATION_HELP[entry['relation']]}"
             )
+            lines.append(f"- **Verdict:** {_code(entry['verdict'])}")
+            lines.append("- **QLF module:** " + (_code(module) if module else "none"))
             if entry["anchors"]:
                 anchors = ", ".join(_code(anchor) for anchor in entry["anchors"])
                 lines.append(f"- **Anchors:** {anchors}")
@@ -207,8 +207,7 @@ def render(data: dict | None = None) -> str:
     )
     for sector in construction["sectors"]:
         lines.append(
-            f"| {_cell(sector['id'])} | {_code(sector['field'])} | "
-            f"{_cell(sector['description'])} |"
+            f"| {_cell(sector['id'])} | {_code(sector['field'])} | {_cell(sector['description'])} |"
         )
     lines.extend(["", "Terms:", ""])
     for term in construction["terms"]:

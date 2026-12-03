@@ -38,10 +38,7 @@ from sims.te_tm_decomposition import te_tm_basis, wavenumber
 from sims.whittaker_dipole import reconstruction_error_general
 
 DEFAULT_CONCORDANCE = (
-    Path(__file__).resolve().parents[1]
-    / "sources"
-    / "analysis"
-    / "stargate_concordance.json"
+    Path(__file__).resolve().parents[1] / "sources" / "analysis" / "stargate_concordance.json"
 )
 FREQUENCY_HZ = 1e9
 THETA_DEG = 35.0
@@ -58,14 +55,10 @@ def whittaker_summary(frequency_hz: float = FREQUENCY_HZ) -> dict[str, object]:
     e_f, e_g = te_tm_basis(k_vec, omega)
     return {
         "frequency_hz": float(frequency_hz),
-        "reconstruction_error": float(
-            reconstruction_error_general(k, 1.0, 0.7j)
-        ),
+        "reconstruction_error": float(reconstruction_error_general(k, 1.0, 0.7j)),
         "transverse_modes": int(np.linalg.matrix_rank(np.vstack([e_f, e_g]))),
         "longitudinal_modes": 0,
-        "proca_fraction_at_1e-18_ev": float(
-            longitudinal_fraction(k, 1e-18)
-        ),
+        "proca_fraction_at_1e-18_ev": float(longitudinal_fraction(k, 1e-18)),
     }
 
 
@@ -90,9 +83,7 @@ def kozyrev_summary() -> dict[str, object]:
         "gauss_radial_exponent": 2.0,
         "weight_ratio_25_700000": float(weight_ratio()),
         "delay_1au_days": float(delay_seconds(AU_M) / 86400.0),
-        "frame_dragging_ratio": float(
-            frame_dragging()["ratio_claimed_to_gr"]
-        ),
+        "frame_dragging_ratio": float(frame_dragging()["ratio_claimed_to_gr"]),
     }
 
 
@@ -107,25 +98,15 @@ def stargate_summary(
     both = [
         doc
         for doc in documents
-        if doc["term_counts"]["scalar"] > 0
-        and doc["term_counts"]["tesla"] > 0
+        if doc["term_counts"]["scalar"] > 0 and doc["term_counts"]["tesla"] > 0
     ]
     scalar_plans = [
         doc
         for doc in documents
-        if doc.get("classification") == "stargate_program"
-        and doc["term_counts"]["scalar"] > 0
+        if doc.get("classification") == "stargate_program" and doc["term_counts"]["scalar"] > 0
     ]
-    bearden = next(
-        doc
-        for doc in documents
-        if doc.get("classification") == "third_party_scalar"
-    )
-    jprs = next(
-        doc
-        for doc in documents
-        if doc.get("classification") == "jprs_cybernetics"
-    )
+    bearden = next(doc for doc in documents if doc.get("classification") == "third_party_scalar")
+    jprs = next(doc for doc in documents if doc.get("classification") == "jprs_cybernetics")
 
     return {
         "documents_total": int(findings["document_count"]),
@@ -155,8 +136,7 @@ def build_summary(
         "kozyrev": kozyrev_summary(),
         "stargate": stargate_summary(concordance_path),
         "interpretation": (
-            "They converge on a question, not on an equation, a mechanism, "
-            "or a measurement."
+            "They converge on a question, not on an equation, a mechanism, or a measurement."
         ),
     }
 
@@ -228,8 +208,7 @@ def plot_summary(summary: dict[str, object], outdir: Path) -> None:
     ax_c.text(
         0.02,
         0.88,
-        r"claimed $1/r$; 3D flux $1/r^2$" + "\n"
-        f"{kozyrev['delay_1au_days']:.2f} d to 1 AU",
+        r"claimed $1/r$; 3D flux $1/r^2$" + f"\n{kozyrev['delay_1au_days']:.2f} d to 1 AU",
         ha="left",
         va="center",
         transform=ax_c.transAxes,

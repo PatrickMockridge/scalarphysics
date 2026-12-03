@@ -51,9 +51,9 @@ def _lab_pages() -> list[str]:
     return [p for p in _lab_nav() if p != "lab/index.md"]
 
 
-def test_course_has_sixteen_numbered_labs() -> None:
+def test_course_has_seventeen_numbered_labs() -> None:
     pages = _lab_pages()
-    assert len(pages) == 16, f"expected 16 labs, found {len(pages)}"
+    assert len(pages) == 17, f"expected 17 labs, found {len(pages)}"
     for position, path in enumerate(pages, start=1):
         text = (ROOT / "docs" / path).read_text(encoding="utf-8")
         match = re.match(r"^# Lab (\d{2}) — ", text)
@@ -102,6 +102,7 @@ def test_details_extension_is_enabled() -> None:
     extensions = CONFIG.get("markdown_extensions", [])
     assert any(
         item == "pymdownx.details"
-        or isinstance(item, dict) and item.get("pymdownx.details") is not None
+        or isinstance(item, dict)
+        and item.get("pymdownx.details") is not None
         for item in extensions
     ), "mkdocs.yml must enable pymdownx.details for the check answers"

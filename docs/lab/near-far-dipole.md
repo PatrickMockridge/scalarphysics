@@ -1,12 +1,15 @@
 # Lab 05 — Near field: is it a longitudinal mode?
 
-**Claim:** [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) · **Status:** engineering core supported; scalar interpretation unsupported · **Type:** interactive model · **What this lab tests:** reactive near field versus radiation.
+**Claim:** [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) ·
+**Status:** engineering core supported; scalar interpretation unsupported ·
+**Type:** interactive model ·
+**What this lab tests:** reactive near field versus radiation.
 {: .lab-meta }
 
 ## The question
 
 A dipole has a radial electric field. The radial direction is sometimes called
-“longitudinal,” and the loose name is the seed of the scalar-channel reading.
+"longitudinal," and the loose name is the seed of the scalar-channel reading.
 This lab shows what the radial terms actually do: they are reactive near-field
 terms, and only the transverse \(1/r\) terms carry net power to infinity.
 

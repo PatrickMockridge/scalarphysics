@@ -32,9 +32,7 @@ def false_alarm_threshold(rate: float = 1e-6) -> float:
     return float(norm.isf(rate))
 
 
-def minimum_detectable_amplitude(
-    noise_asd: float, duration_s: float, threshold: float
-) -> float:
+def minimum_detectable_amplitude(noise_asd: float, duration_s: float, threshold: float) -> float:
     return float(threshold * noise_asd / np.sqrt(duration_s / 2))
 
 
@@ -53,7 +51,9 @@ def main() -> int:
         "false_alarm_threshold_1e-6": threshold,
         "snr_doubling_ratio": matched_filter_snr(1.0, 1.0, 2.0) / matched_filter_snr(1.0, 1.0, 1.0),
         "minimum_detectable_amplitude_1s": minimum_detectable_amplitude(noise_asd, 1.0, threshold),
-        "minimum_detectable_amplitude_1e6s": minimum_detectable_amplitude(noise_asd, 1e6, threshold),
+        "minimum_detectable_amplitude_1e6s": minimum_detectable_amplitude(
+            noise_asd, 1e6, threshold
+        ),
         "interpretation": "A null result improves as 1/sqrt(T); it does not by itself rule out all couplings.",
     }
     args.outdir.mkdir(parents=True, exist_ok=True)

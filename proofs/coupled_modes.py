@@ -44,9 +44,7 @@ def maximum() -> dict[str, object]:
     eta = transfer_efficiency(kappa)
     derivative = sp.factor(sp.simplify(sp.diff(eta, kappa)))
     critical = [
-        point
-        for point in sp.solve(sp.Eq(derivative, 0), kappa)
-        if point.is_real and point >= 0
+        point for point in sp.solve(sp.Eq(derivative, 0), kappa) if point.is_real and point >= 0
     ]
     values = {sp.sstr(point): sp.sstr(transfer_efficiency(point)) for point in critical}
     return {
@@ -80,9 +78,7 @@ def certificate() -> dict[str, object]:
         "maximum": max_info,
         "symmetry_residual": sp.sstr(symmetry),
         "values": samples,
-        "lean_anchor": (
-            "ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_le_one"
-        ),
+        "lean_anchor": ("ScalarPhysics.Integration.TeslaTransfer.two_mode_efficiency_le_one"),
         "ok": (
             factorization == 0
             and symmetry == 0

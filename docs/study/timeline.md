@@ -18,7 +18,7 @@ entropic thread of Part IV.
 | 1887 | Hertz's electromagnetic-wave experiments | Transverse radiation confirmed |
 | 1888 | Tesla's AC induction motor patents | Polyphase engineering |
 | 1892–1893 | Heaviside, *Electrical Papers*; Hertz, *Electric Waves* | Vector formulation and wave experiments collected |
-| 1893 | Heaviside, *Electromagnetic Theory*, vol. 1 | Field-first/duplex program; potentials auxiliary; energy flux and guided waves |
+| 1893 | Heaviside, *Electromagnetic Theory*, vol. 1 | Field-first/duplex programme; potentials auxiliary; energy flux and guided waves |
 | 1893 | Tesla's Franklin Institute and St. Louis lectures | High-frequency oscillators; earth-resonance proposal |
 | 1895 | Fire destroys Tesla's South Fifth Avenue laboratory | Notes, apparatus, and models lost; uninsured |
 | 1898 | Tesla's wireless remote-control patent (US613809) | Demonstrated radio control |

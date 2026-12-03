@@ -41,12 +41,8 @@ def modular_flow(A: sp.Matrix, H: sp.Matrix, beta: sp.Symbol, t: sp.Symbol) -> s
 
 def hamiltonian_flow(A: sp.Matrix, H: sp.Matrix, beta: sp.Symbol, t: sp.Symbol) -> sp.Matrix:
     """exp(-i beta t H) A exp(i beta t H) for diagonal H."""
-    forward = sp.diag(
-        *[sp.exp(-sp.I * beta * t * H[i, i]) for i in range(H.rows)]
-    )
-    backward = sp.diag(
-        *[sp.exp(sp.I * beta * t * H[i, i]) for i in range(H.rows)]
-    )
+    forward = sp.diag(*[sp.exp(-sp.I * beta * t * H[i, i]) for i in range(H.rows)])
+    backward = sp.diag(*[sp.exp(sp.I * beta * t * H[i, i]) for i in range(H.rows)])
     return sp.simplify(forward * A * backward)
 
 
@@ -76,9 +72,7 @@ def certificate() -> dict[str, object]:
     H = sp.diag(E0, E1)
     A = sp.Matrix([[a, b], [c, d]])
     B = sp.Matrix([[e, f], [g, h]])
-    flow_residual = sp.simplify(
-        modular_flow(A, H, beta, t) - hamiltonian_flow(A, H, beta, t)
-    )
+    flow_residual = sp.simplify(modular_flow(A, H, beta, t) - hamiltonian_flow(A, H, beta, t))
     kms = kms_residual(A, B, H, beta)
     return {
         "state": "rho = exp(-beta H)/Z on a two-level system",

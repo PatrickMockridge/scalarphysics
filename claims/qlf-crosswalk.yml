@@ -477,7 +477,7 @@ claims:
         qlf_docs:
           - Collective_Electrodynamics.md
         proven_statement: >-
-          Resonance is modeled as decay poles and leakage; a stable state has
+          Resonance is modelled as decay poles and leakage; a stable state has
           no leak.
         gap_filled: >-
           A formal resonance/leakage vocabulary, not a power-transfer model.

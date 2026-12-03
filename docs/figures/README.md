@@ -55,6 +55,13 @@ Current figures:
 - `horizon_thermodynamics.png` — the three fixed count-to-entropy
   normalizations and the QLF sub-Planck radius ratio; used in
   [the horizon-lab report](../lab/horizon-thermodynamics.md).
+- `waterspout.png` — Rankine-vortex eddy braking, centrifugal ion separation,
+  spray suppression, and the frame-dragging ceiling; used in
+  [the waterspout study](../study/waterspout.md).
+- `electrogravitic_utube.png` — the liquid-metal U-tube level actuator, the
+  voltage/height curve, the required coupling, and the effective potential;
+  used in [the electrogravitic U-tube study](../study/electrogravitic-utube.md)
+  and [Lab 13](../lab/electrogravitic-utube.md).
 
 Interactive versions of the gauge, TE/TM, Proca, near/far, Tesla, Schumann, SNR,
 and Kozyrev demonstrations live under [`docs/lab/`](../lab/index.md); the
@@ -69,5 +76,6 @@ figures (`gauge_invariance.png`, `te_tm_decomposition.png`,
 `proca_dispersion.png`, `tesla_resonator.png`, `sector_convergence.png`,
 `helmholtz_scalar.png`, `holofractal_identities.png`, `scalar_sector.png`, and
 `horizon_thermodynamics.png`) are 1400×560; the four-panel figures
-(`convergence_summary.png`, `stargate_evidence.png`, `thread_integration.png`)
-are 1260×980. The four-panel `helmholtz_response.png` is also 1260×980.
+(`convergence_summary.png`, `stargate_evidence.png`, `thread_integration.png`,
+`waterspout.png`, `electrogravitic_utube.png`) are 1260×980. The four-panel
+`helmholtz_response.png` is also 1260×980.

@@ -34,20 +34,11 @@ def build_result() -> dict[str, object]:
     proton_ratio = 2.0 * mu_proton**2
     crossing_ratio = 2.0 * crossing_mu**2
     checks = {
-        "proton_time_is_four_compton": abs(
-            numbers["proton"]["t_p_over_4t_C"] - 1.0
-        )
+        "proton_time_is_four_compton": abs(numbers["proton"]["t_p_over_4t_C"] - 1.0) < 1e-12,
+        "thermal_period_identity": abs(numbers["proton"]["t_p_beta_H_over_64pi2tP2"] - 1.0) < 1e-12,
+        "entropy_ratio_is_16_over_pi": abs(numbers["proton"]["eta_over_S_BH"] - 16 / math.pi)
         < 1e-12,
-        "thermal_period_identity": abs(
-            numbers["proton"]["t_p_beta_H_over_64pi2tP2"] - 1.0
-        )
-        < 1e-12,
-        "entropy_ratio_is_16_over_pi": abs(
-            numbers["proton"]["eta_over_S_BH"] - 16 / math.pi
-        )
-        < 1e-12,
-        "qlf_ratio_is_4_log2": abs(qlf["qlf_ratio"] - 4 * math.log(2))
-        < 1e-15,
+        "qlf_ratio_is_4_log2": abs(qlf["qlf_ratio"] - 4 * math.log(2)) < 1e-15,
         "proton_is_sub_planck": mu_proton**2 < 0.5,
         "proton_radius_ratio_below_one": proton_ratio < 1.0,
     }

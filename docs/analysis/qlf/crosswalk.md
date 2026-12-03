@@ -267,7 +267,7 @@ QLF has no Tesla, wireless-power, or near-field power-transfer content. Its near
 - **Anchors:** `QLF.Resonance.resonance_balance`
 - **QLF docs:** [Collective_Electrodynamics.md](https://github.com/jimscarver/quantum-logical-framework/blob/69f6ae274b8ec8a26d46125e83c06e1de76756b1/Collective_Electrodynamics.md)
 - **Caveats:** `declared_not_audited`, `scope_limit`
-- **What QLF proves or records:** Resonance is modeled as decay poles and leakage; a stable state has no leak.
+- **What QLF proves or records:** Resonance is modelled as decay poles and leakage; a stable state has no leak.
 - **What it fills:** A formal resonance/leakage vocabulary, not a power-transfer model.
 - **What remains:** It does not address Tesla's distance, shielding, or efficiency claims.
 

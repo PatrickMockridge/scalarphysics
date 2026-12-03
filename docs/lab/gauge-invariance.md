@@ -1,6 +1,9 @@
 # Lab 02 — Gauge is not a mode: what changes when the dial moves?
 
-**Claim:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition), [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum) · **Status:** established mathematics · **Type:** interactive model · **What this lab tests:** gauge redundancy.
+**Claim:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition), [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum) ·
+**Status:** established mathematics ·
+**Type:** interactive model ·
+**What this lab tests:** gauge redundancy.
 {: .lab-meta }
 
 ## The question

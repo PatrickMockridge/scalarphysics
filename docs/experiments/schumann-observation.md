@@ -17,8 +17,8 @@ and the Python
 
 ## Apparatus
 
-- A sensitive ELF electric or magnetic field sensor (e.g., a large loop or a
-  vertical whip) with a low-noise preamplifier.
+- A sensitive ELF electric or magnetic field sensor (for example, a large loop
+  or a vertical whip) with a low-noise preamplifier.
 - A digitizer with a stable clock and mains-notch filtering.
 - A quiet-site survey (power lines, railways, equipment).
 - A weather/lightning log, since lightning is the excitation source.

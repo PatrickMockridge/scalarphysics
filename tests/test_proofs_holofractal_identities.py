@@ -43,15 +43,9 @@ def test_entropy_and_time_residuals() -> None:
 def test_numerical_proton_ratio() -> None:
     rows = holofractal_identities.numbers()["proton_rows"]
     by_name = {row["radius_name"]: row for row in rows}
-    assert by_name["muonic_2010"]["radius_over_lambdabar"] == pytest.approx(
-        4.0029, abs=1e-3
-    )
-    assert by_name["codata_2018"]["radius_over_lambdabar"] == pytest.approx(
-        4.0008, abs=1e-3
-    )
-    assert by_name["codata_2014"]["radius_over_lambdabar"] == pytest.approx(
-        4.161, abs=1e-3
-    )
+    assert by_name["muonic_2010"]["radius_over_lambdabar"] == pytest.approx(4.0029, abs=1e-3)
+    assert by_name["codata_2018"]["radius_over_lambdabar"] == pytest.approx(4.0008, abs=1e-3)
+    assert by_name["codata_2014"]["radius_over_lambdabar"] == pytest.approx(4.161, abs=1e-3)
 
 
 def test_numerical_cosmology_and_entropy() -> None:

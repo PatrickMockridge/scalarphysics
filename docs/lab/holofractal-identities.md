@@ -1,6 +1,9 @@
-# Lab 14 — Horizon identities: what is exact, what is empirical?
+# Lab 15 — Horizon identities: what is exact, what is empirical?
 
-**Record:** Haramein/PSU horizon identities · **Status:** exact algebra given the PSU definitions; one empirical near-hit · **Type:** computational report · **What this lab tests:** identity versus empirical regularity.
+**Record:** Haramein/PSU horizon identities ·
+**Status:** exact algebra given the PSU definitions; one empirical near-hit ·
+**Type:** computational report ·
+**What this lab tests:** identity versus empirical regularity.
 {: .lab-meta }
 
 ## The question
@@ -194,5 +197,5 @@ close them.
 - [The Helmholtz convergence lab](helmholtz-limit.md)
 - [Simulation review](../figures/simulations.md)
 
-**Previous:** [Lab 13 — Kozyrev's arithmetic](kozyrev-consistency.md) · **Next:** [Lab 15 — Horizon thermodynamics](horizon-thermodynamics.md)
+**Previous:** [Lab 14 — Kozyrev's arithmetic](kozyrev-consistency.md) · **Next:** [Lab 16 — Horizon thermodynamics](horizon-thermodynamics.md)
 {: .lab-next }

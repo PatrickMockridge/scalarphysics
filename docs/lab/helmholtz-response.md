@@ -1,6 +1,10 @@
 # Lab 07 — The cavity response: what does a scalar cavity do?
 
-**Claim:** [`helmholtz-scalar-cavity`](../claims/taxonomy.md#helmholtz-scalar-cavity) · **Status:** established mathematics; physical bridge open · **Type:** computational report · **What this lab tests:** the pole condition, the passive bound, and the KMS face.
+**Claim:** [`helmholtz-scalar-cavity`](../claims/taxonomy.md#helmholtz-scalar-cavity) ·
+**Status:** established mathematics; physical bridge open ·
+**Type:** computational report ·
+**What this lab tests:** the pole condition, the passive bound, and the KMS
+face.
 {: .lab-meta }
 
 ## The question
@@ -188,6 +192,12 @@ response for the reflection bound; and a linear Gaussian bath for KMS.
 The open conditions are a continuum existence theorem, a physical scalar sector
 with the stated boundary conditions, and a horizon KMS theorem. This lab reports
 the algebra and the tables; it does not close them.
+
+## References
+
+- [The cavity response](../study/helmholtz-response.md)
+- [The scalar sector](../study/scalar-sector.md)
+- [Simulation review](../figures/simulations.md)
 
 **Previous:** [Lab 06 — The scalar map](scalar-sector.md) · **Next:** [Lab 08 — Exact to lumped](helmholtz-limit.md)
 {: .lab-next }

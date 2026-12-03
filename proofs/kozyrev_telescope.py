@@ -61,9 +61,7 @@ def flux_table() -> list[dict[str, float]]:
     return rows
 
 
-def passive_response(
-    *, frequency_hz: float, resonance_hz: float, quality_factor: float
-) -> complex:
+def passive_response(*, frequency_hz: float, resonance_hz: float, quality_factor: float) -> complex:
     if resonance_hz <= 0:
         raise ValueError("resonance must be positive")
     if quality_factor <= 0:
@@ -93,14 +91,14 @@ def certificate() -> dict[str, object]:
     flux = flux_table()
     quality = 20.0
     resonance = 118.0
-    group_delay = group_delay_at_resonance(
-        resonance_hz=resonance, quality_factor=quality
+    group_delay = group_delay_at_resonance(resonance_hz=resonance, quality_factor=quality)
+    phase = cmath.phase(
+        passive_response(
+            frequency_hz=resonance,
+            resonance_hz=resonance,
+            quality_factor=quality,
+        )
     )
-    phase = cmath.phase(passive_response(
-        frequency_hz=resonance,
-        resonance_hz=resonance,
-        quality_factor=quality,
-    ))
     required = required_q(tau_seconds=2.47 * DAY_S, frequency_hz=1000.0)
     checks = {
         "delay_1au_is_positive": delays[2]["seconds"] > 0,

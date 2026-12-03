@@ -39,10 +39,7 @@ def _load_yaml(path: Path) -> dict:
 
 
 def _claim_ids() -> set[str]:
-    return {
-        _load_yaml(path)["claim_id"]
-        for path in LEDGER_DIR.glob("*.yml")
-    }
+    return {_load_yaml(path)["claim_id"] for path in LEDGER_DIR.glob("*.yml")}
 
 
 def _crosswalk_claim_ids() -> set[str]:
@@ -96,9 +93,7 @@ def _check_lean(entry: dict) -> None:
     expected = sorted(entry["axiom_footprint"])
     actual = sorted(footprints[theorem])
     if expected != actual:
-        raise ValueError(
-            f"{entry['id']}: registry footprint {expected} != baseline {actual}"
-        )
+        raise ValueError(f"{entry['id']}: registry footprint {expected} != baseline {actual}")
 
 
 def validate(static: bool = True) -> list[str]:
@@ -107,9 +102,7 @@ def validate(static: bool = True) -> list[str]:
         data = _load_yaml(REGISTRY_PATH)
         schema = json.loads(SCHEMA_PATH.read_text(encoding="utf-8"))
         validator = jsonschema.Draft202012Validator(schema)
-        schema_errors = sorted(
-            validator.iter_errors(data), key=lambda error: list(error.path)
-        )
+        schema_errors = sorted(validator.iter_errors(data), key=lambda error: list(error.path))
         if schema_errors:
             first = schema_errors[0]
             raise ValueError(f"proof registry schema: {first.message} at {list(first.path)}")
@@ -206,7 +199,9 @@ def main() -> int:
             print(f"FAIL: {error}", file=sys.stderr)
         return 1
     data = _load_yaml(REGISTRY_PATH)
-    print(f"OK: {len(data['entries'])} proof-registry entries ({'static' if static else 'audited'})")
+    print(
+        f"OK: {len(data['entries'])} proof-registry entries ({'static' if static else 'audited'})"
+    )
     return 0
 
 

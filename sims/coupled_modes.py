@@ -59,9 +59,7 @@ def build_result() -> dict[str, object]:
             for kappa in KAPPA_VALUES
             if kappa > 0.0
         ),
-        "factorization_is_zero": all(
-            abs(row["factorization_residual"]) < 1e-15 for row in rows
-        ),
+        "factorization_is_zero": all(abs(row["factorization_residual"]) < 1e-15 for row in rows),
         "symbolic_certificate": certificate["ok"],
     }
     return {

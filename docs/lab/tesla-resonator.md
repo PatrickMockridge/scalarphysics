@@ -1,6 +1,9 @@
 # Lab 09 — Two-mode transfer: how much power can two modes carry?
 
-**Claim:** [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) · **Status:** engineering core supported; scalar interpretation unsupported · **Type:** interactive model · **What this lab tests:** the passive two-mode transfer bound.
+**Claim:** [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) ·
+**Status:** engineering core supported; scalar interpretation unsupported ·
+**Type:** interactive model ·
+**What this lab tests:** the passive two-mode transfer bound.
 {: .lab-meta }
 
 ## The question

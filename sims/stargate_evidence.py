@@ -339,9 +339,7 @@ def coordinate_coverage() -> dict:
         formulation: dict(zip(COORDINATES, values, strict=False))
         for formulation, values in COVERAGE.items()
     }
-    complete = {
-        formulation: all(values.values()) for formulation, values in coverage.items()
-    }
+    complete = {formulation: all(values.values()) for formulation, values in coverage.items()}
     missing = {
         formulation: [key for key, present in values.items() if not present]
         for formulation, values in coverage.items()
@@ -363,10 +361,7 @@ def organizing_scores() -> dict:
         formulation: dict(zip(CRITERIA, SCORES[formulation], strict=False))
         for formulation in FORMULATIONS
     }
-    totals = {
-        formulation: sum(scores[formulation].values())
-        for formulation in FORMULATIONS
-    }
+    totals = {formulation: sum(scores[formulation].values()) for formulation in FORMULATIONS}
     ranking = sorted(FORMULATIONS, key=lambda name: (-totals[name], name))
     leave_one_out: dict[str, str] = {}
     for dropped in CRITERIA:

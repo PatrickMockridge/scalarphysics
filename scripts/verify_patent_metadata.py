@@ -108,7 +108,9 @@ def main() -> int:
         default=None,
         help="Merge fetched metadata into this overrides file.",
     )
-    parser.add_argument("--strict", action="store_true", help="Exit nonzero on title/date mismatches.")
+    parser.add_argument(
+        "--strict", action="store_true", help="Exit nonzero on title/date mismatches."
+    )
     args = parser.parse_args()
 
     data = load_yaml(args.catalog)

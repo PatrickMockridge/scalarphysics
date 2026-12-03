@@ -27,7 +27,9 @@ def mutual(L1: float, L2: float, k: float) -> float:
     return k * np.sqrt(L1 * L2)
 
 
-def normal_mode_frequencies(L1: float, C1: float, L2: float, C2: float, k: float) -> tuple[float, float]:
+def normal_mode_frequencies(
+    L1: float, C1: float, L2: float, C2: float, k: float
+) -> tuple[float, float]:
     w1sq = 1.0 / (L1 * C1)
     w2sq = 1.0 / (L2 * C2)
     radicand = (w1sq - w2sq) ** 2 + 4 * k * k * w1sq * w2sq
@@ -37,7 +39,9 @@ def normal_mode_frequencies(L1: float, C1: float, L2: float, C2: float, k: float
     return float(w_minus), float(w_plus)
 
 
-def _derivatives(t: float, state: np.ndarray, L1: float, C1: float, L2: float, C2: float, M: float) -> np.ndarray:
+def _derivatives(
+    t: float, state: np.ndarray, L1: float, C1: float, L2: float, C2: float, M: float
+) -> np.ndarray:
     q1, q2, p1, p2 = state
     a = -q1 / C1
     b = -q2 / C2
@@ -122,10 +126,7 @@ def sweep_efficiency(k_values: np.ndarray) -> np.ndarray:
     C1 = C2 = 1e-9
     w0 = 1.0 / np.sqrt(L1 * C1)
     return np.array(
-        [
-            steady_state_efficiency(w0, L1, C1, L2, C2, float(k), 1.0, 1.0)
-            for k in k_values
-        ]
+        [steady_state_efficiency(w0, L1, C1, L2, C2, float(k), 1.0, 1.0) for k in k_values]
     )
 
 

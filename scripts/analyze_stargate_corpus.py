@@ -116,7 +116,7 @@ KNOWN = {
         "title": "STAR GATE PROJECT 94-230-0",
         "date": "unknown",
         "classification": "stargate_program",
-        "note": "Local-only, image-only PDF; absent from the IA item; not text-analyzed.",
+        "note": "Local-only, image-only PDF; absent from the IA item; not text-analysed.",
     },
 }
 
@@ -174,7 +174,11 @@ def load_pages(pages_dir: Path | None) -> dict[str, dict[str, Any]]:
 
 def page_hits(pages: list[dict[str, Any]]) -> dict[str, list[int]]:
     return {
-        name: [page["page"] for page in pages if re.search(pattern, page.get("text", ""), re.IGNORECASE)]
+        name: [
+            page["page"]
+            for page in pages
+            if re.search(pattern, page.get("text", ""), re.IGNORECASE)
+        ]
         for name, pattern in TERMS.items()
     }
 
@@ -195,7 +199,9 @@ def page_contexts(
     return found
 
 
-def analyze(text_dir: Path, context_limit: int = 2, pages_dir: Path | None = None) -> dict[str, Any]:
+def analyze(
+    text_dir: Path, context_limit: int = 2, pages_dir: Path | None = None
+) -> dict[str, Any]:
     page_docs = load_pages(pages_dir)
     djvu_paths = {record_number(path): path for path in sorted(text_dir.glob("*_djvu.txt"))}
     if not djvu_paths and not page_docs:
@@ -228,7 +234,9 @@ def analyze(text_dir: Path, context_limit: int = 2, pages_dir: Path | None = Non
         elif path:
             text = path.read_text(encoding="utf-8", errors="replace")
             counts = term_counts(text)
-            scalar_contexts = contexts(text, TERMS["scalar"], context_limit) if counts.get("scalar") else []
+            scalar_contexts = (
+                contexts(text, TERMS["scalar"], context_limit) if counts.get("scalar") else []
+            )
             text_status = "text"
             page_count = None
             source_file = path.name
@@ -236,7 +244,9 @@ def analyze(text_dir: Path, context_limit: int = 2, pages_dir: Path | None = Non
         else:
             text = ""
             counts = term_counts("")
-            text_status = page_doc["index"].get("text_status", "unavailable") if page_doc else "unavailable"
+            text_status = (
+                page_doc["index"].get("text_status", "unavailable") if page_doc else "unavailable"
+            )
             page_count = page_doc["index"].get("page_count") if page_doc else None
             source_file = page_doc["index"].get("source_file", "") if page_doc else ""
             text_source = "none"
@@ -444,7 +454,9 @@ def main() -> int:
         default=Path("sources/analysis/stargate_pages.md"),
     )
     parser.add_argument("--contexts", type=int, default=2)
-    parser.add_argument("--offline", action="store_true", help="Accepted; the script only reads local files.")
+    parser.add_argument(
+        "--offline", action="store_true", help="Accepted; the script only reads local files."
+    )
     args = parser.parse_args()
     try:
         result = analyze(args.text_dir, context_limit=args.contexts, pages_dir=args.pages_dir)

@@ -175,10 +175,7 @@ def main() -> int:
     if args.quick:
         print(f"error_vs_alpha_slope: {result['error_vs_alpha_slope']}")
         print(f"error_vs_x_slope: {result['error_vs_x_slope']}")
-        print(
-            "asymptotic_error_over_alpha: "
-            f"{result['asymptotic_error_over_alpha']}"
-        )
+        print(f"asymptotic_error_over_alpha: {result['asymptotic_error_over_alpha']}")
         for row in result["table"]:
             print(
                 f"alpha={row['alpha']:.3g} "

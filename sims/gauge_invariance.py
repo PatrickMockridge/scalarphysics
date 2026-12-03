@@ -183,9 +183,7 @@ def gauge_report(
         "max_abs_phi_over_c_diff": float(
             np.max(np.abs(p["phi_over_c_shifted"] - p["phi_over_c_transverse"]))
         ),
-        "max_abs_A_z_diff": float(
-            np.max(np.abs(p["a_z_shifted"] - p["a_z_transverse"]))
-        ),
+        "max_abs_A_z_diff": float(np.max(np.abs(p["a_z_shifted"] - p["a_z_transverse"]))),
         "max_abs_div_A_coulomb": float(np.max(np.abs(div_a_transverse))),
         "max_abs_div_A_lorenz": float(np.max(np.abs(div_a_shifted))),
         "max_abs_lorenz_residual_coulomb": float(np.max(np.abs(lorenz_transverse))),
@@ -194,10 +192,7 @@ def gauge_report(
         "max_abs_E_z_pure_gauge": float(np.max(np.abs(pure_e_z))),
         "max_abs_cB_pure_gauge": float(np.max(np.abs(C * pure_b_y))),
         "max_abs_div_E": 0.0,
-        "note": (
-            "Gauge transformations change phi and A, not E or B; "
-            "no physical mode is added."
-        ),
+        "note": ("Gauge transformations change phi and A, not E or B; no physical mode is added."),
     }
 
 

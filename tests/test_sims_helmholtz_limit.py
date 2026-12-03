@@ -20,17 +20,13 @@ def test_zero_and_lumped_limits() -> None:
 
 def test_small_alpha_error_coefficient() -> None:
     alpha = 1e-6
-    assert helmholtz_limit.relative_error(alpha) / alpha == pytest.approx(
-        -1.0 / 6.0, rel=1e-4
-    )
+    assert helmholtz_limit.relative_error(alpha) / alpha == pytest.approx(-1.0 / 6.0, rel=1e-4)
 
 
 def test_convergence_table_and_slopes() -> None:
     result = helmholtz_limit.build_result()
     assert len(result["table"]) == 12
-    assert result["asymptotic_error_over_alpha"] == pytest.approx(
-        -1.0 / 6.0, rel=1e-4
-    )
+    assert result["asymptotic_error_over_alpha"] == pytest.approx(-1.0 / 6.0, rel=1e-4)
     assert result["error_vs_alpha_slope"] == pytest.approx(1.0, abs=0.02)
     assert result["error_vs_x_slope"] == pytest.approx(2.0, abs=0.02)
     assert result["leading_coefficient_expected"] == -1.0 / 6.0
@@ -38,9 +34,7 @@ def test_convergence_table_and_slopes() -> None:
 
 def test_geometry_example_is_consistent() -> None:
     example = helmholtz_limit.geometry_example()
-    assert example["relative_error"] == pytest.approx(
-        -example["alpha"] / 6.0, rel=5e-3
-    )
+    assert example["relative_error"] == pytest.approx(-example["alpha"] / 6.0, rel=5e-3)
     assert example["exact_frequency_hz"] < example["lumped_frequency_hz"]
 
 

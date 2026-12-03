@@ -23,9 +23,7 @@ def test_mode_count_is_three() -> None:
 def test_massive_lumped_frequency() -> None:
     c, S, L, V, mu = sp.symbols("c S L V mu", positive=True)
     expected = c**2 * mu**2 + c**2 * S / (L * V)
-    assert sp.simplify(
-        scalar_helmholtz.massive_lumped_frequency() - expected
-    ) == 0
+    assert sp.simplify(scalar_helmholtz.massive_lumped_frequency() - expected) == 0
 
 
 def test_massless_correction_coefficient() -> None:

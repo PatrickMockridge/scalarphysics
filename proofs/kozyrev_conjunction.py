@@ -52,10 +52,7 @@ def conjunction_certificate() -> dict[str, object]:
         },
         {
             "id": "constant_flux_1_over_r2",
-            "result": all(
-                abs(row["flux_1_over_r2"] - 4 * math.pi) < 1e-12
-                for row in flux
-            ),
+            "result": all(abs(row["flux_1_over_r2"] - 4 * math.pi) < 1e-12 for row in flux),
             "statement": (
                 "A 1/r^2 field has constant spherical flux 4 pi; a 1/r field "
                 "has flux growing with r."
@@ -64,17 +61,11 @@ def conjunction_certificate() -> dict[str, object]:
         },
         {
             "id": "inverse_r_flux_grows",
-            "result": (
-                flux[-1]["flux_1_over_r"] > flux[0]["flux_1_over_r"]
-            ),
+            "result": (flux[-1]["flux_1_over_r"] > flux[0]["flux_1_over_r"]),
             "statement": (
-                "The 1/r profile is incompatible with constant flux in three "
-                "dimensions."
+                "The 1/r profile is incompatible with constant flux in three dimensions."
             ),
-            "source": (
-                "ScalarPhysics.Kozyrev.TimeDensity."
-                "no_inverse_r_with_constant_flux"
-            ),
+            "source": ("ScalarPhysics.Kozyrev.TimeDensity.no_inverse_r_with_constant_flux"),
         },
         {
             "id": "passive_group_delay_positive",
@@ -88,9 +79,7 @@ def conjunction_certificate() -> dict[str, object]:
         {
             "id": "force_pair_cancels",
             "result": force_residual == 0,
-            "statement": (
-                "An internal equal-and-opposite force pair has zero net force."
-            ),
+            "statement": ("An internal equal-and-opposite force pair has zero net force."),
             "source": "ScalarPhysics.Kozyrev.Force.force_pair_cancels",
         },
         {
@@ -112,10 +101,7 @@ def conjunction_certificate() -> dict[str, object]:
         "lean_citations": [
             "ScalarPhysics.Kozyrev.Force.force_pair_cancels",
             "ScalarPhysics.Kozyrev.PseudoScalar.mirror_covariance",
-            (
-                "ScalarPhysics.Kozyrev.TimeDensity."
-                "no_inverse_r_with_constant_flux"
-            ),
+            ("ScalarPhysics.Kozyrev.TimeDensity.no_inverse_r_with_constant_flux"),
         ],
         "overdetermined": overdetermined,
         "ok": overdetermined,

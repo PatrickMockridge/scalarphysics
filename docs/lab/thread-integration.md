@@ -1,6 +1,9 @@
 # Lab 11 — The earth-return anchor: does the model close the claim?
 
-**Claim:** [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) · **Status:** engineering core supported; scalar interpretation unsupported · **Type:** computational report · **What this lab tests:** the boundary-value model and its validity domains.
+**Claim:** [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) ·
+**Status:** engineering core supported; scalar interpretation unsupported ·
+**Type:** computational report ·
+**What this lab tests:** the boundary-value model and its validity domains.
 {: .lab-meta }
 
 ## The question

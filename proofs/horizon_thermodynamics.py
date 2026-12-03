@@ -76,9 +76,7 @@ def chain_residuals() -> dict[str, object]:
         hbar,
         k_B,
         H0,
-    ) = sp.symbols(
-        "l r r_p r_H m_l m_p c G hbar k_B H0", positive=True
-    )
+    ) = sp.symbols("l r r_p r_H m_l m_p c G hbar k_B H0", positive=True)
     area = 4 * sp.pi * r**2
     volume = sp.Rational(4, 3) * sp.pi * r**3
     area_lc = sp.pi * (ell / 2) ** 2
@@ -88,9 +86,7 @@ def chain_residuals() -> dict[str, object]:
     entropy = k_B * area / (4 * ell**2)
 
     mass_residual = sp.simplify(
-        ((volume_count / eta) * m_l - c**2 * r / (2 * G)).subs(
-            m_l, ell * c**2 / G
-        )
+        ((volume_count / eta) * m_l - c**2 * r / (2 * G)).subs(m_l, ell * c**2 / G)
     )
     phi = sp.simplify(eta / volume_count)
     phi_residual = sp.simplify(phi - 2 * ell / r)
@@ -98,26 +94,18 @@ def chain_residuals() -> dict[str, object]:
     rho_l = m_l / volume_ls
     eta_H = 16 * r_H**2 / ell**2
     density_residual = sp.simplify(
-        (rho_l / eta_H - 3 * H0**2 / (8 * sp.pi * G)).subs(
-            {m_l: ell * c**2 / G, H0: c / r_H}
-        )
+        (rho_l / eta_H - 3 * H0**2 / (8 * sp.pi * G)).subs({m_l: ell * c**2 / G, H0: c / r_H})
     )
     phi_H = 2 * ell / r_H
     critical_mass_residual = sp.simplify(
-        (m_l / phi_H - c**2 * r_H / (2 * G)).subs(
-            m_l, ell * c**2 / G
-        )
+        (m_l / phi_H - c**2 * r_H / (2 * G)).subs(m_l, ell * c**2 / G)
     )
 
     phi_p = 2 * ell / r_p
     m_h_prime = m_p / (2 * phi_p**2)
-    m_h_prime_phi_residual = sp.simplify(
-        (m_h_prime - m_l / phi_p).subs(m_p, 2 * phi_p * m_l)
-    )
+    m_h_prime_phi_residual = sp.simplify((m_h_prime - m_l / phi_p).subs(m_p, 2 * phi_p * m_l))
     m_h_prime_mass_residual = sp.simplify(
-        (m_h_prime - c**2 * r_p / (2 * G))
-        .subs(m_p, 2 * phi_p * m_l)
-        .subs(m_l, ell * c**2 / G)
+        (m_h_prime - c**2 * r_p / (2 * G)).subs(m_p, 2 * phi_p * m_l).subs(m_l, ell * c**2 / G)
     )
 
     alpha_g = G * m_p**2 / (hbar * c)
@@ -131,9 +119,7 @@ def chain_residuals() -> dict[str, object]:
     r_s_p = 2 * G * m_p / c**2
     radius_ratio = r_p / r_s_p
     radius_ratio_residual = sp.simplify(
-        (radius_ratio - 2 / alpha_g)
-        .subs(r_p, 4 * ell * m_l / m_p)
-        .subs(m_l, hbar / (c * ell))
+        (radius_ratio - 2 / alpha_g).subs(r_p, 4 * ell * m_l / m_p).subs(m_l, hbar / (c * ell))
     )
 
     t_p = 8 * sp.pi * hbar / (m_p * c**2)
@@ -141,20 +127,14 @@ def chain_residuals() -> dict[str, object]:
     time_residual = sp.simplify(t_p - 4 * t_C)
     beta_H = 8 * sp.pi * G * m_p / c**3
     t_P_squared = hbar * G / c**5
-    thermal_period_residual = sp.simplify(
-        t_p * beta_H - 64 * sp.pi**2 * t_P_squared
-    )
+    thermal_period_residual = sp.simplify(t_p * beta_H - 64 * sp.pi**2 * t_P_squared)
 
     entropy_hubble = k_B * 4 * sp.pi * r_H**2 / (4 * ell**2)
-    entropy_count_residual = sp.simplify(
-        eta_H - (16 / sp.pi) * entropy_hubble / k_B
-    )
+    entropy_count_residual = sp.simplify(eta_H - (16 / sp.pi) * entropy_hubble / k_B)
 
     residuals = {
         "eta": sp.sstr(sp.simplify(eta - 16 * r**2 / ell**2)),
-        "R": sp.sstr(
-            sp.simplify(volume_count - 8 * r**3 / ell**3)
-        ),
+        "R": sp.sstr(sp.simplify(volume_count - 8 * r**3 / ell**3)),
         "holographic_mass": sp.sstr(mass_residual),
         "phi": sp.sstr(phi_residual),
         "critical_density": sp.sstr(density_residual),
@@ -166,9 +146,7 @@ def chain_residuals() -> dict[str, object]:
         "characteristic_time": sp.sstr(time_residual),
         "thermal_period": sp.sstr(thermal_period_residual),
         "hubble_entropy_count": sp.sstr(entropy_count_residual),
-        "entropy_conversion": sp.sstr(
-            sp.simplify(entropy - (sp.pi / 16) * k_B * eta)
-        ),
+        "entropy_conversion": sp.sstr(sp.simplify(entropy - (sp.pi / 16) * k_B * eta)),
     }
     chain_table = [
         {
@@ -292,9 +270,7 @@ def number_table() -> dict[str, object]:
     )
     r_h = holofractal_identities.C_LIGHT / holofractal_identities.H0_SI
     eta_h = 16 * r_h**2 / holofractal_identities.L_PLANCK**2
-    entropy_h_over_k_b = (
-        math.pi * r_h**2 / holofractal_identities.L_PLANCK**2
-    )
+    entropy_h_over_k_b = math.pi * r_h**2 / holofractal_identities.L_PLANCK**2
     entropy = numbers["entropy_proton"]
     cosmology = numbers["cosmology"]
     return {
@@ -311,9 +287,7 @@ def number_table() -> dict[str, object]:
             "t_C_s": t_c,
             "t_p_over_4t_C": t_p / (4 * t_c),
             "beta_H_s": beta_h,
-            "t_p_beta_H_over_64pi2tP2": t_p
-            * beta_h
-            / (64 * math.pi**2 * t_p_planck**2),
+            "t_p_beta_H_over_64pi2tP2": t_p * beta_h / (64 * math.pi**2 * t_p_planck**2),
         },
         "hubble": {
             "r_H_m": r_h,
@@ -342,8 +316,7 @@ def qlf_comparison() -> dict[str, object]:
             "qlf": "4 log 2",
             "psu_over_qlf": "4/(pi log 2)",
         },
-        "ok": abs(psu - 16 / math.pi) < 1e-15
-        and abs(qlf - 4 * math.log(2)) < 1e-15,
+        "ok": abs(psu - 16 / math.pi) < 1e-15 and abs(qlf - 4 * math.log(2)) < 1e-15,
     }
 
 

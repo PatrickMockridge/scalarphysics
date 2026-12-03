@@ -8,9 +8,7 @@ from proofs import kozyrev, kozyrev_lorentz
 
 
 def _registry() -> dict:
-    return yaml.safe_load(
-        validate_proof_registry.REGISTRY_PATH.read_text(encoding="utf-8")
-    )
+    return yaml.safe_load(validate_proof_registry.REGISTRY_PATH.read_text(encoding="utf-8"))
 
 
 def test_proof_registry_is_static_clean() -> None:

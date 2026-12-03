@@ -55,7 +55,9 @@ def reactive_radial_flux(p0: float, k: float, r: float, n_theta: int = 2001) -> 
     return float(2 * np.pi * integral)
 
 
-def local_slope(component: str, r: float, k: float, p0: float = 1.0, theta: float = np.pi / 2) -> float:
+def local_slope(
+    component: str, r: float, k: float, p0: float = 1.0, theta: float = np.pi / 2
+) -> float:
     delta = 1.01
     r_hi, r_lo = r * delta, r / delta
     hi = dipole_fields(r_hi, theta, p0, k)[_component_index(component)]

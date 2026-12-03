@@ -77,7 +77,9 @@ def main() -> int:
     parser.add_argument("--catalog-dir", type=Path, default=CATALOG_DIR)
     parser.add_argument("--id", action="append", dest="ids", help="Verify only this source id.")
     parser.add_argument("--local", action="store_true", help="Accepted; only local files are used.")
-    parser.add_argument("--sample", type=int, default=None, help="Verify at most N files per source.")
+    parser.add_argument(
+        "--sample", type=int, default=None, help="Verify at most N files per source."
+    )
     parser.add_argument(
         "--strict",
         action="store_true",

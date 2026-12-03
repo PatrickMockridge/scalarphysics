@@ -31,7 +31,9 @@ def test_merge_preserves_curated_title() -> None:
             "relevance": "curated note",
         }
     }
-    wikipedia = {"US334823": {"title": "Wiki Title", "granted": "1886-01-26", "wikipedia_note": "note"}}
+    wikipedia = {
+        "US334823": {"title": "Wiki Title", "granted": "1886-01-26", "wikipedia_note": "note"}
+    }
     merged = wiki.merge(existing, wikipedia, "https://example.invalid")
     assert merged["US334823"]["title"] == "Curated Title"
     assert merged["US334823"]["confidence"] == "curated"

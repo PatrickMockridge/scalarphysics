@@ -18,9 +18,7 @@ def test_massless_table() -> None:
     assert len(rows) == 6
     by_alpha = {row["alpha"]: row for row in rows}
     assert by_alpha[1e-2]["exact_x"] == pytest.approx(0.09983364, rel=1e-6)
-    assert by_alpha[1e-2]["relative_error"] == pytest.approx(
-        -1.6636e-3, rel=1e-4
-    )
+    assert by_alpha[1e-2]["relative_error"] == pytest.approx(-1.6636e-3, rel=1e-4)
 
 
 def test_massive_table() -> None:
@@ -28,9 +26,7 @@ def test_massive_table() -> None:
     rows = result["massive_table"]
     assert len(rows) == 6
     for row in rows:
-        assert row["relative_error"] == pytest.approx(
-            row["predicted_correction"], abs=1e-5
-        )
+        assert row["relative_error"] == pytest.approx(row["predicted_correction"], abs=1e-5)
 
 
 def test_passive_table() -> None:
@@ -58,7 +54,4 @@ def test_classification_rows() -> None:
 
 
 def test_result_is_deterministic() -> None:
-    assert (
-        helmholtz_response.build_result()
-        == helmholtz_response.build_result()
-    )
+    assert helmholtz_response.build_result() == helmholtz_response.build_result()

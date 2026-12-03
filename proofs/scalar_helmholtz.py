@@ -42,9 +42,7 @@ from proofs import sector_map
 
 def massless_condition() -> sp.Expr:
     """Solve Z_neck + Z_cav = 0 for tan(kL) and return x tan(x) - alpha."""
-    rho, c, S, L, V, omega, k, x = sp.symbols(
-        "rho c S L V omega k x", positive=True
-    )
+    rho, c, S, L, V, omega, k, x = sp.symbols("rho c S L V omega k x", positive=True)
     compliance = V / (rho * c**2)
     z_neck = sp.I * rho * c / S * sp.tan(k * L)
     z_cav = 1 / (sp.I * omega * compliance)
@@ -58,22 +56,14 @@ def massless_condition() -> sp.Expr:
 
 def massive_condition() -> sp.Expr:
     """Solve the massive impedance equation and return x tan(x) - alpha."""
-    rho, c, S, L, V, omega, kappa, x, mu = sp.symbols(
-        "rho c S L V omega kappa x mu", positive=True
-    )
+    rho, c, S, L, V, omega, kappa, x, mu = sp.symbols("rho c S L V omega kappa x mu", positive=True)
     z_neck = sp.I * rho * omega / (S * kappa) * sp.tan(kappa * L)
-    z_cav = -sp.I * omega * c**2 * rho / (
-        V * (omega**2 - mu**2 * c**2)
-    )
+    z_cav = -sp.I * omega * c**2 * rho / (V * (omega**2 - mu**2 * c**2))
     solutions = sp.solve(sp.Eq(z_neck + z_cav, 0), sp.tan(kappa * L))
     if len(solutions) != 1:
         raise ValueError("the massive impedance equation is not linear")
-    tan_solution = sp.simplify(
-        solutions[0].subs(omega**2 - mu**2 * c**2, c**2 * kappa**2)
-    )
-    condition = sp.simplify(
-        x * tan_solution.subs(kappa, x / L) - S * L / V
-    )
+    tan_solution = sp.simplify(solutions[0].subs(omega**2 - mu**2 * c**2, c**2 * kappa**2))
+    condition = sp.simplify(x * tan_solution.subs(kappa, x / L) - S * L / V)
     return condition
 
 
@@ -91,19 +81,13 @@ def massive_relative_error() -> sp.Expr:
 
 def massless_limit_of_massive() -> sp.Expr:
     """The massive condition at mu = 0 equals the massless condition."""
-    rho, c, S, L, V, omega, k, mu = sp.symbols(
-        "rho c S L V omega k mu", positive=True
-    )
+    rho, c, S, L, V, omega, k, mu = sp.symbols("rho c S L V omega k mu", positive=True)
     massive_neck = sp.I * rho * omega / (S * k) * sp.tan(k * L)
-    massive_cav = -sp.I * omega * c**2 * rho / (
-        V * (omega**2 - mu**2 * c**2)
-    )
+    massive_cav = -sp.I * omega * c**2 * rho / (V * (omega**2 - mu**2 * c**2))
     massless_neck = sp.I * rho * c / S * sp.tan(k * L)
     massless_cav = 1 / (sp.I * omega * (V / (rho * c**2)))
     return sp.simplify(
-        (massive_neck + massive_cav - massless_neck - massless_cav)
-        .subs(mu, 0)
-        .subs(omega, c * k)
+        (massive_neck + massive_cav - massless_neck - massless_cav).subs(mu, 0).subs(omega, c * k)
     )
 
 
@@ -121,10 +105,7 @@ def certificate() -> dict[str, object]:
             "an independent scalar field are realizations."
         ),
         "massless_residual": sp.sstr(massless_residual),
-        "massive_condition": (
-            "x*tan(x) = alpha; x = kappa*L; "
-            "kappa^2 = omega^2/c^2 - mu^2"
-        ),
+        "massive_condition": ("x*tan(x) = alpha; x = kappa*L; kappa^2 = omega^2/c^2 - mu^2"),
         "massive_residual": sp.sstr(massive_residual),
         "massless_limit_residual": sp.sstr(massless_limit_residual),
         "lumped_frequency_squared": sp.sstr(massive_lumped_frequency()),
@@ -143,11 +124,7 @@ def certificate() -> dict[str, object]:
                 "problem and does not supply the lumped compliance."
             ),
         },
-        "ok": (
-            massless_residual == 0
-            and massive_residual == 0
-            and massless_limit_residual == 0
-        ),
+        "ok": (massless_residual == 0 and massive_residual == 0 and massless_limit_residual == 0),
         "scope": (
             "One-dimensional duct-cavity boundary-value problem with a "
             "Neumann cavity and a Dirichlet aperture; no end correction, "

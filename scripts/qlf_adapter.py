@@ -26,9 +26,7 @@ ROOT = Path(__file__).resolve().parents[1]
 CONTRACT_PATH = ROOT / "claims" / "qlf-contract.yml"
 DEFAULT_QLF_ROOT = ROOT / "vendor" / "quantum-logical-framework"
 ANCHOR_RE = re.compile(r"#print axioms\s+([A-Za-z_][A-Za-z_0-9.']*)\s*$", re.MULTILINE)
-DECLARATION_RE = re.compile(
-    r"(?m)^\s*(?:theorem|lemma|def|abbrev|instance|structure|inductive)\s+"
-)
+DECLARATION_RE = re.compile(r"(?m)^\s*(?:theorem|lemma|def|abbrev|instance|structure|inductive)\s+")
 NEXT_DECLARATION_RE = re.compile(
     r"(?m)^\s*(?:theorem|lemma|def|abbrev|instance|structure|inductive|end)\b"
 )
@@ -70,9 +68,7 @@ def _git(root: Path, *args: str) -> str:
         text=True,
     )
     if result.returncode != 0:
-        raise QLFContractError(
-            f"git {' '.join(args)} failed in {root}: {result.stderr.strip()}"
-        )
+        raise QLFContractError(f"git {' '.join(args)} failed in {root}: {result.stderr.strip()}")
     return result.stdout.strip()
 
 
@@ -102,9 +98,7 @@ def require_submodule() -> Path:
         raise QLFContractError(f"missing QLF license file: {license_path}")
     license_text = license_path.read_text(encoding="utf-8")
     if contract["license"] not in license_text:
-        raise QLFContractError(
-            f"QLF license file does not contain {contract['license']!r}"
-        )
+        raise QLFContractError(f"QLF license file does not contain {contract['license']!r}")
     validator = root / contract["validator_path"]
     if not validator.is_file():
         raise QLFContractError(f"missing QLF validator: {validator}")
@@ -189,9 +183,7 @@ def _declaration_namespace(text: str, position: int) -> str:
     """Return the last namespace declared before a declaration, if any."""
     prefixes = [
         match.group(1)
-        for match in re.finditer(
-            r"(?m)^\s*namespace\s+([A-Za-z_][A-Za-z_0-9.']*)", text
-        )
+        for match in re.finditer(r"(?m)^\s*namespace\s+([A-Za-z_][A-Za-z_0-9.']*)", text)
         if match.start() < position
     ]
     return prefixes[-1] if prefixes else ""
@@ -205,9 +197,7 @@ def resolve_anchor(module_path: str, anchor: str) -> AnchorInfo:
         raise QLFContractError(f"QLF module not found: {module_path}")
     text = path.read_text(encoding="utf-8")
     final = anchor.split(".")[-1]
-    declaration = re.search(
-        DECLARATION_RE.pattern + re.escape(final) + r"\b", text
-    )
+    declaration = re.search(DECLARATION_RE.pattern + re.escape(final) + r"\b", text)
     if declaration is None:
         return AnchorInfo(present=False, is_rfl=False)
 

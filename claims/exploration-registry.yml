@@ -198,3 +198,42 @@ entries:
     scope: >-
       Numerical comparison of two fixed normalizations. It is not a derivation
       of either constant and not empirical evidence.
+
+  - id: waterspout-rotating-electrolyte
+    kind: combined
+    statement: >-
+      A Rankine vortex with a seawater load gives a closed-path eddy-current
+      bound and a uniform-field null, a static sedimentation field
+      E = (Delta m/(2e)) a_c with a 0.64 mV coherent-column potential, a
+      spherical-droplet null, and a Lense-Thirring ceiling a/g ~ 2.4e-16.
+      The required J for a/g = 1 is 1.3e29 kg m^2/s.
+    artifact: sims/waterspout.py::algebraic_certificate
+    numerical: sims/waterspout.py::build_result
+    assumptions:
+      - Rankine vortex with a solid-body core.
+      - Binary Na-Cl electrolyte with bulk charge neutrality and buoyant masses.
+      - A coherent column is the ceiling; a spherical spray droplet has no external field.
+      - Order-of-magnitude Lense-Thirring formula, same convention as the Kozyrev certificate.
+    scope: >-
+      A model calculation, not a measurement and not a claim. It does not
+      establish an antigravity effect, a scalar detection, or a new vacuum mode.
+
+  - id: electrogravitic-utube
+    kind: combined
+    statement: >-
+      A liquid-metal U-tube in a coaxial capacitor is a conventional
+      electrostatic level actuator: U_g = rho g A z^2, F_E = 1/2 V^2 c, and
+      V_* = sqrt(4 rho g A z_*/c). The GR mass-energy baseline is a fractional
+      weight shift of 4.36e-19; the broad coupling for zero gravitational mass
+      is kappa_* = -L c^2/(2 g z_*^2) ~ -2.29e18, independent of the medium at
+      fixed geometry.
+    artifact: sims/electrogravitic_utube.py::algebraic_certificate
+    numerical: sims/electrogravitic_utube.py::build_result
+    assumptions:
+      - Liquid-metal properties are declared model parameters, not sourced measurements.
+      - The U-tube is a conventional electrostatic level actuator; the device weight is supported by the tube.
+      - The broad electrogravitic coupling is an open hypothesis; no claim status is moved.
+    scope: >-
+      A model calculation, not a measurement and not a claim. It does not
+      establish an electrogravitic effect or an antigravity device. The current
+      electrogravitics assessment is provisional; the page states the revision path.

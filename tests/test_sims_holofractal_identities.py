@@ -26,9 +26,7 @@ def test_density_identity_is_close() -> None:
 def test_entropy_ratio() -> None:
     result = holofractal_identities.build_result()
     entropy = result["entropy"]
-    assert entropy["eta_over_entropy"] == pytest.approx(
-        entropy["expected_ratio"], rel=1e-12
-    )
+    assert entropy["eta_over_entropy"] == pytest.approx(entropy["expected_ratio"], rel=1e-12)
 
 
 def test_result_is_deterministic() -> None:

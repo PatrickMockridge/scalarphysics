@@ -8,7 +8,7 @@
 | **T1** | Established or replicated physics. | Maxwell's equations; the photon-mass bound. |
 | **T2** | Peer-reviewed single result. | A specific experiment with a reported effect. |
 | **T3** | Preprint or conference result. | An unreplicated analysis. |
-| **T4** | Government or gray literature. | A program report or declassified memo. |
+| **T4** | Government or grey literature. | A program report or declassified memo. |
 | **T5** | Secondary or advocacy source. | A book or article about the documents. |
 | **T6** | Anecdote or unsourced claim. | A claim in an uploader description with no citation. |
 

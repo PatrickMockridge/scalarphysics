@@ -62,9 +62,11 @@ def relaxation_fit() -> dict[str, float]:
     samples = {"lead": (11.0, 14.0), "aluminium": (2.7, 28.0), "wood": (0.5, 70.0)}
     products = {name: tau * math.sqrt(rho) for name, (rho, tau) in samples.items()}
     mean = sum(products.values()) / len(products)
-    return {**products, "mean": mean, "max_relative_deviation": max(
-        abs(value - mean) / mean for value in products.values()
-    )}
+    return {
+        **products,
+        "mean": mean,
+        "max_relative_deviation": max(abs(value - mean) / mean for value in products.values()),
+    }
 
 
 def null_limit_table() -> list[dict[str, float | str]]:
@@ -126,7 +128,8 @@ def gauss_flux_certificate(amplitude: float = 1.0) -> dict[str, float | bool]:
         "inverse_r_flux_grows": inverse_r_flux[1] > inverse_r_flux[0],
         "inverse_square_flux_r1": inverse_square_flux[0],
         "inverse_square_flux_r2": inverse_square_flux[1],
-        "inverse_square_flux_constant": abs(inverse_square_flux[0] - inverse_square_flux[1]) < 1e-12,
+        "inverse_square_flux_constant": abs(inverse_square_flux[0] - inverse_square_flux[1])
+        < 1e-12,
     }
 
 

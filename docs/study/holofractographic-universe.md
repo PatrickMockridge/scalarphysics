@@ -15,7 +15,7 @@ empirical evidence.
 
 ## What the model asserts
 
-Nassim Haramein's holofractographic program treats the vacuum as a medium of
+Nassim Haramein's holofractographic programme treats the vacuum as a medium of
 Planck spherical units (PSUs). A PSU is a Planck-mass oscillator with radius
 half the Planck length:
 

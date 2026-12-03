@@ -25,7 +25,9 @@ WRAPPER_RE = re.compile(
 )
 SCRIPT_BLOCK_RE = re.compile(r"([_^])\{([^{}]*)\}")
 SCRIPT_SINGLE_RE = re.compile(r"([_^])([^\s{}])")
-SPACING_RE = re.compile(r"\\(?:left|right|bigl|bigr|Bigl|Bigr|bigg|Bigg|displaystyle|textstyle|limits|nonumber)[.]?")
+SPACING_RE = re.compile(
+    r"\\(?:left|right|bigl|bigr|Bigl|Bigr|bigg|Bigg|displaystyle|textstyle|limits|nonumber)[.]?"
+)
 TAG_RE = re.compile(r"\\(?:tag|label|ref|color|require|phantom)\{[^{}]*\}")
 COMMAND_RE = re.compile(r"\\([A-Za-z]+)")
 
@@ -181,12 +183,8 @@ def latex_to_text(tex: str) -> str:
 
     text = COMMAND_RE.sub(replace_command, text)
 
-    text = SCRIPT_BLOCK_RE.sub(
-        lambda match: _script(match.group(2), match.group(1) == "^"), text
-    )
-    text = SCRIPT_SINGLE_RE.sub(
-        lambda match: _script(match.group(2), match.group(1) == "^"), text
-    )
+    text = SCRIPT_BLOCK_RE.sub(lambda match: _script(match.group(2), match.group(1) == "^"), text)
+    text = SCRIPT_SINGLE_RE.sub(lambda match: _script(match.group(2), match.group(1) == "^"), text)
 
     text = text.replace("{", "").replace("}", "")
     text = re.sub(r"\s+", " ", text)

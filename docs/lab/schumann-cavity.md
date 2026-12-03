@@ -1,12 +1,15 @@
 # Lab 10 — The Schumann cavity: a resonance or a power channel?
 
-**Claim:** [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) · **Status:** engineering core supported; scalar interpretation unsupported · **Type:** interactive model · **What this lab tests:** a real cavity resonance versus a scalar power channel.
+**Claim:** [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) ·
+**Status:** engineering core supported; scalar interpretation unsupported ·
+**Type:** interactive model ·
+**What this lab tests:** a real cavity resonance versus a scalar power channel.
 {: .lab-meta }
 
 ## The question
 
-The Earth-ionosphere cavity supports real ELF resonances. Tesla's “earth
-resonance” vocabulary and the later scalar readings both point at them. This lab
+The Earth-ionosphere cavity supports real ELF resonances. Tesla's "earth
+resonance" vocabulary and the later scalar readings both point at them. This lab
 shows what the resonance is: an ordinary electromagnetic cavity mode. A real
 resonance is not a scalar channel, and a model gap is not a detection.
 

@@ -112,8 +112,7 @@ def validate() -> list[str]:
     contract = _load_yaml(CONTRACT_PATH)
     if data["qlf"]["commit"] != contract["commit"]:
         errors.append(
-            f"qlf.commit {data['qlf']['commit']} does not match the contract "
-            f"{contract['commit']}"
+            f"qlf.commit {data['qlf']['commit']} does not match the contract {contract['commit']}"
         )
     if data["qlf"]["repository"] != contract["repository"]:
         errors.append(

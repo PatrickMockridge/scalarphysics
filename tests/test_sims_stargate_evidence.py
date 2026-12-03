@@ -41,9 +41,7 @@ def test_bayes_audit_is_exact_and_bounded() -> None:
 
 
 def test_posterior_update_constant_likelihood() -> None:
-    assert se.posterior_update(Fraction(1, 2), Fraction(1, 2), Fraction(1, 2)) == Fraction(
-        1, 2
-    )
+    assert se.posterior_update(Fraction(1, 2), Fraction(1, 2), Fraction(1, 2)) == Fraction(1, 2)
     assert se.posterior_update(Fraction(1, 2), Fraction(1), Fraction(1)) == Fraction(1, 2)
     assert se.posterior_odds(Fraction(1), Fraction(1)) == Fraction(1)
 
@@ -79,9 +77,7 @@ def test_organizing_scorecard_and_robustness() -> None:
     }
     assert organizing["winner"] == "stargate"
     assert organizing["robust"] is True
-    assert organizing["leave_one_out"] == {
-        criterion: "stargate" for criterion in se.CRITERIA
-    }
+    assert organizing["leave_one_out"] == {criterion: "stargate" for criterion in se.CRITERIA}
 
 
 def test_build_summary_is_deterministic() -> None:

@@ -1,6 +1,10 @@
 # Lab 08 — Exact to lumped: how good is the approximation?
 
-**Claim:** [`helmholtz-scalar-cavity`](../claims/taxonomy.md#helmholtz-scalar-cavity) · **Status:** established mathematics · **Type:** computational report · **What this lab tests:** the exact-to-lumped condition and the scalar realization.
+**Claim:** [`helmholtz-scalar-cavity`](../claims/taxonomy.md#helmholtz-scalar-cavity) ·
+**Status:** established mathematics ·
+**Type:** computational report ·
+**What this lab tests:** the exact-to-lumped condition and the scalar
+realization.
 {: .lab-meta }
 
 ## The question

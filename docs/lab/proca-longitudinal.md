@@ -1,6 +1,9 @@
 # Lab 04 — The Proca cost: what would a third mode require?
 
-**Claim:** [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum), [`light-scalar-field`](../claims/taxonomy.md#light-scalar-field) · **Status:** no evidence; strongly constrained · **Type:** interactive model · **What this lab tests:** the mass cost of a third mode.
+**Claim:** [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum), [`light-scalar-field`](../claims/taxonomy.md#light-scalar-field) ·
+**Status:** no evidence; strongly constrained ·
+**Type:** interactive model ·
+**What this lab tests:** the mass cost of a third mode.
 {: .lab-meta }
 
 ## The question

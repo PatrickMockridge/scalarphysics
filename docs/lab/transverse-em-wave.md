@@ -1,6 +1,9 @@
 # Lab 01 — Two polarizations: how many modes does light carry?
 
-**Claim:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition) · **Status:** established mathematics · **Type:** interactive model · **What this lab tests:** the two-mode baseline.
+**Claim:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition) ·
+**Status:** established mathematics ·
+**Type:** interactive model ·
+**What this lab tests:** the two-mode baseline.
 {: .lab-meta }
 
 ## The question

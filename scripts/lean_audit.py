@@ -40,7 +40,11 @@ def scan_sources() -> list[str]:
     paths = sorted(
         [
             *LEAN_DIR.glob("ScalarPhysics/**/*.lean"),
-            *([LEAN_DIR / "ScalarPhysics.lean"] if (LEAN_DIR / "ScalarPhysics.lean").is_file() else []),
+            *(
+                [LEAN_DIR / "ScalarPhysics.lean"]
+                if (LEAN_DIR / "ScalarPhysics.lean").is_file()
+                else []
+            ),
             *([LEAN_DIR / "Audit.lean"] if (LEAN_DIR / "Audit.lean").is_file() else []),
         ]
     )
@@ -65,9 +69,7 @@ def parse_log(text: str) -> dict[str, list[str]]:
         if body is None:
             reports[name] = []
         else:
-            reports[name] = sorted(
-                item.strip() for item in body.split(",") if item.strip()
-            )
+            reports[name] = sorted(item.strip() for item in body.split(",") if item.strip())
     return reports
 
 

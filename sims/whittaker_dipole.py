@@ -61,9 +61,7 @@ def hertz_spherical(r: float, theta: float, amplitude: float, k: float) -> tuple
     return E_r, E_theta
 
 
-def spherical_to_cartesian(
-    E_r: complex, E_theta: complex, theta: float, phi: float
-) -> np.ndarray:
+def spherical_to_cartesian(E_r: complex, E_theta: complex, theta: float, phi: float) -> np.ndarray:
     er = np.array([np.sin(theta) * np.cos(phi), np.sin(theta) * np.sin(phi), np.cos(theta)])
     etheta = np.array([np.cos(theta) * np.cos(phi), np.cos(theta) * np.sin(phi), -np.sin(theta)])
     return E_r * er + E_theta * etheta
@@ -152,7 +150,9 @@ def hertz_fields_spherical(
     return E_r, E_theta, E_phi, B_r, B_theta, B_phi
 
 
-def reconstruction_error_general(k: float, f_amplitude: float = 1.0, g_amplitude: float = 0.7j) -> float:
+def reconstruction_error_general(
+    k: float, f_amplitude: float = 1.0, g_amplitude: float = 0.7j
+) -> float:
     errors = []
     for r in (0.37 / k, 0.8 / k, 1.7 / k, 3.2 / k):
         for theta in (0.3, 0.9, 1.4, 2.2):
@@ -178,11 +178,19 @@ def divergence_general(
 ) -> complex:
     dr = 1e-6 * r
     dtheta = 1e-6
-    er_plus, et_plus, _, _, _, _ = hertz_fields_spherical(r + dr, theta, f_amplitude, g_amplitude, k)
-    er_minus, et_minus, _, _, _, _ = hertz_fields_spherical(r - dr, theta, f_amplitude, g_amplitude, k)
+    er_plus, et_plus, _, _, _, _ = hertz_fields_spherical(
+        r + dr, theta, f_amplitude, g_amplitude, k
+    )
+    er_minus, et_minus, _, _, _, _ = hertz_fields_spherical(
+        r - dr, theta, f_amplitude, g_amplitude, k
+    )
     er0, et0, _, _, _, _ = hertz_fields_spherical(r, theta, f_amplitude, g_amplitude, k)
-    _, et_theta_plus, _, _, _, _ = hertz_fields_spherical(r, theta + dtheta, f_amplitude, g_amplitude, k)
-    _, et_theta_minus, _, _, _, _ = hertz_fields_spherical(r, theta - dtheta, f_amplitude, g_amplitude, k)
+    _, et_theta_plus, _, _, _, _ = hertz_fields_spherical(
+        r, theta + dtheta, f_amplitude, g_amplitude, k
+    )
+    _, et_theta_minus, _, _, _, _ = hertz_fields_spherical(
+        r, theta - dtheta, f_amplitude, g_amplitude, k
+    )
     dEr = (er_plus - er_minus) / (2 * dr)
     dEt = (et_theta_plus - et_theta_minus) / (2 * dtheta)
     return (1 / r**2) * (2 * r * er0 + r**2 * dEr) + (1 / (r * np.sin(theta))) * (
@@ -232,7 +240,9 @@ def wave_residual(r: float, amplitude: float, k: float) -> complex:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--quick", action="store_true")
-    parser.add_argument("--check", action="store_true", help="Print reconstruction and Maxwell checks.")
+    parser.add_argument(
+        "--check", action="store_true", help="Print reconstruction and Maxwell checks."
+    )
     parser.add_argument("--outdir", type=Path, default=Path("artifacts/whittaker_dipole"))
     parser.add_argument("--no-plot", action="store_true")
     parser.add_argument("--frequency", type=float, default=1e9, help="Frequency in Hz.")
@@ -244,7 +254,9 @@ def main() -> int:
     error = reconstruction_error(k, amplitude)
     general_error = reconstruction_error_general(k, amplitude, g_amplitude)
     div_values = [
-        abs(divergence(r, theta, amplitude, k)) for r in (0.7 / k, 1.5 / k, 3.0 / k) for theta in (0.5, 1.2)
+        abs(divergence(r, theta, amplitude, k))
+        for r in (0.7 / k, 1.5 / k, 3.0 / k)
+        for theta in (0.5, 1.2)
     ]
     general_div_values = [
         abs(divergence_general(r, theta, amplitude, g_amplitude, k))
@@ -262,7 +274,9 @@ def main() -> int:
         "max_abs_wave_residual_f": max(wave_values),
         "g_amplitude": abs(g_amplitude),
         "divergence_relative_to_E_over_r": max(div_values)
-        / max(abs(hertz_spherical(r, 1.0, amplitude, k)[0]) / r for r in (0.7 / k, 1.5 / k, 3.0 / k)),
+        / max(
+            abs(hertz_spherical(r, 1.0, amplitude, k)[0]) / r for r in (0.7 / k, 1.5 / k, 3.0 / k)
+        ),
         "note": "F and G are potentials; the construction does not add a longitudinal mode.",
     }
     args.outdir.mkdir(parents=True, exist_ok=True)

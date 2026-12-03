@@ -44,7 +44,7 @@ channel is this repository's reconstruction. See
 [the Stargate channel case](../stargate/channel.md).
 
 **Bearden paper.** The 1984 third-party paper *STAR WARS Now!* included in the
-Stargate item. It supplies 90 of the item's 111 “scalar” occurrences and the
+Stargate item. It supplies 90 of the item's 111 "scalar" occurrences and the
 explicit Tesla-to-scalar-weapon bridge. It is T6 advocacy, not a program result.
 See [the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md).
 

@@ -86,17 +86,13 @@ def holographic_mass_identity() -> sp.Expr:
 
 def proton_relation_residuals() -> dict[str, sp.Expr]:
     """Exact residuals for m_p = 2 phi m_l and the coupling identity."""
-    ell, r_p, m_l, hbar, c, G = sp.symbols(
-        "l r_p m_l hbar c G", positive=True
-    )
+    ell, r_p, m_l, hbar, c, G = sp.symbols("l r_p m_l hbar c G", positive=True)
     phi = 2 * ell / r_p
     m_p = 2 * phi * m_l
     residual_mass = sp.simplify(m_p - 4 * ell * m_l / r_p)
     residual_phi = sp.simplify(4 * phi**2 - (m_p / m_l) ** 2)
     coupling = G * m_p**2 / (hbar * c) - (m_p / m_l) ** 2
-    residual_coupling = sp.simplify(
-        coupling.subs(G, hbar * c / m_l**2)
-    )
+    residual_coupling = sp.simplify(coupling.subs(G, hbar * c / m_l**2))
     return {
         "mass": residual_mass,
         "phi": residual_phi,
@@ -106,20 +102,14 @@ def proton_relation_residuals() -> dict[str, sp.Expr]:
 
 def critical_density_residuals() -> dict[str, sp.Expr]:
     """Exact residuals for rho_l/eta_H = rho_crit and M_crit = M_s."""
-    m_l, ell, r_H, H_0, c, G = sp.symbols(
-        "m_l l r_H H_0 c G", positive=True
-    )
+    m_l, ell, r_H, H_0, c, G = sp.symbols("m_l l r_H H_0 c G", positive=True)
     rho_l = m_l / (sp.Rational(4, 3) * sp.pi * (ell / 2) ** 3)
     eta_H = 16 * r_H**2 / ell**2
     density_residual = sp.simplify(
-        (rho_l / eta_H - 3 * H_0**2 / (8 * sp.pi * G)).subs(
-            {m_l: ell * c**2 / G, H_0: c / r_H}
-        )
+        (rho_l / eta_H - 3 * H_0**2 / (8 * sp.pi * G)).subs({m_l: ell * c**2 / G, H_0: c / r_H})
     )
     phi_H = 2 * ell / r_H
-    mass_residual = sp.simplify(
-        (m_l / phi_H - c**2 * r_H / (2 * G)).subs(m_l, ell * c**2 / G)
-    )
+    mass_residual = sp.simplify((m_l / phi_H - c**2 * r_H / (2 * G)).subs(m_l, ell * c**2 / G))
     return {
         "density": density_residual,
         "mass": mass_residual,
@@ -139,8 +129,7 @@ def characteristic_time_residual() -> sp.Expr:
     h, hbar, m_p, c, e_p = sp.symbols("h hbar m_p c E_p", positive=True)
     t_p = 4 * h / e_p
     return sp.simplify(
-        t_p.subs({h: 2 * sp.pi * hbar, e_p: m_p * c**2})
-        - 8 * sp.pi * hbar / (m_p * c**2)
+        t_p.subs({h: 2 * sp.pi * hbar, e_p: m_p * c**2}) - 8 * sp.pi * hbar / (m_p * c**2)
     )
 
 

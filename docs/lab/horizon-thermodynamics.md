@@ -1,6 +1,10 @@
-# Lab 15 — Horizon thermodynamics: is the thermal face a theorem?
+# Lab 16 — Horizon thermodynamics: is the thermal face a theorem?
 
-**Record:** Haramein/PSU horizon object · **Status:** exact algebra given the PSU definitions; horizon KMS is a model identification · **Type:** computational report · **What this lab tests:** the thermal face and the sub-Planck domain.
+**Record:** Haramein/PSU horizon object ·
+**Status:** exact algebra given the PSU definitions; horizon KMS is a model
+identification ·
+**Type:** computational report ·
+**What this lab tests:** the thermal face and the sub-Planck domain.
 {: .lab-meta }
 
 ## The question
@@ -222,5 +226,5 @@ content and is not cited for H6.
 - [The convergence](convergence.md)
 - [The QLF crosswalk](../analysis/qlf/index.md)
 
-**Previous:** [Lab 14 — Horizon identities](holofractal-identities.md) · **Next:** [Lab 16 — The convergence](convergence.md)
+**Previous:** [Lab 15 — Horizon identities](holofractal-identities.md) · **Next:** [Lab 17 — The convergence](convergence.md)
 {: .lab-next }

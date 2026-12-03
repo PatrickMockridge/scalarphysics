@@ -1,6 +1,6 @@
 # Tesla patent families: a first-pass classification
 
-**Source:** the 111 local PDFs in `~/Downloads/Tesla Patents/`, cataloged in
+**Source:** the 111 local PDFs in `~/Downloads/Tesla Patents/`, catalogued in
 [`sources/catalog/tesla-patents.yml`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sources/catalog/tesla-patents.yml)
 and indexed in [the generated patent index](patent-index.md).
 

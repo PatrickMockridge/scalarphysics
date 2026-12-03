@@ -30,8 +30,7 @@ def test_required_mass_matches_the_simulation() -> None:
 def test_bound_ratio_matches_the_derived_ratio() -> None:
     constants = _constants()
     expected = (
-        constants["required_mass_100mhz_ev"]["value"]
-        / constants["photon_mass_bound_ev"]["value"]
+        constants["required_mass_100mhz_ev"]["value"] / constants["photon_mass_bound_ev"]["value"]
     )
     actual = constants["bound_ratio_100mhz"]["value"]
     assert abs(actual - expected) <= 1e-12 * expected
@@ -39,10 +38,7 @@ def test_bound_ratio_matches_the_derived_ratio() -> None:
 
 def test_kozyrev_ratio_matches_the_claimed_values() -> None:
     constants = _constants()
-    expected = (
-        constants["kozyrev_gyro_u_m_s"]["value"]
-        / constants["kozyrev_c2_m_s"]["value"]
-    )
+    expected = constants["kozyrev_gyro_u_m_s"]["value"] / constants["kozyrev_c2_m_s"]["value"]
     actual = constants["kozyrev_ratio_25_700000"]["value"]
     assert abs(actual - expected) <= 1e-15 * expected
 

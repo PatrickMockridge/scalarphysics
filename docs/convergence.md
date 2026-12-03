@@ -67,6 +67,13 @@ not a shared measured field.
 | Stargate | channel coupling \(g=0\) in the corpus | no response specified | the documentary corpus and the channel formalism | a field, coupling, receiver, decoder, or noise model |
 | Haramein / PSU | \(\beta_H\), area-law density of states | thermal KMS / area-law limit (model identification) | the exact horizon algebra and its thermodynamic face | a microscopic screen-entropy derivation or a horizon KMS theorem |
 
+The electrogravitic question is the force counterpart, not another record: the
+U-tube is a conventional electrostatic actuator plus a GR baseline and a
+coupling target. It tests whether a new force survives the nulls; it does not
+add a scalar mode. See
+[the electrogravitic U-tube](study/electrogravitic-utube.md) and
+[Lab 13](lab/electrogravitic-utube.md).
+
 ## What convergence means here
 
 A convergence claim is a claim about a map, not a mood. The four records are

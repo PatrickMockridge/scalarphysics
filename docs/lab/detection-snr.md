@@ -1,6 +1,9 @@
 # Lab 12 — A null test: what can sensitivity exclude?
 
-**Claim:** [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum), [`light-scalar-field`](../claims/taxonomy.md#light-scalar-field) · **Status:** no evidence; strongly constrained · **Type:** interactive model · **What this lab tests:** what a null test excludes.
+**Claim:** [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum), [`light-scalar-field`](../claims/taxonomy.md#light-scalar-field) ·
+**Status:** no evidence; strongly constrained ·
+**Type:** interactive model ·
+**What this lab tests:** what a null test excludes.
 {: .lab-meta }
 
 ## The question
@@ -134,5 +137,5 @@ content is the scaling: a null test buys sensitivity with time, slowly.
 - [Blinded RV replication](../experiments/blinded-rv-protocol.md)
 - [Simulation source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/detection_snr.py)
 
-**Previous:** [Lab 11 — The earth-return anchor](thread-integration.md) · **Next:** [Lab 13 — Kozyrev's arithmetic](kozyrev-consistency.md)
+**Previous:** [Lab 11 — The earth-return anchor](thread-integration.md) · **Next:** [Lab 13 — The electrogravitic question](electrogravitic-utube.md)
 {: .lab-next }

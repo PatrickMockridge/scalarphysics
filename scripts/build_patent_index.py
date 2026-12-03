@@ -286,7 +286,9 @@ def build_record(pdf: Path, overrides: dict[str, Any]) -> dict[str, Any]:
         },
         "identifiers": {
             "patent_number": patent_number,
-            "google_patents_slug": patent_number if patent_number.startswith("USRE") else f"{patent_number}A",
+            "google_patents_slug": patent_number
+            if patent_number.startswith("USRE")
+            else f"{patent_number}A",
             "ia_identifier": "us-613809",
             "ia_file": pdf.name,
             "canonical_url": google_patents_url(patent_number),
@@ -408,7 +410,10 @@ def build_index(
         raise FileNotFoundError(f"Tesla patent directory not found: {tesla_dir}")
     overrides_data = load_yaml(overrides_path) if overrides_path else {}
     overrides = overrides_data.get("overrides", {}) if isinstance(overrides_data, dict) else {}
-    pdfs = sorted(tesla_dir.glob("US*.pdf"), key=lambda path: patent_sort_key(normalize_patent_number(path.name)))
+    pdfs = sorted(
+        tesla_dir.glob("US*.pdf"),
+        key=lambda path: patent_sort_key(normalize_patent_number(path.name)),
+    )
     if not pdfs:
         raise FileNotFoundError(f"No US*.pdf files found in {tesla_dir}")
     records = [build_record(pdf, overrides) for pdf in pdfs]
@@ -433,7 +438,9 @@ def main() -> int:
         default=Path("sources/catalog/tesla-patents.overrides.yml"),
     )
     parser.add_argument("--markdown", type=Path, default=Path("docs/tesla/patent-index.md"))
-    parser.add_argument("--limit", type=int, default=None, help="Only build the first N records (debugging).")
+    parser.add_argument(
+        "--limit", type=int, default=None, help="Only build the first N records (debugging)."
+    )
     args = parser.parse_args()
 
     try:

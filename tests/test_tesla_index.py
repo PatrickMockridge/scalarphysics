@@ -47,8 +47,7 @@ def test_all_titles_are_non_placeholder() -> None:
     assert all(record["title"].strip() for record in records)
     assert all("OCR title unverified" not in record["title"] for record in records)
     assert any(
-        record["provenance"]["metadata_confidence"] == "wikipedia_list"
-        for record in records
+        record["provenance"]["metadata_confidence"] == "wikipedia_list" for record in records
     )
     assert all(
         record["provenance"]["verified"] or record["provenance"]["needs_review"]

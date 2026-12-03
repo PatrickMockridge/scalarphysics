@@ -152,7 +152,9 @@ def _check_delimiters(path: str, text: str) -> list[Finding]:
     for token, line in stack:
         findings.append(Finding(path, line, "delimiter", f"unclosed {token}"))
     for match in re.finditer(r"\$\$", masked):
-        findings.append(Finding(path, _line(masked, match.start()), "dollar-math", "$$ is not supported"))
+        findings.append(
+            Finding(path, _line(masked, match.start()), "dollar-math", "$$ is not supported")
+        )
     for start, _kind, body in _find_math_spans(text):
         if not body.strip():
             findings.append(Finding(path, _line(text, start), "empty-math", "empty math span"))
@@ -209,19 +211,39 @@ def _check_display_layout(path: str, text: str) -> list[Finding]:
     masked = mask_code(text)
     for match in ADJACENT_DISPLAY_RE.finditer(masked):
         findings.append(
-            Finding(path, _line(masked, match.start()), "display-layout", "adjacent display blocks need a blank line")
+            Finding(
+                path,
+                _line(masked, match.start()),
+                "display-layout",
+                "adjacent display blocks need a blank line",
+            )
         )
     for match in DISPLAY_FOLLOWED_BY_TEXT_RE.finditer(masked):
         findings.append(
-            Finding(path, _line(masked, match.start()), "display-layout", "display block followed by prose without a blank line")
+            Finding(
+                path,
+                _line(masked, match.start()),
+                "display-layout",
+                "display block followed by prose without a blank line",
+            )
         )
     for match in DISPLAY_PRECEDED_BY_TEXT_RE.finditer(masked):
         findings.append(
-            Finding(path, _line(masked, match.start()), "display-layout", "display block not isolated by a blank line")
+            Finding(
+                path,
+                _line(masked, match.start()),
+                "display-layout",
+                "display block not isolated by a blank line",
+            )
         )
     for match in HEADING_MATH_RE.finditer(masked):
         findings.append(
-            Finding(path, _line(masked, match.start()), "heading-math", "math in a heading leaks raw delimiters into the TOC")
+            Finding(
+                path,
+                _line(masked, match.start()),
+                "heading-math",
+                "math in a heading leaks raw delimiters into the TOC",
+            )
         )
     return findings
 
@@ -366,43 +388,81 @@ def audit_config() -> list[Finding]:
     for item in extensions:
         if isinstance(item, dict) and "pymdownx.arithmatex" in item:
             arithmatex = item["pymdownx.arithmatex"]
-    if arithmatex is None or not (isinstance(arithmatex, dict) and arithmatex.get("generic") is True):
-        findings.append(Finding("mkdocs.yml", None, "config", "pymdownx.arithmatex generic mode is missing"))
+    if arithmatex is None or not (
+        isinstance(arithmatex, dict) and arithmatex.get("generic") is True
+    ):
+        findings.append(
+            Finding("mkdocs.yml", None, "config", "pymdownx.arithmatex generic mode is missing")
+        )
 
     entries = _js_entries(config)
-    config_index = entries.index("assets/js/mathjax-config.js") if "assets/js/mathjax-config.js" in entries else -1
-    vendor_index = entries.index("assets/vendor/mathjax/tex-svg-full.js") if "assets/vendor/mathjax/tex-svg-full.js" in entries else -1
+    config_index = (
+        entries.index("assets/js/mathjax-config.js")
+        if "assets/js/mathjax-config.js" in entries
+        else -1
+    )
+    vendor_index = (
+        entries.index("assets/vendor/mathjax/tex-svg-full.js")
+        if "assets/vendor/mathjax/tex-svg-full.js" in entries
+        else -1
+    )
     if config_index < 0:
-        findings.append(Finding("mkdocs.yml", None, "config", "mathjax-config.js is not in extra_javascript"))
+        findings.append(
+            Finding("mkdocs.yml", None, "config", "mathjax-config.js is not in extra_javascript")
+        )
     if vendor_index < 0:
-        findings.append(Finding("mkdocs.yml", None, "config", "local MathJax bundle is not in extra_javascript"))
+        findings.append(
+            Finding("mkdocs.yml", None, "config", "local MathJax bundle is not in extra_javascript")
+        )
     if config_index >= 0 and vendor_index >= 0 and config_index > vendor_index:
-        findings.append(Finding("mkdocs.yml", None, "config", "mathjax-config.js must load before MathJax"))
+        findings.append(
+            Finding("mkdocs.yml", None, "config", "mathjax-config.js must load before MathJax")
+        )
     for entry in entries:
         if REMOTE_MATHJAX_RE.search(entry):
             findings.append(Finding("mkdocs.yml", None, "config", f"remote MathJax URL: {entry}"))
     if "assets/css/math.css" not in config.get("extra_css", []):
-        findings.append(Finding("mkdocs.yml", None, "config", "assets/css/math.css is not in extra_css"))
+        findings.append(
+            Finding("mkdocs.yml", None, "config", "assets/css/math.css is not in extra_css")
+        )
     hooks = config.get("hooks", [])
     if "scripts/mkdocs_hooks.py" not in hooks:
-        findings.append(Finding("mkdocs.yml", None, "config", "scripts/mkdocs_hooks.py is not in hooks"))
+        findings.append(
+            Finding("mkdocs.yml", None, "config", "scripts/mkdocs_hooks.py is not in hooks")
+        )
     for nav_string in _nav_strings(config.get("nav", [])):
         if re.search(r"\\\(|\\\[|\$\$", nav_string):
-            findings.append(Finding("mkdocs.yml", None, "nav-math", f"math in nav title: {nav_string}"))
+            findings.append(
+                Finding("mkdocs.yml", None, "nav-math", f"math in nav title: {nav_string}")
+            )
 
     for path in (MATHJAX_CONFIG, MATH_CSS, HOOK):
         if not path.is_file():
             findings.append(Finding(str(path.relative_to(ROOT)), None, "config", "file is missing"))
     if MATHJAX_CONFIG.is_file():
         config_text = MATHJAX_CONFIG.read_text(encoding="utf-8")
-        for token in ("inlineMath", "displayMath", "processHtmlClass", "arithmatex", "document$", "typesetPromise", "mathjax-fallback"):
+        for token in (
+            "inlineMath",
+            "displayMath",
+            "processHtmlClass",
+            "arithmatex",
+            "document$",
+            "typesetPromise",
+            "mathjax-fallback",
+        ):
             if token not in config_text:
-                findings.append(Finding(str(MATHJAX_CONFIG.relative_to(ROOT)), None, "config", f"missing {token}"))
+                findings.append(
+                    Finding(
+                        str(MATHJAX_CONFIG.relative_to(ROOT)), None, "config", f"missing {token}"
+                    )
+                )
     if MATH_CSS.is_file():
         css = MATH_CSS.read_text(encoding="utf-8")
         for token in ("mjx-container", "mathjax-fallback"):
             if token not in css:
-                findings.append(Finding(str(MATH_CSS.relative_to(ROOT)), None, "config", f"missing {token}"))
+                findings.append(
+                    Finding(str(MATH_CSS.relative_to(ROOT)), None, "config", f"missing {token}")
+                )
     return findings
 
 
@@ -414,25 +474,51 @@ def audit_vendor() -> list[Finding]:
     if MATHJAX_JS.is_file():
         size = MATHJAX_JS.stat().st_size
         if not (MATHJAX_MIN_BYTES <= size <= MATHJAX_MAX_BYTES):
-            findings.append(Finding(str(MATHJAX_JS.relative_to(ROOT)), None, "vendor", f"unexpected size {size}"))
+            findings.append(
+                Finding(
+                    str(MATHJAX_JS.relative_to(ROOT)), None, "vendor", f"unexpected size {size}"
+                )
+            )
         digest = hashlib.sha256(MATHJAX_JS.read_bytes()).hexdigest()
         if digest != MATHJAX_SHA256:
-            findings.append(Finding(str(MATHJAX_JS.relative_to(ROOT)), None, "vendor", f"hash {digest} != {MATHJAX_SHA256}"))
+            findings.append(
+                Finding(
+                    str(MATHJAX_JS.relative_to(ROOT)),
+                    None,
+                    "vendor",
+                    f"hash {digest} != {MATHJAX_SHA256}",
+                )
+            )
     if MATHJAX_LICENSE.is_file():
         license_text = MATHJAX_LICENSE.read_text(encoding="utf-8")
         digest = hashlib.sha256(MATHJAX_LICENSE.read_bytes()).hexdigest()
         if digest != MATHJAX_LICENSE_SHA256:
-            findings.append(Finding(str(MATHJAX_LICENSE.relative_to(ROOT)), None, "vendor", "license hash mismatch"))
+            findings.append(
+                Finding(
+                    str(MATHJAX_LICENSE.relative_to(ROOT)), None, "vendor", "license hash mismatch"
+                )
+            )
         if "Apache License" not in license_text or "Version 2.0" not in license_text:
-            findings.append(Finding(str(MATHJAX_LICENSE.relative_to(ROOT)), None, "vendor", "not Apache-2.0"))
+            findings.append(
+                Finding(str(MATHJAX_LICENSE.relative_to(ROOT)), None, "vendor", "not Apache-2.0")
+            )
     if MATHJAX_README.is_file():
         readme = MATHJAX_README.read_text(encoding="utf-8")
         for token in (MATHJAX_VERSION, MATHJAX_SHA256, "Apache"):
             if token not in readme:
-                findings.append(Finding(str(MATHJAX_README.relative_to(ROOT)), None, "vendor", f"missing {token}"))
+                findings.append(
+                    Finding(
+                        str(MATHJAX_README.relative_to(ROOT)), None, "vendor", f"missing {token}"
+                    )
+                )
     notice = ROOT / "NOTICE.md"
-    if notice.is_file() and ("MathJax" not in notice.read_text(encoding="utf-8") or "Apache-2.0" not in notice.read_text(encoding="utf-8")):
-        findings.append(Finding("NOTICE.md", None, "vendor", "missing MathJax Apache-2.0 attribution"))
+    if notice.is_file() and (
+        "MathJax" not in notice.read_text(encoding="utf-8")
+        or "Apache-2.0" not in notice.read_text(encoding="utf-8")
+    ):
+        findings.append(
+            Finding("NOTICE.md", None, "vendor", "missing MathJax Apache-2.0 attribution")
+        )
     readme = ROOT / "README.md"
     if readme.is_file() and "audit-math" not in readme.read_text(encoding="utf-8"):
         findings.append(Finding("README.md", None, "vendor", "missing audit-math command"))
@@ -447,7 +533,9 @@ class RawMathParser(HTMLParser):
 
     def handle_starttag(self, tag: str, attrs: list[tuple[str, str | None]]) -> None:
         classes = (dict(attrs).get("class") or "").split()
-        self.stack.append("arithmatex" in classes or tag in {"code", "pre", "script", "style", "mjx-container"})
+        self.stack.append(
+            "arithmatex" in classes or tag in {"code", "pre", "script", "style", "mjx-container"}
+        )
 
     def handle_endtag(self, tag: str) -> None:
         if self.stack:
@@ -497,33 +585,62 @@ def audit_built_site() -> list[Finding]:
         config_index = next((i for i, src in enumerate(scripts) if "mathjax-config.js" in src), -1)
         vendor_index = next((i for i, src in enumerate(scripts) if "tex-svg-full.js" in src), -1)
         if config_index < 0 or vendor_index < 0:
-            findings.append(Finding(relative, None, "built-config", "local MathJax scripts missing"))
+            findings.append(
+                Finding(relative, None, "built-config", "local MathJax scripts missing")
+            )
         elif config_index > vendor_index:
             findings.append(Finding(relative, None, "built-config", "config loads after MathJax"))
-        if not any(style.endswith("assets/css/math.css") or "/assets/css/math.css" in style for style in parser.styles):
+        if not any(
+            style.endswith("assets/css/math.css") or "/assets/css/math.css" in style
+            for style in parser.styles
+        ):
             findings.append(Finding(relative, None, "built-config", "math.css stylesheet missing"))
 
-    for asset in (SITE / "assets" / "vendor" / "mathjax" / "tex-svg-full.js", SITE / "assets" / "js" / "mathjax-config.js", SITE / "assets" / "css" / "math.css"):
+    for asset in (
+        SITE / "assets" / "vendor" / "mathjax" / "tex-svg-full.js",
+        SITE / "assets" / "js" / "mathjax-config.js",
+        SITE / "assets" / "css" / "math.css",
+    ):
         if not asset.is_file():
-            findings.append(Finding(asset.relative_to(ROOT).as_posix(), None, "built-asset", "asset missing"))
+            findings.append(
+                Finding(asset.relative_to(ROOT).as_posix(), None, "built-asset", "asset missing")
+            )
     built_js = SITE / "assets" / "vendor" / "mathjax" / "tex-svg-full.js"
     if built_js.is_file() and hashlib.sha256(built_js.read_bytes()).hexdigest() != MATHJAX_SHA256:
-        findings.append(Finding(built_js.relative_to(ROOT).as_posix(), None, "built-asset", "built vendor hash mismatch"))
+        findings.append(
+            Finding(
+                built_js.relative_to(ROOT).as_posix(),
+                None,
+                "built-asset",
+                "built vendor hash mismatch",
+            )
+        )
 
     search_index = SITE / "search" / "search_index.json"
     if not search_index.is_file():
-        findings.append(Finding("site/search/search_index.json", None, "search", "search index missing"))
+        findings.append(
+            Finding("site/search/search_index.json", None, "search", "search index missing")
+        )
     else:
         data = json.loads(search_index.read_text(encoding="utf-8"))
         for doc in data.get("docs", []):
             location = doc.get("location", "?")
             for field in ("title", "text"):
                 value = doc.get(field, "")
-                for segment in re.split(r"(<code\b[^>]*>.*?</code>|<pre\b[^>]*>.*?</pre>)", value, flags=re.I | re.S):
+                for segment in re.split(
+                    r"(<code\b[^>]*>.*?</code>|<pre\b[^>]*>.*?</pre>)", value, flags=re.I | re.S
+                ):
                     if re.match(r"<(?:code|pre)\b", segment, re.I):
                         continue
                     for match in RAW_COMMAND_RE.finditer(segment):
-                        findings.append(Finding("site/search/search_index.json", None, "search", f"{location}: {match.group(0)}"))
+                        findings.append(
+                            Finding(
+                                "site/search/search_index.json",
+                                None,
+                                "search",
+                                f"{location}: {match.group(0)}",
+                            )
+                        )
                         break
     return findings
 
@@ -542,7 +659,9 @@ def run_checks(include_site: bool = True) -> list[Finding]:
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--check", action="store_true", help="fail on any finding")
-    parser.add_argument("--no-site", action="store_true", help="skip the built-site and search-index checks")
+    parser.add_argument(
+        "--no-site", action="store_true", help="skip the built-site and search-index checks"
+    )
     parser.add_argument("--json", action="store_true", help="emit findings as JSON")
     args = parser.parse_args()
     findings = run_checks(include_site=not args.no_site)
