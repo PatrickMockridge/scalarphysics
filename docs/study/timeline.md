@@ -4,8 +4,8 @@ A selective timeline for orientation. Dates are historical; "claim" labels
 indicate where a document records a claim rather than an established result.
 Part I of the site covers the physics premise from 1865 to the Proca bound;
 Part II follows the claims in their time, Tesla (1888–1919), Kozyrev
-(1958–1971), and Stargate (1972–1995). The final rows add the holographic and
-entropic thread of Part IV.
+(1958–1971), and Stargate (1972–1995). The holographic and entropic entries of
+Part IV are interleaved by date.
 
 | Date | Event | Relevance |
 |---|---|---|
@@ -36,16 +36,16 @@ entropic thread of Part IV.
 | 1958 | Kozyrev, *Causal or Asymmetrical Mechanics in Linear Approximation* | Pseudo-scalar \(c_2\) model; no field equation |
 | 1967 | Kozyrev, "Possibility of Experimental Study of the Properties of Time" | Laboratory claims; JPRS 45238 translation, 1968 |
 | 1972–1995 | US remote-viewing program (later "Stargate") | Documents and evaluations |
-| 1990 | Kaznacheyev and Trofimov "Kozyrev mirror" experiments | Later apparatus, T6; not Kozyrev's and outside C10 |
+| 1973 | Bekenstein, black-hole entropy | Entropy proportional to horizon area |
+| 1975 | Hawking, particle creation by black holes | Hawking temperature and the entropy relation |
 | 1980 | JPRS report on Soviet cybernetics (CIA-RDP82-00850R000200090047-9) | In the Stargate uploader item; no scalar content |
 | 1984 | Bearden, *STAR WARS Now!* | Third-party scalar-weapon claim in the file |
+| 1990 | Kaznacheyev and Trofimov "Kozyrev mirror" experiments | Later apparatus, T6; not Kozyrev's and outside C10 |
+| 1994 | Connes & Rovelli, thermal time | Time as the modular flow of a thermal state |
 | 1995 | AIR evaluation of remote viewing | Critical assessment |
 | 1995 | Stargate declassification | Primary corpus becomes public |
 | 2007 | Ryutov solar-wind photon-mass analysis | PDG benchmark \(10^{-18}\) eV/\(c^2\) |
 | 2010 | Goldhaber & Nieto review | Photon/graviton mass limits |
-| 1973 | Bekenstein, black-hole entropy | Entropy proportional to horizon area |
-| 1975 | Hawking, particle creation by black holes | Hawking temperature and the entropy relation |
-| 1994 | Connes & Rovelli, thermal time | Time as the modular flow of a thermal state |
 | 2011 | Verlinde, entropic gravity | Newton's law from a holographic screen |
 | 2013 | Haramein, "Quantum Gravity and the Holographic Mass" | PSU counting; holographic and proton identities |
 | 2019 | Haramein & Val Baker, vacuum catastrophe | Critical-density identity; surface-count dilution |

@@ -7,7 +7,7 @@ import {
   setReadout,
   setText,
 } from "../lib/dom.mjs";
-import { TAU, formatExp, formatFixed } from "../lib/math.mjs";
+import { TAU, formatExp, formatFixed, power10 } from "../lib/math.mjs";
 import {
   matchedFilterSnr,
   minimumDetectableAmplitude,
@@ -197,7 +197,7 @@ export function mount(root) {
       view.invalidate();
       readoutValues();
     },
-    (value) => `10^${value.toFixed(1)}`,
+    (value) => `${power10(value.toFixed(1))}`,
   );
   const durationInput = bindRange(
     root,
@@ -207,7 +207,7 @@ export function mount(root) {
       view.invalidate();
       readoutValues();
     },
-    (value) => `10^${value.toFixed(1)} s`,
+    (value) => `${power10(value.toFixed(1))} s`,
   );
 
   const playButton = $('[data-action="play"]');
@@ -231,8 +231,8 @@ export function mount(root) {
     durationInput.value = "3";
     const amplitudeOutput = $('[data-output="amplitude-log"]');
     const durationOutput = $('[data-output="duration-log"]');
-    if (amplitudeOutput) amplitudeOutput.value = "10^-12.0";
-    if (durationOutput) durationOutput.value = "10^3.0 s";
+    if (amplitudeOutput) amplitudeOutput.value = power10("-12.0");
+    if (durationOutput) durationOutput.value = `${power10("3.0")} s`;
     view.invalidate();
     readoutValues();
   });

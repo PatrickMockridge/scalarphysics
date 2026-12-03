@@ -188,6 +188,61 @@ export function label(
   ctx.restore();
 }
 
+function scaleFont(font, factor) {
+  return font.replace(/(\d+(?:\.\d+)?)px/, (_, size) => `${Number(size) * factor}px`);
+}
+
+export function richLabel(
+  ctx,
+  text,
+  x,
+  y,
+  {
+    color = "#1f2328",
+    font = "12px system-ui, sans-serif",
+    align = "left",
+    baseline = "middle",
+  } = {},
+) {
+  const runs = [];
+  const pattern = /([_^])\{([^}]*)\}/g;
+  let cursor = 0;
+  let match;
+  while ((match = pattern.exec(text))) {
+    if (match.index > cursor) {
+      runs.push({ text: text.slice(cursor, match.index), script: "base" });
+    }
+    runs.push({ text: match[2], script: match[1] === "_" ? "sub" : "sup" });
+    cursor = pattern.lastIndex;
+  }
+  if (cursor < text.length) runs.push({ text: text.slice(cursor), script: "base" });
+
+  const size = Number.parseFloat(font) || 12;
+  const fonts = runs.map((run) =>
+    run.script === "base" ? font : scaleFont(font, 0.72),
+  );
+  const widths = runs.map((run, index) => {
+    ctx.font = fonts[index];
+    return ctx.measureText(run.text).width;
+  });
+  const total = widths.reduce((sum, width) => sum + width, 0);
+  let origin = x;
+  if (align === "center") origin -= total / 2;
+  if (align === "right") origin -= total;
+
+  ctx.save();
+  ctx.fillStyle = color;
+  ctx.textAlign = "left";
+  ctx.textBaseline = baseline;
+  runs.forEach((run, index) => {
+    const offset = run.script === "sub" ? size * 0.28 : run.script === "sup" ? -size * 0.32 : 0;
+    ctx.font = fonts[index];
+    ctx.fillText(run.text, origin, y + offset);
+    origin += widths[index];
+  });
+  ctx.restore();
+}
+
 export function axes(
   ctx,
   rect,

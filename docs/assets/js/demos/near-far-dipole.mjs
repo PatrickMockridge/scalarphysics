@@ -5,6 +5,7 @@ import {
   createCanvasView,
   label,
   line,
+  richLabel,
 } from "../lib/canvas.mjs";
 import { createAnimator, watchVisibility } from "../lib/anim.mjs";
 import {
@@ -15,7 +16,7 @@ import {
   setReadout,
   setText,
 } from "../lib/dom.mjs";
-import { formatExp, formatFixed, logspace, TAU } from "../lib/math.mjs";
+import { formatExp, formatFixed, logspace, power10, TAU } from "../lib/math.mjs";
 import {
   dipoleFieldsNormalized,
   dipoleLocalSlope,
@@ -218,7 +219,7 @@ export function mount(root) {
       });
       line(ctx, points, { color, width: 1.5 });
     }
-    label(ctx, "|E_r|, |E_θ|, |cB_φ|", rect.x + 4, rect.y + 10, {
+    richLabel(ctx, "|E_{r}|, |E_{θ}|, |cB_{φ}|", rect.x + 4, rect.y + 10, {
       color: palette.fg,
       font,
     });
@@ -268,7 +269,7 @@ export function mount(root) {
       view.invalidate();
       readoutValues();
     },
-    (value) => `10^${value.toFixed(2)}`,
+    (value) => `${power10(value.toFixed(2))}`,
   );
   bindCheckbox(root, "show-slopes", (checked) => {
     state.showSlopes = checked;
@@ -302,7 +303,7 @@ export function mount(root) {
     const slopesInput = $(root, '[data-control="show-slopes"]');
     const plotInput = $(root, '[data-control="show-plot"]');
     if (probeInput) probeInput.value = "0";
-    if (probeOutput) probeOutput.value = "10^0.00";
+    if (probeOutput) probeOutput.value = power10("0.00");
     if (slopesInput) slopesInput.checked = true;
     if (plotInput) plotInput.checked = true;
     view.invalidate();

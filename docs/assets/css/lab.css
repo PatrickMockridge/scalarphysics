@@ -20,6 +20,8 @@
   --lab-g: #67e8f9;
   --lab-grid: rgba(226, 232, 240, 0.14);
   --lab-panel: rgba(148, 163, 184, 0.14);
+  --lab-fg: var(--md-default-fg-color, #e2e8f0);
+  --lab-muted: var(--md-default-fg-color--light, #94a3b8);
   --lab-bg: var(--md-default-bg-color, #0f172a);
   --lab-danger: #fca5a5;
 }
@@ -57,16 +59,22 @@
 }
 
 .lab-controls label {
-  display: grid;
-  gap: 0.25rem;
+  display: block;
   color: var(--lab-fg);
   font-size: 0.88rem;
   line-height: 1.25;
 }
 
 .lab-controls input[type="range"] {
+  display: block;
   width: 100%;
+  margin-top: 0.3rem;
   accent-color: var(--lab-accent);
+}
+
+.lab-controls label > output {
+  display: inline-block;
+  margin-top: 0.3rem;
 }
 
 .lab-controls input[type="checkbox"] {
@@ -75,6 +83,7 @@
 
 .lab-control-row {
   display: flex;
+  grid-column: 1 / -1;
   align-items: center;
   gap: 0.45rem;
   min-height: 1.7rem;

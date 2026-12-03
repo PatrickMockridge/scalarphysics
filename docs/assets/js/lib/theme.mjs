@@ -1,5 +1,7 @@
 export function readPalette() {
-  const styles = getComputedStyle(document.documentElement);
+  // Material applies the scheme attribute to <body>; read there so the
+  // slate overrides resolve instead of the frozen light values on <html>.
+  const styles = getComputedStyle(document.body);
   const get = (name, fallback) =>
     styles.getPropertyValue(name).trim() || fallback;
   return {

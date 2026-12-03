@@ -20,9 +20,35 @@ export function logspace(logStart, logStop, count) {
   return linspace(logStart, logStop, count).map((value) => 10 ** value);
 }
 
+const SUPERSCRIPTS = {
+  "0": "⁰",
+  "1": "¹",
+  "2": "²",
+  "3": "³",
+  "4": "⁴",
+  "5": "⁵",
+  "6": "⁶",
+  "7": "⁷",
+  "8": "⁸",
+  "9": "⁹",
+  "-": "⁻",
+  ".": "·",
+};
+
+export function superscript(text) {
+  return [...String(text)]
+    .map((character) => SUPERSCRIPTS[character] ?? character)
+    .join("");
+}
+
+export function power10(exponent) {
+  return `10${superscript(exponent)}`;
+}
+
 export function formatExp(value, digits = 2) {
   if (value === 0) return "0";
-  return Number(value).toExponential(digits);
+  const [mantissa, exponent] = Number(value).toExponential(digits).split("e");
+  return `${mantissa}×${power10(Number(exponent))}`;
 }
 
 export function formatFixed(value, digits = 3) {
@@ -35,5 +61,5 @@ export function formatPercent(value, digits = 1) {
 
 export function formatRatio(value, digits = 2) {
   if (!Number.isFinite(value)) return "n/a";
-  return `${Number(value).toExponential(digits)}×`;
+  return `${formatExp(value, digits)}×`;
 }

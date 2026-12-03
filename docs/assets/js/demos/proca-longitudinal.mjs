@@ -7,7 +7,7 @@ import {
   setReadout,
   setText,
 } from "../lib/dom.mjs";
-import { formatExp, logspace } from "../lib/math.mjs";
+import { formatExp, logspace, power10 } from "../lib/math.mjs";
 import {
   procaLongitudinalFraction,
   procaOmega,
@@ -107,7 +107,7 @@ export function mount(root) {
         color: palette.muted,
         width: 1,
       });
-      label(ctx, `10^${Math.round(Math.log10(tick))}`, px, rect.y + rect.height + 14, {
+      label(ctx, `${power10(Math.round(Math.log10(tick)))}`, px, rect.y + rect.height + 14, {
         color: palette.muted,
         font,
         align: "center",
@@ -119,7 +119,7 @@ export function mount(root) {
         color: palette.muted,
         width: 1,
       });
-      label(ctx, `10^${Math.round(Math.log10(tick))}`, rect.x - 8, py, {
+      label(ctx, `${power10(Math.round(Math.log10(tick)))}`, rect.x - 8, py, {
         color: palette.muted,
         font,
         align: "right",
@@ -293,7 +293,7 @@ export function mount(root) {
       )} · a 100 MHz mode needs ${formatExp(
         requiredMassForFrequency(1e8),
         1,
-      )} eV/c², ${formatExp(requiredMassForFrequency(1e8) / PDG_BOUND_EV, 1)} × the PDG bound`,
+      )} eV/c², ${formatExp(requiredMassForFrequency(1e8) / PDG_BOUND_EV, 1)} times the PDG bound`,
     );
   }
 
@@ -305,7 +305,7 @@ export function mount(root) {
       view.invalidate();
       readoutValues();
     },
-    (value) => `10^${value.toFixed(1)} eV/c²`,
+    (value) => `${power10(value.toFixed(1))} eV/c²`,
   );
   bindRange(
     root,
@@ -315,7 +315,7 @@ export function mount(root) {
       view.invalidate();
       readoutValues();
     },
-    (value) => `10^${value.toFixed(1)} Hz`,
+    (value) => `${power10(value.toFixed(1))} Hz`,
   );
   bindCheckbox(root, "massless", (checked) => {
     state.massless = checked;
@@ -329,7 +329,7 @@ export function mount(root) {
     const input = $(root, '[data-control="frequency-log"]');
     const output = $(root, '[data-output="frequency-log"]');
     if (input) input.value = "8";
-    if (output) output.value = "10^8.0 Hz";
+    if (output) output.value = `${power10("8.0")} Hz`;
     view.invalidate();
     readoutValues();
   });
@@ -341,7 +341,7 @@ export function mount(root) {
     const masslessInput = $(root, '[data-control="massless"]');
     const massOutput = $(root, '[data-output="mass-log"]');
     if (masslessInput) masslessInput.checked = false;
-    if (massOutput) massOutput.value = "10^-18.0 eV/c²";
+    if (massOutput) massOutput.value = `${power10("-18.0")} eV/c²`;
     view.invalidate();
     readoutValues();
   });
@@ -357,8 +357,8 @@ export function mount(root) {
     const frequencyOutput = $(root, '[data-output="frequency-log"]');
     if (frequencyInput) frequencyInput.value = "8";
     if (masslessInput) masslessInput.checked = false;
-    if (massOutput) massOutput.value = "10^-12.0 eV/c²";
-    if (frequencyOutput) frequencyOutput.value = "10^8.0 Hz";
+    if (massOutput) massOutput.value = `${power10("-12.0")} eV/c²`;
+    if (frequencyOutput) frequencyOutput.value = `${power10("8.0")} Hz`;
     view.invalidate();
     readoutValues();
   });

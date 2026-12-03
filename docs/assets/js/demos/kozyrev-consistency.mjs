@@ -155,7 +155,7 @@ export function mount(root) {
         align: "right",
       });
     });
-    label(ctx, `frame dragging is ${formatExp(frame.ratioClaimedToGr, 1)}× too small`, rect.x, rect.y + rect.height - 4, {
+    label(ctx, `frame dragging is ${formatExp(frame.ratioClaimedToGr, 1)} times too small`, rect.x, rect.y + rect.height - 4, {
       color: palette.muted,
       font,
     });
@@ -207,7 +207,7 @@ export function mount(root) {
       )} · 1 AU delay ${formatFixed(delayAu / 86400, 2)} d · Sirius ${formatExp(
         delaySirius / SECONDS_PER_YEAR,
         1,
-      )} yr · frame dragging ${formatExp(frame.ratioClaimedToGr, 1)}× too small`,
+      )} yr · frame dragging ${formatExp(frame.ratioClaimedToGr, 1)} times too small`,
     );
   }
 

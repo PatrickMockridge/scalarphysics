@@ -5,6 +5,7 @@ import {
   label,
   line,
   polygon,
+  richLabel,
 } from "../lib/canvas.mjs";
 import {
   $,
@@ -100,7 +101,7 @@ export function mount(root) {
         head: 8,
       });
       if (state.showLabels && labelText) {
-        label(ctx, labelText, tip[0] + 8, tip[1] - 8, {
+        richLabel(ctx, labelText, tip[0] + 8, tip[1] - 8, {
           color,
           font: smallFont,
         });
@@ -115,8 +116,8 @@ export function mount(root) {
       font: smallFont,
     });
 
-    vectorArrow(eGUnit, palette.g, 1.18, "e_G (TE)");
-    vectorArrow(eFUnit, palette.f, 1.18, "e_F (TM)");
+    vectorArrow(eGUnit, palette.g, 1.18, "e_{G} (TE)");
+    vectorArrow(eFUnit, palette.f, 1.18, "e_{F} (TM)");
     vectorArrow(geometry().kVec, palette.muted, 1.35, "k");
 
     const fieldTip = vectorArrow(field, palette.accent, 1.25, "E");

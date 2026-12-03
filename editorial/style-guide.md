@@ -91,6 +91,9 @@ Follow [the math formatting rules](math-formatting.md). In addition:
 - Keep unit symbols roman: `\mathrm{m/s}`, not `m/s` in italic math.
 - Use a non-breaking space between a number and its unit: `\(0.64\ \mathrm{mV}\)`.
 - State the sign convention when a signed quantity appears.
+- In canvas and readout text, render subscripts and superscripts; do not leave
+  `^` or `_` visible. Use `power10`, `formatExp`, the readout subscript markup,
+  or the rich canvas label helper.
 
 ## Tables
 

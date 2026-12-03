@@ -52,6 +52,18 @@ def test_lab_pages_are_in_mkdocs_nav() -> None:
         assert relative in nav, f"{relative} is not in mkdocs.yml nav"
 
 
+def test_lab_theme_overrides_foreground_tokens() -> None:
+    css = CSS_PATH.read_text(encoding="utf-8")
+    block = re.search(r'\[data-md-color-scheme="slate"\]\s*\{(.*?)\}', css, re.S)
+    assert block, "lab.css has no slate theme block"
+    for token in ("--lab-fg", "--lab-muted", "--lab-bg", "--lab-grid"):
+        assert f"{token}:" in block.group(1), f"slate theme does not override {token}"
+    theme = (ROOT / "docs/assets/js/lib/theme.mjs").read_text(encoding="utf-8")
+    assert "getComputedStyle(document.body)" in theme, (
+        "palette must be read from the element that carries the scheme attribute"
+    )
+
+
 def test_lab_assets_are_wired_into_mkdocs() -> None:
     config = yaml.safe_load((ROOT / "mkdocs.yml").read_text(encoding="utf-8"))
     extra_css = config.get("extra_css", [])

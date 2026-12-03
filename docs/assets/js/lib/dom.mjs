@@ -55,5 +55,11 @@ export function setText(root, key, value) {
 
 export function setReadout(root, text) {
   const target = $(root, "[data-readout]");
-  if (target) target.textContent = text;
+  if (target) {
+    const escaped = String(text)
+      .replaceAll("&", "&amp;")
+      .replaceAll("<", "&lt;")
+      .replaceAll(">", "&gt;");
+    target.innerHTML = escaped.replace(/_([A-Za-z0-9θφ]+)/g, "<sub>$1</sub>");
+  }
 }
