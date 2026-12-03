@@ -403,6 +403,7 @@ statuses are separate; nothing here moves them.
 
 ## References
 
+- [The generous case: the strongest conditional proof](generous-case.md)
 - [The convergence](../convergence.md)
 - [The Helmholtz convergence lab](../lab/helmholtz-limit.md)
 - [The convergence lab report](../lab/convergence.md)

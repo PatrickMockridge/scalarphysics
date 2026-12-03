@@ -107,6 +107,12 @@ coupling, a field equation for Kozyrev's time density, or a continuum proof.
 Every physical bridge remains open. See
 [the positive complement](convergence.md#the-positive-complement-one-ansatz-three-sectors).
 
+The conditional ceiling is the counterpart of this floor.
+[The generous case](study/generous-case.md) assumes the named bridges are
+verified and states the strongest composite theorem the existing mathematics
+would support. It is a sensitivity analysis, not a claim, and it moves no
+status.
+
 ## What would move the baseline
 
 A claim moves only through the conditions in

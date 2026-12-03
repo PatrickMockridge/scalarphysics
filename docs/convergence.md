@@ -606,7 +606,9 @@ This table states mathematical conditions, not claim-status preferences.
 
 None of these additions follows from the documents or from the representation
 theorem. The conditional ansatz is a map of what would have to be true, not a
-claim that it is true.
+claim that it is true. [The generous case](study/generous-case.md) states the
+strongest conditional form of the whole argument: what the records become if
+these additions were verified. It moves no status.
 
 ## The Wardenclyffe premise and the scaled Tesla anchor
 

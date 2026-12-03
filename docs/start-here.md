@@ -47,7 +47,7 @@ The full chronology is in [the timeline](study/timeline.md).
 | I. The premise | What do the equations actually permit? | [Foundations](maxwell/index.md), [the scalar sector](study/scalar-sector.md) |
 | II. The claims in their time | What did Tesla, Kozyrev, and Stargate actually claim? | [The Tesla thread](maxwell/06-the-tesla-thread.md) |
 | III. How the claims are tested | What would count for or against each claim? | [Ten claims](claims/index.md) |
-| IV. Synthesis and open questions | What survives, and what is still missing? | [The convergence](convergence.md), [the holofractographic universe](study/holofractographic-universe.md) |
+| IV. Synthesis and open questions | What survives, and what is still missing? | [The convergence](convergence.md), [the generous case](study/generous-case.md), [the holofractographic universe](study/holofractographic-universe.md) |
 
 ## Vocabulary, defined once
 

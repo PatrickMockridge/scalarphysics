@@ -229,6 +229,7 @@ physical scalar detection, a general energy no-go, or a horizon KMS theorem.
 
 ## References
 
+- [The generous case: the strongest conditional proof](generous-case.md)
 - E. T. Whittaker, "On an Expression of the Electromagnetic Field Due to
   Electrons by Means of Two Scalar Potential Functions," *Proceedings of the
   London Mathematical Society* s2-1 (1904), 367–372.

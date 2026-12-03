@@ -92,7 +92,9 @@ Ten claims, one question, and a status for each. The next pages turn the claims
 into test designs and formal results: [the experiments](../experiments/index.md)
 state what would decide each one, and [the formal layer](../formal/index.md)
 records what is machine-checked. The [open questions](../open-questions.md) page
-collects what none of them closes.
+collects what none of them closes, and [the generous case](../study/generous-case.md)
+states the strongest conditional theorem if those gaps were closed. The
+generous case is a sensitivity analysis; it moves no status.
 
 The full dossiers, with steelman, formalization, signature, constraints, test,
 and upgrade condition, are in [the claim taxonomy](taxonomy.md).
