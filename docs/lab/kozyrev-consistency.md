@@ -1,18 +1,31 @@
-# Interactive lab: Kozyrev consistency
+# Lab 13 — Kozyrev's arithmetic: why does the 1958 model fail?
 
-**Companion:** [Nikolai Kozyrev: causal mechanics and the time-density claim](../kozyrev/index.md)
+**Claim:** [`kozyrev-causal-mechanics`](../claims/taxonomy.md#kozyrev-causal-mechanics) · **Status:** no reliable evidence; primary effect falsified · **Type:** interactive model · **What this lab tests:** the consistency conjunction.
+{: .lab-meta }
 
-**Claims touched:** [`kozyrev-causal-mechanics`](../claims/taxonomy.md#kozyrev-causal-mechanics)
+## The question
 
-!!! warning "Toy model, not a measurement"
-    This canvas is an arithmetic and consistency check on Kozyrev's linear
-    model. It is not a measurement and does not reproduce the claimed effect.
+Kozyrev's 1958 model assigns a pseudo-scalar \(c_2\) to the “course of time” and
+a rotation-dependent force. The question is not whether the idea is
+sympathetic; it is whether the arithmetic closes. This lab composes the rows
+that make the stated model overdetermined: a finite \(c_2\), an instantaneous
+\(1/r\) influence, constant three-dimensional flux, a passive detector, and a
+net internal force.
+
+## Predict
+
+Before moving the causal speed: does a finite \(c_2\) make the 1 AU delay zero
+or nonzero? Is a static \(1/r\) influence consistent with constant
+three-dimensional flux?
+
+## The model
 
 <div class="lab" data-lab="kozyrev-consistency">
 <div class="lab-stage">
 <canvas class="lab-canvas" width="960" height="540" role="img" aria-labelledby="kc-desc">
 A rotating gyroscope, finite-c2 delay bars, and the 1/r versus 1/r² contradiction.
 </canvas>
+<p class="lab-caption">The Kozyrev arithmetic: finite-speed delays, the flux conflict, and the frame-dragging comparison. Model output, not a measurement.</p>
 <p id="kc-desc" class="sr-only">
 A rotating gyroscope with an axial force arrow, delay bars for one astronomical
 unit and Sirius, and a comparison of the claimed inverse-first-power influence
@@ -21,7 +34,7 @@ compares the claimed weight change with frame dragging.
 </p>
 </div>
 <div class="lab-controls" role="group" aria-label="Kozyrev consistency controls">
-<label>Causal speed c₂
+<label>log<sub>10</sub>(c<sub>2</sub> / m s<sup>−1</sup>)
 <input type="range" data-control="c2-log" min="3.4" max="6.4" step="0.05" value="5.845">
 <output class="lab-output" data-output="c2-log"></output>
 </label>
@@ -37,6 +50,11 @@ compares the claimed weight change with frame dragging.
 <button type="button" data-action="step">Step</button>
 <button type="button" data-action="reset">Reset</button>
 </div>
+</div>
+<div class="lab-legend">
+<span class="legend-e">1 AU delay / static flux</span>
+<span class="legend-b">Sirius delay / claimed effect</span>
+<span class="legend-accent">frame-dragging comparison</span>
 </div>
 <p class="lab-readout" data-readout aria-live="polite"></p>
 <details class="lab-data">
@@ -54,7 +72,7 @@ compares the claimed weight change with frame dragging.
 <noscript><p>JavaScript is disabled. The static Kozyrev figure and the equations below still apply.</p></noscript>
 </div>
 
-## What the demo computes
+### What the model computes
 
 Kozyrev's linear force pair uses a pseudo-scalar \(c_2\):
 
@@ -73,9 +91,9 @@ dimensions has \(1/r^2\) flux, not the claimed \(1/r\). And the frame-dragging
 acceleration at a laboratory rotor is about \(2\times10^8\) times smaller than
 the claimed weight change.
 
-## The conjunction
+### The conjunction
 
-The five consistency rows compose into one conditional no-go. Each row is a
+The six consistency rows compose into one conditional no-go. Each row is a
 mathematical consequence, not a measurement.
 
 | Row | Result | Source |
@@ -94,25 +112,60 @@ certificate is
 [`proofs/kozyrev_conjunction.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/kozyrev_conjunction.py);
 the classification is C6 on [the scalar sector](../study/scalar-sector.md).
 
+## What you are seeing
+
+The delay bars grow as the causal speed falls. The flux comparison shows the
+conflict between a static \(1/r\) influence and constant three-dimensional flux.
+The frame-dragging bar shows how far the claimed weight change is from the
+general-relativistic effect. Each row is arithmetic; the conjunction is the
+no-go.
+
+## Check
+
+!!! question "Check"
+    Each row is a mathematical consequence, not a measurement. What does the
+    conjunction establish, and what does it not?
+
+??? note "Answer"
+    It establishes that the stated 1958 axioms cannot all hold at once: finite
+    \(c_2\), instantaneous \(1/r\) influence, constant three-dimensional flux, a
+    passive single-pole detector, and a net internal force are incompatible. It
+    does not reconstruct the apparatus, reproduce the claimed effect, or exclude
+    every parity-odd model. The surviving steelman is a different, parity-odd
+    sector.
+
+## What this establishes
+
+The Kozyrev scalar block is conditional and internally overdetermined. The
+arithmetic leaves no room for the claimed effect without changing the axioms.
+The surviving steelman is a parity-odd scalar coupled to rotation or entropy, as
+described on [the Kozyrev case](../kozyrev/index.md); the 1958 model is not that
+sector.
+
+## Static fallback
+
+![Kozyrev arithmetic: finite-speed delays, flux conflict, and frame dragging](../figures/kozyrev_causal.png#only-light)
+![Kozyrev arithmetic: finite-speed delays, flux conflict, and frame dragging (dark)](../figures/kozyrev_causal-dark.png#only-dark)
+
+*The delay, flux, and frame-dragging comparisons. Model output, not a
+measurement.*
+
 ## What it does not show
 
-- No claim that Kozyrev's effect is real.
-- No reconstruction of the 1958 apparatus or the later torsion-balance tests.
-- No proof that every possible parity-odd model is excluded; the no-gos apply to
-  the stated linear model and a static 3D field.
+!!! warning "Model, not measurement"
+    This canvas is an arithmetic and consistency check on Kozyrev's linear
+    model. It is not a measurement and does not reproduce the claimed effect.
 
-## Try this
-
-1. Start at 700 km/s. The delay to 1 AU is 2.47 days, not zero.
-2. Press 2200 km/s. The delay falls but the force ratio changes; the value is a
-   different normalization, not a second measurement.
-3. Press 2.5 km/s. The delay to Sirius becomes about a million years and the
-   force ratio rises above the claimed \(10^{-5}\).
-4. Compare the claimed weight change with frame dragging. The gap is the reason
-   the effect is not a disguised general-relativistic one.
+The page does not claim that Kozyrev's effect is real, reconstruct the 1958
+apparatus or the later torsion-balance tests, or prove that every parity-odd
+model is excluded. The no-gos apply to the stated linear model and a static
+three-dimensional field.
 
 ## References
 
 - [Kozyrev overview](../kozyrev/index.md)
 - [Kozyrev torsion-balance null test](../experiments/kozyrev-torsion-balance.md)
 - [Simulation source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/kozyrev_causal.py)
+
+**Previous:** [Lab 12 — A null test](detection-snr.md) · **Next:** [Lab 14 — Horizon identities](holofractal-identities.md)
+{: .lab-next }

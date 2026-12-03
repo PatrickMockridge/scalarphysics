@@ -1,18 +1,30 @@
-# Interactive lab: matched-filter sensitivity
+# Lab 12 — A null test: what can sensitivity exclude?
 
-**Companion:** [Longitudinal-mode null test](../experiments/longitudinal-mode-null-test.md)
+**Claim:** [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum), [`light-scalar-field`](../claims/taxonomy.md#light-scalar-field) · **Status:** no evidence; strongly constrained · **Type:** interactive model · **What this lab tests:** what a null test excludes.
+{: .lab-meta }
 
-**Claims touched:** [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum), [`light-scalar-field`](../claims/taxonomy.md#light-scalar-field)
+## The question
 
-!!! warning "Toy model, not a measurement"
-    This canvas is a sensitivity calculator with a synthetic trace. It is not a
-    measurement and does not detect a signal.
+A null test does not prove that a signal is absent. It bounds the signal
+strength in a band, for a template and an integration time. The scalar question
+is decided by these bounds, not by assertion. This lab shows the scaling: the
+matched-filter SNR improves as \(1/\sqrt{T}\), and the minimum detectable
+amplitude falls the same way.
+
+## Predict
+
+Before moving the integration-time slider: if \(T\) increases by a factor of
+1000, how much does the SNR improve? How much does the minimum detectable
+amplitude fall?
+
+## The model
 
 <div class="lab" data-lab="detection-snr">
 <div class="lab-stage">
 <canvas class="lab-canvas" width="960" height="540" role="img" aria-labelledby="ds-desc">
 A noisy time trace and a matched-filter SNR curve with a false-alarm threshold.
 </canvas>
+<p class="lab-caption">A synthetic trace and the matched-filter SNR versus integration time, with a false-alarm threshold. Model output, not a measurement.</p>
 <p id="ds-desc" class="sr-only">
 A synthetic noisy trace with an injected sinusoidal signal, beside a log-log
 curve showing matched-filter SNR versus integration time. The selected
@@ -34,6 +46,11 @@ integration time is marked against a one-in-a-million false-alarm threshold.
 <button type="button" data-action="reset">Reset</button>
 </div>
 </div>
+<div class="lab-legend">
+<span class="legend-accent">matched-filter SNR</span>
+<span class="legend-b">false-alarm threshold</span>
+<span class="legend-e">selected operating point</span>
+</div>
 <p class="lab-readout" data-readout aria-live="polite"></p>
 <details class="lab-data">
 <summary>Text summary and current values</summary>
@@ -49,7 +66,7 @@ integration time is marked against a one-in-a-million false-alarm threshold.
 <noscript><p>JavaScript is disabled. The static SNR figure and the equations below still apply.</p></noscript>
 </div>
 
-## What the demo computes
+### What the model computes
 
 For a known sinusoidal template of amplitude \(A\) in Gaussian noise with
 one-sided amplitude spectral density \(S_n\), coherent integration for time
@@ -67,28 +84,55 @@ one-sided Gaussian value for a \(10^{-6}\) per-trial false-alarm rate,
 A_{\min}=\frac{\rho_{\rm th}S_n}{\sqrt{T/2}}.
 \]
 
+## What you are seeing
+
+The SNR curve is a straight line on log-log axes with slope \(1/2\). The
+selected point sits against the threshold. Doubling the integration time lowers
+the minimum detectable amplitude by only \(\sqrt{2}\); the improvement is real
+but slow. The trace is synthetic, so the curve is a sensitivity model, not a
+detection.
+
+## Check
+
+!!! question "Check"
+    Double the integration time. How much does the minimum detectable amplitude
+    fall? Does a null at threshold exclude a scalar field of any strength?
+
+??? note "Answer"
+    Doubling \(T\) lowers \(A_{\min}\) by \(\sqrt{2}\). A null at threshold
+    excludes a signal above \(A_{\min}\) in that band, for that template and
+    integration time, under the Gaussian-noise model. It does not exclude a
+    scalar field of any strength; systematics and unknown waveforms weaken the
+    bound.
+
+## What this establishes
+
+A null test excludes a region of signal strength, not the existence of a
+scalar. This is how the scalar question is tested rather than argued. The
+protocol is [the longitudinal-mode null test](../experiments/longitudinal-mode-null-test.md).
+
+## Static fallback
+
+![Matched-filter SNR versus integration time with a false-alarm threshold](../figures/detection_snr.png#only-light)
+![Matched-filter SNR versus integration time with a false-alarm threshold (dark)](../figures/detection_snr-dark.png#only-dark)
+
+*The sensitivity curve and the threshold. Model output, not a measurement.*
+
 ## What it does not show
 
-- No detector hardware, calibration, or background model.
-- No claim that a scalar signal exists.
-- No confirmation of a detection: the trace is synthetic.
+!!! warning "Model, not measurement"
+    This canvas is a sensitivity calculator with a synthetic trace. It is not a
+    measurement and does not detect a signal.
 
-The useful content is the scaling. A null test buys sensitivity with time, and
-the improvement is slow.
-
-## Try this
-
-1. Start at \(A=10^{-12}\), \(T=10^3\) s. The SNR is about 22 and the threshold
-   is far below.
-2. Drop the amplitude to \(10^{-13}\). The SNR falls by a factor of ten, below
-   the threshold at the same integration time.
-3. Increase \(T\) from \(10^3\) to \(10^6\) s. The SNR rises by
-   \(\sqrt{1000}\approx31.6\), so the smaller signal becomes detectable.
-4. Read the minimum detectable amplitude. Doubling the integration time lowers
-   it by only \(\sqrt{2}\).
+The model has no detector hardware, calibration, or background model. It does
+not claim that a scalar signal exists, and the trace is synthetic. The useful
+content is the scaling: a null test buys sensitivity with time, slowly.
 
 ## References
 
 - [Longitudinal-mode null test](../experiments/longitudinal-mode-null-test.md)
 - [Blinded RV replication](../experiments/blinded-rv-protocol.md)
 - [Simulation source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/detection_snr.py)
+
+**Previous:** [Lab 11 — The earth-return anchor](thread-integration.md) · **Next:** [Lab 13 — Kozyrev's arithmetic](kozyrev-consistency.md)
+{: .lab-next }

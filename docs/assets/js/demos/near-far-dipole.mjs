@@ -241,21 +241,22 @@ export function mount(root) {
       et: dipoleLocalSlope("et", probeU, PROBE_THETA),
       bp: dipoleLocalSlope("bp", probeU, PROBE_THETA),
     };
-    setText(root, "probe", formatFixed(probeU, 3));
+    setText(root, "probe", formatFixed(probeU, 2));
     setText(root, "er", formatExp(magnitudes.er, 2));
     setText(root, "et", formatExp(magnitudes.et, 2));
     setText(root, "bp", formatExp(magnitudes.bp, 2));
-    setText(root, "slope-er", slopes.er.toFixed(2));
-    setText(root, "slope-et", slopes.et.toFixed(2));
-    setText(root, "slope-bp", slopes.bp.toFixed(2));
+    setText(root, "slope-er", formatFixed(slopes.er, 2));
+    setText(root, "slope-et", formatFixed(slopes.et, 2));
+    setText(root, "slope-bp", formatFixed(slopes.bp, 2));
     setReadout(
       root,
       `probe kr = ${formatFixed(probeU, 2)} · |E_r| = ${formatExp(
         magnitudes.er,
         1,
-      )} · |E_θ| = ${formatExp(magnitudes.et, 1)} · local slopes E_r ${slopes.er.toFixed(
-        1,
-      )}, E_θ ${slopes.et.toFixed(1)}, B_φ ${slopes.bp.toFixed(1)}`,
+      )} · |E_θ| = ${formatExp(magnitudes.et, 1)} · local slopes E_r ${formatFixed(
+        slopes.er,
+        2,
+      )}, E_θ ${formatFixed(slopes.et, 2)}, B_φ ${formatFixed(slopes.bp, 2)}`,
     );
   }
 

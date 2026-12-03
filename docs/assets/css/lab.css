@@ -214,6 +214,10 @@
   background: var(--lab-g);
 }
 
+.lab-legend .legend-accent::before {
+  background: var(--lab-accent);
+}
+
 .lab-caution {
   margin: 1rem 0;
   padding: 0.7rem 0.85rem;
@@ -244,6 +248,36 @@
 .lab-index-card p {
   margin-bottom: 0;
   font-size: 0.88rem;
+}
+
+.lab-meta {
+  margin: 0.6rem 0 1rem;
+  color: var(--lab-muted);
+  font-size: 0.86rem;
+  line-height: 1.45;
+}
+
+.lab-meta strong {
+  color: var(--lab-fg);
+}
+
+.lab-caption {
+  margin: 0.55rem 0 0;
+  color: var(--lab-muted);
+  font-size: 0.82rem;
+  font-style: italic;
+  line-height: 1.4;
+}
+
+.lab-next {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem 1rem;
+  justify-content: space-between;
+  margin: 1.6rem 0 0;
+  padding-top: 0.8rem;
+  border-top: 1px solid var(--lab-grid);
+  font-size: 0.9rem;
 }
 
 .sr-only {

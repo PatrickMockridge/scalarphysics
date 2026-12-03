@@ -1,13 +1,21 @@
-# Interactive lab: gauge invariance
+# Lab 02 — Gauge is not a mode: what changes when the dial moves?
 
-**Companion:** [Potentials, gauge freedom, and physical degrees of freedom](../maxwell/03-potentials-and-gauge.md)
+**Claim:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition), [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum) · **Status:** established mathematics · **Type:** interactive model · **What this lab tests:** gauge redundancy.
+{: .lab-meta }
 
-**Claims touched:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition),
-[`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum)
+## The question
 
-!!! warning "Toy model, not a measurement"
-    This canvas is a browser schematic. It is not a measurement, fit, or
-    detection. A gauge-dependent signal is not a physical mode.
+If a gauge choice could create a physical mode, the scalar-potential argument
+would work. It cannot. The potentials are a description; the fields are the
+physics. This lab makes the distinction visible: the gauge dial moves the
+potentials while the field panel stays invariant.
+
+## Predict
+
+Before moving the gauge amplitude: if you change the gauge, do the electric and
+magnetic fields change? Do the potentials?
+
+## The model
 
 <div class="lab" data-lab="gauge-invariance">
 <div class="lab-stage">
@@ -15,6 +23,7 @@
 Two stacked plots. Potentials differ between gauges; the electric and magnetic
 fields coincide.
 </canvas>
+<p class="lab-caption">Two gauge representatives of one field. The potentials separate; the fields coincide. Model output, not a measurement.</p>
 <p id="gauge-desc" class="sr-only">
 The upper plot shows two gauge choices for the scalar and vector potentials.
 The lower plot shows the same electric and magnetic fields for both choices.
@@ -33,13 +42,14 @@ The lower plot shows the same electric and magnetic fields for both choices.
 <label class="lab-control-row"><input type="checkbox" data-control="show-fields" checked> Show fields</label>
 <div class="lab-buttons">
 <button type="button" data-action="play">Play</button>
-<button type="button" data-action="step">Step phase</button>
+<button type="button" data-action="step">Step</button>
 <button type="button" data-action="reset">Reset</button>
 </div>
 </div>
 <div class="lab-legend">
 <span class="legend-e">A<sub>x</sub></span>
-<span class="legend-b">A<sub>z</sub> and &phi;/c (shifted)</span>
+<span class="legend-b">A<sub>z</sub> (shifted)</span>
+<span class="legend-accent">&phi;/c (shifted)</span>
 </div>
 <p class="lab-readout" data-readout aria-live="polite"></p>
 <details class="lab-data">
@@ -57,7 +67,7 @@ The lower plot shows the same electric and magnetic fields for both choices.
 <noscript><p>JavaScript is disabled. See the static gauge figure and the derivation page below.</p></noscript>
 </div>
 
-## What the demo computes
+### What the model computes
 
 The wave is \(E_x=e_0\cos\theta\), with \(\theta=kz-\omega t\). The transverse
 representative has \(\phi=0\) and \(A_z=0\). Adding a pure-gauge mode
@@ -72,35 +82,54 @@ Both representatives produce the same \(E_x\) and \(cB_y\); only the potentials
 change. The lower panel draws the two sets of field curves on top of each
 other.
 
-## What it does not show
+## What you are seeing
 
-- No new physical field: the gauge shift is a redundancy in the potential
-  description.
-- No instantaneous signal: the scalar potential can change with a gauge choice,
-  but \(\mathbf E\) and \(\mathbf B\) remain the physical fields.
-- No detection. A gauge-dependent quantity cannot be a detection by itself.
+The upper panel shows the potentials: as the gauge amplitude grows, the two
+representatives separate. The lower panel shows the fields: the curves stay on
+top of each other. The readout makes the distinction numerical: the potential
+differences grow, the field differences stay at machine zero.
 
-## Try this
+## Check
 
-1. Set \(\lambda_A=0\). The representatives coincide and the potential
-   differences vanish.
-2. Increase \(\lambda_A\) while watching the lower panel. The field curves do
-   not move; the potential curves separate.
-3. Open the text summary. The field differences stay at machine zero while the
-   potential differences grow.
+!!! question "Check"
+    Set the gauge amplitude to zero, then raise it. What happens to
+    \(\lvert\Delta E\rvert\) and \(\lvert\Delta cB\rvert\)? What happens to
+    \(\lvert\Delta A_z\rvert\) and \(\lvert\Delta(\phi/c)\rvert\)?
+
+??? note "Answer"
+    The field differences stay at machine zero; the potential differences grow
+    with the gauge amplitude. A gauge transformation changes the potentials, not
+    the fields. A gauge-dependent quantity cannot be a physical mode by itself.
+
+## What this establishes
+
+Gauge choices change the potentials, not the fields, and they add no mode. This
+is C1 on [the scalar sector](../study/scalar-sector.md): the scalar potential
+has no invariant content for a null wave.
 
 ## Static fallback
 
 ![Gauge-dependent potentials with invariant fields](../figures/gauge_invariance.png#only-light)
 ![Gauge-dependent potentials with invariant fields](../figures/gauge_invariance-dark.png#only-dark)
 
-*The PNG is the reproducible static version; the canvas is an illustration, not
-a measurement.*
+*The PNG is the reproducible static version. Model output, not a measurement.*
+
+## What it does not show
+
+!!! warning "Model, not measurement"
+    This canvas is a browser schematic. It is not a measurement, fit, or
+    detection. A gauge-dependent signal is not a physical mode.
+
+The page shows a gauge redundancy in the potential description. It does not
+show a new physical field, an instantaneous signal, or a detection. The
+derivation is on
+[the potentials and gauge page](../maxwell/03-potentials-and-gauge.md).
 
 ## References
 
 - [Potentials, gauge freedom, and physical degrees of freedom](../maxwell/03-potentials-and-gauge.md)
 - [Whittaker's two scalars](../maxwell/04-whittaker-two-scalars.md)
-- [Gauge-invariance diagram](../figures/gauge_invariance.png)
 - [Python source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/gauge_invariance.py)
-- [Interactive lab overview](index.md)
+
+**Previous:** [Lab 01 — Two polarizations](transverse-em-wave.md) · **Next:** [Lab 03 — Whittaker's two scalars](te-tm-decomposition.md)
+{: .lab-next }

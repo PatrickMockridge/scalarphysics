@@ -14,7 +14,7 @@ import {
   setReadout,
   setText,
 } from "../lib/dom.mjs";
-import { degToRad, formatPercent, formatExp } from "../lib/math.mjs";
+import { degToRad, formatExp, formatFixed, formatPercent } from "../lib/math.mjs";
 import {
   sectorFractions,
   teTmBasis,
@@ -183,21 +183,21 @@ export function mount(root) {
 
   function readoutValues() {
     const { metrics } = geometry();
-    setText(root, "psi", state.psiDeg.toFixed(1));
-    setText(root, "theta", state.thetaDeg.toFixed(1));
+    setText(root, "psi", formatFixed(state.psiDeg, 1));
+    setText(root, "theta", formatFixed(state.thetaDeg, 1));
     setText(root, "p-tm", formatPercent(metrics.fFraction));
     setText(root, "p-te", formatPercent(metrics.gFraction));
     setText(root, "sum", formatPercent(metrics.fFraction + metrics.gFraction));
-    setText(root, "tm-z", metrics.tmZ.toFixed(3));
-    setText(root, "te-z", metrics.teZ.toFixed(3));
+    setText(root, "tm-z", formatFixed(metrics.tmZ, 3));
+    setText(root, "te-z", formatFixed(metrics.teZ, 3));
     setText(root, "recon", formatExp(metrics.reconstructionError, 2));
     setReadout(
       root,
-      `ψ = ${state.psiDeg.toFixed(1)}° · P_TM = ${formatPercent(
+      `ψ = ${formatFixed(state.psiDeg, 1)}° · P_TM = ${formatPercent(
         metrics.fFraction,
       )} · P_TE = ${formatPercent(metrics.gFraction)} · reconstruction error ${formatExp(
         metrics.reconstructionError,
-        1,
+        2,
       )}`,
     );
   }

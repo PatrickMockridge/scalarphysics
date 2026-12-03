@@ -1,78 +1,69 @@
-# The lab: interactive models and computational reports
+# The lab: a guided course in what a scalar can do
 
-The lab collects two kinds of page. The browser models isolate one equation and
-let you move a parameter. The computational reports state a theorem, a
-certificate residual, or a numerical convergence and give the command that
-reproduces it.
+**Status of this course:** browser models and computational reports, not
+measurements. Each displayed number is parity-tested against the Python
+simulation where a simulation exists; the static figures are the reproducible
+reference. The course is a way through the argument.
+
+## The question
+
+When a document or a theory invokes a “scalar,” does the mathematics leave room
+for a new physical effect, or does it describe the two transverse polarizations
+of ordinary electromagnetism in a different notation? The course answers that
+question in five acts: the mode count, the scalar map, the records, the thermal
+face, and the synthesis.
+
+## What you will be able to do
+
+- Count the modes a field carries, and say what a third mode would cost.
+- Distinguish the four vacuum objects that carry the name “scalar,” and the
+  medium mode that is not a vacuum mode.
+- Read the cavity response: its poles, its passive bound, and its thermal face.
+- Place Tesla, Schumann, Kozyrev, and Stargate as regimes or pole types of one
+  response.
+- State what would move each claim and what remains open.
+
+## How the course works
+
+Predict, observe, explain, connect. Each lab has a question, a prediction, a
+model, a check with a collapsible answer, a positive takeaway, a scope note, and
+a next link. Interactive labs have sliders and a canvas; computational labs have
+tables, figures, and a reproduce command. Do them in order; the argument builds.
+
+## The route
+
+| Act | Lab | Question | What it establishes | Claim or record |
+|---|---|---|---|---|
+| I | [01 Two polarizations](transverse-em-wave.md) (interactive) | How many modes does light carry? | Two transverse modes; the baseline | `whittaker-decomposition` |
+| I | [02 Gauge is not a mode](gauge-invariance.md) (interactive) | Does a gauge choice create a mode? | Potentials change; fields do not | `whittaker-decomposition` |
+| I | [03 Whittaker's two scalars](te-tm-decomposition.md) (interactive) | Representation or third mode? | Rank two; no third mode | `whittaker-decomposition` |
+| I | [04 The Proca cost](proca-longitudinal.md) (interactive) | What would a third mode require? | A mass above the photon-mass bound | `longitudinal-vacuum` |
+| I | [05 Near field](near-far-dipole.md) (interactive) | Is the near field a longitudinal mode? | Reactive; only the \(1/r\) term radiates | `tesla-non-hertzian` |
+| II | [06 The scalar map](scalar-sector.md) (report) | Which object called “scalar” is which? | Four vacuum objects plus a medium mode | `helmholtz-scalar-cavity` |
+| II | [07 The cavity response](helmholtz-response.md) (report) | What does a scalar cavity do? | Poles, passive bound, KMS face | `helmholtz-scalar-cavity` |
+| II | [08 Exact to lumped](helmholtz-limit.md) (report) | How good is the approximation? | First-order error; controlled | `helmholtz-scalar-cavity` |
+| III | [09 Two-mode transfer](tesla-resonator.md) (interactive) | How much power can two modes carry? | Bounded efficiency; critical coupling | `tesla-non-hertzian` |
+| III | [10 The Schumann cavity](schumann-cavity.md) (interactive) | A resonance or a power channel? | A real cavity mode, not a scalar channel | `tesla-non-hertzian` |
+| III | [11 The earth-return anchor](thread-integration.md) (report) | Does the model close the claim? | A consistency check, not a measurement | `tesla-non-hertzian` |
+| III | [12 A null test](detection-snr.md) (interactive) | What can sensitivity exclude? | The bound, and the \(1/\sqrt{T}\) gain | `longitudinal-vacuum` |
+| IV | [13 Kozyrev's arithmetic](kozyrev-consistency.md) (interactive) | Why does the 1958 model fail? | Overdetermined; the steelman is parity-odd | `kozyrev-causal-mechanics` |
+| IV | [14 Horizon identities](holofractal-identities.md) (report) | What is exact, what is empirical? | Exact algebra; one empirical near-hit | Haramein/PSU record |
+| IV | [15 Horizon thermodynamics](horizon-thermodynamics.md) (report) | Is the thermal face a theorem? | Model identification; A3 would make it a theorem | `helmholtz-scalar-cavity` |
+| V | [16 The convergence](convergence.md) (report) | What does the whole argument look like? | Records as regimes of one response | The record map |
+
+## What the labs are and are not
 
 !!! warning "Models and reports, not measurements"
-    The browser canvases are schematics. The computational reports are
-    certificates and numerical checks. None of them measures a field, fits a
-    detection, or establishes a scalar or longitudinal mode. The Python
+    The canvases are browser schematics. The computational pages report
+    symbolic certificates and numerical checks. None of them measures a field,
+    fits a detection, or establishes a scalar or longitudinal mode. The Python
     simulations and the static figures remain the reproducible reference.
 
-The central distinction is the one from
-[the scalar sector](../study/scalar-sector.md) and
-[the glossary](../study/glossary.md#four-meanings-of-scalar): a gauge potential
-has no invariant content for a null wave, a Whittaker scalar is a rank-two
-representation, a Proca longitudinal mode has a mass gap, and a light scalar is
-a separate field. The lab keeps that classification visible. For why the same
-equations support several regimes, see
-[the framework page](../maxwell/00-maxwell-as-a-framework.md).
+The open bridges and the upgrade conditions are on
+[the generous case](../study/generous-case.md); the claim statuses are in
+[the claim taxonomy](../claims/taxonomy.md). The lab teaches the models; it does
+not move a status.
 
-## The pages, by part
+## Start
 
-### Part I: the premise
-
-| Page | What it shows |
-|---|---|
-| [Transverse EM wave](transverse-em-wave.md) | A fixed window where wavelength visibly changes the crest count, with E and cB in phase. |
-| [Gauge invariance](gauge-invariance.md) | Two potential representatives, one physical field; the field panel stays invariant as the gauge dial moves. |
-| [Whittaker TE/TM](te-tm-decomposition.md) | The F (TM) and G (TE) Hertz sectors of a plane wave, with live power fractions. |
-| [Proca longitudinal mode](proca-longitudinal.md) | The massive-vector weight and the photon-mass bound. |
-| [Near/far dipole](near-far-dipole.md) | The \(1/r^3\), \(1/r^2\), and \(1/r\) regimes and the radiating field. |
-| [Scalar-sector classification](scalar-sector.md) | The four scalar objects, the null-wave invariants, the Whittaker rank diagnostic, the Proca weight and PDG threshold, and the two-mode bound. |
-| [Cavity response](helmholtz-response.md) | The exact-to-lumped pole, the massive shift, the passive reflection bound, the KMS detailed-balance ratio, and the pole classification. |
-| [Helmholtz convergence](helmholtz-limit.md) | The exact duct-cavity condition, the lumped limit, the scalar realization, and the massive-scalar shift. |
-
-### Part II: the claims in their time
-
-| Page | What it shows |
-|---|---|
-| [Tesla resonator](tesla-resonator.md) | Coupled LC tanks exchanging energy; efficiency versus coupling and Q. No gain. |
-| [Schumann cavity](schumann-cavity.md) | Earth-ionosphere standing modes; the ideal 10.6 Hz and observed 7.8 Hz fundamental. |
-| [Kozyrev consistency](kozyrev-consistency.md) | The \(c_2\) arithmetic, the 1 AU delay, the \(1/r\) versus \(1/r^2\) conflict, and frame dragging. |
-
-### Part III: how the claims are tested
-
-| Page | What it shows |
-|---|---|
-| [Detection SNR](detection-snr.md) | Matched-filter sensitivity, threshold, and the \(1/\sqrt{T}\) improvement. |
-
-### Part IV: synthesis and open questions
-
-| Page | What it shows |
-|---|---|
-| [The convergence](convergence.md) | Certificate residuals, the four-record map, conditional mode counts, and the Helmholtz table. No canvas. |
-| [Holofractal identities](holofractal-identities.md) | PSU counts, the proton-radius near-hit, the critical-density identity, the entropy ratio, and the proton clock. No canvas. |
-| [Horizon thermodynamics](horizon-thermodynamics.md) | The horizon object, the exact H1-H4/H7 chain, the proton and Hubble numbers, and the QLF normalization comparison. No canvas. |
-| [Earth-return model](thread-integration.md) | The quasi-static, inductive, and radiated boundary-value expressions, their validity edges, and the matching efficiency. No canvas. |
-
-## How to read a lab page
-
-- **Interactive pages:** every parameter is a native range, checkbox, or button;
-  nothing requires pointer dragging. Open “Text summary and current values” to
-  read the numbers without the animation.
-- **Reduced motion:** if your system requests reduced motion, the animation
-  starts paused. “Step” advances one frame.
-- **Computational reports:** the tables and residuals are deterministic. Each
-  page gives the Python command and the source link.
-- **Static fallback:** each page links the matching PNG or derivation, so the
-  argument does not depend on JavaScript.
-
-## What this unlocks
-
-The pages make the models visible, not measured. The synthesis that places them
-together is [the convergence](../convergence.md); the problems none of them
-closes are in [the open questions](../open-questions.md). For the derivation
-chain itself, start at [the premise](../maxwell/index.md).
+[Lab 01 — Two polarizations: how many modes does light carry?](transverse-em-wave.md)

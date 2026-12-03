@@ -1,13 +1,22 @@
-# Interactive lab: Proca longitudinal mode
+# Lab 04 — The Proca cost: what would a third mode require?
 
-**Companion:** [Longitudinal modes: Proca mass, modern bounds, and the scalar claims](../maxwell/05-longitudinal-proca-bounds.md)
+**Claim:** [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum), [`light-scalar-field`](../claims/taxonomy.md#light-scalar-field) · **Status:** no evidence; strongly constrained · **Type:** interactive model · **What this lab tests:** the mass cost of a third mode.
+{: .lab-meta }
 
-**Claims touched:** [`longitudinal-vacuum`](../claims/taxonomy.md#longitudinal-vacuum),
-[`light-scalar-field`](../claims/taxonomy.md#light-scalar-field)
+## The question
 
-!!! warning "Toy model, not a measurement"
-    This canvas is a model diagnostic. It is not a measurement, fit, or
-    detection. The longitudinal weight is not a measured field amplitude.
+A third vacuum polarization is possible only if the photon has a mass. The cost
+is a mass gap, and the photon-mass bound is the strongest constraint in the
+argument. This lab shows the cost: the longitudinal weight for an assumed mass,
+and the mass a 100 MHz mode would require.
+
+## Predict
+
+Before moving the mass slider: at \(\omega=2\omega_0\), what is the longitudinal
+weight \(w=(\omega_0/\omega)^2\)? What photon mass would a 100 MHz longitudinal
+mode require, relative to the PDG bound?
+
+## The model
 
 <div class="lab" data-lab="proca-longitudinal">
 <div class="lab-stage">
@@ -15,6 +24,7 @@
 Two log-log plots: longitudinal weight versus frequency, and required photon
 mass versus frequency, with the PDG bound.
 </canvas>
+<p class="lab-caption">The longitudinal weight for an assumed Proca mass, and the mass a mode at a given frequency would require. Model output, not a measurement.</p>
 <p id="proca-desc" class="sr-only">
 The left plot shows how the model longitudinal weight grows at low frequency
 for a massive vector. The right plot shows the mass a longitudinal mode at a
@@ -38,8 +48,9 @@ given frequency would require, compared with the PDG bound.
 </div>
 </div>
 <div class="lab-legend">
-<span class="legend-f">selected mass</span>
+<span class="legend-accent">selected mass</span>
 <span class="legend-b">PDG bound</span>
+<span class="legend-e">selected frequency</span>
 </div>
 <p class="lab-readout" data-readout aria-live="polite"></p>
 <details class="lab-data">
@@ -59,7 +70,7 @@ given frequency would require, compared with the PDG bound.
 <noscript><p>JavaScript is disabled. See the static Proca figure and the derivation page below.</p></noscript>
 </div>
 
-## What the demo computes
+### What the model computes
 
 A Proca mass adds a cutoff to the dispersion,
 
@@ -84,34 +95,56 @@ m_\gamma=\frac{2\pi f\hbar}{c^2}.
 At 100 MHz that is about \(4.1\times10^{-7}\ \mathrm{eV}/c^2\), roughly
 \(4.1\times10^{11}\) times the PDG bound of \(10^{-18}\ \mathrm{eV}/c^2\).
 
-## What it does not show
+## What you are seeing
 
-- No detection: the curves are model constraints.
-- No universal field-amplitude ratio: \(w\) is a longitudinal projector weight,
-  not a measured longitudinal/transverse mix.
-- No claim that a medium effect is a new vacuum channel.
+The weight curve rises as the frequency approaches the cutoff and falls in the
+massless limit. The right-hand plot compares the required mass with the PDG
+bound; the 100 MHz marker sits far above the line. The vertical gap is the
+argument: the mass the mode would need is not a small correction to the bound.
 
-## Try this
+## Check
 
-1. Check “Massless photon.” The selected-weight curve sits at the bottom; the
-   longitudinal mode is absent.
-2. Press “100 MHz.” The right-hand marker moves to a required mass far above
-   the PDG line.
-3. Press “PDG bound.” The selected mass sits on the bound; the longitudinal
-   weight at 100 MHz is still negligible because the mass is so small.
+!!! question "Check"
+    The weight rises as \(\omega\to\omega_0\). Why is that not evidence for a
+    longitudinal mode? What mass does a 100 MHz mode require?
+
+??? note "Answer"
+    The weight is a model projector weight for an assumed nonzero mass. The
+    massless limit has \(w=0\), and the bound makes the cutoff tiny. A 100 MHz
+    mode would need about \(4.1\times10^{-7}\ \mathrm{eV}/c^2\), roughly
+    \(4.1\times10^{11}\) times the PDG bound. That is a mass cost, not a
+    detection.
+
+## What this establishes
+
+A third vacuum polarization costs a mass gap. The photon-mass bound leaves no
+room at laboratory frequencies, so a scalar claim must add a separate field or a
+medium rather than relabel the Maxwell modes. The bound and the null test are on
+[the Proca page](../maxwell/05-longitudinal-proca-bounds.md) and
+[the null-test protocol](../experiments/longitudinal-mode-null-test.md).
 
 ## Static fallback
 
 ![Proca dispersion and the mass required for a 100 MHz longitudinal mode](../figures/proca_dispersion.png#only-light)
-![Proca dispersion and the mass required for a 100 MHz longitudinal mode](../figures/proca_dispersion-dark.png#only-dark)
+![Proca dispersion and the mass required for a 100 MHz longitudinal mode (dark)](../figures/proca_dispersion-dark.png#only-dark)
 
-*The PNG is the reproducible static version; the canvas is an illustration, not
-a measurement.*
+*The PNG is the reproducible static version. Model output, not a measurement.*
+
+## What it does not show
+
+!!! warning "Model, not measurement"
+    This canvas is a model diagnostic. It is not a measurement, fit, or
+    detection. The longitudinal weight is not a measured field amplitude.
+
+The curves are model constraints, not a detection. The weight is a longitudinal
+projector fraction, not a measured longitudinal/transverse mix. A medium effect
+is not a new vacuum channel.
 
 ## References
 
-- [Longitudinal modes: Proca mass, modern bounds, and the scalar claims](../maxwell/05-longitudinal-proca-bounds.md)
+- [Longitudinal modes, Proca mass, and the bounds](../maxwell/05-longitudinal-proca-bounds.md)
 - [The longitudinal-mode null test](../experiments/longitudinal-mode-null-test.md)
-- [Proca dispersion diagram](../figures/proca_dispersion.png)
 - [Python source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/proca_dispersion.py)
-- [Interactive lab overview](index.md)
+
+**Previous:** [Lab 03 — Whittaker's two scalars](te-tm-decomposition.md) · **Next:** [Lab 05 — The near field](near-far-dipole.md)
+{: .lab-next }

@@ -1,17 +1,24 @@
-# Computational lab: the scalar-sector classification
+# Lab 06 — The scalar map: which object called “scalar” is which?
 
-**Companion:** [the scalar sector](../study/scalar-sector.md),
-[the Helmholtz lab](helmholtz-limit.md), and
-[the convergence](convergence.md)
+**Claim:** [`helmholtz-scalar-cavity`](../claims/taxonomy.md#helmholtz-scalar-cavity) · **Status:** established mathematics · **Type:** computational report · **What this lab tests:** the C1–C5 classification.
+{: .lab-meta }
 
-!!! warning "Computational report, not a measurement"
-    This page reports symbolic certificates and numerical tables. The
-    classification is plane-wave and mode-level; the Whittaker reconstruction
-    is exact for nonzero transverse wavevector; the Proca weight is a model
-    mass-term fraction. It is not a measurement of a scalar field, a
-    longitudinal vacuum mode, or a Tesla channel.
+## The question
 
-## The classification
+A document can invoke a “scalar” and mean four different things. The scalar
+question cannot be answered until the object is identified. This lab is the map:
+invariant content, independent modes, mass gap, and the detection signature for
+each object.
+
+## Predict
+
+Before reading the table: sort the gauge potential, Whittaker's two scalars, a
+Proca longitudinal mode, and an independent light scalar by independent mode
+count. Which add zero, and which add one?
+
+## The model
+
+### The classification
 
 The five rows are the invariant-content classification of
 [the scalar sector](../study/scalar-sector.md). The first two rows describe the
@@ -26,7 +33,7 @@ degrees of freedom; the fifth is a medium mode.
 | Independent light scalar | 1 | \(\mu c\) | a fifth force or \(\varphi F^2\) coupling |
 | Medium longitudinal | 1 | medium-dependent | a plasma or waveguide mode |
 
-## C1: null-wave invariants
+### C1: null-wave invariants
 
 For a plane wave with \(k^2=0\) and \(k\cdot\varepsilon=0\), the certificate
 gives
@@ -43,7 +50,7 @@ The longitudinal part of \(\mathbf A\) is pure gauge; the certificate reuses
 the gauge residuals from
 [`proofs/em_symbolic.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/em_symbolic.py).
 
-## C2: Whittaker reconstruction
+### C2: Whittaker reconstruction
 
 The basis \(\mathbf e_F=k^2\hat{\mathbf z}-k_z\mathbf k\) and
 \(\mathbf e_G=-\omega\,\mathbf k\times\hat{\mathbf z}\) has Gram determinant
@@ -64,7 +71,7 @@ The error is machine zero away from the degenerate axis. The determinant is
 the rank diagnostic: it goes to zero as \(\theta\to0\), where both basis
 vectors collapse. That is a coordinate choice, not a new mode.
 
-## C3: Proca longitudinal weight and the PDG threshold
+### C3: Proca longitudinal weight and the PDG threshold
 
 The longitudinal weight is \(w_L=\omega_0^2/\omega^2\). At twice the cutoff it
 is \(1/4\); it rises to one at the cutoff and vanishes in the massless limit.
@@ -90,14 +97,14 @@ f_0<2.417989\times10^{-4}\ \mathrm{Hz}
 A 100 MHz mode needs \(4.135667\times10^{-7}\ \mathrm{eV}/c^2\), about
 \(4.1\times10^{11}\) times the bound.
 
-## C4: the light-scalar operator
+### C4: the light-scalar operator
 
 The independent scalar has \(\omega^2=c^2k^2+\mu^2c^2\) and one mode. The
 operator \(\varphi F_{\mu\nu}F^{\mu\nu}\) has dimension five; the suppressed
 term \((\varphi/\Lambda)F_{\mu\nu}F^{\mu\nu}\) has dimension four. At zero
 coupling the quadratic form is block diagonal.
 
-## C5: the two-mode transfer bound
+### C5: the two-mode transfer bound
 
 For two passively coupled linear modes,
 
@@ -128,7 +135,8 @@ different model. The Lean anchor is
 *Left: the Proca weight \(\omega_0^2/\omega^2\) on log-log axes; the cutoff is
 at \(\omega/\omega_0=1\), and the massless limit is zero. Right: the Whittaker
 Gram determinant versus the angle from the Hertz axis; it collapses at the
-degenerate axis and is nonzero elsewhere. Both are model diagnostics.*
+degenerate axis and is nonzero elsewhere. Both are model diagnostics, not
+measurements.*
 
 ![Two-mode transfer efficiency and a passive fraction](../figures/coupled_modes.png#only-light)
 ![Two-mode transfer efficiency and a passive fraction (dark)](../figures/coupled_modes-dark.png#only-dark)
@@ -136,6 +144,35 @@ degenerate axis and is nonzero elsewhere. Both are model diagnostics.*
 *The solid curve is the two-mode efficiency
 \(4\kappa^2/(1+\kappa^2)^2\); the dashed curve is the different passive
 fraction \(1/(1+\kappa)\). The efficiency peaks at one at critical coupling.*
+
+## What you are seeing
+
+The first two rows of the classification add no independent mode: one is a
+gauge choice, the other a representation. The Proca row and the light-scalar row
+add one mode each, but they do so differently: a mass gap for the Proca mode, a
+new field for the light scalar. The medium row adds one only inside a medium.
+The figures make the two diagnostics visible: the Proca weight and the
+Whittaker rank determinant.
+
+## Check
+
+!!! question "Check"
+    The table assigns zero independent modes to \(A^\mu\) and to Whittaker's
+    \(F,G\), but one to the Proca mode. What distinguishes them?
+
+??? note "Answer"
+    Invariant content. The gauge potential has no gauge-invariant content for a
+    null wave, and Whittaker's \(F,G\) are a rank-two representation of the two
+    transverse modes. The Proca mode has a mass gap; the light scalar has a
+    separate field equation and coupling. The medium mode is a collective mode
+    that disappears in vacuum.
+
+## What this establishes
+
+Four vacuum objects carry the name “scalar”; a fifth is a medium mode. Only a
+mass term, a separate field, or a medium adds a mode. This is the map the rest
+of the course uses; the full classification is on
+[the scalar sector](../study/scalar-sector.md).
 
 ## Reproduce
 
@@ -157,19 +194,22 @@ The sources are
 and
 [`sims/coupled_modes.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/coupled_modes.py).
 
-## What the calculation assumes
+## What it does not show
 
-- Four-dimensional Minkowski space with signature \((+,-,-,-)\).
-- A plane-wave mode; the Whittaker reconstruction is for a fixed axis with
-  \(k_T\neq0\).
-- The Proca mass parameter \(m_\gamma\); the light scalar has its own mass and
-  a dimension-five coupling.
-- The two-mode bound is a two-port passive linear model.
+!!! warning "Model, not measurement"
+    This page reports symbolic certificates and numerical tables. It is not a measurement
+    of a scalar field, a longitudinal vacuum mode, or a Tesla channel.
+
+The calculation assumes four-dimensional Minkowski space with signature
+\((+,-,-,-)\); a plane-wave mode; the Whittaker reconstruction for a fixed axis
+with \(k_T\neq0\); the Proca mass parameter \(m_\gamma\); a light scalar with
+its own mass and a dimension-five coupling; and a two-port passive linear model
+for the two-mode bound.
 
 The open conditions are the continuum Whittaker existence theorem (gap G6), a
 physical scalar sector with the stated boundary conditions, and a third port or
-gain for a Tesla scalar channel. The lab reports the algebra and the numerical
-tables; it does not close those conditions.
+gain for a Tesla scalar channel. This lab reports the algebra and the tables; it
+does not close them.
 
 ## References
 
@@ -177,3 +217,6 @@ tables; it does not close those conditions.
 - [The Helmholtz convergence lab](helmholtz-limit.md)
 - [The convergence](convergence.md)
 - [Simulation review](../figures/simulations.md)
+
+**Previous:** [Lab 05 — The near field](near-far-dipole.md) · **Next:** [Lab 07 — The cavity response](helmholtz-response.md)
+{: .lab-next }

@@ -1,18 +1,24 @@
-# Computational lab: the horizon object and its thermodynamic chain
+# Lab 15 — Horizon thermodynamics: is the thermal face a theorem?
 
-**Companion:** [the holofractographic universe](../study/holofractographic-universe.md),
-[the holofractal identities lab](holofractal-identities.md), and
-[the convergence](convergence.md)
+**Record:** Haramein/PSU horizon object · **Status:** exact algebra given the PSU definitions; horizon KMS is a model identification · **Type:** computational report · **What this lab tests:** the thermal face and the sub-Planck domain.
+{: .lab-meta }
 
-!!! warning "Computational report, not a measurement"
-    This page reports a symbolic certificate and a numerical table. The chain
-    is exact algebra given the PSU definitions and the proton-radius relation;
-    the proton-radius relation is an empirical near-hit. It is not a
-    measurement of a proton, a vacuum medium, or a gravitational screen. The
-    QLF comparison is a comparison of fixed normalizations, not empirical
-    evidence.
+## The question
 
-## The horizon object
+The horizon object is a surface count and a volume count. Its chain of identities
+is exact given the PSU definitions, but the thermal bridge is a model
+identification. This lab asks what is theorem, what is identity, and what is
+model; it also shows the sub-Planck theorem that fixes the domain.
+
+## Predict
+
+Before reading the chain table: which rows are exact identities, and which
+depend on the proton-radius relation? Are the QLF and PSU normalizations the
+same constant?
+
+## The model
+
+### The horizon object
 
 For a sphere of radius \(r\), with a Planck spherical unit of radius
 \(l_r=l_P/2\),
@@ -33,7 +39,7 @@ The surface count \(\eta\) and the volume count \(R\) are one object. The mass,
 the proton relation, the critical density, the entropy, and the characteristic
 time are evaluations of it.
 
-## The chain
+### The chain
 
 All residuals are zero under the PSU definitions, the factor-2-corrected
 proton branch \(r_p=4l_Pm_l/m_p\), and the Planck relations
@@ -68,7 +74,7 @@ so \(t_p=4t_C\). The Hawking period is
 \(\beta_H=8\pi Gm_p/c^3=1.041313\times10^{-61}\ {\rm s}\), and
 \(t_p\beta_H=64\pi^2t_P^2\).
 
-## The proton chain
+### The proton chain
 
 For the CODATA 2018 radius \(r_p=0.8414\) fm,
 
@@ -87,7 +93,7 @@ identity is \(\gamma=2/\alpha_G=r_p/r_{S,p}\), and the measured radius gives a
 slightly different \(1/(2\phi^2)\). The spread is the empirical content, not a
 failure of the algebra.
 
-## The Hubble chain
+### The Hubble chain
 
 With \(r_H=c/H_0\) and \(H_0=67.4\ {\rm km\,s^{-1}\,Mpc^{-1}}\),
 
@@ -106,7 +112,7 @@ The identity relocates the vacuum-catastrophe ratio into the surface count
 \(\eta_H\). It is exact algebra; a microscopic derivation of the dilution is
 open.
 
-## The QLF comparison
+### The QLF comparison
 
 The PSU count-to-entropy ratio is \(16/\pi\); the QLF one-bit count-to-BH ratio
 is \(4\log2\); the Bekenstein normalization is one.
@@ -145,7 +151,37 @@ refute the algebra; it fixes its domain.
 
 *Left: the three fixed count-to-entropy normalizations on a logarithmic scale.
 Right: the QLF sub-Planck ratio \(r_S/r_C=2\mu^2\) versus \(\mu\); the proton
-lies far on the Compton side, below the crossing at \(\mu^2=1/2\).*
+lies far on the Compton side, below the crossing at \(\mu^2=1/2\). Model
+output, not a measurement.*
+
+## What you are seeing
+
+The chain residuals are zero; the algebra closes. The three \(\gamma\) values
+differ by the proton-radius near-hit, which is the empirical content. The
+normalizations are not the same constant: Bekenstein, QLF, and PSU are three
+fixed conventions. The sub-Planck theorem fixes the domain: the proton is not a
+Schwarzschild hole at its charge radius.
+
+## Check
+
+!!! question "Check"
+    The sub-Planck theorem says the proton is not a Schwarzschild hole at its
+    charge radius. Does that refute the algebra?
+
+??? note "Answer"
+    No; it fixes the domain. The exact ratio \(\gamma=r_p/r_{S,p}\) survives as a
+    dimensionless comparison of scales, while a literal horizon-boost reading at
+    the proton radius is excluded. The theorem does not refute the algebra; it
+    says where the algebra applies.
+
+## What this establishes
+
+The horizon object is exact algebra and fixed normalizations, not a new scalar
+degree of freedom. The KMS and area-law structure is standard; the bridge from
+the Gibbs state to the horizon state is a model identification. A horizon KMS
+theorem (A3) would promote that bridge to a theorem; this lab does not do so.
+The full status table is on
+[the holofractographic page](../study/holofractographic-universe.md#what-is-identity-what-is-empirical-what-is-open).
 
 ## Reproduce
 
@@ -161,22 +197,23 @@ The sources are
 and
 [`sims/horizon_thermodynamics.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/horizon_thermodynamics.py).
 
-## What the calculation assumes
+## What it does not show
 
-- The PSU radius is half the Planck length, \(l_r=l_P/2\).
-- The surface count uses the equatorial disk \(\pi l_r^2\); the volume count
-  uses the sphere \(\frac{4}{3}\pi l_r^3\).
-- The proton branch is the factor-2-corrected one, matching the paper's own
-  numerical mass.
-- The proton radius relation \(r_p=4\bar\lambda_p\) is evaluated at the
-  measured radii, not derived.
-- H5 and H6 are the thermodynamic face of the object; the bridge from the
-  screen/Gibbs state to the horizon state is a model identification.
+!!! warning "Model, not measurement"
+    This page reports a symbolic certificate and a numerical table. It is not a
+    measurement of a proton, a vacuum medium, or a gravitational screen. The QLF
+    comparison is a comparison of fixed normalizations, not empirical evidence.
+
+The calculation assumes the PSU radius is half the Planck length; the surface
+count uses the equatorial disk and the volume count the sphere; the proton
+branch is the factor-2-corrected one; the proton-radius relation is evaluated at
+the measured radii, not derived; and H5/H6 are the thermodynamic face of the
+object, with the screen/Gibbs-to-horizon bridge a model identification.
 
 The open conditions are a microscopic derivation of the dilution \(\eta_H\), a
 dynamical derivation of \(r_p=4\bar\lambda_p\), a derivation of the screen
-entropy, and a KMS theorem for the horizon state. QLF has no modular-flow or
-KMS content and is not cited for H6.
+entropy, and a KMS theorem for the horizon state. QLF has no modular-flow or KMS
+content and is not cited for H6.
 
 ## References
 
@@ -184,9 +221,6 @@ KMS content and is not cited for H6.
 - [The holofractal identities lab](holofractal-identities.md)
 - [The convergence](convergence.md)
 - [The QLF crosswalk](../analysis/qlf/index.md)
-- N. Haramein, "Quantum Gravity and the Holographic Mass," *Physical Review &
-  Research International* 3(4), 270-292 (2013).
-- N. Haramein and A. Val Baker, "Resolving the Vacuum Catastrophe: A
-  Generalized Holographic Approach," *Journal of High Energy Physics,
-  Gravitation and Cosmology* 5(2), 412-424 (2019).
-  [doi:10.4236/jhepgc.2019.52023](https://doi.org/10.4236/jhepgc.2019.52023).
+
+**Previous:** [Lab 14 — Horizon identities](holofractal-identities.md) · **Next:** [Lab 16 — The convergence](convergence.md)
+{: .lab-next }

@@ -305,7 +305,7 @@ export function mount(root) {
       view.invalidate();
       readoutValues();
     },
-    (value) => `1e${value.toFixed(1)} eV/c²`,
+    (value) => `10^${value.toFixed(1)} eV/c²`,
   );
   bindRange(
     root,
@@ -315,7 +315,7 @@ export function mount(root) {
       view.invalidate();
       readoutValues();
     },
-    (value) => `1e${value.toFixed(1)} Hz`,
+    (value) => `10^${value.toFixed(1)} Hz`,
   );
   bindCheckbox(root, "massless", (checked) => {
     state.massless = checked;
@@ -329,7 +329,7 @@ export function mount(root) {
     const input = $(root, '[data-control="frequency-log"]');
     const output = $(root, '[data-output="frequency-log"]');
     if (input) input.value = "8";
-    if (output) output.value = "1e8.0 Hz";
+    if (output) output.value = "10^8.0 Hz";
     view.invalidate();
     readoutValues();
   });
@@ -341,7 +341,7 @@ export function mount(root) {
     const masslessInput = $(root, '[data-control="massless"]');
     const massOutput = $(root, '[data-output="mass-log"]');
     if (masslessInput) masslessInput.checked = false;
-    if (massOutput) massOutput.value = "1e-18.0 eV/c²";
+    if (massOutput) massOutput.value = "10^-18.0 eV/c²";
     view.invalidate();
     readoutValues();
   });
@@ -357,8 +357,8 @@ export function mount(root) {
     const frequencyOutput = $(root, '[data-output="frequency-log"]');
     if (frequencyInput) frequencyInput.value = "8";
     if (masslessInput) masslessInput.checked = false;
-    if (massOutput) massOutput.value = "1e-12.0 eV/c²";
-    if (frequencyOutput) frequencyOutput.value = "1e8.0 Hz";
+    if (massOutput) massOutput.value = "10^-12.0 eV/c²";
+    if (frequencyOutput) frequencyOutput.value = "10^8.0 Hz";
     view.invalidate();
     readoutValues();
   });

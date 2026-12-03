@@ -137,7 +137,7 @@ The [glossary](study/glossary.md) has the longer definitions.
 Elsewhere these results are linked, not restated. A local number appears only
 when it is doing local work.
 
-## Three reading paths
+## Four reading paths
 
 1. **Linear:** Start here → Part I → Part II → Part III → Part IV. This is the
    intended order.
@@ -147,6 +147,10 @@ when it is doing local work.
 3. **Evidence-first:** [ten claims](claims/index.md) →
    [experiments](experiments/index.md) → [formal proofs](formal/index.md) →
    [open questions](open-questions.md).
+4. **Lab-first:** [the lab course](lab/index.md) →
+   [Lab 01](lab/transverse-em-wave.md) →
+   [Lab 06](lab/scalar-sector.md) → [Lab 16](lab/convergence.md). The course
+   follows the scalar question from the mode count to the record map.
 
 ## What this site does not claim
 

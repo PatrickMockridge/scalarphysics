@@ -49,6 +49,7 @@ markdown_extensions:
   - md_in_html
   - pymdownx.arithmatex:
       generic: true
+  - pymdownx.details
   - pymdownx.superfences
   - toc:
       permalink: true
@@ -103,24 +104,29 @@ nav:
           - Scalar hypotheses: formal/scalar-hypotheses.md
           - Kozyrev reconstruction: formal/kozyrev.md
           - Limits: formal/limits.md
-      - The lab:
-          - Overview: lab/index.md
-          - Transverse EM wave: lab/transverse-em-wave.md
-          - Gauge invariance: lab/gauge-invariance.md
-          - Whittaker TE/TM: lab/te-tm-decomposition.md
-          - Proca longitudinal mode: lab/proca-longitudinal.md
-          - Near/far dipole: lab/near-far-dipole.md
-          - Scalar-sector classification: lab/scalar-sector.md
-          - Cavity response: lab/helmholtz-response.md
-          - Helmholtz convergence: lab/helmholtz-limit.md
-          - Holofractal identities: lab/holofractal-identities.md
-          - Horizon thermodynamics: lab/horizon-thermodynamics.md
-          - Tesla resonator: lab/tesla-resonator.md
-          - Schumann cavity: lab/schumann-cavity.md
-          - Detection SNR: lab/detection-snr.md
-          - Kozyrev consistency: lab/kozyrev-consistency.md
-          - The convergence: lab/convergence.md
-          - Thread integration: lab/thread-integration.md
+      - "The lab: a guided course in the scalar question":
+          - Course map: lab/index.md
+          - "Act I — What the equations permit":
+              - "Lab 01 — Two polarizations": lab/transverse-em-wave.md
+              - "Lab 02 — Gauge is not a mode": lab/gauge-invariance.md
+              - "Lab 03 — Whittaker's two scalars": lab/te-tm-decomposition.md
+              - "Lab 04 — The Proca cost": lab/proca-longitudinal.md
+              - "Lab 05 — Near field": lab/near-far-dipole.md
+          - "Act II — The scalar map and the response":
+              - "Lab 06 — The scalar map": lab/scalar-sector.md
+              - "Lab 07 — The cavity response": lab/helmholtz-response.md
+              - "Lab 08 — Exact to lumped": lab/helmholtz-limit.md
+          - "Act III — The records and the test":
+              - "Lab 09 — Two-mode transfer": lab/tesla-resonator.md
+              - "Lab 10 — The Schumann cavity": lab/schumann-cavity.md
+              - "Lab 11 — The earth-return anchor": lab/thread-integration.md
+              - "Lab 12 — A null test": lab/detection-snr.md
+          - "Act IV — Time and the horizon":
+              - "Lab 13 — Kozyrev's arithmetic": lab/kozyrev-consistency.md
+              - "Lab 14 — Horizon identities": lab/holofractal-identities.md
+              - "Lab 15 — Horizon thermodynamics": lab/horizon-thermodynamics.md
+          - "Act V — The synthesis":
+              - "Lab 16 — The convergence": lab/convergence.md
   - "Part IV — Synthesis and open questions":
       - "The cavity response: the theorem": study/helmholtz-response.md
       - "The convergence: one argument": convergence.md

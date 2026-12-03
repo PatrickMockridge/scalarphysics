@@ -1,18 +1,25 @@
-# Computational lab: the Helmholtz exact-to-lumped limit
+# Lab 08 — Exact to lumped: how good is the approximation?
 
-**Companion:** [The cavity response](helmholtz-response.md),
-[The convergence](../convergence.md), and
-[time, proper time, and the scalar sectors](../study/time-and-scalar-sectors.md).
-The passive bound and the KMS face of the same response are on the
-cavity-response lab.
+**Claim:** [`helmholtz-scalar-cavity`](../claims/taxonomy.md#helmholtz-scalar-cavity) · **Status:** established mathematics · **Type:** computational report · **What this lab tests:** the exact-to-lumped condition and the scalar realization.
+{: .lab-meta }
 
-!!! warning "Computational report, not a measurement"
-    This page reports a theorem and its numerical certificate. The theorem is
-    field-agnostic: it holds for acoustic pressure and for an independent
-    scalar field with the same boundary conditions. The table is the
-    certificate, not a measurement of a scalar field or a resonator.
+## The question
+
+The cavity response is only useful if its lumped approximation is controlled.
+The exact condition is \(x\tan x=\alpha\); the lumped model is \(x^2=\alpha\).
+How good is the approximation, and what does the scalar realization add? This
+lab shows the first-order error and the mass shift that would make the scalar
+case falsifiable.
+
+## Predict
+
+Before reading the convergence table: is the relative error first order or
+second order in \(\alpha\)? Does a massive scalar increase or decrease the
+finite-length correction?
 
 ## The model
+
+### The cavity model
 
 A cavity of volume \(V\) and sound speed \(c\) is connected to the exterior by a
 one-dimensional neck of length \(L\), area \(S\), and density \(\rho\). The
@@ -32,7 +39,7 @@ x^2=\alpha,
 \omega_0=c\sqrt{\frac{S}{LV}}.
 \]
 
-## The theorem
+### The theorem
 
 The exact condition has the expansion
 
@@ -64,7 +71,7 @@ The symbolic certificate is
 It reports a residual of zero through the retained order and a leading
 coefficient of \(-1/6\).
 
-## The scalar realization
+### The scalar realization
 
 The condition is field-agnostic. The derivation uses the one-dimensional wave
 equation in the neck, a Neumann cavity, a Dirichlet aperture, the lumped
@@ -102,7 +109,7 @@ Neumann cavity walls and a Dirichlet aperture.
 The symbolic certificate is
 [`proofs/scalar_helmholtz.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/scalar_helmholtz.py).
 
-## The massive scalar
+### The massive scalar
 
 For a massive scalar, \(\partial_\mu\partial^\mu\phi-\mu^2\phi=0\), the neck
 wavenumber is
@@ -147,9 +154,9 @@ The numerical certificate uses the geometry \(V=2\) L, \(L=5\) cm, neck radius
 *Left: the massless exact-to-lumped error against \(\alpha\), with the
 \(\alpha/6\) line. Right: the massive correction against \(\beta=\mu L\), with
 the predicted suppression. The mass leaves the leading frequency and suppresses
-the finite-length correction.*
+the finite-length correction. Model output, not a measurement.*
 
-## The numerical convergence
+### The numerical convergence
 
 The script solves \(x\tan x=\alpha\) on the first branch and compares the exact
 root with \(\sqrt{\alpha}\). The fitted slopes are \(0.999177\) against
@@ -169,9 +176,10 @@ root with \(\sqrt{\alpha}\). The fitted slopes are \(0.999177\) against
 ![Relative frequency error of the lumped Helmholtz model versus alpha (dark)](../figures/helmholtz_limit-dark.png#only-dark)
 
 *The points are the exact numerical error; the dashed line is \(\alpha/6\). The
-error is first order in \(\alpha\), so the convergence is linear, not quadratic.*
+error is first order in \(\alpha\), so the convergence is linear, not quadratic.
+Model output, not a measurement.*
 
-## A geometry check
+### A geometry check
 
 For \(V=2\) L, \(L=5\) cm, neck radius \(a=1.5\) cm, and \(c=343\) m/s:
 
@@ -183,6 +191,34 @@ The exact first-mode frequency is 144.712 Hz and the lumped value is 145.138 Hz.
 The relative error is \(-0.2936\%\), consistent with \(-\alpha/6=-0.2945\%\).
 There is no end correction, radiation, or viscothermal loss in the model.
 
+## What you are seeing
+
+The error is first order in \(\alpha\), not second: the lumped model is a
+controlled approximation with a known leading coefficient, not an uncontrolled
+fit. The mass suppresses the correction and adds a cutoff; the suppression is
+the scalar signature. The geometry check shows the coefficient at a concrete
+size.
+
+## Check
+
+!!! question "Check"
+    The same condition holds for acoustic pressure and for an independent scalar
+    field. What does that prove, and what does it not prove?
+
+??? note "Answer"
+    It proves that the condition depends on the wave equation, the boundary
+    conditions, the lumped compliance, and the impedance ratio, not on the gas
+    equation of state. It does not prove that a physical scalar sector exists,
+    that it couples, or that a conducting cavity realizes it. The scalar
+    realization is conditional on the stated boundary conditions and a coupling.
+
+## What this establishes
+
+The strongest mathematical room the scalar claim gets in Act II is a conditional
+theorem plus a falsifiable mass shift: a massive scalar cavity has a cutoff and a
+suppressed correction; a massless scalar does not. The theorem is on
+[the cavity-response page](../study/helmholtz-response.md).
+
 ## Reproduce
 
 ```bash
@@ -193,31 +229,25 @@ uv run pytest -q tests/test_proofs_helmholtz.py tests/test_sims_helmholtz_limit.
 The numerical table and the figure are deterministic. The source is
 [`sims/helmholtz_limit.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/helmholtz_limit.py).
 
-## What the theorem covers
+## What it does not show
 
-- Acoustic pressure with Neumann cavity walls and a Dirichlet aperture.
-- An independent scalar field with the same boundary conditions.
-- A massive scalar, with the mass shift, cutoff, and suppressed correction.
-- The exact-to-lumped limit and the numerical certificate.
+!!! warning "Model, not measurement"
+    This page reports a theorem and its numerical certificate. It is not a
+    measurement of a scalar field or a resonator.
 
-The theorem does not model end corrections, radiation, or viscothermal losses;
-those are separate boundary-layer terms. The existence of a physical scalar
-sector with the stated boundary conditions and a coupling is the empirical
-question. The conducting-cavity electrostatic potential is a different
-boundary-value problem and is not claimed.
+The theorem covers acoustic pressure with Neumann walls and a Dirichlet
+aperture; an independent scalar field with the same boundary conditions; a
+massive scalar with the shift, cutoff, and suppressed correction; and the
+exact-to-lumped limit. It does not model end corrections, radiation, or
+viscothermal losses. The existence of a physical scalar sector with the stated
+boundary conditions and a coupling is the empirical question. The
+conducting-cavity electrostatic potential is a different boundary-value problem
+and is not claimed.
 
 The resonator is a scalar clock in the precise sense that its frequency is a
 scalar rate of the cavity mode. The ADM lapse is a separate geometric rate; the
-thermal time of the state is a third. The three are linked by the mathematics
-of a scalar rate, not by an identity of the fields.
-
-## What remains empirical
-
-The theorem is conditional on the boundary conditions and on the existence of a
-physical scalar sector. The mass shift \(c^2\mu^2\) is a falsifiable signature:
-a massive scalar cavity has a cutoff and a suppressed correction; a massless
-scalar does not. The end correction, radiation, and loss terms are separate
-corrections that this model omits.
+thermal time of the state is a third. The three are linked by the mathematics of
+a scalar rate, not by an identity of the fields.
 
 ## References
 
@@ -225,3 +255,6 @@ corrections that this model omits.
 - [Time, proper time, and the scalar sectors](../study/time-and-scalar-sectors.md)
 - [The convergence lab report](convergence.md)
 - [Simulation review](../figures/simulations.md)
+
+**Previous:** [Lab 07 — The cavity response](helmholtz-response.md) · **Next:** [Lab 09 — Two-mode transfer](tesla-resonator.md)
+{: .lab-next }

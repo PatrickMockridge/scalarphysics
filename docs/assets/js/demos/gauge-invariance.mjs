@@ -8,7 +8,7 @@ import {
   setReadout,
   setText,
 } from "../lib/dom.mjs";
-import { TAU, formatFixed } from "../lib/math.mjs";
+import { TAU, formatExp, formatFixed } from "../lib/math.mjs";
 import { gaugeRepresentatives } from "../lib/physics.mjs";
 import { readPalette, watchTheme } from "../lib/theme.mjs";
 
@@ -205,15 +205,16 @@ export function mount(root) {
     const values = diagnostics();
     setText(root, "gauge-amplitude", formatFixed(state.gaugeAmplitude, 2));
     setText(root, "e0", formatFixed(state.e0, 2));
-    setText(root, "d-e", values.maxE.toExponential(2));
-    setText(root, "d-cb", values.maxB.toExponential(2));
+    setText(root, "d-e", formatExp(values.maxE, 2));
+    setText(root, "d-cb", formatExp(values.maxB, 2));
     setText(root, "d-phi", formatFixed(values.maxPhi, 3));
     setText(root, "d-az", formatFixed(values.maxAz, 3));
     setReadout(
       root,
-      `λ_A = ${formatFixed(state.gaugeAmplitude, 2)} · max |ΔE| = ${values.maxE.toExponential(
-        1,
-      )} · max |ΔcB| = ${values.maxB.toExponential(1)} · potentials differ by ${formatFixed(
+      `λ_A = ${formatFixed(state.gaugeAmplitude, 2)} · max |ΔE| = ${formatExp(
+        values.maxE,
+        2,
+      )} · max |ΔcB| = ${formatExp(values.maxB, 2)} · potentials differ by ${formatFixed(
         values.maxPhi,
         2,
       )}`,

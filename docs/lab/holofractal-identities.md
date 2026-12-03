@@ -1,15 +1,24 @@
-# Computational lab: the holofractal identities
+# Lab 14 — Horizon identities: what is exact, what is empirical?
 
-**Companion:** [the holofractographic universe](../study/holofractographic-universe.md)
-and [the convergence](../convergence.md)
+**Record:** Haramein/PSU horizon identities · **Status:** exact algebra given the PSU definitions; one empirical near-hit · **Type:** computational report · **What this lab tests:** identity versus empirical regularity.
+{: .lab-meta }
 
-!!! warning "Computational report, not a measurement"
-    This page reports a symbolic certificate and a numerical table. The
-    identities are exact given the PSU definitions; the proton-radius relation
-    is an empirical near-hit. It is not a measurement of a proton, a vacuum
-    medium, or a gravitational screen.
+## The question
+
+The holofractographic record is a chain of exact identities plus one numerical
+near-hit. The scalar question is not whether the algebra closes; it is what the
+algebra establishes. This lab separates the exact identities from the empirical
+regularity and asks whether the dilution is derived or relocated.
+
+## Predict
+
+Before reading the density table: is \(\rho_l/\eta_H\) exactly the critical
+density, approximately it, or not at all? Is the proton-radius relation
+\(r_p=4\bar\lambda_p\) derived or evaluated?
 
 ## The model
+
+### The model
 
 A Planck spherical unit has radius \(l_r=l_P/2\), volume
 \(V_{ls}=\frac{4}{3}\pi l_r^3\), and equatorial area
@@ -35,7 +44,7 @@ m_p=2\frac{\eta}{R}m_l=2\phi m_l,
 The 2013 paper prints \(m_p'=(\eta/R)m_l\); its own numerical proton mass
 requires the factor two. The certificate uses the corrected branch.
 
-## The proton table
+### The proton table
 
 The predicted radius is \(r_p'=4l_Pm_P/m_p=0.841236\) fm. The table evaluates
 the relation at three measured radii.
@@ -51,7 +60,7 @@ The gravitational coupling is
 \(4\phi^2=(m_p/m_l)^2\) is exact; the table's variation is the radius relation,
 not a variation of the coupling.
 
-## The critical-density table
+### The critical-density table
 
 With \(r_H=c/H_0\), \(H_0=67.4\) km s\(^{-1}\) Mpc\(^{-1}\), and
 \(\eta_H=16r_H^2/l_P^2\):
@@ -73,7 +82,7 @@ rounding. The standard vacuum-catastrophe ratio is
 count is \(1.1538\times10^{123}\). The identity relocates the ratio into the
 surface count; it does not derive the dilution.
 
-## Entropy and time
+### Entropy and time
 
 For the CODATA 2018 proton radius,
 
@@ -115,7 +124,36 @@ table is the proton-radius near-hit. The chain and the QLF comparison are in
 *Left: the measured proton radius divided by the reduced Compton wavelength,
 against the value four. Right: the PSU density, the QFT vacuum density, the
 holographic density \(\rho_l/\eta_H\), and the Friedmann critical density on a
-logarithmic scale. The identity is the match between the last two bars.*
+logarithmic scale. The identity is the match between the last two bars. Model
+output, not a measurement.*
+
+## What you are seeing
+
+The proton ratio sits near four, with the 2014 radius the outlier; the coupling
+column is constant, so the variation is the radius relation, not a varying
+coupling. The density bars show the match between \(\rho_l/\eta_H\) and
+\(\rho_{\rm crit}\). The match is exact given the definitions; the dilution
+\(\eta_H\) is the input, not the output.
+
+## Check
+
+!!! question "Check"
+    The identity \(\rho_l/\eta_H=\rho_{\rm crit}\) is exact. Why is that not a
+    derivation of the vacuum energy?
+
+??? note "Answer"
+    It relocates the ratio into the surface count. The dilution \(\eta_H\) and
+    the proton-radius relation remain empirical or open; the algebra does not
+    supply a mechanism. An identity can be exact and still not derive the
+    quantity it relates.
+
+## What this establishes
+
+The holofractal identities are exact algebra given the PSU definitions and one
+empirical near-hit. They add no scalar mode and do not derive the dilution. This
+is the identity-versus-empirical distinction the thermal face needs; the full
+status table is on
+[the holofractographic page](../study/holofractographic-universe.md).
 
 ## Reproduce
 
@@ -131,22 +169,22 @@ The source is
 The symbolic certificate is
 [`proofs/holofractal_identities.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/proofs/holofractal_identities.py).
 
-## What the calculation assumes
+## What it does not show
 
-- The PSU radius is half the Planck length, \(l_r=l_P/2\). This convention
-  produces the factors 2 and 4.
-- The surface count uses the equatorial disk \(\pi l_r^2\); the volume count
-  uses the sphere \(\frac{4}{3}\pi l_r^3\).
-- The proton branch is the factor-2-corrected one, matching the paper's own
-  numerical mass.
-- The cosmological radius is the Hubble radius \(r_H=c/H_0\), and the density
-  is the flat Friedmann critical density.
-- The proton radius relation is evaluated at the measured radii, not derived.
+!!! warning "Model, not measurement"
+    This page reports a symbolic certificate and a numerical table. It is not a
+    measurement of a proton, a vacuum medium, or a gravitational screen.
+
+The calculation assumes the PSU radius is half the Planck length; the surface
+count uses the equatorial disk and the volume count the sphere; the proton
+branch is the factor-2-corrected one; the cosmological radius is the Hubble
+radius; and the proton-radius relation is evaluated at the measured radii, not
+derived.
 
 The open conditions are a microscopic derivation of the dilution \(\eta_H\), a
 dynamical derivation of \(r_p=4\bar\lambda_p\), and a physical realization of
-the PSU medium. The lab reports the algebra and the numerical residuals; it
-does not close those conditions.
+the PSU medium. This lab reports the algebra and the residuals; it does not
+close them.
 
 ## References
 
@@ -155,9 +193,6 @@ does not close those conditions.
 - [The convergence](../convergence.md)
 - [The Helmholtz convergence lab](helmholtz-limit.md)
 - [Simulation review](../figures/simulations.md)
-- N. Haramein, "Quantum Gravity and the Holographic Mass," *Physical Review &
-  Research International* 3(4), 270-292 (2013).
-- N. Haramein and A. Val Baker, "Resolving the Vacuum Catastrophe: A
-  Generalized Holographic Approach," *Journal of High Energy Physics,
-  Gravitation and Cosmology* 5(2), 412-424 (2019).
-  [doi:10.4236/jhepgc.2019.52023](https://doi.org/10.4236/jhepgc.2019.52023).
+
+**Previous:** [Lab 13 — Kozyrev's arithmetic](kozyrev-consistency.md) · **Next:** [Lab 15 — Horizon thermodynamics](horizon-thermodynamics.md)
+{: .lab-next }

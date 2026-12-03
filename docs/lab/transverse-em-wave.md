@@ -1,12 +1,22 @@
-# Interactive lab: transverse electromagnetic wave
+# Lab 01 — Two polarizations: how many modes does light carry?
 
-**Companion:** [Heaviside, Hertz, and the four equations](../maxwell/02-heaviside-hertz-four-equations.md)
+**Claim:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition) · **Status:** established mathematics · **Type:** interactive model · **What this lab tests:** the two-mode baseline.
+{: .lab-meta }
 
-**Claims touched:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition)
+## The question
 
-!!! warning "Toy model, not a measurement"
-    This canvas is a browser schematic. It is not a measurement, fit, or
-    detection, and it does not show a scalar or longitudinal mode.
+Every scalar claim is measured against a count: how many independent modes does
+a massless field carry? This lab fixes the baseline. The wave is ordinary
+transverse electromagnetism; the crest count is the visible witness of the mode
+count.
+
+## Predict
+
+Before moving the wavelength slider: if you halve the wavelength, what happens
+to the number of crests in the fixed window? Does the wave gain a component
+along the propagation direction?
+
+## The model
 
 <div class="lab" data-lab="transverse-wave">
 <div class="lab-stage">
@@ -14,6 +24,7 @@
 E oscillates vertically, cB oscillates into the page, and both are transverse
 to the propagation direction.
 </canvas>
+<p class="lab-caption">A plane wave with E and cB transverse to the propagation direction. Model output, not a measurement.</p>
 <p id="tw-desc" class="sr-only">
 A three-dimensional schematic of a plane wave propagating to the right. The
 electric field oscillates in one transverse direction; the magnetic field
@@ -32,7 +43,7 @@ oscillates in the other, with the two in phase.
 <label class="lab-control-row"><input type="checkbox" data-control="show-b" checked> Show cB</label>
 <div class="lab-buttons">
 <button type="button" data-action="play">Play</button>
-<button type="button" data-action="step">Step phase</button>
+<button type="button" data-action="step">Step</button>
 <button type="button" data-action="reset">Reset</button>
 </div>
 </div>
@@ -57,7 +68,7 @@ oscillates in the other, with the two in phase.
 <noscript><p>JavaScript is disabled. Use the derivation page and its equations below; no dynamic value is required.</p></noscript>
 </div>
 
-## What the demo computes
+### What the model computes
 
 In display units with \(c=1\),
 
@@ -71,32 +82,46 @@ The phase marker moves with the wave; the animation is time-compressed so the
 motion is visible. The two curves are in phase and both are perpendicular to
 the propagation direction.
 
+## What you are seeing
+
+The fixed window shows the crest count; the phase marker shows the propagation.
+At every setting, the electric and magnetic fields remain perpendicular to the
+propagation direction. There is no component along that direction to find.
+
+## Check
+
+!!! question "Check"
+    Set the wavelength to 12, then to 6. What happens to the crest count and to
+    the wavenumber \(k\)? Then set the amplitude to zero: do the fields vanish
+    while the phase marker remains?
+
+??? note "Answer"
+    Halving the wavelength doubles the crest count and doubles
+    \(k=2\pi/\lambda\); the probe oscillates twice as fast. At zero amplitude
+    the fields vanish, while the marker remains as a guide. Throughout,
+    \(\mathbf k\cdot\mathbf E=0\): the wave is transverse.
+
+## What this establishes
+
+A massless plane wave has two transverse polarizations and no longitudinal
+component. This is the count every scalar claim must match or beat. See
+[the scalar sector](../study/scalar-sector.md) and
+[Whittaker's two scalars](../maxwell/04-whittaker-two-scalars.md).
+
 ## What it does not show
 
-- No longitudinal component: \(\mathbf k\cdot\mathbf E=0\).
-- No scalar potential, gauge choice, or medium effect.
-- No measurement of an amplitude or a speed.
+!!! warning "Model, not measurement"
+    This is a browser schematic of a plane wave. It is not a measurement, fit,
+    or detection, and it does not show a scalar or longitudinal mode.
 
-The time-compressed animation is a visual aid, not a claim about the displayed
-speed.
-
-## Try this
-
-1. Drag the wavelength from 12 to 6. The crest count in the fixed window goes
-   from 2 to 4, and the spacing between the moving phase fronts halves.
-2. Drag it to 3. Eight crests fit, \(k\) rises, and the probe at the fixed
-   position oscillates faster.
-3. Reduce the amplitude to zero. The fields vanish; the phase marker remains.
-4. Uncheck “Show cB” and confirm that \(E_x\) still oscillates alone. The
-   magnetic field is not an optional extra in the equations; the checkbox only
-   hides it.
-
-The static companion is the
-[Heaviside–Hertz derivation](../maxwell/02-heaviside-hertz-four-equations.md),
-which carries the wave equation and the transversality argument.
+The animation is time-compressed; the displayed speed is not a measurement. The
+derivation is on
+[the Heaviside–Hertz page](../maxwell/02-heaviside-hertz-four-equations.md).
 
 ## References
 
 - [Heaviside, Hertz, and the four equations](../maxwell/02-heaviside-hertz-four-equations.md)
 - [Whittaker's two scalars](../maxwell/04-whittaker-two-scalars.md)
-- [Interactive lab overview](index.md)
+
+**Previous:** [Course map](index.md) · **Next:** [Lab 02 — Gauge is not a mode](gauge-invariance.md)
+{: .lab-next }

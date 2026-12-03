@@ -1,12 +1,23 @@
-# Interactive lab: Whittaker TE/TM decomposition
+# Lab 03 — Whittaker's two scalars: representation or third mode?
 
-**Companion:** [Whittaker's two scalars: TE/TM without a third mode](../maxwell/04-whittaker-two-scalars.md)
+**Claim:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition) · **Status:** established mathematics · **Type:** interactive model · **What this lab tests:** the rank-two representation.
+{: .lab-meta }
 
-**Claims touched:** [`whittaker-decomposition`](../claims/taxonomy.md#whittaker-decomposition)
+## The question
 
-!!! warning "Toy model, not a measurement"
-    This canvas is a browser schematic. It is not a measurement, fit, or
-    detection. The decomposition adds no longitudinal polarization.
+Whittaker's theorem says that two scalar potentials reproduce any source-free
+electromagnetic field. The scalar question is whether they add a third mode. This
+lab shows the decomposition: two Hertz sectors, two power fractions, and a
+reconstruction that closes. The two scalars are a representation of the two
+transverse modes, not a new polarization.
+
+## Predict
+
+Before moving the polarization angle: at \(\psi=0^\circ\), which sector carries
+all the power? At \(\psi=90^\circ\)? Do the two power fractions ever sum to
+more than one?
+
+## The model
 
 <div class="lab" data-lab="te-tm-decomposition">
 <div class="lab-stage">
@@ -14,6 +25,7 @@
 A wavevector and a transverse electric-field vector, with projections onto the
 TE and TM Hertz-sector directions.
 </canvas>
+<p class="lab-caption">A transverse field split into the F (TM) and G (TE) Hertz sectors. The split is a representation, not a third mode. Model output, not a measurement.</p>
 <p id="te-desc" class="sr-only">
 A three-dimensional vector diagram. The wavevector points obliquely; the
 electric field lies in the plane perpendicular to it and is split into a TE
@@ -66,7 +78,7 @@ component and a TM component.
 <noscript><p>JavaScript is disabled. See the static TE/TM figure and the derivation page below.</p></noscript>
 </div>
 
-## What the demo computes
+### What the model computes
 
 With \(\mathbf k=k(\sin\theta,0,\cos\theta)\), the Hertz-sector basis is
 
@@ -86,33 +98,55 @@ For this geometry the power fractions are \(P_{\rm TM}=\sin^2\psi\) and
 \(P_{\rm TE}=\cos^2\psi\). The reconstruction error is a numerical check, not a
 physical signal.
 
-## What it does not show
+## What you are seeing
 
-- No third mode: \(F\) and \(G\) are two scalars representing the same two
-  transverse polarizations.
-- No longitudinal polarization: \(\mathbf e_G\) has no \(z\) component, and the
-  full field remains transverse.
-- No measurement: the vector diagram is a schematic.
+The vector diagram splits the transverse field into the F and G sectors. The
+readout shows the two power fractions, their sum, and the reconstruction error.
+At every angle the sum is one and the reconstruction closes; the split is a
+change of basis, not a new mode.
 
-## Try this
+## Check
 
-1. Set \(\psi=0^\circ\): all power is in the TE/G sector.
-2. Set \(\psi=90^\circ\): all power is in the TM/F sector.
-3. Rotate the view. The split does not change; the decomposition is tied to the
-   wavevector and the chosen Hertz axis, not to the camera.
+!!! question "Check"
+    Set \(\psi=0^\circ\), then \(\psi=90^\circ\). Which sector carries all the
+    power in each case? What do the power fractions sum to, and what happens to
+    the reconstruction error?
+
+??? note "Answer"
+    At \(\psi=0^\circ\), all power is in the TE/G sector; at
+    \(\psi=90^\circ\), all power is in the TM/F sector. The fractions sum to one
+    at every angle, and the reconstruction error stays at machine zero. Two
+    scalars reproduce the same transverse field; they add no third mode.
+
+## What this establishes
+
+Two scalars are a rank-two representation of the two transverse modes. They do
+not add a third mode. This is C2 on
+[the scalar sector](../study/scalar-sector.md); the derivation is on
+[Whittaker's two scalars](../maxwell/04-whittaker-two-scalars.md).
 
 ## Static fallback
 
 ![TE/TM power fractions and Proca weight](../figures/te_tm_decomposition.png#only-light)
 ![TE/TM power fractions and Proca weight](../figures/te_tm_decomposition-dark.png#only-dark)
 
-*The PNG is the reproducible static version; the canvas is an illustration, not
-a measurement.*
+*The PNG is the reproducible static version. Model output, not a measurement.*
+
+## What it does not show
+
+!!! warning "Model, not measurement"
+    This canvas is a browser schematic. It is not a measurement, fit, or
+    detection. The decomposition adds no longitudinal polarization.
+
+The vector diagram is a schematic; the reconstruction error is a numerical
+check, not a physical signal. The representation is exact for nonzero transverse
+wavevector; the degenerate axis is a coordinate artifact, not a new mode.
 
 ## References
 
-- [Whittaker's two scalars: TE/TM without a third mode](../maxwell/04-whittaker-two-scalars.md)
-- [Whittaker's two potentials: a representation, not a new radiation mode](../essays/0001-whittaker-two-potentials.md)
-- [TE/TM diagram](../figures/te_tm_decomposition.png)
+- [Whittaker's two scalars](../maxwell/04-whittaker-two-scalars.md)
+- [Whittaker's two potentials: a representation, not a new mode](../essays/0001-whittaker-two-potentials.md)
 - [Python source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/te_tm_decomposition.py)
-- [Interactive lab overview](index.md)
+
+**Previous:** [Lab 02 — Gauge is not a mode](gauge-invariance.md) · **Next:** [Lab 04 — The Proca cost](proca-longitudinal.md)
+{: .lab-next }

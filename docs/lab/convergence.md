@@ -1,13 +1,24 @@
-# Computational lab: records, sectors, and residuals
+# Lab 16 — The convergence: what does the whole argument look like?
 
-**Companion:** [The convergence](../convergence.md)
+**Claim:** [`helmholtz-scalar-cavity`](../claims/taxonomy.md#helmholtz-scalar-cavity) · **Status:** established mathematics; no empirical status changed · **Type:** computational report · **What this lab tests:** the record-to-response map.
+{: .lab-meta }
 
-!!! warning "Computational report, not a measurement"
-    The tables below report certificate residuals, algebraic mode counts, and a
-    numerical convergence. They are not measurements of a scalar channel and do
-    not change any claim status.
+## The question
 
-## What is computed
+The course began with the scalar question: does a “scalar” leave room for a new
+physical effect, or does it describe the two transverse polarizations in a
+different notation? This lab assembles the answer. The records are regimes of
+one response; the mode count says what each record adds; the residuals say what
+the algebra establishes and what it does not.
+
+## Predict
+
+Before reading the record map: how many new independent modes does each record
+add? What is the total for Maxwell plus both scalars?
+
+## The model
+
+### What is computed
 
 The report runs nine independent certificates and one algebraic map:
 
@@ -26,7 +37,7 @@ The report runs nine independent certificates and one algebraic map:
 The cross-check is
 [`sims/sector_convergence.py`](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/sector_convergence.py).
 
-## Certificate residuals
+### Certificate residuals
 
 | Check | Result |
 |---|---|
@@ -49,7 +60,7 @@ Einstein equations. The Helmholtz certificate is field-agnostic; the scalar
 realization is a theorem for an independent scalar field with Neumann cavity
 walls and a Dirichlet aperture.
 
-## The record map
+### The record map
 
 | Record | Assignment | New independent modes |
 |---|---|---|
@@ -61,7 +72,7 @@ walls and a Dirichlet aperture.
 The Stargate record contributes no block by itself. It embeds in the
 \(\phi\) sector only after \((g,h,D,N)\) and a field equation are specified.
 
-## Mode counts
+### Mode counts
 
 | Scenario | Maxwell | \(\phi\) | \(\chi\) | Total |
 |---|---|---|---|---|
@@ -80,9 +91,9 @@ At zero cross-coupling the determinant is the block product
 
 *The left panel is the new-mode count for each record. The right panel is the
 conditional total. The Stargate record adds no mode as a case; Kozyrev adds one
-conditional scalar mode.*
+conditional scalar mode. Model output, not a measurement.*
 
-## Helmholtz convergence
+### Helmholtz convergence
 
 | \(\alpha\) | Exact \(x\) | Lumped \(x\) | Relative error | Error divided by \(\alpha\) |
 |---|---|---|---|---|
@@ -95,7 +106,7 @@ The fitted slopes are \(0.999177\) against \(\alpha\) and \(2.001341\) against
 \(x\). The full table and the derivation are in
 [the Helmholtz convergence lab](helmholtz-limit.md).
 
-## Massive-scalar Helmholtz
+### Massive-scalar Helmholtz
 
 The same condition holds for a massive scalar with \(x=\kappa L\) and
 \(\kappa^2=\omega^2/c^2-\mu^2\). The mass shifts the leading frequency and
@@ -110,7 +121,7 @@ suppresses the finite-length correction:
 
 The full table is in [the Helmholtz convergence lab](helmholtz-limit.md).
 
-## Holofractal identities
+### Holofractal identities
 
 | Quantity | Value |
 |---|---:|
@@ -127,7 +138,7 @@ The proton-radius rows are the empirical near-hit; the density, entropy, and
 time rows are identities or conditional identifications. The full report is in
 [the holofractal identities lab](holofractal-identities.md).
 
-## Kozyrev and channel checks
+### Kozyrev and channel checks
 
 | Quantity | Value |
 |---|---|
@@ -143,6 +154,44 @@ time rows are identities or conditional identifications. The full report is in
 These are arithmetic and finite-model results. The channel value \(g\) is not
 measured, and the Kozyrev model has no field equation for \(c_2\).
 
+## What you are seeing
+
+The record map is the spine: Whittaker and Tesla add no mode, Kozyrev adds one
+conditional scalar block, and Stargate adds no block as a case. The mode count
+is two without scalars, three with Kozyrev, and four with both. The residuals
+are zero for the identities they test; none of them is a detection. The
+Helmholtz and holofractal tables are the numerical back-up for the earlier labs.
+
+## Check
+
+!!! question "Check"
+    The mode count is four with both scalars. Does that mean four modes have
+    been detected?
+
+??? note "Answer"
+    No. The counts are conditional algebra at zero cross-coupling. The Kozyrev
+    \(\chi\) block is conditional on a field equation; Stargate adds no block;
+    no mode is detected and no status changes. The count is a map of what the
+    model would contain, not a measurement of what nature contains.
+
+## What this establishes
+
+Whittaker and Tesla are Maxwell in a representation or a boundary-value
+application. A new effect needs a specified independent field, mass, or medium;
+the records do not supply one. The course's answer is the map, not a detection.
+The record-to-response argument is on [the convergence page](../convergence.md).
+
+Where the course landed:
+
+| Labs | What they contribute |
+|---|---|
+| 01–05 | the mode count: two transverse modes, no gauge mode, Whittaker rank two, the Proca cost, the reactive near field |
+| 06 | the scalar map: four vacuum objects plus a medium mode |
+| 07–08 | the response: poles, passive bound, KMS face, and the exact-to-lumped limit |
+| 09–12 | the records: two-mode transfer, Schumann resonance, earth return, and the null test |
+| 13–15 | time and the horizon: the Kozyrev conjunction, the identities, and the thermal face |
+| 16 | the record map: the records as regimes of one response |
+
 ## Reproduce
 
 ```bash
@@ -154,12 +203,16 @@ The report is deterministic. It writes
 `artifacts/sector_convergence/result.json`; the figure is copied to
 `docs/figures/` by the figure target.
 
-## What this does not show
+## What it does not show
 
-- No measured scalar or longitudinal mode.
-- No detection of the Kozyrev effect.
-- No field equation for the Stargate channel.
-- No change to any claim status.
+!!! warning "Model, not measurement"
+    The tables report certificate residuals, algebraic mode counts, and a
+    numerical convergence. They are not measurements of a scalar channel and do
+    not change any claim status.
+
+The page has no measured scalar or longitudinal mode, no detection of the
+Kozyrev effect, and no field equation for the Stargate channel. It does not
+change any claim status.
 
 ## References
 
@@ -168,3 +221,6 @@ The report is deterministic. It writes
 - [The earth-return lab](thread-integration.md)
 - [The Stargate channel case](../stargate/channel.md)
 - [Simulation review](../figures/simulations.md)
+
+**Previous:** [Lab 15 — Horizon thermodynamics](horizon-thermodynamics.md) · **Next:** [The convergence: one argument](../convergence.md) · [Course map](index.md)
+{: .lab-next }

@@ -1,18 +1,30 @@
-# Interactive lab: coupled Tesla resonators
+# Lab 09 — Two-mode transfer: how much power can two modes carry?
 
-**Companion:** [Tesla, wireless power, and the "non-Hertzian" question](../essays/0002-tesla-wireless-power.md)
+**Claim:** [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian) · **Status:** engineering core supported; scalar interpretation unsupported · **Type:** interactive model · **What this lab tests:** the passive two-mode transfer bound.
+{: .lab-meta }
 
-**Claims touched:** [`tesla-non-hertzian`](../claims/taxonomy.md#tesla-non-hertzian)
+## The question
 
-!!! warning "Toy model, not a measurement"
-    This canvas is a browser schematic of two ideal coupled LC tanks. It is not
-    a measurement of a Tesla coil, and it has no gain channel.
+Tesla's engineering core is resonant coupling: two high-\(Q\) circuits exchange
+energy when their frequencies match. The scalar question is whether that
+exchange needs a new channel. This lab shows the conventional two-mode exchange
+and the ceiling it imposes. If the ceiling is already one, a scalar channel
+would need a third port, active gain, or a non-Maxwell field equation.
+
+## Predict
+
+Before moving the sliders: if the quality factor \(Q\) drops, does the peak
+efficiency rise or fall? Can any passive setting make the load efficiency exceed
+one?
+
+## The model
 
 <div class="lab" data-lab="tesla-resonator">
 <div class="lab-stage">
 <canvas class="lab-canvas" width="960" height="540" role="img" aria-labelledby="tr-desc">
 Two coupled LC tanks exchange energy; a load-efficiency curve responds to coupling and Q.
 </canvas>
+<p class="lab-caption">Two ideal resonant circuits connected by a tunable coupling. Energy sloshes between them; the lower plot shows the load efficiency. Model output, not a measurement.</p>
 <p id="tr-desc" class="sr-only">
 Two ideal resonant circuits connected by a tunable coupling. Energy sloshes
 between them; the lower plot shows the steady-state load efficiency for the same
@@ -53,7 +65,7 @@ coupling and quality factor. There is no gain.
 <noscript><p>JavaScript is disabled. The static coupled-resonator figure and the equations below still apply.</p></noscript>
 </div>
 
-## What the demo computes
+### What the model computes
 
 For two identical lossless tanks with mutual inductance \(M=k\sqrt{L_1L_2}\),
 the normal modes are
@@ -73,28 +85,58 @@ the same two-port at resonance,
 where \(Q=\sqrt{L/C}/R\). Changing \(k\) or \(Q\) changes both the beat and the
 efficiency curve.
 
+## What you are seeing
+
+At strong coupling the beat is fast; at weak coupling the energy exchange is
+slow. The efficiency curve is a load fraction: it approaches one when the
+coupling is strong relative to the loss, and falls when \(Q\) is low. There is no
+setting where the curve exceeds one.
+
+## Check
+
+!!! question "Check"
+    Set \(k=0.05\) and \(Q=1000\). What is the efficiency? Lower \(Q\) to 10
+    without changing \(k\): does the efficiency rise or fall? What is the
+    maximum possible efficiency?
+
+??? note "Answer"
+    At \(k=0.05\), \(Q=1000\), the efficiency is close to \(0.9996\). Lowering
+    \(Q\) to 10 lowers it, because the loss resistance \(Q^{-1}\) is no longer
+    negligible against the coupling \(k\). The maximum is one, at critical
+    coupling; a passive two-mode network cannot exceed it.
+
+## What this establishes
+
+Two passively coupled modes transfer at most unit efficiency; the maximum is at
+critical coupling. Tesla's engineering core is real and bounded. This is the
+passive face of the cavity response, and it is C5 on
+[the scalar sector](../study/scalar-sector.md). A scalar channel would have to
+add a third port, active gain, or a non-Maxwell field equation.
+
+## Static fallback
+
+![Coupled-resonator model: energy exchange and load efficiency versus coupling](../figures/tesla_resonator.png#only-light)
+![Coupled-resonator model: energy exchange and load efficiency versus coupling (dark)](../figures/tesla_resonator-dark.png#only-dark)
+
+*The time-domain beat and the steady-state efficiency sweep. Model output, not a
+measurement.*
+
 ## What it does not show
 
-- No coil geometry, ground return, radiation, or dielectric loss beyond \(Q\).
-- No over-unity: the efficiency is a load fraction, not a gain.
-- No measurement of a Tesla coil or a long-distance transfer.
+!!! warning "Model, not measurement"
+    This is a browser schematic of two ideal coupled LC tanks. It is not a
+    measurement of a Tesla coil, and it has no gain channel.
 
-The toy is the simplest model that reproduces the engineering core: resonant
-exchange is real, and it is bounded.
-
-## Try this
-
-1. Set \(k=0.05\). The beat is slow and the efficiency at \(Q=1000\) is already
-   near \(0.9996\).
-2. Lower \(Q\) to 10. The peak efficiency drops because the loss resistance is
-   no longer negligible against the coupling.
-3. Raise \(k\) to 0.5. The modes separate and the energy exchange is fast.
-4. Compare the curve with the static
-   [coupled-resonator diagram](../figures/tesla_resonator.png). The animation
-   adds the time domain; the diagram adds the parameter sweep.
+The model has no coil geometry, ground return, radiation, or dielectric loss
+beyond \(Q\). It does not measure a Tesla coil or a long-distance transfer. The
+engineering core is resonant exchange; the scalar interpretation is a separate
+claim.
 
 ## References
 
 - [Tesla wireless power](../essays/0002-tesla-wireless-power.md)
 - [Two-coil efficiency protocol](../experiments/tesla-coil-efficiency.md)
-- [Simulation source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/tesla_resonator.py)
+- [Python source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/tesla_resonator.py)
+
+**Previous:** [Lab 08 — Exact to lumped](helmholtz-limit.md) · **Next:** [Lab 10 — The Schumann cavity](schumann-cavity.md)
+{: .lab-next }
