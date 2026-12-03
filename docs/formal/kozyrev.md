@@ -2,7 +2,7 @@
 
 This page records what the host Lean layer proves about the C10
 reconstruction. It does not prove Kozyrev's empirical claims, and it does not
-upgrade C10's `unsupported` status.
+upgrade C10's `no reliable evidence` status.
 
 The source supplies a pseudo-scalar \(c_2=dx/dt\), a force pair, and an
 additional axial force of order \((u/c_2)F_0\). It does not supply a field

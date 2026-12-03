@@ -2,7 +2,7 @@
 
 **Claim ID:** `kozyrev-causal-mechanics`
 
-**Status of claim:** unsupported; primary effect falsified; design sketch only
+**Status of claim:** no reliable evidence; primary effect falsified; design sketch only
 
 **Protocol status:** design sketch, not a completed experiment
 
@@ -62,7 +62,7 @@ search.
   \(10^{-5}\) level with the cause/effect sign reversal and systematics
   excluded.
 - **Null:** no effect above the pre-registered \(10^{-6}\) threshold; report an
-  exclusion and keep C10 `unsupported`.
+  exclusion and keep C10 at `no reliable evidence`.
 - **Inconclusive:** a residual above the threshold that cannot be separated
   from a listed systematic.
 

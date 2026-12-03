@@ -92,13 +92,13 @@ evidence:
     primary: T0
     additional: [T1, T4, T5]
   status:
-    primary: unsupported
+    primary: no_reliable_evidence
     qualifier: primary_effect_falsified
     components:
     - axis: causal_mechanics_theory
       status: unsupported
     - axis: gyroscope_weight_change
-      status: unsupported
+      status: no_reliable_evidence
     - axis: time_density_field
       status: unsubstantiated
     - axis: pseudoscalar_c2
@@ -109,7 +109,7 @@ evidence:
     formal: CANDIDATE
     numerical: CANDIDATE
     documentary: ESTABLISHED
-    empirical: UNSUPPORTED
+    empirical: NO_RELIABLE_EVIDENCE
     bridge: NOT_APPLICABLE
 inputs:
 - name: claimed c2
@@ -211,7 +211,7 @@ upgrade_conditions:
   evidence_required: primary_document
   independent_replication: false
 downgrade_conditions:
-- A further controlled null at or below 1e-6.
+- A further controlled null at or below 1e-6. Met by the 1990-2015 null replications; the primary effect has no reliable evidence.
 - A demonstration that the 8 mg result is fully explained by geometry, vibration, or bearing effects.
 - A primary-text correction showing the 1/r influence claim is not Kozyrev's.
 tests:
@@ -223,7 +223,7 @@ tests:
     rotation-dependent weight change at the 1e-6 level.
   decision_rule: >-
     Run the protocol; a null at 1e-6 is consistent with the existing
-    replications and keeps C10 unsupported.
+    replications and keeps C10 at no reliable evidence.
 qlf_crosswalk: claims/qlf-crosswalk.yml#kozyrev-causal-mechanics
 constants:
 - kozyrev_c2_m_s
@@ -233,19 +233,19 @@ constants:
 render:
   surfaces:
     taxonomy.dossier:
-    - unsupported
+    - no reliable evidence
     - falsified
     - reconstruction
     essay.0004.matrix:
-    - unsupported
+    - no reliable evidence
     - falsified
     experiment.kozyrev-torsion-balance.status:
-    - unsupported
+    - no reliable evidence
   matrix:
     claim: Time's pattern/density is a physical pseudo-scalar causal agent; rotation couples to it.
     steelman: A parity-odd scalar coupled to rotation and entropy is coherent and testable; the laboratory effect has been tested and not found.
     tier: T0/T1/T4/T5
-    status: '`unsupported`; primary effect falsified; reconstruction only'
+    status: '`no reliable evidence`; primary effect falsified; reconstruction only'
   essay:
     document: Kozyrev 1958/1967; 1960 Academy commission
     constraint: Null gyroscope replications; 1/r vs 3D Gauss flux; finite c2 vs instantaneous
@@ -253,4 +253,4 @@ render:
   maxwell: null
 provenance:
   authored_by: formal proof layer migration
-  last_reviewed: '2026-12-02'
+  last_reviewed: '2026-12-03'

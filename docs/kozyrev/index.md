@@ -80,8 +80,8 @@ or entropy is a coherent hypothesis, and it has been tested and not found at the
 claimed strength. That is a real physical idea. It is not the 1958 model, and it
 does not inherit the model's evidential problems.
 
-The overall claim is `unsupported`, with the primary laboratory effect
-falsified. The [consistency demo](../lab/kozyrev-consistency.md) lets you move
+The overall claim is `no reliable evidence`, with the primary laboratory
+effect falsified. The [consistency demo](../lab/kozyrev-consistency.md) lets you move
 \(c_2\) and watch the delay and the contradictions change.
 
 ## Scope and attribution

@@ -239,8 +239,8 @@ closes, see [the open questions](../open-questions.md).
   the [Kozyrev diagram](../figures/kozyrev_causal.png), with the Python
   [source](https://github.com/PatrickMockridge/scalarphysics/blob/main/sims/kozyrev_causal.py)
   on GitHub.
-- **Status:** `unsupported`; primary effect falsified by null replications;
-  reconstruction only.
+- **Status:** `no reliable evidence`; primary effect falsified by null
+  replications; reconstruction only.
 - **Upgrade condition:** an independent, controlled replication of the
   rotation-dependent weight change at the claimed \(10^{-5}\) level, or a
   complete axiomatization that derives \(c_2\) and the force law.
@@ -276,5 +276,5 @@ see [the convergence](../convergence.md).
 | `kautz-thoughts` | A neural scalar-field channel encodes thought content; a blinded decoder recovers it above chance. | Neural activity has electromagnetic correlates; a scalar channel is a testable extension with a defined coupling and decoder. | T6 | `unsubstantiated` (T6); restated as a testable channel, status unchanged |
 | `zero-point-extraction` | Vacuum energy can be extracted as net work. | Casimir and Lamb effects are real. | T1/T5 | Vacuum energy `established`; extraction `unsupported` |
 | `electrogravitics` | Asymmetric capacitors produce gravity-like thrust. | Ion wind produces real thrust. | T1/T5 | Conventional ion wind; no antigravity |
-| `kozyrev-causal-mechanics` | Time's pattern/density is a physical pseudo-scalar causal agent; rotation couples to it. | A parity-odd scalar coupled to rotation and entropy is coherent and testable; the laboratory effect has been tested and not found. | T0/T1/T4/T5 | `unsupported`; primary effect falsified; reconstruction only |
+| `kozyrev-causal-mechanics` | Time's pattern/density is a physical pseudo-scalar causal agent; rotation couples to it. | A parity-odd scalar coupled to rotation and entropy is coherent and testable; the laboratory effect has been tested and not found. | T0/T1/T4/T5 | `no reliable evidence`; primary effect falsified; reconstruction only |
 <!-- END GENERATED: taxonomy.matrix -->

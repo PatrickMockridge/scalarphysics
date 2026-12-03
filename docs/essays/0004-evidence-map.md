@@ -22,7 +22,7 @@ are in [the open questions](../open-questions.md).
 | `kautz-thoughts` | `unsubstantiated` (T6); restated as a testable channel, status unchanged | Uploader description; no primary coupling/encoding document | No primary mechanism; zero scalar+thought pages; photon-mass/fifth-force bounds | Blinded held-out decoder with measured field correlate |
 | `zero-point-extraction` | Vacuum energy `established`; extraction `unsupported` | Casimir 1948; Lamb 1947 | Thermodynamics; quantum inequalities | Calorimetric null test |
 | `electrogravitics` | Conventional ion wind; no antigravity | Bahder & Fazi 2003 | Vacuum thrust-balance tests | Vacuum thrust balance |
-| `kozyrev-causal-mechanics` | `unsupported`; primary effect falsified; reconstruction only | Kozyrev 1958/1967; 1960 Academy commission | Null gyroscope replications; 1/r vs 3D Gauss flux; finite c2 vs instantaneous | Blinded torsion-balance/gyroscope protocol |
+| `kozyrev-causal-mechanics` | `no reliable evidence`; primary effect falsified; reconstruction only | Kozyrev 1958/1967; 1960 Academy commission | Null gyroscope replications; 1/r vs 3D Gauss flux; finite c2 vs instantaneous | Blinded torsion-balance/gyroscope protocol |
 <!-- END GENERATED: essay.0004.matrix -->
 
 ## The Stargate chain in one paragraph

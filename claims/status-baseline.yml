@@ -73,12 +73,19 @@ claims:
       - {axis: ion_wind_thrust, status: supported}
       - {axis: antigravity, status: unsupported}
     tier: [T1, T5]
+  # 2026-12-03: kozyrev-causal-mechanics moved from unsupported to
+  # no_reliable_evidence. The 1990-2015 controlled gyroscope nulls are at or
+  # below 1e-6, meeting the ledger's first downgrade condition; the primary
+  # effect is falsified and the steelman remains a separate model. Reviewer:
+  # repository owner. Sources: faller-1990-gyro-null,
+  # quinn-picard-1990-gyro-null, nitschke-wilmarth-1990-gyro-null,
+  # imanishi-1991-gyro-null, lorincz-tajmar-2015-gyro-null.
   kozyrev-causal-mechanics:
-    primary: unsupported
+    primary: no_reliable_evidence
     qualifier: primary_effect_falsified
     components:
       - {axis: causal_mechanics_theory, status: unsupported}
-      - {axis: gyroscope_weight_change, status: unsupported}
+      - {axis: gyroscope_weight_change, status: no_reliable_evidence}
       - {axis: time_density_field, status: unsubstantiated}
       - {axis: pseudoscalar_c2, status: unsubstantiated}
       - {axis: primary_documentation, status: established}

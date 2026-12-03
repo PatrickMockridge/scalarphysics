@@ -72,8 +72,8 @@ field reversal.
 proposed a pseudo-scalar "course of time" coupled to rotation. The arithmetic is
 internally inconsistent: 700, 2200, and 2.5 km/s cannot all come from the same
 formula, and a finite \(c_2\) contradicts the claimed instantaneous \(1/r\)
-influence. The laboratory effect is unsupported and the primary gyroscope claim
-is falsified.
+influence. The laboratory effect has no reliable evidence and the primary
+gyroscope claim is falsified.
 
 ## How to read the labels
 

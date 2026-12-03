@@ -19,11 +19,13 @@ def test_exactly_ten_claim_ids() -> None:
     )
 
 
-def test_kozyrev_claim_is_unsupported_and_not_empirical() -> None:
+def test_kozyrev_claim_has_no_reliable_evidence_and_is_not_empirical() -> None:
     ledger = validate_claim_ledger.load_ledgers()["kozyrev-causal-mechanics"]
-    assert ledger["evidence"]["status"]["primary"] == "unsupported"
+    assert ledger["evidence"]["status"]["primary"] == "no_reliable_evidence"
     assert ledger["evidence"]["status"]["qualifier"] == "primary_effect_falsified"
-    assert ledger["evidence"]["axes"]["empirical"] == "UNSUPPORTED"
+    assert (
+        ledger["evidence"]["axes"]["empirical"] == "NO_RELIABLE_EVIDENCE"
+    )
     assert ledger["evidence"]["axes"]["bridge"] == "NOT_APPLICABLE"
     assert ledger["qlf_crosswalk"] == (
         "claims/qlf-crosswalk.yml#kozyrev-causal-mechanics"
