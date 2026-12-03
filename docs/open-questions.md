@@ -111,7 +111,9 @@ The conditional ceiling is the counterpart of this floor.
 [The generous case](study/generous-case.md) assumes the named bridges are
 verified and states the strongest composite theorem the existing mathematics
 would support. It is a sensitivity analysis, not a claim, and it moves no
-status.
+status. Its companion, [the generous world](study/generous-world.md), describes
+the positive scenario those premises would make: energy, time, relativity, and
+travel. It moves no status.
 
 ## What would move the baseline
 

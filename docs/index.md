@@ -48,7 +48,7 @@ The site is one argument in four parts:
 | [Start here](start-here.md) | What do the terms and labels mean? | Vocabulary and paths |
 | [I. The premise](maxwell/index.md) | What do the equations actually permit? | Maxwell's 1865 equations |
 | [II. The claims in their time](maxwell/06-the-tesla-thread.md) | What did Tesla, Kozyrev, and Stargate claim? | The Tesla thread |
-| [III. How the claims are tested](claims/index.md) | What would count for or against each claim? | Nine claims |
+| [III. How the claims are tested](claims/index.md) | What would count for or against each claim? | Ten claims |
 | [IV. Synthesis and open questions](convergence.md) | What survives, and what is missing? | The convergence |
 
 ## What this site is not

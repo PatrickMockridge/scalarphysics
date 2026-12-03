@@ -16,7 +16,7 @@ a reading, a note, and a check.
 | 9 | [The Stargate channel case](../stargate/channel.md) + concordance + [the lineage page](../maxwell/07-tesla-stargate-scalar-lineage.md) | Channel specification vs corpus | Define the field, coupling, receiver, decoder, and noise the corpus would need |
 | 10 | [Claim taxonomy](../claims/taxonomy.md), rows 1–6 | Steelman and constrain | Write one dossier |
 | 11 | [Claim taxonomy](../claims/taxonomy.md), rows 7–10 | Tests and statuses | Design a null test |
-| 12 | [Time and scalar sectors](time-and-scalar-sectors.md) + [the convergence](../convergence.md) + [open questions](../open-questions.md) + [the Stargate channel case](../stargate/channel.md) + [evidence map](../essays/0004-evidence-map.md) | What would change your mind? | Update one status with a reason; state what the anchor does not show |
+| 12 | [Time and scalar sectors](time-and-scalar-sectors.md) + [the convergence](../convergence.md) + [the generous world](generous-world.md) + [open questions](../open-questions.md) + [the Stargate channel case](../stargate/channel.md) + [evidence map](../essays/0004-evidence-map.md) | What would change your mind? | Update one status with a reason; state what the anchor does not show |
 
 ## Deliverables
 

@@ -289,6 +289,11 @@ that cannot be true without new physics.
 | A6 closure no-go | hypothesis, open | would close the extraction class |
 | Theorem GC | conditional composition | if A1–A6 hold, one response and four records |
 
+The scenario these premises would make — what would change in energy systems,
+time, relativity, and travel — is described on
+[the generous world](generous-world.md). It is a scenario analysis, not a status
+move.
+
 ## Scope and status
 
 This page is a sensitivity analysis of the argument. It states what the

@@ -66,6 +66,7 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | `docs/maxwell/` | Maxwell 1865 → Heaviside/Hertz → gauge → Whittaker → Proca; framework versus application; the Tesla thread and the scalar-potential lineage |
 | `docs/convergence.md` | The cavity-response synthesis: one exact-to-lumped, passive, and KMS response function; the Whittaker, Tesla, Kozyrev, Stargate, and horizon records as parameter regimes; the conditional three-sector integration and the near-tower earth-return anchor |
 | `docs/study/generous-case.md` | The strongest conditional proof: what the records become if the named bridges were verified, with each premise labelled as a hypothesis |
+| `docs/study/generous-world.md` | The positive scenario: what would change in energy, time, relativity, and travel if the generous case's premises were verified |
 | `docs/open-questions.md` | The public capstone: what is settled, the ten open gaps, the eight necessary conditions, and what would close each |
 | `docs/stargate/channel.md` | The formal channel case: source, field, coupling, receiver, decoder, capacity bounds, and the corpus's missing parameters |
 | `docs/lab/` | Eleven browser-only interactive toy models; illustrations, not measurements |
