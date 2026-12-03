@@ -13,6 +13,10 @@ material:
    scalar potentials; and
 3. Nikola Tesla's patents and inventions, especially resonant wireless power.
 
+The [opening summary](docs/index.md) states the question and the route without
+the conclusions; [the conclusions](docs/conclusions.md) state what the argument
+establishes and link back to the sections that establish each result.
+
 The [Maxwell foundations](docs/maxwell/index.md) section supplies the
 derivation chain that connects them: Maxwell's 1865 equations, the
 Heaviside–Hertz reformulation, gauge freedom, Whittaker's two scalars, and the
@@ -67,7 +71,8 @@ Status vocabulary: `established`, `supported`, `contested`, `unsupported`,
 | `docs/convergence.md` | The cavity-response synthesis: one exact-to-lumped, passive, and KMS response function; the Whittaker, Tesla, Kozyrev, Stargate, and horizon records as parameter regimes; the conditional three-sector integration and the near-tower earth-return anchor |
 | `docs/study/generous-case.md` | The strongest conditional proof: what the records become if the named bridges were verified, with each premise labelled as a hypothesis |
 | `docs/study/generous-world.md` | The positive scenario: what would change in energy, time, relativity, and travel if the generous case's premises were verified |
-| `docs/open-questions.md` | The public capstone: what is settled, the ten open gaps, the eight necessary conditions, and what would close each |
+| `docs/open-questions.md` | The open-problem ledger: what is settled, the ten open gaps, the eight necessary conditions, and what would close each |
+| `docs/conclusions.md` | The reader-facing tail: conclusions by status, implications by domain, the conditional case, and the backward map to where each result was established |
 | `docs/stargate/channel.md` | The formal channel case: source, field, coupling, receiver, decoder, capacity bounds, and the corpus's missing parameters |
 | `docs/lab/` | The guided lab course: interactive Canvas models and computational reports; illustrations, not measurements |
 | `docs/assets/js/lib/physics.mjs` | Pure browser formulas used by the lab; parity-tested against `sims/` |

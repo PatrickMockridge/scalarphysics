@@ -10,22 +10,16 @@ different notation?
 The site follows that question from Maxwell's equations to the current test
 programme. It is one argument in four parts, not a collection of essays.
 
-## The answer in one paragraph
+## How the argument is arranged
 
-Whittaker's two scalars are an exact rank-two representation of the two
-transverse polarizations, not a third mode. The four objects that carry the name
-"scalar" are classified by invariant content and mode count: a gauge potential
-(no invariant content for a null wave), Whittaker's two scalars (rank-two
-representation), a Proca longitudinal mode (mass gap), and an independent light
-scalar (new field). The unifying object is the cavity response function: the
-exact-to-lumped limit, the passive bound, and the KMS face are properties of
-one linear response. The four traditions are parameter regimes or pole types of
-it. This is a mathematical unification, not a shared measured field. Tesla's
-engineering is real but is ordinary near-field, ground-return, and cavity
-physics. Kozyrev's model is overdetermined and its primary effect is null. The
-Stargate documents supply the corpus for a formal channel case; they do not
-specify a measured mechanism. The traditions converge on a response problem and
-a test programme, not on a shared field.
+The site asks one question and follows it through four parts: what the equations
+permit, what the historical claims were, how each claim would be tested, and how
+the records fit together. [The opening summary](index.md) gives the route;
+[the conclusions](conclusions.md) state what the argument establishes and link
+each result to the page that establishes it.
+
+This page supplies the vocabulary and the reading paths. It does not state the
+verdict; the closing page does.
 
 ## The story in six dates
 
@@ -34,8 +28,8 @@ a test programme, not on a shared field.
 | 1865 | Maxwell's field equations | The field theory is born inside a mechanical model; the model is disposable |
 | 1884–1887 | Heaviside and Hertz recast the equations; Hertz detects waves | The four equations, transverse radiation, and the field-first reading |
 | 1888–1919 | Tesla's motors, lectures, Colorado Springs, Wardenclyffe, "The True Wireless" | The engineering regime the scalar claims later inherit |
-| 1903–1904 | Whittaker's two papers | The exact two-scalar representation, and the confusion it invites |
-| 1958–1971 | Kozyrev's time-density papers | The pseudo-scalar \(c_2\) model and its internal contradictions |
+| 1903–1904 | Whittaker's two papers | The exact two-scalar representation, and the questions it raises |
+| 1958–1971 | Kozyrev's time-density papers | The pseudo-scalar \(c_2\) model and the consistency checks it would need |
 | 1984–1995 | Bearden's paper, program plans, AIR evaluation, declassification | The Stargate corpus and the scalar-thought framing |
 
 The full chronology is in [the timeline](study/timeline.md).
@@ -47,7 +41,7 @@ The full chronology is in [the timeline](study/timeline.md).
 | I. The premise | What do the equations actually permit? | [Foundations](maxwell/index.md), [the scalar sector](study/scalar-sector.md) |
 | II. The claims in their time | What did Tesla, Kozyrev, and Stargate actually claim? | [The Tesla thread](maxwell/06-the-tesla-thread.md) |
 | III. How the claims are tested | What would count for or against each claim? | [Ten claims](claims/index.md) |
-| IV. Synthesis and open questions | What survives, and what is still missing? | [The convergence](convergence.md), [the generous case](study/generous-case.md), [the generous world](study/generous-world.md), [the holofractographic universe](study/holofractographic-universe.md) |
+| IV. Synthesis, conclusions, and open questions | How do the records fit together, and what remains open? | [The convergence](convergence.md), [the generous case](study/generous-case.md), [the generous world](study/generous-world.md), [the holofractographic universe](study/holofractographic-universe.md), [the conclusions](conclusions.md) |
 
 ## Vocabulary, defined once
 
@@ -139,21 +133,21 @@ when it is doing local work.
 
 ## Four reading paths
 
-1. **Linear:** Start here → Part I → Part II → Part III → Part IV. This is the
-   intended order.
+1. **Linear:** Start here → Part I → Part II → Part III → Part IV →
+   [conclusions](conclusions.md). This is the intended order.
 2. **Case-first:** [Tesla](maxwell/06-the-tesla-thread.md) →
    [Kozyrev](kozyrev/index.md) → [Stargate](stargate/channel.md) →
-   [convergence](convergence.md).
+   [convergence](convergence.md) → [conclusions](conclusions.md).
 3. **Evidence-first:** [ten claims](claims/index.md) →
    [experiments](experiments/index.md) → [formal proofs](formal/index.md) →
-   [open questions](open-questions.md).
+   [open questions](open-questions.md) → [conclusions](conclusions.md).
 4. **Lab-first:** [the lab course](lab/index.md) →
    [Lab 01](lab/transverse-em-wave.md) →
    [Lab 06](lab/scalar-sector.md) →
    [Lab 13](lab/electrogravitic-utube.md) →
-   [Lab 17](lab/convergence.md). The course follows the scalar question from
-   the mode count to the record map, with the force question before the
-   synthesis.
+   [Lab 17](lab/convergence.md) → [conclusions](conclusions.md). The course
+   follows the scalar question from the mode count to the record map, with the
+   force question before the synthesis.
 
 ## What this site does not claim
 

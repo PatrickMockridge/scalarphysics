@@ -128,7 +128,7 @@ nav:
               - "Lab 16 — Horizon thermodynamics": lab/horizon-thermodynamics.md
           - "Act V — The synthesis":
               - "Lab 17 — The convergence": lab/convergence.md
-  - "Part IV — Synthesis and open questions":
+  - "Part IV — Synthesis, conclusions, and open questions":
       - "The cavity response: the theorem": study/helmholtz-response.md
       - "The convergence: one argument": convergence.md
       - "The generous case: the strongest conditional proof": study/generous-case.md
@@ -138,6 +138,7 @@ nav:
       - Time and scalar sectors: study/time-and-scalar-sectors.md
       - The holofractographic universe: study/holofractographic-universe.md
       - Where the question stands: open-questions.md
+      - "Conclusions: what the argument establishes": conclusions.md
   - Reference:
       - Glossary: study/glossary.md
       - Timeline: study/timeline.md

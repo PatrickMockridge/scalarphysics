@@ -8,6 +8,9 @@ reader-facing form. The pinned Quantum Logical Framework (QLF) is a T3
 structural-elucidation source, not empirical evidence; its physical bridges are
 open.
 
+The reader-facing summary of what the argument establishes is
+[the conclusions](conclusions.md); this page records what remains open.
+
 [ledger]: https://github.com/PatrickMockridge/scalarphysics/blob/main/claims/universal-gap-map.yml
 
 ## What is settled
@@ -188,6 +191,7 @@ make verify        # full Python/MkDocs gate
 
 - [Universal-closure gap ledger](https://github.com/PatrickMockridge/scalarphysics/blob/main/claims/universal-gap-map.yml)
 - [The convergence](convergence.md)
+- [Conclusions: what the argument establishes](conclusions.md)
 - [How claims are judged](claims/how-we-grade.md)
 - [Claim dossiers](claims/taxonomy.md)
 - [Limits of the formal layer](formal/limits.md)

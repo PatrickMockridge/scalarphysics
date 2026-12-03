@@ -663,3 +663,4 @@ the conventional curves. The mathematical content is in
 - [The formal electromagnetism page](formal/electromagnetism.md)
 - [The scalar hypotheses page](formal/scalar-hypotheses.md)
 - [Open questions](open-questions.md)
+- [Conclusions: what the argument establishes](conclusions.md)
